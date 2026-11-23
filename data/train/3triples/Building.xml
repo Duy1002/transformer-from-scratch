@@ -1,0 +1,1088 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Building" eid="Id1" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"@en</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"</mtriple>
+        <mtriple>John_Madin | birthPlace | Birmingham</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Madin is an architect who was born in Birmingham, England and designed 103 Colmore Row.</lex>
+      <lex comment="good" lid="Id2">103 Colmore Row located on Colmore Row, Birmingham, England, was designed by architect John Madin born in Birmingham.</lex>
+      <lex comment="good" lid="Id3">103 Colmore Row is located on Colmore Row, Birmingham, England and was designed by the architect John Madin who calls the city his hometown.</lex>
+    </entry>
+    <entry category="Building" eid="Id3" shape="(X (X (X (X))))" shape_type="chain" size="3">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+        <otriple>Birmingham | leaderName | John_Clancy_(Labour_politician)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>John_Madin | birthPlace | Birmingham</mtriple>
+        <mtriple>Birmingham | leader | John_Clancy_(Labour_politician)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Clancy is a labor politican who leads Birmingham, where architect John Madin, who designed 103 Colmore Row, was born.</lex>
+      <lex comment="good" lid="Id2">John Clancy is the leader of Birmingham where John Madin, the designer of 103 Colmore Row, was born.</lex>
+      <lex comment="good" lid="Id3">Labour politician, John Clancy is the leader of Birmingham. John Madin was born in this city and was the architect of 103 Colmore Row.</lex>
+    </entry>
+    <entry category="Building" eid="Id5" shape="(X (X (X (X))))" shape_type="chain" size="3">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+        <otriple>Birmingham | leaderName | Labour_Party_(UK)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>John_Madin | birthPlace | Birmingham</mtriple>
+        <mtriple>Birmingham | leader | Labour_Party_(UK)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The architect John Madin was born in Birmingham (now led by the Labour Party) and designed 103 Colmore Row.</lex>
+      <lex comment="good" lid="Id2">Birmingham, led by the Labour Party, was the birthplace of John Madin who was the architect that designed 103 Colmore Row.</lex>
+      <lex comment="good" lid="Id3">103 Colmore Row was designed by the architect, John Madin who was born in Birmingham which is led by The Labour Party.</lex>
+    </entry>
+    <entry category="Building" eid="Id7" shape="(X (X (X (X))))" shape_type="chain" size="3">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | hometown | Birmingham</otriple>
+        <otriple>Birmingham | leaderName | Khalid_Mahmood_(British_politician)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>John_Madin | origin | Birmingham</mtriple>
+        <mtriple>Birmingham | leader | Khalid_Mahmood_(British_politician)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">103 Colmore Row was designed by the architect John Madin whose home town is Birmingham, a town where Khalid Mahmood (British politician) is one of the leaders.</lex>
+      <lex comment="good" lid="Id2">Khalid Mahmood is a British politician and one of the leaders of Birmingham which is the home town of the architect John Madin who designed 103 Colmore Row.</lex>
+    </entry>
+    <entry category="Building" eid="Id9" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"@en</otriple>
+        <otriple>103_Colmore_Row | floorCount | "23"^^xsd:positiveInteger</otriple>
+        <otriple>103_Colmore_Row | completionDate | 1976</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"@en</otriple>
+        <otriple>103_Colmore_Row | buildingEndDate | "1976"</otriple>
+        <otriple>103_Colmore_Row | floorCount | 23</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"@en</otriple>
+        <otriple>103_Colmore_Row | buildingEndDate | "1976"</otriple>
+        <otriple>103_Colmore_Row | floorCount | "23"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"@en</otriple>
+        <otriple>103_Colmore_Row | completionDate | 1976</otriple>
+        <otriple>103_Colmore_Row | floorCount | 23</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"</mtriple>
+        <mtriple>103_Colmore_Row | floorCount | 23</mtriple>
+        <mtriple>103_Colmore_Row | completionDate | 1976</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">103 Colmore Row is located in Colmore Row, Birmingham, England and was completed in 1976 having 23 floors.</lex>
+      <lex comment="good" lid="Id2">103 Colmore Row has 23 floors and was completed in 1976 at Colmore Row, Birmingham, England.</lex>
+      <lex comment="good" lid="Id3">103 Colmore Row is in Birmingham, England, it was completed in 1976 and has 23 floors.</lex>
+    </entry>
+    <entry category="Building" eid="Id14" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | location | Perth</otriple>
+        <otriple>Perth | country | Australia</otriple>
+        <otriple>108_St_Georges_Terrace | Building/floorArea | "39500.0"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | location | Perth</otriple>
+        <otriple>Perth | country | Australia</otriple>
+        <otriple>108_St_Georges_Terrace | floorArea | "39500.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>108_St_Georges_Terrace | location | Perth</mtriple>
+        <mtriple>Perth | country | Australia</mtriple>
+        <mtriple>108_St_Georges_Terrace | floorArea | 39500.0 (square metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">108 St Georges Terrace has a floor area of 39500.0 square metres and is located in Perth, Australia.</lex>
+    </entry>
+    <entry category="Building" eid="Id18" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | capital | Cape_Town</otriple>
+        <otriple>South_Africa | leaderName | Jacob_Zuma</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | location | South_Africa</mtriple>
+        <mtriple>South_Africa | capital | Cape_Town</mtriple>
+        <mtriple>South_Africa | leader | Jacob_Zuma</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">11 Diagonal Street is in South Africa. Cape Town is the capital city and its leader is Jacob Zuma.</lex>
+      <lex comment="good" lid="Id2">The address, 11 Diagonal Street is located in South Africa, of which the capital is Cape Town and the leader is Jacob Zuma.</lex>
+    </entry>
+    <entry category="Building" eid="Id21" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | leader | Cyril_Ramaphosa</otriple>
+        <otriple>South_Africa | leaderName | Jacob_Zuma</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | leaderName | Cyril_Ramaphosa</otriple>
+        <otriple>South_Africa | leader | Jacob_Zuma</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | location | South_Africa</mtriple>
+        <mtriple>South_Africa | leader | Cyril_Ramaphosa</mtriple>
+        <mtriple>South_Africa | leader | Jacob_Zuma</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">11 Diagonal Street is located in South Africa a country which has Jacob Zuma as its leader along with Cyril Ramaphosa.</lex>
+      <lex comment="good" lid="Id2">Cyril Ramaphosa and Jacob Zuma are leaders in South Africa where 11 Diagonal Street is located.</lex>
+      <lex comment="good" lid="Id3">Cyril Ramaphosa leads South Africa and another leader is Jacob Zuma. 11 Diagonal Street is located in that country.</lex>
+    </entry>
+    <entry category="Building" eid="Id25" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | "United States"@en</otriple>
+        <otriple>200_Public_Square | floorCount | "45"^^xsd:positiveInteger</otriple>
+        <otriple>200_Public_Square | completionDate | 1985</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>200_Public_Square | floorCount | 45</otriple>
+        <otriple>200_Public_Square | location | "United States"@en</otriple>
+        <otriple>200_Public_Square | completionDate | 1985</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | floorCount | 45</mtriple>
+        <mtriple>200_Public_Square | location | "United States"</mtriple>
+        <mtriple>200_Public_Square | completionDate | 1985</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">200 Public Square, U.S. completed in 1985 has 45 floors.</lex>
+      <lex comment="good" lid="Id2">200 Public Square completed in 1985 has 45 floors and is located in the U.S.</lex>
+      <lex comment="good" lid="Id3">200 Public Square in the United States has 45 floors, it was completed in 1985.</lex>
+    </entry>
+    <entry category="Building" eid="Id31" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | Cleveland</otriple>
+        <otriple>Cleveland | subdivisionName | Cuyahoga_County,_Ohio</otriple>
+        <otriple>Cleveland | isPartOf | Ohio</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | location | Cleveland</mtriple>
+        <mtriple>Cleveland | isPartOf | Cuyahoga_County,_Ohio</mtriple>
+        <mtriple>Cleveland | isPartOf | Ohio</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">200 Public Square is located in Cleveland, part of Cuyahoga County in Ohio.</lex>
+      <lex comment="good" lid="Id2">200 Public Square is in Cleveland, part of the Cuyahoga County in Ohio.</lex>
+      <lex comment="good" lid="Id3">200 Public Square is in Cleveland, Cuyahoga County in Ohio.</lex>
+    </entry>
+    <entry category="Building" eid="Id35" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | completionDate | "April 2014"@en</otriple>
+        <otriple>20_Fenchurch_Street | floorArea | "62145.3"^^xsd:double</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | "34"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | completionDate | "April 2014"@en</otriple>
+        <otriple>20_Fenchurch_Street | Building/floorArea | "62145.25893504"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | "34"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | completionDate | "April 2014"@en</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | 34</otriple>
+        <otriple>20_Fenchurch_Street | floorArea | "62145.3"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | completionDate | "April 2014"@en</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | 34</otriple>
+        <otriple>20_Fenchurch_Street | Building/floorArea | "62145.25893504"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | completionDate | "April 2014"@en</otriple>
+        <otriple>20_Fenchurch_Street | floorArea | "Offices:"@en</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | "34"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | completionDate | "April 2014"@en</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | 34</otriple>
+        <otriple>20_Fenchurch_Street | floorArea | "Offices:"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | completionDate | "April 2014"</mtriple>
+        <mtriple>20_Fenchurch_Street | floorCount | 34</mtriple>
+        <mtriple>20_Fenchurch_Street | floorArea | 62145.3 (square metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">20 Fenchurch Street, completed April 2014, has 34 floors and floor area of 62145.3 square metres.</lex>
+      <lex comment="good" lid="Id2">20 Fenchurch Street, completed in April 2014, has 34 floors and a floor area of 62145.3 square metres.</lex>
+      <lex comment="good" lid="Id3">20 Fenchurch Street was completed in April 2014 and has 34 floors which cover an area of 62145.3 square metres.</lex>
+    </entry>
+    <entry category="Building" eid="Id39" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | location | United_Kingdom</otriple>
+        <otriple>20_Fenchurch_Street | floorCount | 34</otriple>
+        <otriple>United_Kingdom | leaderName | Elizabeth_II</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | floorCount | "34"^^xsd:positiveInteger</otriple>
+        <otriple>20_Fenchurch_Street | location | United_Kingdom</otriple>
+        <otriple>United_Kingdom | leaderName | Elizabeth_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | location | United_Kingdom</mtriple>
+        <mtriple>20_Fenchurch_Street | floorCount | 34</mtriple>
+        <mtriple>United_Kingdom | leader | Elizabeth_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">20 Fenchurch Street, with 34 floors, is located within the United Kingdom where Elizabeth II is the monarch.</lex>
+      <lex comment="good" lid="Id2">20 Fenchurch Street has 34 floor and is located in The United Kingdom; which is led by Elizabeth II.</lex>
+      <lex comment="good" lid="Id3">20 Fenchurch Street, which has 34 floors, is located in the United Kingdom, which has Elizabeth II as its Queen.</lex>
+    </entry>
+    <entry category="Building" eid="Id40" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | location | United_Kingdom</otriple>
+        <otriple>United_Kingdom | demonym | British_people</otriple>
+        <otriple>United_Kingdom | currency | Pound_sterling</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | location | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | demonym | British_people</mtriple>
+        <mtriple>United_Kingdom | currency | Pound_sterling</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">20 Fenchurch Street is located within the United Kingdom where the currency is Pound sterling and the demonym for natives of the United kingdom is British people.</lex>
+      <lex comment="good" lid="Id2">Natives of the UK are known as British and the currency is the pound sterling. The UK is the location of 20 Fenchurch Street.</lex>
+      <lex comment="good" lid="Id3">20 Fenchurch Street is located within the United Kingdom whose natives are called British people and whose currency is Pound sterling.</lex>
+    </entry>
+    <entry category="Building" eid="Id43" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | buildingStartDate | "January, 2014"</otriple>
+        <otriple>250_Delaware_Avenue | floorArea | "30843.8"^^xsd:double</otriple>
+        <otriple>250_Delaware_Avenue | floorCount | "12"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | buildingStartDate | "January, 2014"</otriple>
+        <otriple>250_Delaware_Avenue | floorArea | "30843.8"^^xsd:double</otriple>
+        <otriple>250_Delaware_Avenue | floorCount | 12</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>250_Delaware_Avenue | buildingStartDate | "January, 2014"</mtriple>
+        <mtriple>250_Delaware_Avenue | floorArea | 30843.8 (square metres)</mtriple>
+        <mtriple>250_Delaware_Avenue | floorCount | 12</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Construction of 250 Delaware Avenue began in January 2014 and has 12 floors with an area of 30843.8 square metres.</lex>
+      <lex comment="good" lid="Id2">250 Delaware Avenue, which has 12 floors and a floor area of 30843.8 square meters, began construction in January of 2014.</lex>
+    </entry>
+    <entry category="Building" eid="Id44" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | cost | "1.1E8"^^&lt;http://dbpedia.org/datatype/usDollar&gt;</otriple>
+        <otriple>250_Delaware_Avenue | floorArea | "30843.8"^^xsd:double</otriple>
+        <otriple>250_Delaware_Avenue | floorCount | "12"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>250_Delaware_Avenue | cost | "110 million (dollars)"</mtriple>
+        <mtriple>250_Delaware_Avenue | floorArea | 30843.8 (square metres)</mtriple>
+        <mtriple>250_Delaware_Avenue | floorCount | 12</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">110 million dollars is the cost to build 250 Delaware Avenue, with its 12 floors and 30843.8 square metres.</lex>
+    </entry>
+    <entry category="Building" eid="Id46" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | location | Buffalo,_New_York</otriple>
+        <otriple>250_Delaware_Avenue | floorArea | "30843.8"^^xsd:double</otriple>
+        <otriple>250_Delaware_Avenue | floorCount | 12</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | location | Buffalo,_New_York</otriple>
+        <otriple>250_Delaware_Avenue | floorArea | "30843.8"^^xsd:double</otriple>
+        <otriple>250_Delaware_Avenue | floorCount | "12"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>250_Delaware_Avenue | location | Buffalo,_New_York</mtriple>
+        <mtriple>250_Delaware_Avenue | floorArea | 30843.8 (square metres)</mtriple>
+        <mtriple>250_Delaware_Avenue | floorCount | 12</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">There are 12 floors at 250 Delaware Avenue, Buffalo, New York, with a total floor area of 30843.8 square metres.</lex>
+      <lex comment="good" lid="Id2">250 Delaware Avenue is a location in Buffalo, New York, it has a floor area of 30843.8 square metres and 12 floors.</lex>
+      <lex comment="good" lid="Id3">250 Delaware Avenue, Buffalo, New York, has 12 floors and a floor area of 30843.8 square metres.</lex>
+    </entry>
+    <entry category="Building" eid="Id48" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | location | Buffalo,_New_York</otriple>
+        <otriple>Buffalo,_New_York | leaderName | Byron_Brown</otriple>
+        <otriple>Buffalo,_New_York | isPartOf | New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>250_Delaware_Avenue | location | Buffalo,_New_York</mtriple>
+        <mtriple>Buffalo,_New_York | leader | Byron_Brown</mtriple>
+        <mtriple>Buffalo,_New_York | isPartOf | New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">250 Delaware Avenue is in Buffalo, New York where the leader is Byron Brown.</lex>
+      <lex comment="good" lid="Id2">250 Delaware Avenue is located in Buffalo, New York; which is led by Byron Brown.</lex>
+      <lex comment="good" lid="Id3">250 Delaware Avenue is in Buffalo, New York where Byron Brown is the leader.</lex>
+    </entry>
+    <entry category="Building" eid="Id52" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Chicago</otriple>
+        <otriple>Chicago | country | United_States</otriple>
+        <otriple>Chicago | leaderName | Susana_Mendoza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Chicago</mtriple>
+        <mtriple>Chicago | country | United_States</mtriple>
+        <mtriple>Chicago | leader | Susana_Mendoza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">300 North LaSalle is located in Chicago, U.S., and Susana Mendoza is the leader.</lex>
+      <lex comment="good" lid="Id2">Susana Mendoza is the leader of Chicago (United States), where 300 North LaSalle is located.</lex>
+      <lex comment="good" lid="Id3">Susana Mendoza is a leader in Chicago, US. In this city we can find 300 North LaSalle.</lex>
+    </entry>
+    <entry category="Building" eid="Id56" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Chicago</otriple>
+        <otriple>Chicago | isPartOf | DuPage_County,_Illinois</otriple>
+        <otriple>Chicago | leaderName | Susana_Mendoza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Chicago</mtriple>
+        <mtriple>Chicago | isPartOf | DuPage_County,_Illinois</mtriple>
+        <mtriple>Chicago | leader | Susana_Mendoza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">300 North LaSalle is in Chicago, whose leader is Susana Mendoza, and is a part of DuPage County Illinois.</lex>
+      <lex comment="good" lid="Id2">300 North LaSalle is in Chicago, (part of DuPage County Illinois), which is led by Susana Mendoza.</lex>
+      <lex comment="good" lid="Id3">300 North LaSalle is located in Chicago, DuPage County, Illinois where the leader is Susana Mendoza.</lex>
+    </entry>
+    <entry category="Building" eid="Id60" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Illinois</otriple>
+        <otriple>300_North_LaSalle | floorCount | "60"^^xsd:positiveInteger</otriple>
+        <otriple>300_North_LaSalle | completionDate | 2009</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Illinois</otriple>
+        <otriple>300_North_LaSalle | completionDate | 2009</otriple>
+        <otriple>300_North_LaSalle | floorCount | 60</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Illinois</otriple>
+        <otriple>300_North_LaSalle | buildingEndDate | "2009"</otriple>
+        <otriple>300_North_LaSalle | floorCount | "60"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Illinois</otriple>
+        <otriple>300_North_LaSalle | buildingEndDate | "2009"</otriple>
+        <otriple>300_North_LaSalle | floorCount | 60</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Illinois</mtriple>
+        <mtriple>300_North_LaSalle | floorCount | 60</mtriple>
+        <mtriple>300_North_LaSalle | completionDate | 2009</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">There are 60 floors at 300 North LaSalle that was completed in 2009 which is located in Illinois.</lex>
+      <lex comment="good" lid="Id2">300 North LaSalle, with 60 floors and completed in 2009, is in Illinois.</lex>
+    </entry>
+    <entry category="Building" eid="Id64" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>3Arena | architect | Populous_(company)</otriple>
+        <otriple>3Arena | location | North_Wall,_Dublin</otriple>
+        <otriple>3Arena | completionDate | "December 2008"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>3Arena | architect | Populous_(company)</otriple>
+        <otriple>3Arena | buildingEndDate | "December 2008"</otriple>
+        <otriple>3Arena | location | North_Wall,_Dublin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | architect | Populous_(company)</mtriple>
+        <mtriple>3Arena | location | North_Wall,_Dublin</mtriple>
+        <mtriple>3Arena | completionDate | "December 2008"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The company Populous is the architect of 3Arena which is located at North Wall, Dublin. and completed in December 2008.</lex>
+      <lex comment="good" lid="Id2">The architect of 3Arena, in North Wall Dublin and completed in December 2008, is Populous.</lex>
+    </entry>
+    <entry category="Building" eid="Id66" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>3Arena | location | "East Link Bridge"@en</otriple>
+        <otriple>3Arena | architect | Populous_(company)</otriple>
+        <otriple>3Arena | completionDate | "December 2008"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>3Arena | location | "East Link Bridge"@en</otriple>
+        <otriple>3Arena | architect | Populous_(company)</otriple>
+        <otriple>3Arena | buildingEndDate | "December 2008"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | location | "East Link Bridge"</mtriple>
+        <mtriple>3Arena | architect | Populous_(company)</mtriple>
+        <mtriple>3Arena | completionDate | "December 2008"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">3Arena, designed by the Populous company, was completed in December 2008 and is located at East Link Bridge.</lex>
+      <lex comment="good" lid="Id2">The 3Arena at East Link Bridge was designed by Populous and completed in December 2008.</lex>
+      <lex comment="good" lid="Id3">The 3Arena (designed by the company Populous) is located at East Link Bridge and was completed in December 2008.</lex>
+    </entry>
+    <entry category="Building" eid="Id70" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>3Arena | owner | Live_Nation_Entertainment</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | leaderTitle | European_Parliament</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | owner | Live_Nation_Entertainment</mtriple>
+        <mtriple>3Arena | location | Dublin</mtriple>
+        <mtriple>Dublin | leaderTitle | European_Parliament</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">3Arena is owned by Live Nation Entertainment and is located in Dublin. The leader of the government in Dublin is the European Parliament.</lex>
+      <lex comment="good" lid="Id2">The owner of 3Arena in Dublin is Live Nation Entertainment. European Parliament leads Dublin.</lex>
+    </entry>
+    <entry category="Building" eid="Id74" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | location | Copenhagen</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+        <otriple>Marriott_International | keyPeople | Bill_Marriott</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | location | Copenhagen</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+        <otriple>Marriott_International | keyPerson | Bill_Marriott</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | location | Copenhagen</mtriple>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | tenant | Marriott_International</mtriple>
+        <mtriple>Marriott_International | keyPerson | Bill_Marriott</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Marriott International, with Bill Marriott as a key leader, is the tenant of AC Hotel Bella Sky in Copenhagen.</lex>
+      <lex comment="good" lid="Id2">Bill Marriott is a key person at Marriott International which is a tenant of AC Hotel Bella Sky in Copenhagen.</lex>
+      <lex comment="good" lid="Id3">Bill Marriott is one of the key people at the Marriott International which is a tenant of the AC Hotel Bella Sky in Copenhagen.</lex>
+    </entry>
+    <entry category="Building" eid="Id77" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</otriple>
+        <otriple>Denmark | leaderName | Lars_Løkke_Rasmussen</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</mtriple>
+        <mtriple>Denmark | leader | Lars_Løkke_Rasmussen</mtriple>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | tenant | Marriott_International</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AC Hotel Bella Sky Copenhagen is located in Denmark, and Lars Lokke Rasmussen is leader at the Marriott International.</lex>
+      <lex comment="good" lid="Id2">Lars Lokke Rasmussen is a leader of Denmark which is the location of the AC Hotel Bella Sky in Copenhagen, a tenant of the Marriott International Hotel.</lex>
+      <lex comment="good" lid="Id3">Marriott International is the tenant of AC Hotel Bella Sky Copenhagen in Denmark where the prime minister is Lars Lokke Rasmussen.</lex>
+    </entry>
+    <entry category="Building" eid="Id78" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</otriple>
+        <otriple>Denmark | leaderName | Margrethe_II_of_Denmark</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</mtriple>
+        <mtriple>Denmark | leader | Margrethe_II_of_Denmark</mtriple>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | tenant | Marriott_International</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Margrethe II of Denmark is located at the AC Hotel Bella Sky Copenhagen, which is a tenant of the Marriott International Hotel.</lex>
+      <lex comment="good" lid="Id2">Marriott International is the tenant of AC Hotel Bella Sky Copenhagen which is in Denmark, whose leader is Margrethe II.</lex>
+      <lex comment="good" lid="Id3">Margrethe II of Denmark is the leader of Denmark where the AC Hotel Bella Sky Copenhagen, which is tenanted by Marriott International is located.</lex>
+    </entry>
+    <entry category="Building" eid="Id84" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adare_Manor | architect | "James Pain and George Richard Pain,"@en</otriple>
+        <otriple>Adare_Manor | completionDate | 1862</otriple>
+        <otriple>Adare_Manor | buildingStartDate | "(original structure); 1832 (current structure)"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | architect | "James Pain and George Richard Pain,"</mtriple>
+        <mtriple>Adare_Manor | completionDate | 1862</mtriple>
+        <mtriple>Adare_Manor | buildingStartDate | "1700"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Architects James Pain and George Richard Pain designed Adare Manor, the building of which started in 1700 and was completed in 1862.</lex>
+      <lex comment="good" lid="Id2">The building of the Adare Manor started in 1700 and completed in 1862 was designed by the architects James Pain and George Richard Pain.</lex>
+      <lex comment="good" lid="Id3">Adare Manor was completed in 1862, opened in 1700 and was designed by James Pain and George Richard Pain.</lex>
+    </entry>
+    <entry category="Building" eid="Id86" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adare_Manor | architect | Lewis_Nockalls_Cottingham</otriple>
+        <otriple>Adare_Manor | completionDate | 1862</otriple>
+        <otriple>Adare_Manor | buildingStartDate | "(original structure); 1832 (current structure)"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | architect | Lewis_Nockalls_Cottingham</mtriple>
+        <mtriple>Adare_Manor | completionDate | 1862</mtriple>
+        <mtriple>Adare_Manor | buildingStartDate | "1700"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Lewis Nockalls Cottingham is the architect of Adare Manor which was started in 1700 and completed in 1862.</lex>
+      <lex comment="good" lid="Id2">The building of the Adare Manor was started in 1700 and was completed in 1862. Its architect was Lewis Nockalls Cottingham.</lex>
+    </entry>
+    <entry category="Building" eid="Id90" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adare_Manor | completionDate | 1862</otriple>
+        <otriple>Adare_Manor | architect | George_Richard_Pain</otriple>
+        <otriple>Adare_Manor | buildingStartDate | "(original structure); 1832 (current structure)"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | completionDate | 1862</mtriple>
+        <mtriple>Adare_Manor | architect | George_Richard_Pain</mtriple>
+        <mtriple>Adare_Manor | buildingStartDate | "1700"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The building of the Adare Manor was started in 1700 and completed in 1862, with the architect being George Richard Pain.</lex>
+      <lex comment="good" lid="Id2">The construction of Adare Manor, with architectural design by George Richard Pain, began in 1700 and was completed in 1862.</lex>
+      <lex comment="good" lid="Id3">George Richard Pain was the architect of Adare Manor, which was started in 1700 and completed in 1862.</lex>
+    </entry>
+    <entry category="Building" eid="Id97" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | location | Addis_Ababa</mtriple>
+        <mtriple>Addis_Ababa | country | Ethiopia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Addis Ababa in Ethiopia is the location of the Addis Ababa Stadium and the Addis Ababa City Hall.</lex>
+      <lex comment="good" lid="Id2">Addis Ababa Stadium and Addis Ababa City Hall are located in Addis Ababa, Ethiopia.</lex>
+      <lex comment="good" lid="Id3">The Addis Ababa Stadium and the Addis Ababa City Hall can both be found in Ethiopia.</lex>
+    </entry>
+    <entry category="Building" eid="Id98" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Addis_Ababa_City_Hall | completionDate | 1964</otriple>
+        <otriple>Addis_Ababa_City_Hall | startDate | 1961</otriple>
+        <otriple>Addis_Ababa_City_Hall | floorArea | "140000.0"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Addis_Ababa_City_Hall | completionDate | 1964</otriple>
+        <otriple>Addis_Ababa_City_Hall | startDate | 1961</otriple>
+        <otriple>Addis_Ababa_City_Hall | floorArea | "140000.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addis_Ababa_City_Hall | completionDate | 1964</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | buildingStartDate | 1961</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | floorArea | 140000.0 (square metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Construction on Addis Ababa City Hall, which has a 140000.0 (square metres) floor area, began in 1961 and was completed in 1964.</lex>
+      <lex comment="good" lid="Id2">Addis Ababa City Hall, started in 1961 and completed in 1964, has a 140000.0 (square metres) floor area.</lex>
+    </entry>
+    <entry category="Building" eid="Id100" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adisham_Hall | architecturalStyle | "Tudor and Jacabian"@en</otriple>
+        <otriple>Adisham_Hall | buildingStartDate | "1927"</otriple>
+        <otriple>Adisham_Hall | location | Haputale</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | architecturalStyle | "Tudor and Jacabian"</mtriple>
+        <mtriple>Adisham_Hall | buildingStartDate | "1927"</mtriple>
+        <mtriple>Adisham_Hall | location | Haputale</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In 1927 the construction of Adisham Hall in Haputale began in the architectural style of Tudor and Jacobean.</lex>
+      <lex comment="good" lid="Id2">Adisham Hall, located in Haputale, was started in 1927 and built in the architectural style of "Tudor and Jacobean".</lex>
+    </entry>
+    <entry category="Building" eid="Id104" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Adisham_Hall | location | "Haputale, Sri Lanka"@en</otriple>
+        <otriple>Sri_Lanka | leaderName | Ranil_Wickremesinghe</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | country | Sri_Lanka</mtriple>
+        <mtriple>Adisham_Hall | location | "Haputale, Sri Lanka"</mtriple>
+        <mtriple>Sri_Lanka | leader | Ranil_Wickremesinghe</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ranil Wickremesinghe is a leader of Sri Lanka, the country where, in Haputale, Adisham Hall is located.</lex>
+      <lex comment="good" lid="Id2">Adisham Hall is located in Haputale, Sri Lanka, the country of which Ranil Wickremesinghe is leader.</lex>
+      <lex comment="good" lid="Id3">Adisham Hall is in Haputale, Sri Lanka. The leader of Sri Lanka is Ranil Wickremesinghe.</lex>
+    </entry>
+    <entry category="Building" eid="Id107" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Sri_Lanka | leader | Ranil_Wickremesinghe</otriple>
+        <otriple>Adisham_Hall | country | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | leaderName | Ranil_Wickremesinghe</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | leader | Ranil_Wickremesinghe</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | country | Sri_Lanka</mtriple>
+        <mtriple>Sri_Lanka | leader | Ranil_Wickremesinghe</mtriple>
+        <mtriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adisham Hall is located in the country of Sri Lanka which is led by Ranil Wickremesinghe. The capital of Sri Lanka is Sri Jayawardenepura Kotte.</lex>
+      <lex comment="good" lid="Id2">Adisham Hall is located in the country of Sri Lanka whose capital is Sri Jayawardenepura Kotte and whose leader is Ranil Wickremesinghe.</lex>
+    </entry>
+    <entry category="Building" eid="Id109" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | leaderName | Ranil_Wickremesinghe</otriple>
+        <otriple>Sri_Lanka | language | Tamil_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | leader | Ranil_Wickremesinghe</otriple>
+        <otriple>Sri_Lanka | language | Tamil_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | country | Sri_Lanka</mtriple>
+        <mtriple>Sri_Lanka | leader | Ranil_Wickremesinghe</mtriple>
+        <mtriple>Sri_Lanka | language | Tamil_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sri Lanka, led by Ranil Wickremesinghe with the official language being Tamil, is home to Adisham Hall.</lex>
+      <lex comment="good" lid="Id2">Ranil Wickremesinghe is the leader of Tamil speaking Sri Lanka where Adisham Hall is located.</lex>
+      <lex comment="good" lid="Id3">Adisham Hall is located in the country of Sri Lanka where one of the leaders is Ranil Wickremesinghe and they speak Tamil.</lex>
+    </entry>
+    <entry category="Building" eid="Id113" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | country | Japan</otriple>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita_Prefecture</otriple>
+        <otriple>Japan | ethnicGroup | Koreans_in_Japan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | country | Japan</mtriple>
+        <mtriple>Akita_Museum_of_Art | location | Akita_Prefecture</mtriple>
+        <mtriple>Japan | ethnicGroup | Koreans_in_Japan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akita Museum of Art is located in Japan, Akita Prefecture and has an ethnic group of Koreans.</lex>
+      <lex comment="good" lid="Id2">Akita Museum of Art is located in Akita Prefecture of Japan, one of the ethnic groups of which are Koreans.</lex>
+    </entry>
+    <entry category="Building" eid="Id116" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Akita_Prefecture | country | Japan</otriple>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita_Prefecture</otriple>
+        <otriple>Akita_Museum_of_Art | location | Akita,_Akita</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita,_Akita</otriple>
+        <otriple>Akita_Museum_of_Art | location | Akita_Prefecture</otriple>
+        <otriple>Akita_Prefecture | country | Japan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | location | Akita,_Akita</mtriple>
+        <mtriple>Akita_Museum_of_Art | location | Akita_Prefecture</mtriple>
+        <mtriple>Akita_Prefecture | country | Japan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Akita Museum of Art is located in Akita, Akita Prefecture, Japan.</lex>
+      <lex comment="good" lid="Id2">The Akita Museum of Art is an art museum in the city of Akita, Akita Prefecture, Japan.</lex>
+    </entry>
+    <entry category="Building" eid="Id117" shape="(X (X (X (X))))" shape_type="chain" size="3">
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita,_Akita</otriple>
+        <otriple>Akita_Prefecture | country | Japan</otriple>
+        <otriple>Akita,_Akita | isPartOf | Akita_Prefecture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | location | Akita,_Akita</mtriple>
+        <mtriple>Akita_Prefecture | country | Japan</mtriple>
+        <mtriple>Akita,_Akita | isPartOf | Akita_Prefecture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akita Museum of Art is located in Akita, Akita which is part of Akita Prefecture, Japan.</lex>
+      <lex comment="good" lid="Id2">The Akita Museum of Art is located in Akita, Akita Prefecture in Japan.</lex>
+    </entry>
+    <entry category="Building" eid="Id122" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | cost | "7.5E7"^^&lt;http://dbpedia.org/datatype/usDollar&gt;</otriple>
+        <otriple>Mason_School_of_Business | country | United_States</otriple>
+        <otriple>Alan_B._Miller_Hall | currentTenants | Mason_School_of_Business</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | cost | "75.0 million (dollars)"</mtriple>
+        <mtriple>Mason_School_of_Business | country | United_States</mtriple>
+        <mtriple>Alan_B._Miller_Hall | currentTenants | Mason_School_of_Business</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Located in the United States, the Mason School of Business currently live in the Alan B. Miller Hall, a building which cost 75 million dollars.</lex>
+      <lex comment="good" lid="Id2">The Mason School of Business, located in the United States, is the current tenant of Alan B Miller Hall, which cost 75 million dollars.</lex>
+      <lex comment="good" lid="Id3">The Alan B. Miller Hall in the United States cost 75 million dollars. The current tenants are The Mason School of Business.</lex>
+    </entry>
+    <entry category="Building" eid="Id126" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | location | Virginia</otriple>
+        <otriple>Alan_B._Miller_Hall | tenant | Mason_School_of_Business</otriple>
+        <otriple>Mason_School_of_Business | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | location | Virginia</mtriple>
+        <mtriple>Alan_B._Miller_Hall | tenant | Mason_School_of_Business</mtriple>
+        <mtriple>Mason_School_of_Business | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mason School of Business, located in the United States, is a tenant of the Alan B. Miller Hall, that is situated in Virginia.</lex>
+      <lex comment="good" lid="Id2">The Mason School of Business is located in Virginia, United States and is a tenant of the Alan B. Miller Hall.</lex>
+      <lex comment="good" lid="Id3">Alan B Miller Hall is located in Virginia United States. The current tenant of the Alan B. Miller Hall is the Mason School of Business.</lex>
+    </entry>
+    <entry category="Building" eid="Id127" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | location | Virginia</otriple>
+        <otriple>Virginia | country | United_States</otriple>
+        <otriple>Alan_B._Miller_Hall | currentTenants | Mason_School_of_Business</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | location | Virginia</mtriple>
+        <mtriple>Virginia | country | United_States</mtriple>
+        <mtriple>Alan_B._Miller_Hall | currentTenants | Mason_School_of_Business</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan B. Miller Hall, located in The United States in Virginia, includes current tenant The Mason School of Business.</lex>
+      <lex comment="good" lid="Id2">The Mason School of Business is a tenant of The Alan B Miller Hall, which is located in Virginia which is in the United States.</lex>
+      <lex comment="good" lid="Id3">Alan B. Miller Hall is in Virginia, U.S. and Mason School of Business are tenants there.</lex>
+    </entry>
+    <entry category="Building" eid="Id130" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | owner | College_of_William_&amp;_Mary</otriple>
+        <otriple>Alan_B._Miller_Hall | location | Williamsburg,_Virginia</otriple>
+        <otriple>Alan_B._Miller_Hall | architecturalStyle | Georgian_architecture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | owner | College_of_William_&amp;_Mary</mtriple>
+        <mtriple>Alan_B._Miller_Hall | location | Williamsburg,_Virginia</mtriple>
+        <mtriple>Alan_B._Miller_Hall | architecturalStyle | Georgian_architecture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The College of William and Mary is the owner of the Georgian styled Alan B. Miller Hall in Williamsburg, Virginia.</lex>
+      <lex comment="good" lid="Id2">The College of William and Mary is the owner of the Alan B. Miller Hall in Williamsburg, Virginia, which was built in the Georgian style of architecture.</lex>
+      <lex comment="good" lid="Id3">The College of William and Mary is the owner of the Alan B. Miller Hall, it is located in Williamsburg, Virginia and has an Georgian architectural style.</lex>
+    </entry>
+    <entry category="Building" eid="Id131" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | owner | College_of_William_&amp;_Mary</otriple>
+        <otriple>Alan_B._Miller_Hall | completionDate | "2009-06-01"^^xsd:date</otriple>
+        <otriple>Alan_B._Miller_Hall | location | Williamsburg,_Virginia</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | owner | College_of_William_&amp;_Mary</otriple>
+        <otriple>Alan_B._Miller_Hall | location | Williamsburg,_Virginia</otriple>
+        <otriple>Alan_B._Miller_Hall | buildingEndDate | "1 June 2009"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | owner | College_of_William_&amp;_Mary</mtriple>
+        <mtriple>Alan_B._Miller_Hall | location | Williamsburg,_Virginia</mtriple>
+        <mtriple>Alan_B._Miller_Hall | completionDate | 2009-06-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan B. Miller Hall was completed on June 1st, 2009 in Williamsburg, Virginia and is owned by the College of William and Mary.</lex>
+      <lex comment="good" lid="Id2">Alan B Miller Hall (located in Williamsburg, Virginia) is owned by The College of William and Mary and was completed on June 1st 2009.</lex>
+    </entry>
+    <entry category="Building" eid="Id137" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | locationTown | Gujarat</otriple>
+        <otriple>Amdavad_ni_Gufa | address | "Lalbhai Dalpatbhai Campus, nearCEPT University, opp.Gujarat University, University Road"@en</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | locationTown | Gujarat</otriple>
+        <otriple>Amdavad_ni_Gufa | address | "Lalbhai Dalpatbhai Campus, near CEPT University, opp. Gujarat University, University Road"@en</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amdavad_ni_Gufa | location | Gujarat</mtriple>
+        <mtriple>Amdavad_ni_Gufa | address | "Lalbhai Dalpatbhai Campus, near CEPT University, opp. Gujarat University, University Road"</mtriple>
+        <mtriple>Amdavad_ni_Gufa | country | India</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amdavad ni Gufa is located at, Lalbhai Dalpatbhai Campus, near CEPT University, opp. Gujarat University, University Road, which is in India.</lex>
+      <lex comment="good" lid="Id2">Amdavad ni Gufa's address is Lalbhai Dalpatbhai Campus, near CEPT University, opp. Gujarat University, University Road, Gujarat, India.</lex>
+      <lex comment="good" lid="Id3">The address of Amdavad ni Gufa, located in Gujarat (India), is Lalbhai Dalpatbhai Campus, near CEPT University, opp. Gujarat University, University Road.</lex>
+    </entry>
+    <entry category="Building" eid="Id142" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Ampara_Hospital | country | Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | beds | 476</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | beds | 476</otriple>
+        <otriple>Ampara_Hospital | country | "Sri Lanka"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ampara_Hospital | country | Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | bedCount | "476"^^xsd:nonNegativeInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | bedCount | "476"^^xsd:nonNegativeInteger</otriple>
+        <otriple>Ampara_Hospital | country | "Sri Lanka"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ampara_Hospital | country | Sri_Lanka</mtriple>
+        <mtriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</mtriple>
+        <mtriple>Ampara_Hospital | bedCount | 476</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Located in the Eastern Province, Sri Lanka, Ampara Hospital has 476 beds.</lex>
+      <lex comment="good" lid="Id2">Ampara Hospital has 476 beds and is located in Eastern Province, Sri Lanka.</lex>
+      <lex comment="good" lid="Id3">Ampara Hospital has 476 beds and is situated in the Eastern Province, Sri Lanka.</lex>
+    </entry>
+    <entry category="Building" eid="Id147" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | architect | Alfred_Giles_(architect)</otriple>
+        <otriple>Alfred_Giles_(architect) | placeOfDeath | Kendall_County,_Texas</otriple>
+        <otriple>Alfred_Giles_(architect) | birthPlace | England</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asher_and_Mary_Isabelle_Richardson_House | architect | Alfred_Giles_(architect)</mtriple>
+        <mtriple>Alfred_Giles_(architect) | deathPlace | Kendall_County,_Texas</mtriple>
+        <mtriple>Alfred_Giles_(architect) | birthPlace | England</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The architect of Asher and Mary Isabelle Richardson House Alfred Giles was born in England and died in Kendall County Texas.</lex>
+      <lex comment="good" lid="Id2">Alfred Giles was born in England and died in Kendall County, Texas. He designed the Asher and Mary Isabelle Richardson House .</lex>
+      <lex comment="good" lid="Id3">The architect Alfred Giles was born in England and he died in Kendall County, Texas. He was the architect of Asher and Mary Isabelle Richardson House.</lex>
+    </entry>
+    <entry category="Building" eid="Id149" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | built | 1911</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | location | Asherton,_Texas</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | added | "1988-11-22"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | location | Asherton,_Texas</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | added | "1988-11-22"^^xsd:date</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | yearOfConstruction | "1911"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | built | 1911</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | location | ".Asherton, Texas"@en</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | added | "1988-11-22"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | location | ".Asherton, Texas"@en</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | added | "1988-11-22"^^xsd:date</otriple>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | yearOfConstruction | "1911"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asher_and_Mary_Isabelle_Richardson_House | location | Asherton,_Texas</mtriple>
+        <mtriple>Asher_and_Mary_Isabelle_Richardson_House | addedToTheNationalRegisterOfHistoricPlaces | "1988-11-22"</mtriple>
+        <mtriple>Asher_and_Mary_Isabelle_Richardson_House | yearOfConstruction | 1911</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asher and Mary Isabelle Richardson House was constructed in 1911 in Asherton Texas and was added to the National Register of Historic Places, on 22nd November 1988.</lex>
+      <lex comment="good" lid="Id2">Asher and Mary Isabelle Richardson House was constructed in 1911 and is located in Asherton, Texas. It was added to the National Register of Historic Places on 1988-11-22.</lex>
+      <lex comment="good" lid="Id3">Asher and Mary Isabelle Richardson House was built in 1911 and is located in Asherton, Texas. It was added to the National Register of Historic Places, on 22nd November 1988.</lex>
+    </entry>
+    <entry category="Building" eid="Id154" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</otriple>
+        <otriple>Julia_Morgan | birthPlace | San_Francisco</otriple>
+        <otriple>Julia_Morgan | significantBuilding | Asilomar_State_Beach</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</otriple>
+        <otriple>Julia_Morgan | birthPlace | San_Francisco</otriple>
+        <otriple>Julia_Morgan | significantBuildings | Asilomar_State_Beach</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</mtriple>
+        <mtriple>Julia_Morgan | birthPlace | San_Francisco</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Asilomar_State_Beach</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Julia Morgan born in San Francisco was the architect of the grounds of Asilomar Conference. One of the significant buildings designed by Julia Morgan is the Asilomar State Beach.</lex>
+      <lex comment="good" lid="Id2">Julia Morgan (born San Francisco) designed Asilomar Conference Grounds and also Asilomar State Beach.</lex>
+    </entry>
+    <entry category="Building" eid="Id159" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</otriple>
+        <otriple>Julia_Morgan | significantBuilding | Riverside_Art_Museum</otriple>
+        <otriple>Julia_Morgan | birthPlace | California</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Riverside_Art_Museum</mtriple>
+        <mtriple>Julia_Morgan | birthPlace | California</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asilomar Conference Grounds was designed by Julia Morgan at the Riverside Art Museum in California.</lex>
+      <lex comment="good" lid="Id2">Californian born Julia Morgan designed Asilomar Conference Grounds and also the significant building of the Riverside Art Museum.</lex>
+      <lex comment="good" lid="Id3">Julia Morgan, who is from California, was the architect of the grounds of Asilomar Conference and The Riverside Art Museum.</lex>
+    </entry>
+    <entry category="Building" eid="Id160" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</otriple>
+        <otriple>Julia_Morgan | significantBuilding | Riverside_Art_Museum</otriple>
+        <otriple>Julia_Morgan | significantBuildings | Asilomar_State_Beach</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Riverside_Art_Museum</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Asilomar_State_Beach</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Julia Morgan was the architect and designer of many significant buildings including Asilomar State Beach, the Asilomar Conference Grounds and the Riverside Art Museum.</lex>
+      <lex comment="good" lid="Id2">The architect Julia Morgan designed several significant buildings including the grounds of Asilomar Conference, the Riverside Art Museum and Asilomar State Beach.</lex>
+      <lex comment="good" lid="Id3">Asilomar Conference Grounds was designed by Julia Morgan. The Riverside Art Museum and the Asilmar State Beach are some of Julia Morgan's significant buildings.</lex>
+    </entry>
+    <entry category="Building" eid="Id165" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | location | Pacific_Grove,_California</otriple>
+        <otriple>Asilomar_Conference_Grounds | added | "1987-02-27"^^xsd:date</otriple>
+        <otriple>Asilomar_Conference_Grounds | yearOfConstruction | "1913"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | location | Pacific_Grove,_California</mtriple>
+        <mtriple>Asilomar_Conference_Grounds | addedToTheNationalRegisterOfHistoricPlaces | "1987-02-27"</mtriple>
+        <mtriple>Asilomar_Conference_Grounds | yearOfConstruction | 1913</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Asilomar Conference Grounds constructed in 1913 is located at Pacific Grove, California and was added to the National Register of Historic Places on February the 27nd 1987.</lex>
+      <lex comment="good" lid="Id2">Asilomar Conference Grounds, located in Pacific Grove, California, was constructed in 1913 and was added to The National Register of Historic Places February 27, 1987.</lex>
+    </entry>
+    <entry category="Building" eid="Id169" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | 23rd_Street_(Manhattan)</otriple>
+        <otriple>Asser_Levy_Public_Baths | built | 1904</otriple>
+        <otriple>Asser_Levy_Public_Baths | added | "1980-04-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | 23rd_Street_(Manhattan)</otriple>
+        <otriple>Asser_Levy_Public_Baths | yearOfConstruction | "1904"^^xsd:gYear</otriple>
+        <otriple>Asser_Levy_Public_Baths | added | "1980-04-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | 23rd_Street_(Manhattan)</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | yearOfConstruction | 1904</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | addedToTheNationalRegisterOfHistoricPlaces | "1980-04-23"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asser Levy Public Baths is located at 23rd Street (Manhattan). It was built in 1904 and added to the National Register of Historic Places on 23rd April 1980.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths built in 1904 is located on 23rd Street, Manhattan. Asser Levy Public Baths was added to the National Register of Historic Places on 23rd April 1980.</lex>
+    </entry>
+    <entry category="Building" eid="Id173" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | New_York_City</otriple>
+        <otriple>Asser_Levy_Public_Baths | nrhpReferenceNumber | "80002709"</otriple>
+        <otriple>Asser_Levy_Public_Baths | added | "1980-04-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | New_York_City</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | NationalRegisterOfHistoricPlacesReferenceNumber | "80002709"</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | addedToTheNationalRegisterOfHistoricPlaces | "1980-04-23"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Located in New York City, Asser Levy Public Baths were added to the National Register of Historic Places on 23rd April 1980 and has the reference number 80002709 in the National Register of Historic Places.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths are located in New York City and was added to the National Register of Historic Places on April 23, 1980. Their reference number in the Register is 80002709.</lex>
+    </entry>
+    <entry category="Building" eid="Id176" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | New_York_City</otriple>
+        <otriple>New_York_City | country | United_States</otriple>
+        <otriple>New_York_City | isPartOf | New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | New_York_City</mtriple>
+        <mtriple>New_York_City | country | United_States</mtriple>
+        <mtriple>New_York_City | isPartOf | New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Asser Levy Public Baths are located in New York City, New York, United States.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths are located in New York City, part of New York in the US.</lex>
+      <lex comment="good" lid="Id3">Asser Levy Public Baths are located in New York City (United States) which is part of New York.</lex>
+    </entry>
+    <entry category="Building" eid="Id178" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | New_York_City</otriple>
+        <otriple>New_York_City | subdivisionName | Manhattan</otriple>
+        <otriple>New_York_City | isPartOf | Brooklyn</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | New_York_City</otriple>
+        <otriple>New_York_City | isPartOf | Manhattan</otriple>
+        <otriple>New_York_City | subdivisionName | Brooklyn</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | New_York_City</mtriple>
+        <mtriple>New_York_City | isPartOf | Manhattan</mtriple>
+        <mtriple>New_York_City | isPartOf | Brooklyn</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Manhattan and Brooklyn are parts of New York City, the location of Asser Levy Public Baths.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths are located in New York City, Manhattan as is Brooklyn.</lex>
+    </entry>
+    <entry category="Building" eid="Id184" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | isPartOf | Leinster</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | subdivisionName | Leinster</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dublin | country | Republic_of_Ireland</mtriple>
+        <mtriple>3Arena | location | Dublin</mtriple>
+        <mtriple>Dublin | isPartOf | Leinster</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 3Arena is located in Dublin, which is a part of Leinster, in the Republic of Ireland.</lex>
+      <lex comment="good" lid="Id2">3Arena is located in Dublin (in the Republic of Ireland) which is a part of Leinster.</lex>
+      <lex comment="good" lid="Id3">3Arena is located in Dublin, Leinster, Republic of Ireland.</lex>
+    </entry>
+    <entry category="Building" eid="Id189" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+        <otriple>India | leader | Sumitra_Mahajan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>India | demonym | Indian_people</mtriple>
+        <mtriple>Amdavad_ni_Gufa | country | India</mtriple>
+        <mtriple>India | leader | Sumitra_Mahajan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">People who live in India are known as Indian. Amdavad ni Gufa is located in the country which is led by Sumitra Mahajan.</lex>
+      <lex comment="good" lid="Id2">The residents of India are the Indian people and the country is led by Sumitra Mahajan. Amdavad ni Gufa is located in the country.</lex>
+    </entry>
+    <entry category="Building" eid="Id192" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>India | leaderName | T._S._Thakur</otriple>
+        <otriple>Amdavad_ni_Gufa | locationTown | Gujarat</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | location | Gujarat</otriple>
+        <otriple>India | leaderName | T._S._Thakur</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>India | leader | T._S._Thakur</mtriple>
+        <mtriple>Amdavad_ni_Gufa | location | Gujarat</mtriple>
+        <mtriple>Amdavad_ni_Gufa | country | India</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amdavad ni Gufa is located in Gujarat, India. T S Thakur is a leader of India.</lex>
+      <lex comment="good" lid="Id2">Amdavad ni Gufa is located in Gujarat in India, which is led by T S Thakur.</lex>
+    </entry>
+    <entry category="Building" eid="Id194" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Marriott_International | location | Bethesda,_Maryland</otriple>
+        <otriple>Marriott_International | foundation | Washington,_D.C.</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Marriott_International | location | Bethesda,_Maryland</otriple>
+        <otriple>Marriott_International | foundationPlace | Washington,_D.C.</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Marriott_International | location | Bethesda,_Maryland</mtriple>
+        <mtriple>Marriott_International | foundationPlace | Washington,_D.C.</mtriple>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | tenant | Marriott_International</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Based in Bethesda, Maryland, the Marriott International was founded in Washington DC and is the tenant of the AC Hotel Bella Sky Copenhagen.</lex>
+      <lex comment="good" lid="Id2">Marriott International, founded in Washington DC, is located in Bethesda, Maryland and is the tenant of the AC Hotel Bella Sky Copenhagen.</lex>
+      <lex comment="good" lid="Id3">The tenant of the AC Hotel Bella Sky Copenhagen is Marriott International, the company which was founded in Washington, D.C. and is now based in Bethesda, Maryland.</lex>
+    </entry>
+    <entry category="Building" eid="Id197" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderName | Paul_Ryan</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>250_Delaware_Avenue | location | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paul Ryan is a leader of the United States where the capital city is Washington DC. 250 Delaware Avenue is located in the country.</lex>
+      <lex comment="good" lid="Id2">250 Delaware Avenue is located in the United States, which are led by Paul Ryan and whose capital is Washington D.C.</lex>
+    </entry>
+    <entry category="Building" eid="Id200" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+        <otriple>United_States | leaderName | Barack_Obama</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>250_Delaware_Avenue | location | United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">President Barack Obama is the leader of the United States where 250 Delaware Avenue is located.</lex>
+      <lex comment="good" lid="Id2">President Barack Obama is leader of the United States where 250 Delaware Avenue is located.</lex>
+    </entry>
+    </entries>
+</benchmark>

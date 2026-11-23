@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Artist" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Turner | genre | Avant-garde_metal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | genre | Avant-garde_metal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner falls in the genre of avant-garde metal music.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner performs avant-garde metal music.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner also uses the musical genre Avant-garde metal.</lex>
+    </entry>
+    <entry category="Artist" eid="Id4" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Turner | genre | Black_metal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | genre | Black_metal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner performs black metal music.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner is a Black metal musician.</lex>
+      <lex comment="good" lid="Id3">Black Metal is a genre of Aaron Turner's music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abradab | background | "solo_singer"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abradab | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abradab has a background as a solo singer.</lex>
+      <lex comment="good" lid="Id2">Abradab's background is that of solo singer.</lex>
+    </entry>
+    <entry category="Artist" eid="Id9" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ace_Wilder | recordLabel | EMI_Records</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ace_Wilder | recordLabel | EMI_Records</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ace Wilder is signed to the record label EMI Records.</lex>
+      <lex comment="good" lid="Id2">Ace Wilder' recording label is EMI records.</lex>
+      <lex comment="good" lid="Id3">Ace Wilder was signed to EMI Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandra_Kovač | associatedBand | Kornelije_Kovač</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandra_Kovač | associatedMusicalArtist | Kornelije_Kovač</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandra_Kovač | associatedBand/associatedMusicalArtist | Kornelije_Kovač</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandra Kovac is associated with Kornelije Kovac.</lex>
+      <lex comment="good" lid="Id2">Aleksandra Kovač is in same band with Kornelije Kovač.</lex>
+      <lex comment="good" lid="Id3">Aleksandra Kovač is associated with the musical artist Kornelije Kovač.</lex>
+    </entry>
+    <entry category="Artist" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandra_Kovač | genre | Soul_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandra_Kovač | genre | Soul_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandra Kovač's genre is soul music.</lex>
+      <lex comment="good" lid="Id2">Aleksandra Kovač performs soul music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id19" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfredo_Zitarrosa | recordLabel | Movieplay</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfredo_Zitarrosa | recordLabel | Movieplay</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Movieplay is the record label of Alfredo Zitarrosa.</lex>
+      <lex comment="good" lid="Id2">The record label of Alfredo Zitarrosa is Movieplay.</lex>
+    </entry>
+    <entry category="Artist" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Andrew_Rayel | associatedMusicalArtist | Jwaydan_Moyine</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_Rayel | associatedBand | Jwaydan_Moyine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrew_Rayel | associatedBand/associatedMusicalArtist | Jwaydan_Moyine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrew Rayel is associated with the musician Jwaydan Moyine.</lex>
+    </entry>
+    <entry category="Artist" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Deram_Records | location | London</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Deram_Records | location | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Deram Records is based in London.</lex>
+      <lex comment="good" lid="Id2">Deram Records can be found in London.</lex>
+      <lex comment="good" lid="Id3">Deram Records are located in London.</lex>
+    </entry>
+    <entry category="Artist" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Twilight_(band) | genre | Black_metal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Twilight_(band) | genre | Black_metal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The musical genre of the band Twilight is black metal.</lex>
+      <lex comment="good" lid="Id2">Twilight performs black metal music.</lex>
+      <lex comment="good" lid="Id3">The genre for the band Twilight, can be described as Black metal.</lex>
+    </entry>
+    </entries>
+</benchmark>

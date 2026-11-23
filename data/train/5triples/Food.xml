@@ -1,0 +1,1395 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Food" eid="Id4" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ajoblanco | ingredient | Almond</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Ajoblanco | mainIngredient | "Bread, almonds, garlic, water, olive oil"@en</otriple>
+        <otriple>Ajoblanco | region | Andalusia</otriple>
+        <otriple>Ajoblanco | alias | "Ajo blanco"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ajoblanco | ingredient | Almond</mtriple>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Ajoblanco | mainIngredient | "Bread, almonds, garlic, water, olive oil"</mtriple>
+        <mtriple>Ajoblanco | region | Andalusia</mtriple>
+        <mtriple>Ajoblanco | alternativeName | "Ajo blanco"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ajoblanco, also known as Ajo Blanco comes from the Andalusian region of Spain and its main ingredients are bread, almonds, garlic, water and olive oil.</lex>
+      <lex comment="good" lid="Id2">Ajoblanco (Ajo blanco) includes almonds, bread, garlic, water and olive oil, is found in Andalusia and originates from Spain.</lex>
+    </entry>
+    <entry category="Food" eid="Id9" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | region | Lazio</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Amatriciana_sauce | ingredient | Tomato</otriple>
+        <otriple>Amatriciana_sauce | course | Italian_meal_structure</otriple>
+        <otriple>Amatriciana_sauce | mainIngredient | "Tomatoes, guanciale, cheese , olive oil"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | region | Lazio</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Amatriciana_sauce | ingredient | Tomato</otriple>
+        <otriple>Amatriciana_sauce | ingredientName | "Tomatoes,guanciale, cheese (Pecorino Romano),olive oil"</otriple>
+        <otriple>Amatriciana_sauce | course | Italian_meal_structure</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | region | Lazio</mtriple>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+        <mtriple>Amatriciana_sauce | ingredient | Tomato</mtriple>
+        <mtriple>Amatriciana_sauce | course | Italian_meal_structure</mtriple>
+        <mtriple>Amatriciana_sauce | mainIngredient | "Tomatoes, guanciale, cheese, olive oil"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amatriciana sauce, which is made of tomatoes, guanciale, cheese, and olive oil, comes from the region of Lazio in Italy.</lex>
+      <lex comment="good" lid="Id2">Tomatoes, guanciale, cheese, olive oil are the main ingredients of Amatriciana sauce, which can be found in an Italian meal as it is from Lazio region, Italy.</lex>
+      <lex comment="good" lid="Id3">Italian sauce Amatriciana is from Lazio, Italy. It includes tomato, guanciale, cheese and olive oil.</lex>
+    </entry>
+    <entry category="Food" eid="Id10" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Antioquia_Department | country | Colombia</otriple>
+        <otriple>Avocado | order | Laurales</otriple>
+        <otriple>Bandeja_paisa | ingredient | Avocado</otriple>
+        <otriple>Avocado | family | Lauraceae</otriple>
+        <otriple>Bandeja_paisa | region | Antioquia_Department</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antioquia_Department | country | Colombia</mtriple>
+        <mtriple>Avocado | order | Laurales</mtriple>
+        <mtriple>Bandeja_paisa | ingredient | Avocado</mtriple>
+        <mtriple>Avocado | family | Lauraceae</mtriple>
+        <mtriple>Bandeja_paisa | region | Antioquia_Department</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Avocado is a fruit of the Laurales order and Lauraceae family. It is an ingredient found in Bandeja paisa. That dish comes from Antioquia Department region in Colombia.</lex>
+      <lex comment="good" lid="Id2">Bandeja paisa is found in the Antioquia Department of Colombia. It is made with avocado, a member of the Lauraceae family and Laurales plant order.</lex>
+    </entry>
+    <entry category="Food" eid="Id16" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Joko_Widodo</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Indonesia | currency | Indonesian_rupiah</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Indonesia | leaderName | Joko_Widodo</otriple>
+        <otriple>Indonesia | currency | Indonesian_rupiah</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | country | Indonesia</mtriple>
+        <mtriple>Indonesia | leader | Joko_Widodo</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Arem-arem | region | Javanese_cuisine</mtriple>
+        <mtriple>Indonesia | currency | Indonesian_rupiah</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Joko Widodo and Jusuf Kalla are leaders in Indonesia where the currency is the Indonesian rupiah. It is also the country that Arem arem, a Javanese dish, originates from.</lex>
+      <lex comment="good" lid="Id2">Joko Widodo and Jusuf Kalla are leaders in Indonesia, where the Javanese dish Arem-arem is commonly served and the Indonesian rupiah is the local currency.</lex>
+    </entry>
+    <entry category="Food" eid="Id17" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Joko_Widodo</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Indonesia | language | Indonesian_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Indonesia | leaderName | Joko_Widodo</otriple>
+        <otriple>Indonesia | language | Indonesian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | country | Indonesia</mtriple>
+        <mtriple>Indonesia | leader | Joko_Widodo</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Arem-arem | region | Javanese_cuisine</mtriple>
+        <mtriple>Indonesia | language | Indonesian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arem-arem, a Javanese dish, is from Indonesia, where Indonesian is the language spoken. Two of the leaders in Indonesia are Joko Widodo and Jusuf Kalla.</lex>
+      <lex comment="good" lid="Id2">Arem-arem is a Javanese dish from Indonesia. Joko Widodo and Jusuf Kalla are the leaders of this Indonesian-speaking nation.</lex>
+      <lex comment="good" lid="Id3">The Javanese dish Arem-arem is commonly served in Indonesia. The country's leaders include Jusuf Kalla and Joko Widodo, and the language is Indonesian.</lex>
+    </entry>
+    <entry category="Food" eid="Id19" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Indonesia | currency | Indonesian_rupiah</otriple>
+        <otriple>Indonesia | language | Indonesian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | country | Indonesia</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Arem-arem | region | Javanese_cuisine</mtriple>
+        <mtriple>Indonesia | currency | Indonesian_rupiah</mtriple>
+        <mtriple>Indonesia | language | Indonesian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arem arem is a Javanese dish from the country of Indonesia, where Jusuf Kalla is the leader, Indonesian is the language spoken and the currency is the Indonesian rupiah.</lex>
+      <lex comment="good" lid="Id2">Jusuf Kalla is the leader of Indonesia, where the Indonesian language is spoken and the currency is the Indonesian rupiah. The Javanese dish arem-arem is a commonly served in Indonesia.</lex>
+      <lex comment="good" lid="Id3">Arem-arem is a Javanese dish found in Indonesia where Indonesian is spoken and Jusuf Kalla is a leader. Indonesia's currency is the rupiah.</lex>
+    </entry>
+    <entry category="Food" eid="Id21" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | country | Italy</otriple>
+        <otriple>Italy | leader | Pietro_Grasso</otriple>
+        <otriple>Italy | demonym | Italians</otriple>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Italy | language | Italian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | country | Italy</mtriple>
+        <mtriple>Italy | leader | Pietro_Grasso</mtriple>
+        <mtriple>Italy | demonym | Italians</mtriple>
+        <mtriple>Italy | capital | Rome</mtriple>
+        <mtriple>Italy | language | Italian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Italians are from Italy where Pietro Grasso is a leader and they speak Italian. The capital is Rome and Arrabbiata sauce can be found there.</lex>
+      <lex comment="good" lid="Id2">Arrabbiata sauce is from Italy whose leader is Pietro Grasso. The capital of Italy is Rome whose language is Italian. Italians are the people who reside in Italy.</lex>
+      <lex comment="good" lid="Id3">Italian speaking Italy offers Arrabbiata sauce. Italy is home to leader Pietro Grasso. Its capital is Rome, and Italians live there.</lex>
+    </entry>
+    <entry category="Food" eid="Id25" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Arròs_negre | country | Spain</otriple>
+        <otriple>Spain | demonym | Spaniards</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Arròs_negre | region | Catalonia</otriple>
+        <otriple>Catalonia | leaderName | Parliament_of_Catalonia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arròs_negre | country | Spain</mtriple>
+        <mtriple>Spain | demonym | Spaniards</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Arròs_negre | region | Catalonia</mtriple>
+        <mtriple>Catalonia | leader | Parliament_of_Catalonia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arròs negre is from the Catalonia region of Spain. The region is led by the Parliament of Catalonia. Felipe VI is the head of state of the Spaniards.</lex>
+      <lex comment="good" lid="Id2">Arròs negre is from the Catalonia region, which is led by the Parliament of Catalonia., in Spain, which leader is Felipe VI of Spain, the name of the people is Spaniards.</lex>
+    </entry>
+    <entry category="Food" eid="Id31" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Asam_pedas | country | Malaysia</otriple>
+        <otriple>Malaysia | ethnicGroup | Malaysian_Chinese</otriple>
+        <otriple>Malaysia | ethnicGroups | Malaysian_Malay</otriple>
+        <otriple>Malaysia | capital | Kuala_Lumpur</otriple>
+        <otriple>Asam_pedas | region | Malay_Peninsula</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | country | Malaysia</mtriple>
+        <mtriple>Malaysia | ethnicGroup | Malaysian_Chinese</mtriple>
+        <mtriple>Malaysia | ethnicGroup | Malaysian_Malay</mtriple>
+        <mtriple>Malaysia | capital | Kuala_Lumpur</mtriple>
+        <mtriple>Asam_pedas | region | Malay_Peninsula</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The capital of Malaysia is Kuala Lumpur, and two ethnic groups include Malaysian Chinese and Malay. Asam pedas is a dish from the Malay Peninsula.</lex>
+      <lex comment="good" lid="Id2">The Malay Peninsula region of Malaysia offer Asam pedas. Malaysia is also home to the Malay and ethnic Malaysian Chinese. Malaysia's capital is Kuala Lumpur.</lex>
+    </entry>
+    <entry category="Food" eid="Id34" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Asam_pedas | country | Malaysia</otriple>
+        <otriple>Malaysia | ethnicGroup | Malaysian_Chinese</otriple>
+        <otriple>Malaysia | ethnicGroups | Malaysian_Malay</otriple>
+        <otriple>Malaysia | capital | Putrajaya</otriple>
+        <otriple>Asam_pedas | region | Malay_Peninsula</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | country | Malaysia</mtriple>
+        <mtriple>Malaysia | ethnicGroup | Malaysian_Chinese</mtriple>
+        <mtriple>Malaysia | ethnicGroup | Malaysian_Malay</mtriple>
+        <mtriple>Malaysia | capital | Putrajaya</mtriple>
+        <mtriple>Asam_pedas | region | Malay_Peninsula</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asam pedas is a food found in the Malay Peninsula of Malaysia, the country where Putrajaya is the capital. Malaysian Malay and the Malaysian Chinese are ethnic groups here.</lex>
+      <lex comment="good" lid="Id2">Malays and Malaysian Chinese are both ethnic groups in Malaysia, a country whose capital is Putrajaya. Asam pedas is a food from the Malay Peninsula in Malaysia.</lex>
+      <lex comment="good" lid="Id3">Asam Pedas is a food hails from the Malaysian Peninsula and popular in Malaysia. Putrajaya is the country's capital and among the ethnic groups can be found the Malay and Malaysian Chinese people.</lex>
+    </entry>
+    <entry category="Food" eid="Id42" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Avocado | order | Laurales</otriple>
+        <otriple>Bandeja_paisa | ingredient | Avocado</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+        <otriple>Avocado | family | Lauraceae</otriple>
+        <otriple>Bandeja_paisa | region | Antioquia_Department</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Avocado | order | Laurales</mtriple>
+        <mtriple>Bandeja_paisa | ingredient | Avocado</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+        <mtriple>Avocado | family | Lauraceae</mtriple>
+        <mtriple>Bandeja_paisa | region | Antioquia_Department</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa is part of Colombian cuisine from the Antioquia Department area. It includes Avocado which is a plant of the laurales order, belonging to the Lauraceae family.</lex>
+      <lex comment="good" lid="Id2">The avocado is a member of the Laurales plant order (Lauraceae family) and is one of the ingredients in the dish Bandeja paisa. This dish forms part of the Colombian cuisine and is found in the Antioquia Department.</lex>
+      <lex comment="good" lid="Id3">Bandeja paisa is a dish from the Antioquia Department region, Colombia. One of its ingredients is the Avocado, which is a member of the Laurales plant order of the Lauraceae family.</lex>
+    </entry>
+    <entry category="Food" eid="Id45" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | Malaysia</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Ayam_penyet | ingredientName | "\"Squeezed\" or \"smashed\"fried chickenserved withsambal"</otriple>
+        <otriple>Ayam_penyet | servingTemperature | "Hot"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | region | Malaysia</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Ayam_penyet | mainIngredient | "Squeezed" or "smashed" fried chicken served with sambal</mtriple>
+        <mtriple>Ayam_penyet | servingTemperature | "Hot"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet is a dish popular in both Malaysia and Java. Best served hot, it contains mashed fried chicken and sambal.</lex>
+      <lex comment="good" lid="Id2">Ayam Penyet is a dish from Malaysia and Java. It has "Squeezed" or "smashed" fried chicken in it and is served hot with sambal.</lex>
+      <lex comment="good" lid="Id3">The fried chicken dish Ayam penyet is from the region of Java and Malaysia. The dish is served hot with sambal and the chicken is "squeezed" or "smashed".</lex>
+    </entry>
+    <entry category="Food" eid="Id46" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | Malaysia</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Fried_chicken | mainIngredient | Chicken</otriple>
+        <otriple>Java | ethnicGroup | Baduy</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | region | Malaysia</mtriple>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Fried_chicken | mainIngredient | Chicken</mtriple>
+        <mtriple>Java | ethnicGroup | Baduy</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baduy is an ethnic group of Java which is where Ayam penyet comes from. Ayam penyet contains fried chicken and is a popular dish in Malaysia.</lex>
+      <lex comment="good" lid="Id2">Fried chicken is an ingredient in Ayam penyet, which is a food found in Java, Malaysia, where an ethnic group is Baduy.</lex>
+    </entry>
+    <entry category="Food" eid="Id50" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | Singapore</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Ayam_penyet | ingredientName | "\"Squeezed\" or \"smashed\"fried chickenserved withsambal"</otriple>
+        <otriple>Ayam_penyet | servingTemperature | "Hot"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | region | Singapore</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Ayam_penyet | mainIngredient | "Squeezed" or "smashed" fried chicken served with sambal</mtriple>
+        <mtriple>Ayam_penyet | servingTemperature | "Hot"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet is a dish that contains the main ingredients of squeezed or smashed fried chicken served with sambal. The dish is served in Java and originates in Singapore. It is usually served hot.</lex>
+      <lex comment="good" lid="Id2">Singapore dish ayam penyet is also popular in Java. Made with smashed fried chicken and sambal, ayam penyet should be served hot.</lex>
+    </entry>
+    <entry category="Food" eid="Id56" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>Bacon_Explosion | ingredientName | "Bacon,sausage"</otriple>
+        <otriple>Bacon_Explosion | ingredient | Bacon</otriple>
+        <otriple>Bacon_Explosion | region | Kansas_City_metropolitan_area</otriple>
+        <otriple>Bacon_Explosion | course | "Main course"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>Bacon_Explosion | mainIngredient | "Bacon,sausage"</mtriple>
+        <mtriple>Bacon_Explosion | ingredient | Bacon</mtriple>
+        <mtriple>Bacon_Explosion | region | Kansas_City_metropolitan_area</mtriple>
+        <mtriple>Bacon_Explosion | course | "Main course"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon Explosion comes from the Kansas City metropolitan area in the United States. Its main ingredients are bacon and sausage. It is served as a main course.</lex>
+    </entry>
+    <entry category="Food" eid="Id60" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | White_Americans</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | White_Americans</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The bacon explosion took place in the U.S.A. where Paul Ryan is leader. The country's capital is Washington, D.C. The president leads the U.S. and among its ethnic groups are white Americans.</lex>
+      <lex comment="good" lid="Id2">Bacon explosion comes from the United States, where Paul Ryan is a leader and white Americans are an ethnic group. The capital of the US is Washington DC and the leader of the United States is called the President.</lex>
+      <lex comment="good" lid="Id3">Bacon Explosion comes from the U.S. whose leader is the President. Another leader in the U.S. is Paul Ryan. The capital of that country is Washington, D.C. and White Americans are an ethnic group there.</lex>
+    </entry>
+    <entry category="Food" eid="Id63" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon Explosion is a dish from the United States, where the leader is Barack Obama and Asian Americans are an ethnic group. English is the language spoken in the United States and the capital city is Washington DC.</lex>
+    </entry>
+    <entry category="Food" eid="Id64" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon Explosion comes from the United States where Asian Americans are an ethnic group and the capital is Washington, D.C. The leader of the United States is called the President and this is Barack Obama.</lex>
+      <lex comment="good" lid="Id2">Bacon Explosion is a dish from the United States, where Barack Obama is leader and President and the capital city is Washington DC. Asian Americans are one of the ethnic groups in the United States.</lex>
+    </entry>
+    <entry category="Food" eid="Id71" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | John_Roberts</otriple>
+        <otriple>United_States | ethnicGroup | White_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | John_Roberts</mtriple>
+        <mtriple>United_States | ethnicGroup | White_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of the United States is called the President and John Roberts is a leader there. The Bacon Explosion is from America where White Americans are an ethnic group and the capital is Washington D.C.</lex>
+      <lex comment="good" lid="Id2">The Bacon Explosion comes from the United States where the capital is Washington D.C. and the leader is called the President. A political leader there is John Roberts and White Americans are one ethnic group of the country.</lex>
+    </entry>
+    <entry category="Food" eid="Id72" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon Explosion is a dish from America, where there is a leader called Paul Ryan and where African Americans are an ethnic group. Washington DC is the capital of the US and the leader of the country has the title of President.</lex>
+      <lex comment="good" lid="Id2">The Bacon Explosion has its origins in the United States. The U.S. is led by Paul Ryan and the President, hails Washington D.C. as its capital and includes the ethnic African Americans.</lex>
+    </entry>
+    <entry category="Food" eid="Id74" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Washington, D.C. is the capital of the United States and the leader of the United States has a title called the president. Paul Ryan is a leader of the United States. Asian Americans are one of many ethnic groups in the United States which is where Bacon Explosion comes from.</lex>
+      <lex comment="good" lid="Id2">Bacon Explosion comes from the United States, where Paul Ryan is a leader and Asian Americans are one of the ethnic groups. The leader of the United States is called the President and the capital city is Washington DC.</lex>
+      <lex comment="good" lid="Id3">Bacon Explosion hails from the United States, where Paul Ryan is a leader and the capital is Washington DC. Asian Americans are an ethnic group there and the leader of the country has the title President.</lex>
+    </entry>
+    <entry category="Food" eid="Id77" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>BLT | variations | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | hasVariant | BLT</otriple>
+        <otriple>BLT | ingredient | Tomato</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+        <otriple>United_Kingdom | leader | Elizabeth_II</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>BLT | hasVariant | Club_sandwich</otriple>
+        <otriple>BLT | ingredient | Tomato</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+        <otriple>United_Kingdom | leader | Elizabeth_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>BLT | dishVariation | Club_sandwich</mtriple>
+        <mtriple>BLT | ingredient | Tomato</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | leader | Elizabeth_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Elizabeth II is the leader of the UK where bacon sandwiches are a popular dish. A variation of the bacon sandwich is a BLT (which contains tomato), which itself is a variation of a club sandwich.</lex>
+      <lex comment="good" lid="Id2">The bacon sandwich is a variation of a BLT, which contains tomato. The BLT is a variant on the club sandwich. Bacon sandwiches are popular in the UK, were Elizabeth II is the head of state.</lex>
+      <lex comment="good" lid="Id3">The BLT is a variation on the club sandwich. One of the ingredients of the BLT Sandwich is Tomato and Bacon sandwich is a variation of it. This one is popular in the UK, which head of state is Elizabeth II.</lex>
+    </entry>
+    <entry category="Food" eid="Id81" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>Bacon_sandwich | ingredient | Ketchup</otriple>
+        <otriple>United_Kingdom | leader | David_Cameron</otriple>
+        <otriple>BLT | hasVariant | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>Bacon_sandwich | ingredient | Ketchup</mtriple>
+        <mtriple>United_Kingdom | leader | David_Cameron</mtriple>
+        <mtriple>BLT | dishVariation | Club_sandwich</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The bacon sandwich is a dish from the United Kingdom where David Cameron is leader. Ketchup can be an ingredient in a bacon sandwich which is a variation of the BLT and club sandwich.</lex>
+      <lex comment="good" lid="Id2">A bacon sandwich, to which ketchup is sometimes added, is a variation of the BLT, which is a variant of the club sandwich. Bacon sandwiches are popular in the UK, where David Cameron is the leader.</lex>
+      <lex comment="good" lid="Id3">Bacon sandwiches are popular in the UK where David Cameron was once the leader. Ketchup is a popular addition to the sandwich, of which the BLT and club sandwich are variations.</lex>
+    </entry>
+    <entry category="Food" eid="Id83" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>Bacon_sandwich | mainIngredient | "Bread and bacon, with a condiment, often ketchup or brown sauce"@en</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+        <otriple>Bacon_sandwich | alias | "Bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, bacon muffin"@en</otriple>
+        <otriple>Bacon_sandwich | ingredient | Bread</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>Bacon_sandwich | mainIngredient | "Bread and bacon, with a condiment, often ketchup or brown sauce"</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+        <mtriple>Bacon_sandwich | alternativeName | "Bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, bacon muffin"</mtriple>
+        <mtriple>Bacon_sandwich | ingredient | Bread</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The bacon sandwich comes from the United Kingdom. Its main ingredients are bread and bacon and a condiment, often ketchup or brown sauce. It is known by several different names including: Bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm and bacon muffin. The BLT is a variant of the bacon sandwich.</lex>
+      <lex comment="good" lid="Id2">Bacon sandwiches (made with bread) are popular in the UK where it is also known as a bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, or bacon muffin. Variations on the sandwich include the BLT and it can be served with ketchup or brown sauce as a condiment.</lex>
+    </entry>
+    <entry category="Food" eid="Id87" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>France | leaderName | Manuel_Valls</otriple>
+        <otriple>Baked_Alaska | region | New_York</otriple>
+        <otriple>France | leader | Gérard_Larcher</otriple>
+        <otriple>France | language | French_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>France | leader | Manuel_Valls</otriple>
+        <otriple>Baked_Alaska | region | New_York</otriple>
+        <otriple>France | leaderName | Gérard_Larcher</otriple>
+        <otriple>France | language | French_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | country | France</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+        <mtriple>Baked_Alaska | region | New_York</mtriple>
+        <mtriple>France | leader | Gérard_Larcher</mtriple>
+        <mtriple>France | language | French_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska comes from the country of France where there are leaders called Manuel Valls and Gerard Larcher and French is the language spoken. Baked Alaska can also be found in the New York region.</lex>
+      <lex comment="good" lid="Id2">French speaking France, led by Gerard Larcher and Manuel Valls, is the home of Baked Alaska. Baked Alaska is also known to come from New York.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska is from New York region and the country of France, which leaders are Manuel Valls and Gerard Larcher and the national language is French.</lex>
+    </entry>
+    <entry category="Food" eid="Id93" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>France | leaderName | Manuel_Valls</otriple>
+        <otriple>Hong_Kong | leader | Carrie_Lam_(politician)</otriple>
+        <otriple>Hong_Kong | language | Chinese_language</otriple>
+        <otriple>Baked_Alaska | region | Hong_Kong</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | country | France</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+        <mtriple>Hong_Kong | leader | Carrie_Lam_(politician)</mtriple>
+        <mtriple>Hong_Kong | language | Chinese_language</mtriple>
+        <mtriple>Baked_Alaska | region | Hong_Kong</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska comes from France and is also served in Hong Kong. Manuel Valls is a leader in France, while Carrie Lam is a political leader in Hong Kong. Chinese is one of the languages spoken in Hong Kong.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska is from France (leader Manuel Valls) but is also served in Hong Kong (leader Carrie Lam) where they speak Chinese.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska is founded in Manuel Valls led France or Chinese speaking, Hong Kong (led by Carrie Lam).</lex>
+    </entry>
+    <entry category="Food" eid="Id95" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</otriple>
+        <otriple>Bakewell_pudding | course | "Dessert"@en</otriple>
+        <otriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Bakewell_pudding | dishVariation | Bakewell_tart</mtriple>
+        <mtriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</mtriple>
+        <mtriple>Bakewell_pudding | course | "Dessert"</mtriple>
+        <mtriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakewel pudding, also called bakewell tart, originates from the Derbyshire Dales. Classified as a dessert which can be served warm from the oven or cold, its main ingredients are almond, jam, butter and eggs.</lex>
+      <lex comment="good" lid="Id2">Bakewell pudding (or tart) is a dessert from the Derbyshire Dales region. It can be served warm (freshly baked) or cold and includes the ingredients ground almonds, jam, butter and eggs.</lex>
+      <lex comment="good" lid="Id3">Bakewell pudding (bakewell tart) is a dessert from the Derbyshire Dales region and can be served warm or cold. The main ingredients include ground almond, jam, butter and eggs.</lex>
+    </entry>
+    <entry category="Food" eid="Id97" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</otriple>
+        <otriple>Bakewell_pudding | course | "Dessert"@en</otriple>
+        <otriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"@en</otriple>
+        <otriple>Bakewell_pudding | served | "Warm  or cold"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</mtriple>
+        <mtriple>Bakewell_pudding | course | "Dessert"</mtriple>
+        <mtriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"</mtriple>
+        <mtriple>Bakewell_pudding | served | "Warm  or cold"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Derbyshire Dales dish of Bakewell pudding is a dessert of ground almond, jam, butter and eggs that is delicious either hot or cold.</lex>
+      <lex comment="good" lid="Id2">Bakewell pudding is a dessert from the Derbyshire Dales region that can be served warm (freshly baked) or cold. It contains ground almond, jam, butter and eggs as its main ingredients.</lex>
+      <lex comment="good" lid="Id3">Bakewell pudding originates from the Derbyshire Dales and is a dessert you can eat warm (freshly baked) or cold. The ingredients include ground almond, jam, butter and eggs.</lex>
+    </entry>
+    <entry category="Food" eid="Id98" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Derbyshire_Dales | subdivisionName | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Frangipane</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Derbyshire_Dales | isPartOf | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Frangipane</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Derbyshire_Dales | leader | Patrick_McLoughlin</mtriple>
+        <mtriple>Bakewell_pudding | dishVariation | Bakewell_tart</mtriple>
+        <mtriple>Derbyshire_Dales | isPartOf | Derbyshire</mtriple>
+        <mtriple>Bakewell_tart | ingredient | Frangipane</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Patrick McLoughlin is the leader of the Derbyshire Dales (in County of Derbyshire), where Bakewell pudding originates. A variant of the pudding is Bakewell tart which has Frangipane as one of the ingredients.</lex>
+      <lex comment="good" lid="Id2">Patrick McLoughlin is the leader of Derbyshire Dales (in the Countyof Derbyshire) which is where Bakewell pudding originates from. A variation on the pudding is Bakewell tart which has Frangipane as an ingredient.</lex>
+      <lex comment="good" lid="Id3">Bakewell tart and its variant Bakewell pudding come from the Derbyshire Dales region of the County of Derbyshire. It contains frangipane. Patrick McLoughlin is a leader in the Derbyshire Dales.</lex>
+      <lex comment="good" lid="Id4">Patrick McLoughlin is the leader of Derbyshire Dales which is part of Derbyshire and is well Bakewell pudding comes from. The Bakewell tart is a variation of BVakewell pudding and is made with frangipane.</lex>
+    </entry>
+    <entry category="Food" eid="Id100" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Derbyshire_Dales | subdivisionName | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Shortcrust_pastry</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Derbyshire_Dales | isPartOf | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Shortcrust_pastry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Derbyshire_Dales | leader | Patrick_McLoughlin</mtriple>
+        <mtriple>Bakewell_pudding | dishVariation | Bakewell_tart</mtriple>
+        <mtriple>Derbyshire_Dales | isPartOf | Derbyshire</mtriple>
+        <mtriple>Bakewell_tart | ingredient | Shortcrust_pastry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Patrick McLoughlin is the leader of the County of Derbyshire community of Derbyshire Dales. This community is known for Bakewell pudding. One variation, the Bakewell tart, is made with shortcrust pastry.</lex>
+      <lex comment="good" lid="Id2">The shortcrust pastry based dessert Bakewell Tart (or pudding) is from the Derbyshire Dales area of Derbyshire where Patrick McLoughlin is a leader.</lex>
+      <lex comment="good" lid="Id3">Bakewell pudding (variant of the tart) includes shortcrust pastry and is from Derbyshire Dales of the County of Derbyshire. It hails leader Patrick McLoughlin.</lex>
+      <lex comment="good" lid="Id4">Bakewell Tart (or pudding) is from the Derbyshire Dales area of Derbyshire where Patrick McLoughlin is a leader. The tart is made with shortcrust pastry.</lex>
+      <lex comment="good" lid="Id5">The shortcrust pastry-based dessert Bakewell Tart (or pudding) hails from the Derbyshire Dales area of Derbyshire where Patrick McLoughlin is a leader.</lex>
+      <lex comment="good" lid="Id6">A variant of bakewell pudding is bakewell tart, which key ingredient is Shortcrust pastry. Bakewell pudding originates from the Derbyshire Dales, which leader is Patrick McLoughlin.</lex>
+    </entry>
+    <entry category="Food" eid="Id105" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Lemon</otriple>
+        <otriple>Lemon | family | Rutaceae</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+        <otriple>Bandeja_paisa | region | Paisa_Region</otriple>
+        <otriple>Lemon | genus | Citrus</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Lemon</mtriple>
+        <mtriple>Lemon | family | Rutaceae</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+        <mtriple>Bandeja_paisa | region | Paisa_Region</mtriple>
+        <mtriple>Lemon | genus | Citrus</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa is a dish from Colombian cuisine and originates from the Paisa region. One of the ingredients in Bandeja paisa is lemon which is a member of the family Rutaceae and is from the genus citrus.</lex>
+      <lex comment="good" lid="Id2">Bandeja paisa is a traditional dish from the Paisa region, Colombia. Lemon is one of its ingredients and is a member of the family Rutaceae and is from the genus citrus.</lex>
+    </entry>
+    <entry category="Food" eid="Id108" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Lemon</otriple>
+        <otriple>Lemon | order | Sapindales</otriple>
+        <otriple>Lemon | family | Rutaceae</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+        <otriple>Bandeja_paisa | region | Paisa_Region</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Lemon</mtriple>
+        <mtriple>Lemon | order | Sapindales</mtriple>
+        <mtriple>Lemon | family | Rutaceae</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+        <mtriple>Bandeja_paisa | region | Paisa_Region</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Colombian dish Bandeja paisa hails from the Palsa region. A main ingredient is the lemon which belongs to the Sapindales order of fruits, in the rutaceae family.</lex>
+      <lex comment="good" lid="Id2">Colombian Bandeja paisa (Paisa region) contains lemons (members of the order; sapindales and the rutaceae family).</lex>
+    </entry>
+    <entry category="Food" eid="Id111" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>France | language | French_language</otriple>
+        <otriple>France | leaderName | François_Hollande</otriple>
+        <otriple>France | leader | Manuel_Valls</otriple>
+        <otriple>Barny_Cakes | ingredient | Sponge_cake</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>France | language | French_language</otriple>
+        <otriple>France | leader | François_Hollande</otriple>
+        <otriple>France | leaderName | Manuel_Valls</otriple>
+        <otriple>Barny_Cakes | ingredient | Sponge_cake</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | country | France</mtriple>
+        <mtriple>France | language | French_language</mtriple>
+        <mtriple>France | leader | François_Hollande</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+        <mtriple>Barny_Cakes | ingredient | Sponge_cake</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">French is the national language of France where the leaders are François Hollande and Manuel Valls. Barny cakes, made with sponge cake, can be found in France.</lex>
+      <lex comment="good" lid="Id2">François Hollande and Manuel Valls are both leaders of France, a country where the French language is spoken. Barny cakes, made with sponge cake can be found in France.</lex>
+    </entry>
+    <entry category="Food" eid="Id117" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>France | leader | Gérard_Larcher</otriple>
+        <otriple>Mondelez_International | foundationPlace | Chicago</otriple>
+        <otriple>Barny_Cakes | creator | Mondelez_International</otriple>
+        <otriple>France | leaderName | Manuel_Valls</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | country | France</mtriple>
+        <mtriple>France | leader | Gérard_Larcher</mtriple>
+        <mtriple>Mondelez_International | foundationPlace | Chicago</mtriple>
+        <mtriple>Barny_Cakes | creator | Mondelez_International</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Barny cakes were created by Chicago based Mondelez International. Barny cakes are also from France, whose leader is Gerard Larcher. Manuel Valls is a former leader.</lex>
+      <lex comment="good" lid="Id2">Barney cakes is created by Mondelez International, which was founded in Chicago. Barney cakes are now produced in France, a nation led by Manuel Valls and Gerard Larcher.</lex>
+      <lex comment="good" lid="Id3">Created by Mondelez International (founded in Chicago), Barny Cakes come from France where Gerard Larcher and Manuel Valls are leaders.</lex>
+    </entry>
+    <entry category="Food" eid="Id118" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>Mondelez_International | foundationPlace | Chicago</otriple>
+        <otriple>Barny_Cakes | creator | Mondelez_International</otriple>
+        <otriple>France | leader | François_Hollande</otriple>
+        <otriple>France | leaderName | Claude_Bartolone</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | country | France</mtriple>
+        <mtriple>Mondelez_International | foundationPlace | Chicago</mtriple>
+        <mtriple>Barny_Cakes | creator | Mondelez_International</mtriple>
+        <mtriple>France | leader | François_Hollande</mtriple>
+        <mtriple>France | leader | Claude_Bartolone</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mondelez International, founded in Chicago, is the creator of Barny cakes which come from France. François Hollande and Claude Bartolone are French leaders.</lex>
+      <lex comment="good" lid="Id2">Francois Hollande and Claude Bartolone are leaders of France. A national dessert is called Barny cakes, which were crated by Mondelez International in Chicago.</lex>
+    </entry>
+    <entry category="Food" eid="Id119" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>Mondelez_International | foundationPlace | Chicago</otriple>
+        <otriple>Barny_Cakes | creator | Mondelez_International</otriple>
+        <otriple>France | leader | François_Hollande</otriple>
+        <otriple>France | leaderName | Manuel_Valls</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | country | France</mtriple>
+        <mtriple>Mondelez_International | foundationPlace | Chicago</mtriple>
+        <mtriple>Barny_Cakes | creator | Mondelez_International</mtriple>
+        <mtriple>France | leader | François_Hollande</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Created by Mondelez International (founded in Chicago), Barny Cakes come from France where François Hollande and Manuel Valls are leaders.</lex>
+      <lex comment="good" lid="Id2">Barny Cakes originates from France where the country's leaders are Francois Hollande and Manuel Valls. Mondelez International is the creator of the dessert and the company was founded in Chicago.</lex>
+      <lex comment="good" lid="Id3">Barney cakes were founded by Chicago's Mondelez International in France (led by Manuel Valls and Francois Hollande).</lex>
+    </entry>
+    <entry category="Food" eid="Id124" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | variations | Shumai</otriple>
+        <otriple>Batagor | hasVariant | Siomay</otriple>
+        <otriple>Batagor | ingredientName | "fried fish dumpling with tofu and vegetables inpeanut sauce"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+        <otriple>Batagor | ingredientName | "fried fish dumpling with tofu and vegetables inpeanut sauce"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+        <otriple>Batagor | ingredientName | "fried fish dumpling with tofu and vegetables inpeanut sauce"</otriple>
+        <otriple>Batagor | country | "Indonesia"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | variations | Shumai</otriple>
+        <otriple>Batagor | hasVariant | Siomay</otriple>
+        <otriple>Batagor | ingredientName | "fried fish dumpling with tofu and vegetables inpeanut sauce"</otriple>
+        <otriple>Batagor | country | "Indonesia"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+        <mtriple>Batagor | ingredient | Peanut_sauce</mtriple>
+        <mtriple>Batagor | dishVariation | Shumai</mtriple>
+        <mtriple>Batagor | dishVariation | Siomay</mtriple>
+        <mtriple>Batagor | mainIngredient | "fried fish dumpling with tofu and vegetables in peanut sauce"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor, Siomay &amp; shumai come from Indonesia. Batagor &amp; Siomay are variations of the same dish &amp; Batagor is a variation of shumai. Batagor's main ingredients are fried fish dumplings with tofu &amp; vegetables in peanut sauce.</lex>
+      <lex comment="good" lid="Id2">Batagor is a dish from the country Indonesia. Other variations of the dish include Shumai and Siomay. The main ingredients are peanut sauce, fired fish dumplings, tofu and vegetables.</lex>
+    </entry>
+    <entry category="Food" eid="Id127" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Jusuf_Kalla</otriple>
+        <otriple>Shumai | ingredient | Shiitake</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Shumai | ingredient | Shiitake</mtriple>
+        <mtriple>Batagor | dishVariation | Shumai</mtriple>
+        <mtriple>Batagor | dishVariation | Siomay</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor is found in the country of Indonesia which is led by Jusuf Kalla. Shiitake is an ingredient of Shumai which is a variation of Bataho and Siomay.</lex>
+      <lex comment="good" lid="Id2">Batagor comes from Indonesia where Jusuf Kalla is the vice-president. Siomay and shumai are variations of the dish and all of them contain shiitake.</lex>
+      <lex comment="good" lid="Id3">Batagor, Shumai and Siomay are variations of the same dish. One of their ingredients is Shiitake. It is found in the country of Indonesia, which leader is Jusuf Kalla.</lex>
+    </entry>
+    <entry category="Food" eid="Id128" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | country | Singapore</otriple>
+        <otriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"@en</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+        <otriple>Singapore | language | Standard_Chinese</otriple>
+        <otriple>Singapore | leader | Halimah_Yacob</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | country | Singapore</mtriple>
+        <mtriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+        <mtriple>Singapore | language | Standard_Chinese</mtriple>
+        <mtriple>Singapore | leader | Halimah_Yacob</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tony Tan and Halimah Yacob are leaders in Singapore, where Standard Chinese is spoken and the dish Beef kway teow is served. The dish is also available in Indonesia.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow is a popular dish in Singapore and Indonesia. Tony Tan and Halimah Yacob are leaders in Singapore where Standard Chinese is spoken.</lex>
+    </entry>
+    <entry category="Food" eid="Id131" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | Singapore</otriple>
+        <otriple>Singapore | leader | Tony_Tan</otriple>
+        <otriple>Singapore | language | English_language</otriple>
+        <otriple>Beef_kway_teow | country | Indonesia</otriple>
+        <otriple>Singapore | leaderName | Halimah_Yacob</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | Singapore</otriple>
+        <otriple>Singapore | language | English_language</otriple>
+        <otriple>Beef_kway_teow | country | Indonesia</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+        <otriple>Singapore | leader | Halimah_Yacob</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | region | Singapore</mtriple>
+        <mtriple>Singapore | language | English_language</mtriple>
+        <mtriple>Beef_kway_teow | country | Indonesia</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+        <mtriple>Singapore | leader | Halimah_Yacob</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leaders of Singapore are Tony Tan and Halimah Yacob. They speak English there and eat beef kway teow. That dish is also popular in Indonesia.</lex>
+      <lex comment="good" lid="Id2">Tony Tan and Halimah Yacob are leaders in Singapore, a country where English is spoken. Beef kway teow comes from Singapore. It is also a popular food in Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id134" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+        <otriple>Bhajji | mainIngredient | "Gram flour, vegetables"@en</otriple>
+        <otriple>Bhajji | alias | "Bhaji, bajji"@en</otriple>
+        <otriple>Bhajji | ingredient | Vegetable</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+        <otriple>Bhajji | alias | "Bhaji, bajji"@en</otriple>
+        <otriple>Bhajji | ingredient | Vegetable</otriple>
+        <otriple>Bhajji | ingredientName | "Gram flour,vegetables"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+        <mtriple>Bhajji | mainIngredient | "Gram flour, vegetables"</mtriple>
+        <mtriple>Bhajji | alternativeName | "Bhaji, bajji"</mtriple>
+        <mtriple>Bhajji | ingredient | Vegetable</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bhajji is also known as Bhaji or bajji, originates from the Karnataka region of India. It is usually made up of vegetables and gram flour.</lex>
+      <lex comment="good" lid="Id2">Bhajji, also known as Bhaji or bajji, originates from India in the Karnataka region and the main ingredients are gram flour and vegetables.</lex>
+      <lex comment="good" lid="Id3">Bhajji (Bhaji), or bajji, contains vegetables and gram flour; it originates from the Karnataka region of India.</lex>
+    </entry>
+    <entry category="Food" eid="Id139" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>India | currency | Indian_rupee</otriple>
+        <otriple>India | leaderName | T._S._Thakur</otriple>
+        <otriple>India | leader | Narendra_Modi</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>India | currency | Indian_rupee</otriple>
+        <otriple>India | leader | T._S._Thakur</otriple>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>India | demonym | Indian_people</mtriple>
+        <mtriple>India | currency | Indian_rupee</mtriple>
+        <mtriple>India | leader | T._S._Thakur</mtriple>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Narendra Modi and T.S. Thakur are leaders in India which is where Indian people are from. It is also where Bhajji originates from, and where the Indian rupee is the currency.</lex>
+      <lex comment="good" lid="Id2">TS Thakur and Narendra Modi are leaders in India, the country which is home to the Bhajji. People from India are called Indians and the currency there is the Indian rupee.</lex>
+    </entry>
+    <entry category="Food" eid="Id142" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+        <otriple>India | leader | Sumitra_Mahajan</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>India | leader | Narendra_Modi</otriple>
+        <otriple>India | leaderName | Sumitra_Mahajan</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>India | demonym | Indian_people</mtriple>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+        <mtriple>India | leader | Sumitra_Mahajan</mtriple>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Indian people are from the country India, where Sumitra Mahajan and Narendra Modi are leaders. Bhajji originates from the Karnataka region of India.</lex>
+      <lex comment="good" lid="Id2">Bhajji is found in the region of Karnataka, India, whose leaders include Sumitra Mahajan and Narendra Modi and people are called Indians.</lex>
+      <lex comment="good" lid="Id3">The Bhajji originates from Karnataka, India where Narendra Modi and Sumitra Mahajan are leaders of the Indian people.</lex>
+    </entry>
+    <entry category="Food" eid="Id145" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>India | leaderName | T._S._Thakur</otriple>
+        <otriple>India | leader | Narendra_Modi</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | demonym | Indian_people</otriple>
+        <otriple>India | leader | T._S._Thakur</otriple>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>India | demonym | Indian_people</mtriple>
+        <mtriple>India | leader | T._S._Thakur</mtriple>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Narendra Modi and T. S. Thakur are leaders in India where the people are called Indians. It is also where Bhajji, which is found in the region of Karnataka, originates from.</lex>
+      <lex comment="good" lid="Id2">Bhajji comes from the Karnataka region of India. T.S. Thakur and Narendra Modi are both leaders of India, a country where the people are known as Indians.</lex>
+      <lex comment="good" lid="Id3">Bhajji originates from the Karnataka region of India, home to the Indian people; led by T.S. Thakur and Narendra Modi.</lex>
+    </entry>
+    <entry category="Food" eid="Id151" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Binignit | region | Visayas</otriple>
+        <otriple>Binignit | mainIngredient | Sago</otriple>
+        <otriple>Binignit | course | Dessert</otriple>
+        <otriple>Binignit | country | Philippines</otriple>
+        <otriple>Binignit | ingredient | Banana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | region | Visayas</mtriple>
+        <mtriple>Binignit | mainIngredient | Sago</mtriple>
+        <mtriple>Binignit | course | Dessert</mtriple>
+        <mtriple>Binignit | country | Philippines</mtriple>
+        <mtriple>Binignit | ingredient | Banana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Binignit is a dish from the region of Visayas, Philippines. It is served as the dessert course and its ingredients are sago and banana.</lex>
+      <lex comment="good" lid="Id2">The dessert binignit contains: banana and Sago. It is from the Visayas region and found in the Philippines.</lex>
+    </entry>
+    <entry category="Food" eid="Id155" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+        <otriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"@en</otriple>
+        <otriple>Bionico | region | Guadalajara</otriple>
+        <otriple>Bionico | ingredient | Raisin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+        <mtriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"</mtriple>
+        <mtriple>Bionico | region | Guadalajara</mtriple>
+        <mtriple>Bionico | ingredient | Raisin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico is a dessert dish that can be found in Mexico and Guadalajara. The main ingredients of Bionico are: Chopped fruit, sour cream, condensed milk, granola, shredded coconut and raisins.</lex>
+      <lex comment="good" lid="Id2">Sour cream, chopped fruits, condensed milk, granola, raisins and shredded coconut are the main ingredients in Bionico. It is serverd for dessert and can be found in Guadalajara, Mexico.</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Bionico are chopped fruits, sour cream, condensed milk, granola, shredded coconut and raisins. It is served for dessert and is from the Guadalajara region, Mexico.</lex>
+    </entry>
+    <entry category="Food" eid="Id160" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Bionico | region | Jalisco</otriple>
+        <otriple>Dessert | hasVariant | Cake</otriple>
+        <otriple>Mexico | leaderName | Enrique_Peña_Nieto</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Bionico | region | Jalisco</mtriple>
+        <mtriple>Dessert | dishVariation | Cake</mtriple>
+        <mtriple>Mexico | leader | Enrique_Peña_Nieto</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Enrique Pena Nieto is a leader in Mexico, which is home to the dish Bionico. The dish comes from the Jalisco region and is served as a dessert. A variation on dessert is cake.</lex>
+      <lex comment="good" lid="Id2">The leader of Mexico is Enrique Pena Nieto. A type of dessert cake served in the Jalisco region of Mexico is called Bionico.</lex>
+    </entry>
+    <entry category="Food" eid="Id164" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | language | Spanish_language</otriple>
+        <otriple>Mexico | leader | Enrique_Peña_Nieto</otriple>
+        <otriple>Bionico | hasVariant | Cottage_cheese</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | language | Spanish_language</mtriple>
+        <mtriple>Mexico | leader | Enrique_Peña_Nieto</mtriple>
+        <mtriple>Bionico | dishVariation | Cottage_cheese</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico is a food found in Mexico where they speak Spanish and the leader is Enrique Pena Nieto. The dish is a dessert that can sometimes include cottage cheese.</lex>
+      <lex comment="good" lid="Id2">Bionico is a fish from Mexico where Spanish is spoken and the leader is Enrique Pena Nieto. It is served as a dessert adn can sometimes include cottage cheese.</lex>
+    </entry>
+    <entry category="Food" eid="Id165" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | language | Spanish_language</otriple>
+        <otriple>Mexico | leader | Silvano_Aureoles_Conejo</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+        <otriple>Dessert | hasVariant | Sandesh_(confectionery)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | language | Spanish_language</mtriple>
+        <mtriple>Mexico | leader | Silvano_Aureoles_Conejo</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+        <mtriple>Dessert | dishVariation | Sandesh_(confectionery)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico is a Mexican food which is served as a dessert. Sandesh can also be served as a dessert. Spanish is spoken in Mexico and its leader is Silvano Aureoles Conejo.</lex>
+      <lex comment="good" lid="Id2">Sandesh is a dessert. In Mexico Bionico is also a dessert. The leader of Mexico is Silvano Aureoles Conejo and the language spoken is Spanish.</lex>
+      <lex comment="good" lid="Id3">Bionico, a dessert, can be found in Mexico. The name of the leader of Mexico is Silvano Aureoles Conejo and the language spoken there is Spanish. Another confectionery dessert is Sandesh.</lex>
+    </entry>
+    <entry category="Food" eid="Id167" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | leader | Enrique_Peña_Nieto</otriple>
+        <otriple>Mexico | language | Mexican_Spanish</otriple>
+        <otriple>Bionico | hasVariant | Cottage_cheese</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | leader | Enrique_Peña_Nieto</mtriple>
+        <mtriple>Mexico | language | Mexican_Spanish</mtriple>
+        <mtriple>Bionico | dishVariation | Cottage_cheese</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Enrique Pena Nieto is a leader in Mexico, where one of the languages spoken is Mexican Spanish and the dish bionico can be found. Bionico is a dessert dish that can be varied by adding cottage cheese.</lex>
+      <lex comment="good" lid="Id2">Bionico is a dessert containing cottage cheese and is from Mexican Spanish speaking Mexico; led by Enrique Pena Nieto.</lex>
+    </entry>
+    <entry category="Food" eid="Id169" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | leaderName | Silvano_Aureoles_Conejo</otriple>
+        <otriple>Bionico | region | Jalisco</otriple>
+        <otriple>Bionico | hasVariant | Honey</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | leader | Silvano_Aureoles_Conejo</mtriple>
+        <mtriple>Bionico | region | Jalisco</mtriple>
+        <mtriple>Bionico | dishVariation | Honey</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Silvano Aureoles Conejo is the leader of Mexico, where the dish Bionico can be found in the Jalisco region. Bionico is a dessert dish and honey is used in one of its variants.</lex>
+      <lex comment="good" lid="Id2">Bionico is a dessert often including honey found in the Jalisco region of Mexico. The name of the leader in Mexico is Silvano Aureoles Conejo.</lex>
+      <lex comment="good" lid="Id3">The dessert Bionico, containing honey, is from the Jalisco region of Mexico (led by Silvano Aureoles Conejo).</lex>
+    </entry>
+    <entry category="Food" eid="Id173" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | leader | Silvano_Aureoles_Conejo</otriple>
+        <otriple>Mexico | language | Mexican_Spanish</otriple>
+        <otriple>Bionico | hasVariant | Cottage_cheese</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | leader | Silvano_Aureoles_Conejo</mtriple>
+        <mtriple>Mexico | language | Mexican_Spanish</mtriple>
+        <mtriple>Bionico | dishVariation | Cottage_cheese</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Mexican food is bionico which is served as a dessert and can be varied by using cottage cheese. Spanish is one of the languages in Mexico and its leader is Silvano Aureoles Conejo.</lex>
+      <lex comment="good" lid="Id2">Bionico is a food found in Mexico, where the leader is Silvano Aureoles Conejo and Mexican Spanish is spoken. Bionico is a dessert which can be varied by using cottage cheese.</lex>
+      <lex comment="good" lid="Id3">Bionico, that can be varied by using cottage cheese, is a dish served for dessert in Mexico. The leader in Mexico is Silvano Aureoles Conejo and the spoken language is Mexican Spanish.</lex>
+    </entry>
+    <entry category="Food" eid="Id176" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Catalonia | leaderName | Carles_Puigdemont</otriple>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Arròs_negre | country | Spain</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Arròs_negre | region | Catalonia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Catalonia | leader | Carles_Puigdemont</mtriple>
+        <mtriple>Spain | currency | Euro</mtriple>
+        <mtriple>Arròs_negre | country | Spain</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Arròs_negre | region | Catalonia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arròs negre is a traditional dish from Catalonia, Spain. The leader of Catalonia is Carles Puigdemont and the country uses the Euro as currency. The leader is Felipe VI.</lex>
+      <lex comment="good" lid="Id2">Arros Negre comes from the Catalonia region where Carles Puigdemont is the leader. The dish comes from Spain where the ruler is King Felipe VI and they use euro as currency.</lex>
+    </entry>
+    <entry category="Food" eid="Id177" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Bakewell_tart | region | Derbyshire_Dales</otriple>
+        <otriple>Derbyshire_Dales | subdivisionName | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Frangipane</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Bakewell_tart | region | Derbyshire_Dales</otriple>
+        <otriple>Derbyshire_Dales | isPartOf | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Frangipane</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Derbyshire_Dales | leader | Patrick_McLoughlin</mtriple>
+        <mtriple>Bakewell_pudding | dishVariation | Bakewell_tart</mtriple>
+        <mtriple>Bakewell_tart | region | Derbyshire_Dales</mtriple>
+        <mtriple>Derbyshire_Dales | isPartOf | Derbyshire</mtriple>
+        <mtriple>Bakewell_tart | ingredient | Frangipane</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Patrick McLoughlin is the leader of Derbyshire Dales which is in the County of Derbyshire. Bakewell tart, a variation of Bakewell pudding, comes from the Derbyshire Dales and contains frangipane.</lex>
+      <lex comment="good" lid="Id2">Patrick McLoughlin is a leader in the Derbyshire Dales (in the county of Derbyshire) where the Bakewell tart is a popular dish. This dish contains frangipane and has a variant called Bakewell pudding.</lex>
+      <lex comment="good" lid="Id3">Patrick McLoughlin is a leader in Derbyshire Dales in the County of Derbyshire. The frangipane Bakewell tart, a variation of Bakewell pudding, is popular in the Derbyshire Dales area.</lex>
+      <lex comment="good" lid="Id4">Patrick McLoughlin is the leader of Derbyshire Dales which is part of Derbyshire. Coming from the Derbyshire Dales region is Bakewell tart (a variation of Bakewell pudding) which has Frangipane as an ingredient.</lex>
+      <lex comment="good" lid="Id5">The Derbyshire Dales, whose leader is Patrick McLoughlin, is part of Derbyshire and is where Bakewell tarts come from. Bakewell tart is a variation of Bakewell pudding and one of the ingredients is frangipane.</lex>
+      <lex comment="good" lid="Id6">The Frangipane -based dessert Bakewell Tart (or pudding) is popular in the Derbyshire Dales area of Derbyshire where Patrick McLoughlin is a leader.</lex>
+    </entry>
+    <entry category="Food" eid="Id182" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Indonesia | capital | Jakarta</otriple>
+        <otriple>Indonesia | language | Indonesian_language</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Bakso | region | "Nationwide in Indonesia, also popular in neighboring Southeast Asian countries"@en</otriple>
+        <otriple>Bakso | country | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Indonesia | capital | Jakarta</mtriple>
+        <mtriple>Indonesia | language | Indonesian_language</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Bakso | region | "Nationwide in Indonesia, also popular in neighboring Southeast Asian countries"</mtriple>
+        <mtriple>Bakso | country | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is a traditional dish in Indonesia and popular in Southeast Asian countries. Jusuf Kalla is the leader in Indonesia whose capital is Jakarta and where the language is Indonesian.</lex>
+      <lex comment="good" lid="Id2">Bakso is dish from Indonesia (capital: Jakarta, language: Indonesian). Jusuf Kalla is the leader of the country. The dish is also popular in other Southeastern Asian countries.</lex>
+    </entry>
+    <entry category="Food" eid="Id188" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Italy | leaderName | Laura_Boldrini</otriple>
+        <otriple>Italy | language | Italian_language</otriple>
+        <otriple>Italy | leader | Pietro_Grasso</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Italy | leaderName | Pietro_Grasso</otriple>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Italy | leader | Laura_Boldrini</otriple>
+        <otriple>Italy | language | Italian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | capital | Rome</mtriple>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+        <mtriple>Italy | leader | Laura_Boldrini</mtriple>
+        <mtriple>Italy | language | Italian_language</mtriple>
+        <mtriple>Italy | leader | Pietro_Grasso</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In Italy, Rome is the capital and two of the leaders are Pietro Grasso and Laura Boldrini. It is where the language is Italian and Amatriciana sauce can be found.</lex>
+      <lex comment="good" lid="Id2">Amatriciana sauce is a traditional sauce from Italy, where the capital is Rome, the leaders are Pietro Grasso and Laura Boldrini and Italian is the language spoken.</lex>
+      <lex comment="good" lid="Id3">The capital city of Italy is Rome where Amatriciana sauce originates from. Italian is the spoken language and the country is led by Pietro Grasso and Laura Boldrini.</lex>
+    </entry>
+    <entry category="Food" eid="Id192" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Italy | demonym | Italians</otriple>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Italy | leader | Matteo_Renzi</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Italy | leaderName | Laura_Boldrini</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Italy | demonym | Italians</otriple>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Italy | leaderName | Matteo_Renzi</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Italy | leader | Laura_Boldrini</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | demonym | Italians</mtriple>
+        <mtriple>Italy | capital | Rome</mtriple>
+        <mtriple>Italy | leader | Matteo_Renzi</mtriple>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+        <mtriple>Italy | leader | Laura_Boldrini</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amatriciana sauce is a traditional dish from Italy, where the leaders are Laura Boldrini and Matteo Renzi, the capital is Rome and the people that live there are called Italians.</lex>
+      <lex comment="good" lid="Id2">Amatriciana Sauce comes from Italy where Italians live and the capital is Rome. Matteo Renzi and Laura Boldrini are both leaders in Italy.</lex>
+    </entry>
+    <entry category="Food" eid="Id194" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Italy | leaderName | Pietro_Grasso</otriple>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Italy | leader | Matteo_Renzi</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Italy | language | Italian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | leader | Pietro_Grasso</mtriple>
+        <mtriple>Italy | capital | Rome</mtriple>
+        <mtriple>Italy | leader | Matteo_Renzi</mtriple>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+        <mtriple>Italy | language | Italian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Matteo Renzi and Pietro Grasso are leaders in Italy where Italian is spoken. It is also where Rome is the capital and where Amatriciana sauce comes from.</lex>
+      <lex comment="good" lid="Id2">Italy is led by Pietro Grasso and the language spoken in the country is Italian. Matteo Renzi is a leader from Italy which has Rome as its capital and where you can find amatriciana sauce.</lex>
+      <lex comment="good" lid="Id3">Pietro Grasso and Matteo Renzi are leaders in Italy, where Italian is spoken, Rome is the capital and Amatriciana sauce is a traditional dish.</lex>
+    </entry>
+    <entry category="Food" eid="Id200" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Java | ethnicGroup | Javanese_people</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Ayam_penyet | mainIngredient | "\"Squeezed\" or \"smashed\" fried chicken served with sambal"@en</otriple>
+        <otriple>Ayam_penyet | region | "Nationwide, also can be found in Malaysia and Singapore"@en</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Java | ethnicGroup | Javanese_people</mtriple>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Ayam_penyet | mainIngredient | "Squeezed" or "smashed" fried chicken served with sambal</mtriple>
+        <mtriple>Ayam_penyet | region | "Nationwide, also can be found in Malaysia and Singapore"</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Javanese people are an ethnic group of Java, where the food Ayam penyet can be found. The dish, which has the main ingredients "squeezed" or "smashed" fried chicken served with sambal, can be found nationwide and also in Malaysia and Singapore.</lex>
+      <lex comment="good" lid="Id2">A popular dish of the Javanese is Ayam penyet. This dish is made throughout Java and can also be found in Malaysia and Singapore. It features smashed fried chicken served with sambal.</lex>
+    </entry>
+    <entry category="Food" eid="Id203" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Java | ethnicGroup | Javanese_people</otriple>
+        <otriple>Ayam_penyet | region | Singapore</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+        <otriple>Singapore | language | Standard_Chinese</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Java | ethnicGroup | Javanese_people</mtriple>
+        <mtriple>Ayam_penyet | region | Singapore</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+        <mtriple>Singapore | language | Standard_Chinese</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Javanese dish, Ayam penyet, is also found in Singapore. This Standard Chinese-speaking nation, led by Tony Tan, is known for ayam penyet, which is a national dish of Java.</lex>
+    </entry>
+    <entry category="Food" eid="Id205" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Java | ethnicGroup | Javanese_people</otriple>
+        <otriple>Singapore | leaderName | Halimah_Yacob</otriple>
+        <otriple>Ayam_penyet | region | Singapore</otriple>
+        <otriple>Singapore | language | Standard_Chinese</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Java | ethnicGroup | Javanese_people</mtriple>
+        <mtriple>Singapore | leader | Halimah_Yacob</mtriple>
+        <mtriple>Ayam_penyet | region | Singapore</mtriple>
+        <mtriple>Singapore | language | Standard_Chinese</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet comes from the country of Java where the Javanese are the ethnic people. Ayam penyet is also from the Singapore region where Standard Chinese is spoken and Halimah Yacob is the leader.</lex>
+      <lex comment="good" lid="Id2">Standard Chinese is spoken in Singapore and the leader is Halimah Yacob. The Javanese people are an ethnic group of Java and this is one of the places that Ayam penyet comes from, the other being Singapore.</lex>
+      <lex comment="good" lid="Id3">Ayam penyet is a dish from the region of Singapore where they speak Standard Chinese and the leader is Halimah Yacob. The Javanese people are an ethnic group of Java and Ayam penyet is eaten there.</lex>
+    </entry>
+    <entry category="Food" eid="Id209" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroups | Ilocano_people</otriple>
+        <otriple>Philippines | languages | Arabic</otriple>
+        <otriple>Philippines | language | Philippine_Spanish</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Moro_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | ethnicGroup | Ilocano_people</mtriple>
+        <mtriple>Philippines | language | Arabic</mtriple>
+        <mtriple>Philippines | language | Philippine_Spanish</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Moro_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ilocano people and Moro people are ethnic groups from the Philippines. Two of the languages used in the Philipines are Arabic and Philippine Spanish. One of the foods that is eaten in the Philippines is Batchoy.</lex>
+      <lex comment="good" lid="Id2">Batchoy is found in Philippine Spanish and Arabic speaking Philippines. The Philippines is home to the Ilocano and Moro people.</lex>
+    </entry>
+    <entry category="Food" eid="Id214" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Philippines | languages | Arabic</otriple>
+        <otriple>Philippines | ethnicGroups | Zamboangans</otriple>
+        <otriple>Philippines | language | Philippine_Spanish</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Moro_people</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Philippines | languages | Arabic</otriple>
+        <otriple>Philippines | ethnicGroup | Zamboangans</otriple>
+        <otriple>Philippines | language | Philippine_Spanish</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroups | Moro_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | language | Arabic</mtriple>
+        <mtriple>Philippines | ethnicGroup | Zamboangans</mtriple>
+        <mtriple>Philippines | language | Philippine_Spanish</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Moro_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Moro people and the Zamboangans are ethnic groups in the Philippines, which is home to the dish called batchoy. Philippine Spanish and Arabic are both spoken in the Philippines.</lex>
+    </entry>
+    <entry category="Food" eid="Id217" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Philippines | language | Arabic</otriple>
+        <otriple>Philippines | officialLanguage | Philippine_English</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroups | Moro_people</otriple>
+        <otriple>Philippines | ethnicGroup | Ilocano_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | language | Arabic</mtriple>
+        <mtriple>Philippines | officialLanguage | Philippine_English</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Moro_people</mtriple>
+        <mtriple>Philippines | ethnicGroup | Ilocano_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batchoy is a dish that comes from the Philippines, where the Ilocano people and people of Moro ethnicity are ethnic groups. The official language in the Philippines is Philippine English, but Arabic is also spoken there.</lex>
+      <lex comment="good" lid="Id2">Batchoy is eaten in the Philippines where Philippine English is the official language but Arabic is also spoken. Ethnic groups of the region include the Moro and Ilocano peoples.</lex>
+      <lex comment="good" lid="Id3">Languages spoken in the Philippines include English and Arabic. Two ethnic groups include Moro and Ilocano people. Batchoy comes from the country.</lex>
+    </entry>
+    <entry category="Food" eid="Id220" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Spain | language | Spanish_language</otriple>
+        <otriple>Ajoblanco | region | Andalusia</otriple>
+        <otriple>Andalusia | leaderName | Susana_Díaz</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Spain | demonym | Spaniards</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+        <mtriple>Ajoblanco | region | Andalusia</mtriple>
+        <mtriple>Andalusia | leader | Susana_Díaz</mtriple>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Spain | demonym | Spaniards</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ajoblanco originates in Andalusia, where the leader is Susana Diaz. It is a dish from Spain, which is home to Spaniards and where the Spanish language is spoken.</lex>
+      <lex comment="good" lid="Id2">Ajoblanco is from the Andalusia region of Spain where Susana Diaz is the leader and Spanish is spoken. The population are known as Spaniards.</lex>
+      <lex comment="good" lid="Id3">Spanish is the language of Spain and the people are Spaniards. Ajoblanco, a food found in Andalusia (whose leader is Susana Diaz) originates from Spain.</lex>
+    </entry>
+    <entry category="Food" eid="Id223" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Spain | language | Spanish_language</otriple>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Arròs_negre | country | Spain</otriple>
+        <otriple>Spain | ethnicGroup | Spaniards</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+        <mtriple>Spain | currency | Euro</mtriple>
+        <mtriple>Arròs_negre | country | Spain</mtriple>
+        <mtriple>Spain | ethnicGroup | Spaniards</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arròs negre is a traditional dish from Spain, where Spanish is the language spoken and Spaniards are an ethnic group. Spain uses the euro for its currency and the leader of the country is Felipe VI.</lex>
+      <lex comment="good" lid="Id2">Spain is led by Felipe VI. The country's currency is the Euro and the language spoken is Spanish. Spaniards are the main ethnic group. Arròs negre comes from Spain.</lex>
+    </entry>
+    <entry category="Food" eid="Id229" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Spain | leaderName | Felipe_VI_of_Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Spain | ethnicGroup | Spaniards</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Spain | ethnicGroup | Spaniards</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+        <mtriple>Spain | currency | Euro</mtriple>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Spain | ethnicGroup | Spaniards</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ajoblanco is from Spain where Felipe VI of Spain is the leader. In this country, where the currency is the euro, the Spaniards are the ethnic group and the language is Spanish.</lex>
+      <lex comment="good" lid="Id2">The Euro is the currency in Spain where ajoblanco is originated from and they speak Spanish there. Felipe VI is the leader and the main ethnic group are Spaniards.</lex>
+      <lex comment="good" lid="Id3">The dish ajoblanco is from Spain where an ethnic group are the Spaniards, the currency is the Euro, the language spoken is Spanish and the leader is Felipe VI.</lex>
+    </entry>
+    </entries>
+</benchmark>

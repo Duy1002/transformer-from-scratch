@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Astronaut" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Apollo_11 | crew2Up | William_Anders</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Apollo_11 | backupPilot | William_Anders</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">William Anders was the backup pilot on Apollo 11.</lex>
+      <lex comment="good" lid="Id2">William Anders was a backup pilot on the Apollo 11 mission.</lex>
+      <lex comment="good" lid="Id3">Apollo 11's backup pilot was William Anders.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Elliot_See | occupation | Test_pilot</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Elliot_See | occupation | Test_pilot</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Elliot See was a test pilot.</lex>
+      <lex comment="good" lid="Id2">Elliot See served as a test pilot.</lex>
+      <lex comment="good" lid="Id3">Elliot See flew as a test pilot.</lex>
+      <lex comment="good" lid="Id4">Elliot See's occupation was a test pilot.</lex>
+      <lex comment="good" lid="Id5">Elliot See performed as a test pilot.</lex>
+    </entry>
+    </entries>
+</benchmark>

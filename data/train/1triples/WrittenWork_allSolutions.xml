@@ -1,0 +1,639 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="WrittenWork" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | author | "Virginia DeMarce and"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Bavarian_Crisis | author | "Virginia DeMarce and Eric Flint"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The authors of 1634: The Bavarian Crisis are Virginia DeMarce and Eric Flint.</lex>
+      <lex comment="good" lid="Id2">1634: The Bavarian Crisis is written by Virginia DeMarce and Eric Flint.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | mediaType | "Print"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Bavarian_Crisis | mediaType | "Print"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634: The Bavarian Crisis is available in print form.</lex>
+      <lex comment="good" lid="Id2">The 1634 The Bavarian Crisis was put in print.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id14" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | previousWork | Grantville_Gazette_III</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Bavarian_Crisis | precededBy | Grantville_Gazette_III</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634: The Bavarian Crisis was preceded by Grantville Gazette III.</lex>
+      <lex comment="good" lid="Id2">1634: The Bavarian Crisis is the sequel to Grantville Gazette III.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id17" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Ram_Rebellion | author | "Eric Flint, Virginia DeMarce, et al."@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Ram_Rebellion | author | "Eric Flint, Virginia DeMarce, et al."</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634: The Ram Rebellion was written by Eric Flint, Virginia DeMarce, et al.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id21" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Ram_Rebellion | mediaType | E-book</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Ram_Rebellion | mediaType | E-book</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634: The Ram Rebellion can be found as an E book.</lex>
+      <lex comment="good" lid="Id2">1634: The Ram Rebellion is of the media type E book.</lex>
+      <lex comment="good" lid="Id3">1634: The Ram Rebellion is available as an E-Book.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id25" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Ram_Rebellion | previousWork | 1634:_The_Galileo_Affair</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Ram_Rebellion | precededBy | 1634:_The_Galileo_Affair</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634 The Ram Rebellion was preceded by 1634 The Galileo Affair.</lex>
+      <lex comment="good" lid="Id2">1634: The Ram Rebellion was preceded by 1634: The Galileo Affair.</lex>
+      <lex comment="good" lid="Id3">1634: The Ram Rebellion is preceded by 1634: The Galileo Affair.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id30" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.T._Charlie_Johnson | residence | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.T._Charlie_Johnson | residence | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.T. Charlie Johnson resides in the United States.</lex>
+      <lex comment="good" lid="Id2">The United States is the residence of A T Charlie Johnson.</lex>
+      <lex comment="good" lid="Id3">A.T. Charlie Johnson lives in the U.S.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id34" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>ACM_Transactions_on_Information_Systems | lccn | "89646863"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ACM_Transactions_on_Information_Systems | LCCN_number | 89646863</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">89646863 is the LCCN number of ACM Transactions on Information Systems.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id36" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>ACM_Transactions_on_Information_Systems | discipline | Computer_science</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ACM_Transactions_on_Information_Systems | academicDiscipline | Computer_science</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ACM Transactions on Information Systems is part of the academic Discipline of Computer Science.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id40" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIDS_(journal) | lccn | "90640840"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDS_(journal) | LCCN_number | "90640840"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDS journal has the LCCN number 90640840.</lex>
+      <lex comment="good" lid="Id2">The LCCN number of AIDS (journal) is 90640840.</lex>
+      <lex comment="good" lid="Id3">The LCCN number of AIDS journal is 90640840.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id43" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIDS_(journal) | firstPublicationYear | "1987"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AIDS_(journal) | history | 1987</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDS_(journal) | firstPublicationYear | 1987</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AIDS (journal) was first published in 1987.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id45" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIP_Advances | coden | "AAIDBI"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIP_Advances | codenCode | "AAIDBI"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The coden code for AIP Advances is AAIDBI.</lex>
+      <lex comment="good" lid="Id2">AIP Advances has a CODEN code of "AAIDBI".</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id47" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIP_Advances | abbreviation | "AIP Adv."@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIP_Advances | abbreviation | "AIP Adv."</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">"AIP Adv." is the abbreviation of AIP Advances.</lex>
+      <lex comment="good" lid="Id2">AIP Advances is abbreviated to AIP Adv.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id49" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIP_Advances | editor | "Vincent H. Crespi, Bernard S. Gerstman, A.T. Charlie Johnson,  Masaaki Tanaka, Enge G. Wang"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIP_Advances | editor | "Vincent H. Crespi, Bernard S. Gerstman, A.T. Charlie Johnson,  Masaaki Tanaka, Enge G. Wang"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AIP Advances editors include the following: Vincent H. Crespi, Bernard S. Gerstman, A.T. Charlie Johnson, Masaaki Tanaka, Enge G. Wang.</lex>
+      <lex comment="good" lid="Id2">The editors of AIP Advances are Vincent H. Crespi, Bernard S. Gerstman, A.T. Charlie Johnson, Masaaki Tanaka, Enge G. Wang.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id52" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIP_Advances | publisher | American_Institute_of_Physics</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIP_Advances | publisher | American_Institute_of_Physics</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The American Institute of Physics publishes AIP Advances.</lex>
+      <lex comment="good" lid="Id2">AIP Advances was published by American Institute of Physics.</lex>
+      <lex comment="good" lid="Id3">AIP Advances publisher is American Institute of Physics.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id57" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Fortress_of_Grey_Ice | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Fortress_of_Grey_Ice | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Fortress of Grey Ice is written in the English language.</lex>
+      <lex comment="good" lid="Id2">A Fortress of Grey Ice was originally published in English.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id59" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Fortress_of_Grey_Ice | numberOfPages | "672"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Fortress_of_Grey_Ice | numberOfPages | "672"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Fortress of Grey Ice has 672 pages.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id60" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Fortress_of_Grey_Ice | publisher | Tor_Books</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Fortress_of_Grey_Ice | publisher | Tor_Books</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Fortress of Grey Ice is published by Tor Books.</lex>
+      <lex comment="good" lid="Id2">Tor Books publishes A Fortress of Grey Ice.</lex>
+      <lex comment="good" lid="Id3">The book "A Fortress of Grey Ice" was published by Tor Books.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id67" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Glastonbury_Romance | precededBy | Wolf_Solent</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>A_Glastonbury_Romance | previousWork | Wolf_Solent</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Glastonbury_Romance | precededBy | Wolf_Solent</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Glastonbury Romance was preceded By Wolf Solent.</lex>
+      <lex comment="good" lid="Id2">A Glastonbury Romance is the sequel to Wolf Solent.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id73" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Long_Long_Way | mediaType | "Print  &amp; Paperback"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Long_Long_Way | mediaType | "Print  &amp; Paperback"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Long Long Way was published in Print &amp; Paperback.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id79" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Loyal_Character_Dancer | author | Qiu_Xiaolong</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Loyal_Character_Dancer | author | Qiu_Xiaolong</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Loyal Character Dancer was penned by Qiu Xiaolong.</lex>
+      <lex comment="good" lid="Id2">Qiu Xiaolong is the author of A Loyal Character Dancer.</lex>
+      <lex comment="good" lid="Id3">A Loyal Character Dancer was written by Qiu Xiaolong.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id81" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Loyal_Character_Dancer | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Loyal_Character_Dancer | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Loyal Character Dancer is written in English.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id82" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Loyal_Character_Dancer | mediaType | "Print"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Loyal_Character_Dancer | mediaType | "Print"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Loyal Character Dancer is in print.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id84" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Loyal_Character_Dancer | numberOfPages | "360"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Loyal_Character_Dancer | numberOfPages | "360"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A loyal Character Dancer is 360 pages long.</lex>
+      <lex comment="good" lid="Id2">A Loyal Character Dancer has 360 pages.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id87" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Severed_Wasp | congress | "PS3523.E55 S4 1982"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Severed_Wasp | libraryofCongressClassification | "PS3523.E55 S4 1982"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">PS3523.E55 S4 1982 is the Library of Congress Classification of "A Severed Wasp".</lex>
+      <lex comment="good" lid="Id2">The Library of Congress Classification of A Severed Wasp is PS3523.E55 S4 1982.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id88" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Severed_Wasp | oclc | 8805735</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Severed_Wasp | oclcNumber | 8805735</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Severed Wasp was assigned the OCLC number 8805735.</lex>
+      <lex comment="good" lid="Id2">The OCLC number of A Severed Wasp is 8805735.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id94" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Severed_Wasp | publisher | Farrar,_Straus_and_Giroux</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Severed_Wasp | publisher | Farrar,_Straus_and_Giroux</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Farrar, Straus and Giroux publish A Severed Wasp.</lex>
+      <lex comment="good" lid="Id2">A Severed Wasp was published by Farrar, Straus, and Giroux.</lex>
+      <lex comment="good" lid="Id3">A severed wasp is published by Farrar, Straus and Giroux.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id98" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Wizard_of_Mars | mediaType | "Print"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Wizard_of_Mars | mediaType | "Print"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Wizard of Mars is available in print form.</lex>
+      <lex comment="good" lid="Id2">A Wizard of Mars was published in print.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id105" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abhandlungen_aus_dem_Mathematischen_Seminar_der_Universität_Hamburg | abbreviation | "Abh. Math. Semin. Univ. Hambg."</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abhandlungen_aus_dem_Mathematischen_Seminar_der_Universität_Hamburg | abbreviation | "Abh. Math. Semin. Univ. Hambg."</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">"Abh.Math.Semin.Univ.Hambg" is the abbreviation for Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg.</lex>
+      <lex comment="good" lid="Id2">The abbreviation for Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg is Abh. Math. Semin. Univ. Hambg.</lex>
+      <lex comment="good" lid="Id3">The abbreviation of Abhandlungen aus dem Mathematischen Seminar der Universitat Hamburg is Abh. Math. Semin. Univ. Hambg.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id106" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abhandlungen_aus_dem_Mathematischen_Seminar_der_Universität_Hamburg | discipline | Pure_mathematics</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abhandlungen_aus_dem_Mathematischen_Seminar_der_Universität_Hamburg | academicDiscipline | Pure_mathematics</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg is concerned with the academic discipline of Pure Mathematics.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id107" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abhandlungen_aus_dem_Mathematischen_Seminar_der_Universität_Hamburg | publisher | Springer_Science+Business_Media</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abhandlungen_aus_dem_Mathematischen_Seminar_der_Universität_Hamburg | publisher | Springer_Science+Business_Media</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Springer Science &amp; Business Media is the publisher of Abhandlungen aus dem Mathematischen Seminar der Universitat Hamburg.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id112" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Above_the_Veil | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Above_the_Veil | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Above the Veil is written in English.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id116" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acta_Mathematica_Hungarica | issn | "0236-5294"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acta_Mathematica_Hungarica | issnNumber | "0236-5294"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Acta Mathematica Hungarica has the ISSN number 0236-5294.</lex>
+      <lex comment="good" lid="Id2">The Acta Mathematica Hungarica ISSN number is "0236-5294".</lex>
+      <lex comment="good" lid="Id3">The ISSN number of Acta Mathematica Hungarica is 0236-5294.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id119" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acta_Mathematica_Hungarica | publisher | Springer_Science+Business_Media</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acta_Mathematica_Hungarica | publisher | Springer_Science+Business_Media</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Acta Mathematica Hungarica is published by Springer Science and Business Media.</lex>
+      <lex comment="good" lid="Id2">Springer Science+Business Media is the publisher of Acta Mathematica Hungarica.</lex>
+      <lex comment="good" lid="Id3">Acta Mathematica Hungarica are the publishers of Springer Science+Business Media.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id124" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acta_Palaeontologica_Polonica | discipline | Paleontology</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Acta_Palaeontologica_Polonica | academicDiscipline | Paleontology</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acta_Palaeontologica_Polonica | academicDiscipline | Paleontology</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Acta Palaeontologica Polonica is academically focused on Paleontology.</lex>
+      <lex comment="good" lid="Id2">The Acta Palaeontologica Polonica comes under the academic discipline of paleontology.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id129" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Addiction_(journal) | issn | "1360-0443"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addiction_(journal) | issnNumber | "1360-0443"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The journal Addiction has the ISSN number 1360-0443.</lex>
+      <lex comment="good" lid="Id2">The ISSN number of Addiction (journal) is 1360-0443.</lex>
+      <lex comment="good" lid="Id3">The ISSN number of Addiction journal is 1360-0443.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id132" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Administrative_Science_Quarterly | coden | "ASCQAG"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Administrative_Science_Quarterly | codenCode | "ASCQAG"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Administrative Science Quarterly has a Coden code of "ASCQAG".</lex>
+      <lex comment="good" lid="Id2">Administrative Science Quarterly has a CODEN code of "ASCQAG".</lex>
+      <lex comment="good" lid="Id3">The code for Administrative Science Quarterly is ASCQAG.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id137" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Administrative_Science_Quarterly | publisher | "SAGE Publications for the Samuel Curtis Johnson Graduate School of Management, Cornell University"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Administrative_Science_Quarterly | publisher | "SAGE Publications for the Samuel Curtis Johnson Graduate School of Management, Cornell University"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Administrative Science Quarterly is published by SAGE Publications for the Samuel Curtis Johnson Graduate School of Management, Cornell University.</lex>
+      <lex comment="good" lid="Id2">Administrative Science Quarterly publisher of SAGE Publications for the Samuel Curtis Johnson Graduate School of Management, Cornell University.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id142" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aenir | country | Australians</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aenir | country | Australians</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The book Aenir was written by Australians.</lex>
+      <lex comment="good" lid="Id2">Aenir is an Australian novel.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id145" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aenir | mediaType | Paperback</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aenir | mediaType | Paperback</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aenir is a paperback.</lex>
+      <lex comment="good" lid="Id2">The book titled Aenir is a paperback.</lex>
+      <lex comment="good" lid="Id3">The book Aenir is available in paperback.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id148" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | isbn | "0-439-92550-9"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | isbnNumber | "0-439-92550-9"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alcatraz Versus the Evil Librarians has the ISBN number 0-439-92550-9.</lex>
+      <lex comment="good" lid="Id2">The ISBN number of Alcatraz Versus the Evil Librarians is 0-439-92550-9.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id150" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | genre | Fantasy_literature</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | genre | Fantasy_literature</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alcatraz Versus the Evil Librarians is in the genre of Fantasy literature.</lex>
+      <lex comment="good" lid="Id2">Alcatraz Versus the Evil Librarians is Fantasy literature.</lex>
+      <lex comment="good" lid="Id3">Alcatraz Versus the Evil Librarians is a fantasy novel.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id154" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | numberOfPages | "320"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | numberOfPages | "320"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alcatraz Versus the Evil Librarians is 320 pages long.</lex>
+      <lex comment="good" lid="Id2">Alcatraz Versus the Evil Librarians has 320 pages.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id156" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>American_Journal_of_Mathematics | eissn | 1080</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Journal_of_Mathematics | eissnNumber | 1080</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The American Journal of Math EISSN number is 1080.</lex>
+      <lex comment="good" lid="Id2">1080 is the EISSN number for the American Journal of Mathematics.</lex>
+      <lex comment="good" lid="Id3">The EISSN number of the American Journal of Mathematics is 1080.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id158" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>American_Journal_of_Mathematics | issn | "1080-6377"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Journal_of_Mathematics | issnNumber | "1080-6377"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The ISSN number of the American Journal of Mathematics is 1080-6377.</lex>
+      <lex comment="good" lid="Id2">The book American Journal of Mathematics has the ISSN number 1080-6377.</lex>
+      <lex comment="good" lid="Id3">The American Journal of Mathematics has an ISSN number 1080-6377.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id161" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>American_Journal_of_Mathematics | history | 1878</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>American_Journal_of_Mathematics | firstPublicationYear | "1878"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Journal_of_Mathematics | firstPublicationYear | 1878</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The American Journal of Mathematics was first published in 1878.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id162" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>American_Journal_of_Mathematics | frequency | "Bimonthly"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Journal_of_Mathematics | frequency | "Bimonthly"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The American Journal of Mathematics is published bimonthly.</lex>
+      <lex comment="good" lid="Id2">The American Journal of Mathematics is published bi-monthly.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id167" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Brandon_Sanderson | birthPlace | Lincoln,_Nebraska</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Brandon_Sanderson | birthPlace | Lincoln,_Nebraska</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Brandon Sanderson was born in Lincoln Nebraska.</lex>
+      <lex comment="good" lid="Id2">Lincoln, Nebraska is the birthplace of Brandon Sanderson.</lex>
+      <lex comment="good" lid="Id3">Brandon Sanderson was born in Lincoln, Nebraska.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id171" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Cornell_University | president | Elizabeth_Garrett</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Cornell_University | president | Elizabeth_Garrett</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The president of Cornell University is Elizabeth Garrett.</lex>
+      <lex comment="good" lid="Id2">Elizabeth Garrett is president of Cornell University.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id177" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>HIV | family | Retrovirus</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>HIV | family | Retrovirus</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">HIV comes under the family of Retroviruses.</lex>
+      <lex comment="good" lid="Id2">HIV is part of the family Retrovirus.</lex>
+      <lex comment="good" lid="Id3">HIV is classed as a Retrovirus.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id181" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ireland | ethnicGroup | White_people</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ireland | ethnicGroups | White_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ireland | ethnicGroup | White_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">White people are an ethnic group within Ireland.</lex>
+      <lex comment="good" lid="Id2">An ethnic group of Ireland is white people.</lex>
+      <lex comment="good" lid="Id3">The ethnic group of Ireland is White people.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id185" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>John_Cowper_Powys | deathPlace | Blaenau_Ffestiniog</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_Cowper_Powys | deathPlace | Blaenau_Ffestiniog</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Cowper Powys died in Blaenau Ffestiniog.</lex>
+      <lex comment="good" lid="Id2">John Cowper Powys passed away in Blaenau Ffestiniog.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id191" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Lippincott_Williams_&amp;_Wilkins | parentCompany | Wolters_Kluwer</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Lippincott_Williams_&amp;_Wilkins | parent | Wolters_Kluwer</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Lippincott_Williams_&amp;_Wilkins | parentCompany | Wolters_Kluwer</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Wolters Kluwer is the parent company of Lippincott Williams &amp; Wilkins.</lex>
+      <lex comment="good" lid="Id2">The parent company of Lippincott Williams &amp; Wilkins is Wolters Kluwer.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id198" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Springer_Science+Business_Media | founder | Julius_Springer</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Springer_Science+Business_Media | founder | Julius_Springer</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Julius Springer is the founder of Springer Science and Business Media.</lex>
+      <lex comment="good" lid="Id2">The founder of Springer Science and Business Media is Julius Springer.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id202" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Kingdom | capital | London</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">London is the capital city in the UK.</lex>
+      <lex comment="good" lid="Id2">The capital of the United Kingdom is London.</lex>
+      <lex comment="good" lid="Id3">The capital city of the United Kingdom is London.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id205" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Kingdom | leader | David_Cameron</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_Kingdom | leaderName | David_Cameron</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | leader | David_Cameron</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">David Cameron is a leader in the UK.</lex>
+      <lex comment="good" lid="Id2">The leader of the United Kingdom is David Cameron.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id208" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In the United States one of the ethnic groups is African American.</lex>
+      <lex comment="good" lid="Id2">The African Americans are an ethnic group in the United States.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id210" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | White_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | White_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">White Americans are an ethnic group in the U.S.</lex>
+      <lex comment="good" lid="Id2">White Americans live in the United States.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id213" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Viking_Press | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Viking_Press | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Viking Press is in the United States.</lex>
+      <lex comment="good" lid="Id2">Viking Press is located in the United States.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id216" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Weymouth_Sands | subsequentWork | Maiden_Castle_(novel)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Weymouth_Sands | followedBy | Maiden_Castle_(novel)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Weymouth_Sands | followedBy | Maiden_Castle_(novel)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Maiden Castle (novel) was preceded by Weymouth Sands.</lex>
+      <lex comment="good" lid="Id2">The novel Maiden Castle followed the novel Weymouth Sands.</lex>
+      <lex comment="good" lid="Id3">Maiden Castle is a sequel to Weymouth Sands.</lex>
+    </entry>
+    </entries>
+</benchmark>

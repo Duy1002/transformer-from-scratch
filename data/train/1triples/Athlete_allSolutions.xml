@@ -1,0 +1,990 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Athlete" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Roma | league | Serie_A</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Roma | league | Serie_A</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.S. Roma plays in the Serie A.</lex>
+      <lex comment="good" lid="Id2">A.S. Roma play in Serie A.</lex>
+      <lex comment="good" lid="Id3">A.S. Roma play in the Serie A league.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id9" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Boogaard | birthYear | "1986"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Boogaard | birthYear | 1986</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Boogaard was born in 1986.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | birthPlace | Goslar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | birthPlace | Goslar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt was born in Goslar.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt's birth place is Goslar.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | Germany_national_youth_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | Germany_national_youth_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt played for the Germany national youth football team.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt plays for the Germany national youth football team.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt is in the German national youth football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id18" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | clubs | Hamburger_SV</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | Hamburger_SV</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | Hamburger_SV</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt plays for the club, Hamburger SV.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt has played for Hamburger SV.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id22" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | youthclubs | SV_Werder_Bremen</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | youthclub | SV_Werder_Bremen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt's is in the youth club SV Werder Bremen.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt played for the SV Werder Bremen youth team.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt belongs to the youth club SV Werder Bremen.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id27" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abel_Hernández | team | Peñarol</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abel_Hernández | clubs | Peñarol</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | club | Peñarol</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Hernandez's club is Penarol.</lex>
+      <lex comment="good" lid="Id2">Abel Hernandez played for Penarol.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id29" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abel_Hernández | team | Uruguay_national_under-20_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | club | Uruguay_national_under-20_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Hernandez's club is the Uruguay national under 20 football team.</lex>
+      <lex comment="good" lid="Id2">Abel Hernandez plays for the Uruguay national under-20 football team.</lex>
+      <lex comment="good" lid="Id3">Abel Hernández played for the Uruguay national under-20 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id31" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abel_Hernández | youthclubs | Peñarol</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | youthclub | Peñarol</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In his youth, Abel Hernández played for Peñarol.</lex>
+      <lex comment="good" lid="Id2">Abel Hernández was a member of youth club Peñarol.</lex>
+      <lex comment="good" lid="Id3">Abel Hernandez is a member of Penarol's youth club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abner_(footballer) | team | Brazil_national_under-20_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_(footballer) | club | Brazil_national_under-20_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The footballer Abner has represented the Brazil national under 20 team.</lex>
+      <lex comment="good" lid="Id2">The footballer Abner plays for the Brazilian national under 20 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id39" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Accrington_Stanley_F.C. | ground | Accrington</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Accrington_Stanley_F.C. | ground | Accrington</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Accrington Stanley F.C.'s ground is Accrington.</lex>
+      <lex comment="good" lid="Id2">Accrington Stanley F.C. play in Accrington.</lex>
+      <lex comment="good" lid="Id3">Accrington Stanley F.C. played in Accrington.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id41" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Maher | currentclub | PSV_Eindhoven</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Maher | currentclub | PSV_Eindhoven</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The current club that Adam Maher plays for is PSV Eindhoven.</lex>
+      <lex comment="good" lid="Id2">Adam Maher currently plays for PSV Eindhoven.</lex>
+      <lex comment="good" lid="Id3">The current club of Adam Maher is PSV Eindhoven.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id43" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | birthPlace | Canada</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_McQuaid | placeOfBirth | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | birthPlace | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid was born in Canada.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id46" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | team | Boston_Bruins</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | club | Boston_Bruins</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid played for the club Boston Bruins.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid plays for the Boston Bruins.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid plays for Boston Bruins.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id48" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | height | "1.9558"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | height | 1.9558</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid's height is 1.9558.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid is 1.9558 m tall.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid's height is 1.9558 meters.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id51" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | Al-Jaish_SC_(Syria)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Al-Jaish_SC_(Syria)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | Al-Jaish_SC_(Syria)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad plays for Al-Jaish SC in Syria.</lex>
+      <lex comment="good" lid="Id2">Ahmad Kadhim Assad plays for the Syrian club Al Jaish SC.</lex>
+      <lex comment="good" lid="Id3">Ahmad Kadhim Assad's club is Al-Jaish SC (Syria).</lex>
+    </entry>
+    <entry category="Athlete" eid="Id53" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Al-Quwa_Al-Jawiya</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | Al-Quwa_Al-Jawiya</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | Al-Quwa_Al-Jawiya</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad is in the Al-Quwa Al-Jawiya club.</lex>
+      <lex comment="good" lid="Id2">Ahmad Kadhim Assad played for the club Al-Quwa Al-Jawiya.</lex>
+      <lex comment="good" lid="Id3">Ahmad Kadhim Assad plays for Al-Quwa Al-Jawiya.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id57" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Esteghlal_Ahvaz_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | Esteghlal_Ahvaz_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | Esteghlal_Ahvaz_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad played for Esteghlal Ahvaz F.C.</lex>
+      <lex comment="good" lid="Id2">Ahmad Kadhim Assad's club is Esteghlal Ahvaz F C.</lex>
+      <lex comment="good" lid="Id3">Ahmad Kadhim Assad is part of the Esteghlal Ahvaz F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id58" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | Steel_Azin_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Steel_Azin_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | Steel_Azin_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad's club is Steel Azin F.C.</lex>
+      <lex comment="good" lid="Id2">Ahmad Kadhim Assad plays for Steel Azin F.C.</lex>
+      <lex comment="good" lid="Id3">Ahmad Kadhim Assad played for Steel Azin F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id64" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Adams | team | Trinidad_and_Tobago_national_under-17_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Adams | club | Trinidad_and_Tobago_national_under-17_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Adams's club is the Trinidad and Tobago national under 17 football team.</lex>
+      <lex comment="good" lid="Id2">Akeem Adams played for the Trinidad and Tobago national under-17 football team.</lex>
+      <lex comment="good" lid="Id3">Akeem Adams once played for the Trinidad and Tobago national under-17 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id70" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | birthDate | "1989-07-10"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Ayers | dateOfBirth | "1989-07-10"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | birthDate | 1989-07-10</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers was born July 10th, 1989.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers was born on 10th July 1989.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id74" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers made his debut for the Tennessee Titans.</lex>
+      <lex comment="good" lid="Id2">The debut team of Akeem Ayers was the Tennessee Titans.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id80" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers used to play for Tennessee Titans.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers' former team was Tennessee Titans.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id84" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Dent | birthYear | "1987"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Dent | birthYear | 1987</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent was born in the Year 1987.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent was born in 1987.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id85" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Dent | team | Houston_Texans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Dent | club | Houston_Texans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent's club is the Houston Texans.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent plays for the Houston Texans club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id89" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Dent | position | Linebacker</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Dent | position | Linebacker</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent's position is a linebacker.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent is a linebacker.</lex>
+      <lex comment="good" lid="Id3">Akeem Dent's position is linebacker.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id93" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | Dayton_Dutch_Lions</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Priestley | clubs | Dayton_Dutch_Lions</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | club | Dayton_Dutch_Lions</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley's club is Dayton Dutch Lions.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley plays for Dayton Dutch Lions.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id94" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | Harbour_View_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Priestley | clubs | Harbour_View_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | club | Harbour_View_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley's club is Harbour View FC.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley is a player for the Harbour View F.C.</lex>
+      <lex comment="good" lid="Id3">Akeem Priestley's club is Harbour View F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id98" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | RoPS</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Priestley | clubs | RoPS</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | club | RoPS</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley’s club is RoPS.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley played for club RoPS.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id101" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | youthclubs | Harbour_View_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | youthclub | Harbour_View_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley's youth club was Harbour View F.C.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley is in the Harbour View FC youth club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id103" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Al-Khor_Sports_Club | position | Qatar_Stars_League</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al-Khor_Sports_Club | position | Qatar_Stars_League</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Khor Sports Club plays in the Qatar Stars League.</lex>
+      <lex comment="good" lid="Id2">Al-Khor Sports Club's position is in the Qatar Stars League.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id107" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Al_Kharaitiyat_SC | league | Qatar_Stars_League</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Kharaitiyat_SC | league | Qatar_Stars_League</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The league that Al Kharaitiyat SC play in is the Qatar Stars League.</lex>
+      <lex comment="good" lid="Id2">Al Kharaitiyat SC play in the Qatar Stars League.</lex>
+      <lex comment="good" lid="Id3">Al Kharaitiyat SC is in the Qatar Stars League.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id110" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | team | Al-Khor_Sports_Club</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Khor_Sports_Club</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Khor_Sports_Club</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul-Zahra is in the Al-Khor Sports Club.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul Zahra plays for Al-Khor Sports Club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id113" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | team | Al-Zawra'a_SC</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Zawra'a_SC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Zawra'a_SC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul Zahra played for the club Al-Zawra'a SC.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul-Zahra's club is Al-Zawra'a SC.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul-Zahra played for Al-Zawra'a SC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id115" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Shorta_SC</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al_Shorta_SC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Shorta_SC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul-Zahra's club is Al Shorta SC.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul Zahra plays for Al Shorta SC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id122" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | dateOfBirth | "1989-01-01"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | birthDate | 1989-01-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin (footballer) was born on 01/01/1989.</lex>
+      <lex comment="good" lid="Id2">Footballer, Alan Martin was born on January 1st 1989.</lex>
+      <lex comment="good" lid="Id3">Alan Martin (footballer) was born on the 1st January 1989.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id125" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Barrow_A.F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | "→ Barrow"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Barrow_A.F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The footballer Alan Martin plays for Barrow AFC.</lex>
+      <lex comment="good" lid="Id2">Alan Martin plays football for Barrow A.F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id127" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Leeds_United_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Leeds_United_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Leeds_United_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin is a footballer for Leeds United FC.</lex>
+      <lex comment="good" lid="Id2">Alan Martin played football for Leeds United F.C.</lex>
+      <lex comment="good" lid="Id3">The footballer Alan Martin plays for Leeds United F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id128" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Motherwell_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Motherwell_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Motherwell_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin's football club is Motherwell FC.</lex>
+      <lex comment="good" lid="Id2">Alan Martin played football for Motherwell F.C.</lex>
+      <lex comment="good" lid="Id3">The footballer Alan Martin played for Motherwell Football Club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id130" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | Person/height | "185.42"^^&lt;http://dbpedia.org/datatype/centimetre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | height | 185.42 (centimetres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Footballer, Alan Martin is 185,42 centimetres tall.</lex>
+      <lex comment="good" lid="Id2">The footballer Alan Martin was 185.42 cm tall.</lex>
+      <lex comment="good" lid="Id3">Alan Martin (footballer) is 185.42 centimetres tall.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id131" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksander_Barkov,_Jr. | placeOfBirth | "Tampere, Finland"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksander_Barkov,_Jr. | birthPlace | "Tampere, Finland"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksander Barkov Jr was born in Tampere, Finland.</lex>
+      <lex comment="good" lid="Id2">Aleksander Barkov Jr . was born in Tampere, Finland.</lex>
+      <lex comment="good" lid="Id3">Aleksander Barkov Junior was born in Tampere, Finland.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id133" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksander_Barkov,_Jr. | birthYear | "1995"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksander_Barkov,_Jr. | birthYear | 1995</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksander Barkov, Jr. was born in 1995.</lex>
+      <lex comment="good" lid="Id2">Aleksander Barkov Jr was born in 1995.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id137" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksander_Barkov,_Jr. | Person/weight | "96.1632"^^&lt;http://dbpedia.org/datatype/kilogram&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksander_Barkov,_Jr. | weight | 96.1632 (kilograms)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksander Barkov Jr's weight is 96.1632 kg.</lex>
+      <lex comment="good" lid="Id2">Aleksander Barkov Jr weighs 96.1632 kilograms.</lex>
+      <lex comment="good" lid="Id3">Aleksander Barkov Jr's weight is 96.1632 kgs.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id141" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Chumakov | clubs | FC_Torpedo_Moscow</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandr_Chumakov | team | FC_Torpedo_Moscow</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Chumakov | club | FC_Torpedo_Moscow</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The club Aleksandr Chumakov plays for is FC Torpedo Moscow.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Chumakov's club was FC Torpedo Moscow.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Chumakov has played for FC Torpedo Moscow.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id143" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Chumakov | deathPlace | "Moscow, Russia"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Chumakov | deathPlace | "Moscow, Russia"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Chumakov died in Moscow, in Russia.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Chumakov died in Moscow, Russia.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id144" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Chumakov | deathPlace | Moscow</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Chumakov | deathPlace | Moscow</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Chumakov died in Moscow.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Chumakov passed away in Moscow.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id149" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | team | FC_Kuban_Krasnodar</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Kuban_Krasnodar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Kuban_Krasnodar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov plays for FC Kuban Krasnodar.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov plays for the FC Kuban Krasnodar club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id154" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | team | Russia_national_football_B_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | club | Russia_national_football_B_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov plays for the Russia national football B team.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov has played for the Russia national football B team.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov belongs to the Russia National Football B Team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id155" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | team | Russia_national_under-21_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | club | Russia_national_under-21_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov played for the Russia national under 21 football team.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov played for the Russia national under-21 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id157" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | currentclub | FC_Amkar_Perm</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | currentclub | FC_Amkar_Perm</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov's current club is FC Amkar Perm.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov currently plays for FC Amkar Perm.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov plays for FC Amkar Perm.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id159" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | youthclubs | FC_Spartak_Moscow</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | youthclub | FC_Spartak_Moscow</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov played for FC Spartak Moscow's youth team.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov's youth football club was FC Spartak Moscow.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov is a member of the youth side of FC Spartak Moscow.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id167" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | Georgia_national_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | Georgia_national_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli played for the Georgia national football team.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli is a member of the Georgia National Football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id168" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | clubs | Olympique_Lyonnais</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | Olympique_Lyonnais</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | Olympique_Lyonnais</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli's club is Olympique Lyonnais.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli played for the Olympique Lyonnais club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id172" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | placeOfBirth | Anzio</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | birthPlace | Anzio</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | birthPlace | Anzio</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli was born in Anzio.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id175" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | nationalteam | Italy_national_under-16_football_team</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-16_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-16_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli played for the Italian national under 16 football team.</lex>
+      <lex comment="good" lid="Id2">Alessio Romagnoli played for the Italy national under-16 football team.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli is in the Italy national under 16's football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id181" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alex_Plante | dateOfBirth | "1989-05-09"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Plante | birthDate | 1989-05-09</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Plante was born on 1989-05-09.</lex>
+      <lex comment="good" lid="Id2">Alex Plante was born on May 9th 1989.</lex>
+      <lex comment="good" lid="Id3">Alex Plante was born on 09/05/1989.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id187" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alex_Tyus | dateOfBirth | "1988-01-08"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Tyus | birthDate | 1988-01-08</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Tyus was born on the 8th January 1988.</lex>
+      <lex comment="good" lid="Id2">Alex Tyus was born on 8th January 1988.</lex>
+      <lex comment="good" lid="Id3">Alex Tyus' birth date is the 8th of January 1988.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id191" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alex_Tyus | team | Maccabi_Tel_Aviv_B.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Tyus | club | Maccabi_Tel_Aviv_B.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Tyus plays for the club, Maccabi Tel Aviv B.C.</lex>
+      <lex comment="good" lid="Id2">Alex Tyus's club is Maccabi Tel Aviv BC.</lex>
+      <lex comment="good" lid="Id3">Alex Tyus played for Maccabi Tel Aviv B.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id197" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alex_Tyus | Person/weight | "99.792"^^&lt;http://dbpedia.org/datatype/kilogram&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Tyus | weight | 99.792 (kilograms)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Tyus weighs 99.792 kg.</lex>
+      <lex comment="good" lid="Id2">Alex Tyus weighs 99.792 kilograms.</lex>
+      <lex comment="good" lid="Id3">Alex Tyus weighs 99.792 (kilograms).</lex>
+    </entry>
+    <entry category="Athlete" eid="Id201" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Boston_Bruins | city | Boston</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Boston_Bruins | locationCity | Boston</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Boston_Bruins | city | Boston</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Boston Bruins are from Boston.</lex>
+      <lex comment="good" lid="Id2">Boston Bruins are based in Boston.</lex>
+      <lex comment="good" lid="Id3">The Boston Bruins are based in the city of Boston.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id203" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Brandon,_Manitoba | leaderName | Larry_Maguire</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Brandon,_Manitoba | leader | Larry_Maguire</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Brandon Manitoba is Larry Maguire.</lex>
+      <lex comment="good" lid="Id2">Larry Maguire is the leader in Brandon, Manitoba.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id207" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Canada | ethnicGroup | Asian_Canadians</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Canada | ethnicGroup | Asian_Canadians</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asian Canadians are one of the ethnic groups in Canada.</lex>
+      <lex comment="good" lid="Id2">Asian Canadians are an ethnic group in Canada.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id211" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Central_Español | league | Uruguayan_Segunda_División</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Central_Español | league | Uruguayan_Segunda_División</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Central Español play in the Uruguayan Segunda División.</lex>
+      <lex comment="good" lid="Id2">Central Español plays in the Uruguayan Segunda División.</lex>
+      <lex comment="good" lid="Id3">Central Español play in the Uruguayan Segunda División league.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id213" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Clyde_F.C. | manager | Barry_Ferguson</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Clyde_F.C. | manager | Barry_Ferguson</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Barry Ferguson is the manager for Clyde F.C.</lex>
+      <lex comment="good" lid="Id2">Barry Ferguson is the manager of Clyde F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id214" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Columbus_Blue_Jackets | generalManager | Jarmo_Kekäläinen</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Columbus_Blue_Jackets | generalManager | Jarmo_Kekäläinen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Columbus Blue Jackets' general manager is Jarmo Kekalainen.</lex>
+      <lex comment="good" lid="Id2">The general Manager of Columbus Blue Jackets is Jarmo Kekalainen.</lex>
+      <lex comment="good" lid="Id3">Jarmo Kekalainen is the general manager of the Columbus Blue Jackets.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id217" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>FC_Amkar_Perm | manager | Gadzhi_Gadzhiyev</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Amkar_Perm | manager | Gadzhi_Gadzhiyev</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gadzhi Gadzhiyev is the manager of FC Amkar Perm.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id219" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>FC_Samtredia | ground | Erosi_Manjgaladze_Stadium</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Samtredia | ground | Erosi_Manjgaladze_Stadium</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Erosi Manjgaladze Stadium is the ground of FC Samtredia.</lex>
+      <lex comment="good" lid="Id2">FC Samtredia play their home games at the Erosi Manjgaladze stadium.</lex>
+      <lex comment="good" lid="Id3">FC Samtredia's home ground is located in Erosi Manjgaladze Stadium.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id222" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>FC_Terek_Grozny | manager | Rashid_Rakhimov</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Terek_Grozny | manager | Rashid_Rakhimov</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">FC Terek Grozny's manager is Rashid Rakhimov.</lex>
+      <lex comment="good" lid="Id2">Rashid Rakhimov is the manager of FC Terek Grozny.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id224" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>FC_Torpedo_Moscow | season | 2014–15_Russian_Premier_League</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Torpedo_Moscow | season | 2014–15_Russian_Premier_League</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">FC Torpedo Moscow played in the 2014-15 Russian Premier League.</lex>
+      <lex comment="good" lid="Id2">During the 2014-15 season FC Torpedo Moscow played in the Russian Premier League.</lex>
+      <lex comment="good" lid="Id3">FC Torpedo Moscow played the 2014–15 season in the Russian Premier League.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id230" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Finland | officialLanguages | Finnish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Finland | officialLanguage | Finnish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Finland | officialLanguage | Finnish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The official language in Finland is Finnish.</lex>
+      <lex comment="good" lid="Id2">The official language in Finland is the Finnish language.</lex>
+      <lex comment="good" lid="Id3">Finnish is the official language of Finland.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id231" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Hamburger_SV | league | Bundesliga</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hamburger_SV | league | Bundesliga</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hamburger SV compete in the Bundesliga.</lex>
+      <lex comment="good" lid="Id2">Hamburger SV is a member of the Bundesliga.</lex>
+      <lex comment="good" lid="Id3">Hamburger SV is a club that belongs to the Bundesliga League.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id236" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Houston_Texans | owner | Bob_McNair</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Houston_Texans | owner | Bob_McNair</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bob McNair is the owner of the Houston Texans.</lex>
+      <lex comment="good" lid="Id2">Houston Texans is owned by Bob McNair.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id241" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Jacksonville_Dolphins | university | Jacksonville_University</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Jacksonville_Dolphins | universityTeam | Jacksonville_University</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Jackson University team is known as the Jacksonville Dolphins.</lex>
+      <lex comment="good" lid="Id2">The Jacksonville Dolphins are the university team for Jacksonville University.</lex>
+      <lex comment="good" lid="Id3">The Jacksonville Dolphins team represent Jacksonville University.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id243" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Jamaica | leaderName | Patrick_Allen_(politician)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Jamaica | leader | Patrick_Allen_(politician)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Jamaica | leader | Patrick_Allen_(politician)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Jamaica is Patrick Allen.</lex>
+      <lex comment="good" lid="Id2">Patrick Allen is a political leader in Jamaica.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id247" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Minnesota_Wild | generalManager | Chuck_Fletcher</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Minnesota_Wild | generalManager | Chuck_Fletcher</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chuck Fletcher is the general manager of the Minnesota Wild.</lex>
+      <lex comment="good" lid="Id2">The general manager of Minnesota Wild is Chuck Fletcher.</lex>
+      <lex comment="good" lid="Id3">Minnesota Wild's general manager is Chuck Fletcher.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id250" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Olympique_Lyonnais | chairman | Jean-Michel_Aulas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Olympique_Lyonnais | chairman | Jean-Michel_Aulas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jean-Michel Aulas is the chairman of Olympique Lyonnais.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id251" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Orange_County_Blues_FC | manager | Oliver_Wyss</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The manager of the Orange County Blues FC is Oliver Wyss.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id255" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Real_Madrid_Castilla | manager | Luis_Miguel_Ramis</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Real_Madrid_Castilla | manager | Luis_Miguel_Ramis</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Luis Miguel Ramis is the manager for Real Madrid Castilla.</lex>
+      <lex comment="good" lid="Id2">Luis Miguel Ramis was a manager of Real Madrid Castilla.</lex>
+      <lex comment="good" lid="Id3">Luis Miguel Ramis is the manager of Real Madrid Castilla.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id258" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Russia | language | Russian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Russia | language | Russian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The language in Russia is Russian.</lex>
+      <lex comment="good" lid="Id2">The language spoken in Russia is Russian.</lex>
+      <lex comment="good" lid="Id3">The Russian language is spoken in Russia.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id259" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Russia | leaderName | Sergey_Naryshkin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Russia | leader | Sergey_Naryshkin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Russian leader's name is Sergey Naryshkin.</lex>
+      <lex comment="good" lid="Id2">Sergey Naryshkin is a leader of Russia.</lex>
+      <lex comment="good" lid="Id3">Russia's leader is Sergey Naryshkin.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id264" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>SV_Werder_Bremen_II | league | 3._Liga</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>SV_Werder_Bremen_II | league | 3._Liga</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">SV Werder Bremen II play in the 3. Liga.</lex>
+      <lex comment="good" lid="Id2">The league SV Werder Bremen II play in is 3. Liga.</lex>
+      <lex comment="good" lid="Id3">SV Werder Bremen II is in the league 3 Liga.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id266" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Scotland_national_under-19_football_team | coach | Scot_Gemmill</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Scotland_national_under-19_football_team | coach | Scot_Gemmill</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Scot Gemmill is the coach of the Scottish national under 19 football team.</lex>
+      <lex comment="good" lid="Id2">Scot Gemmill is coach for the Scotland national under-19 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id268" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Shabab_Al-Ordon_Club | league | Jordan_Premier_League</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Shabab_Al-Ordon_Club | league | Jordan_Premier_League</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Shabab Al-Ordon Club is in the Jordan Premier League.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id272" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>St._Louis | isPartOf | Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>St._Louis | isPartOf | Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">St Louis is part of Spain.</lex>
+      <lex comment="good" lid="Id2">St. Louis is part of Spain.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id278" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Tennessee_Titans | coach | Mike_Mularkey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Tennessee_Titans | coach | Mike_Mularkey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mike Mularkey is the coach of the Tennessee Titans.</lex>
+      <lex comment="good" lid="Id2">Mike Mularkey is the coach for Tennessee Titans.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id283" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Petrotrin_F.C. | ground | Palo_Seco_Velodrome</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Petrotrin_F.C. | ground | Palo_Seco_Velodrome</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United Petrotrin F.C is playing in Palo Seco Velodrome.</lex>
+      <lex comment="good" lid="Id2">Palo Seco Velodrome is the ground of United Petrotrin F.C.</lex>
+      <lex comment="good" lid="Id3">United Petrotrin FC's ground is Palo Seco Velodrome.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id284" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>VfL_Wolfsburg | league | Bundesliga</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>VfL_Wolfsburg | league | Bundesliga</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The league Vfl Wolfsburg play in is Bundesliga.</lex>
+      <lex comment="good" lid="Id2">Vfl Wolfsburg play in the Bundesliga.</lex>
+    </entry>
+    </entries>
+</benchmark>

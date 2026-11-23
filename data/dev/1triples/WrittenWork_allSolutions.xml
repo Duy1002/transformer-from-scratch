@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="WrittenWork" eid="Id2" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | previousWork | The_Grantville_Gazettes</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | precededBy | The_Grantville_Gazettes</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Bavarian_Crisis | precededBy | The_Grantville_Gazettes</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634: The Bavarian crisis is the sequel to The Grantville Gazettes.</lex>
+      <lex comment="good" lid="Id2">1634: The Bavarian Crisis is preceded by The Grantville Gazettes.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A_Severed_Wasp | author | Madeleine_L'Engle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Severed_Wasp | author | Madeleine_L'Engle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Madeleine L'Engle wrote "A Severed Wasp".</lex>
+      <lex comment="good" lid="Id2">Madeleine L'Engle is the author of A Severed Wasp.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acta_Mathematica_Hungarica | discipline | Mathematics</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acta_Mathematica_Hungarica | academicDiscipline | Mathematics</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Acta Mathematica Hungarica covers the academic discipline of Mathematics.</lex>
+      <lex comment="good" lid="Id2">The Acta Mathematica Hungarica discipline is Math.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id14" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acta_Palaeontologica_Polonica | coden | "APGPAC"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acta_Palaeontologica_Polonica | codenCode | "APGPAC"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Acta Palaeontologica Polonica has the CODEN code APGPAC.</lex>
+      <lex comment="good" lid="Id2">The Acta Palaeontologica Polonica CODEN code is "APGPAC".</lex>
+      <lex comment="good" lid="Id3">The CODEN code for the Acta Palaeontologica Polonica is APGPAC.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Addiction_(journal) | oclc | "27367194"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addiction_(journal) | oclcNumber | 27367194</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The OCLC number of Addiction (journal) is 27367194.</lex>
+      <lex comment="good" lid="Id2">The OCLC number for Addiction journal is 27367194.</lex>
+      <lex comment="good" lid="Id3">Addiction (journal) has an OCLC number 27367194.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id20" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | followedBy | Alcatraz_Versus_the_Scrivener's_Bones</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | subsequentWork | Alcatraz_Versus_the_Scrivener's_Bones</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | followedBy | Alcatraz_Versus_the_Scrivener's_Bones</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The book Alcatraz Versus the Evil Librarians is followed by the book Alcatraz Versus the Scrivener's Bones.</lex>
+      <lex comment="good" lid="Id2">Alcatraz Versus the Evil Librarians was followed by Alcatraz Versus the Scrivener's Bones.</lex>
+      <lex comment="good" lid="Id3">Alcatraz versus the Evil Librarians is followed by Alcatraz Versus the Scrivener's Bones.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id26" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Kingdom | leaderName | Elizabeth_II</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_Kingdom | leader | Elizabeth_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | leader | Elizabeth_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Elizabeth II is a leader in the United Kingdom.</lex>
+      <lex comment="good" lid="Id2">The leader of the United Kingdom is Elizabeth II.</lex>
+      <lex comment="good" lid="Id3">Elizabeth II is the leader in the UK.</lex>
+    </entry>
+    </entries>
+</benchmark>

@@ -1,0 +1,742 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Building" eid="Id1" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | architecturalStyle | Brutalist_architecture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | architecturalStyle | Brutalist_architecture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The architecture style of 103 Colmore Row falls under Brutalist architecture.</lex>
+      <lex comment="good" lid="Id2">103 Colmore Row is in the architectural style " Brutalist architecture".</lex>
+    </entry>
+    <entry category="Building" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | location | "Colmore Row, Birmingham, England"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">103 Colmore Row is located on Colmore Row, Birmingham, England.</lex>
+      <lex comment="good" lid="Id2">103 Colmore Row is located in Colmore Row, Birmingham, England.</lex>
+      <lex comment="good" lid="Id3">103 Colmore Row is in Birmingham, England.</lex>
+    </entry>
+    <entry category="Building" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | buildingStartDate | "1981"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | startDate | 1981</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>108_St_Georges_Terrace | buildingStartDate | 1981</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The construction of 108 St Georges Terrace began in 1981.</lex>
+      <lex comment="good" lid="Id2">The building of 108 St. Georges Terrace was started in 1981.</lex>
+    </entry>
+    <entry category="Building" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | completionDate | 1988</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | buildingEndDate | "1988"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>108_St_Georges_Terrace | completionDate | 1988</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">108 St Georges Terrace was completed in 1988.</lex>
+    </entry>
+    <entry category="Building" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>108_St_Georges_Terrace | location | Perth</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>108_St_Georges_Terrace | location | Perth</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 108 St. Georges Terrace is located in Perth.</lex>
+      <lex comment="good" lid="Id2">108 St. Georges Terrace is located in Perth.</lex>
+    </entry>
+    <entry category="Building" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | floorCount | "20"^^xsd:positiveInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | floorCount | 20</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">11 Diagonal Street has 20 floors.</lex>
+    </entry>
+    <entry category="Building" eid="Id18" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | owner | Redefine_Properties_Limited</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | owner | Redefine_Properties_Limited</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Redefine Properties Limited is the owner of 11 Diagonal Street.</lex>
+      <lex comment="good" lid="Id2">11 Diagonal Street is owned by Redefine Properties Limited.</lex>
+      <lex comment="good" lid="Id3">Redefine Properties Limited owns 11 Diagonal Street.</lex>
+    </entry>
+    <entry category="Building" eid="Id22" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | "Cleveland, Ohio 44114"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | location | "Cleveland, Ohio 44114"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">200 Public Square is located in Cleveland, Ohio 44114.</lex>
+      <lex comment="good" lid="Id2">200 Public Square is located in Cleveland Ohio 44114.</lex>
+    </entry>
+    <entry category="Building" eid="Id26" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | architect | Rafael_Viñoly</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | architect | Rafael_Viñoly</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">20 Fenchurch Street was designed by the architect Rafael Viñoly.</lex>
+      <lex comment="good" lid="Id2">Rafael Viñoly designed 20 Fenchurch Street.</lex>
+    </entry>
+    <entry category="Building" eid="Id30" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | location | London</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | location | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">20 Fenchurch Street is located in London.</lex>
+    </entry>
+    <entry category="Building" eid="Id31" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | buildingStartDate | "January, 2014"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>250_Delaware_Avenue | buildingStartDate | "January, 2014"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The construction of 250 Delaware Avenue began in January 2014.</lex>
+      <lex comment="good" lid="Id2">The start date of building 250 Delaware Avenue was January 2014.</lex>
+      <lex comment="good" lid="Id3">January 2014 is the building start date of 250 Delaware Avenue.</lex>
+    </entry>
+    <entry category="Building" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>250_Delaware_Avenue | location | Buffalo,_New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>250_Delaware_Avenue | location | Buffalo,_New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">250 Delaware Avenue is a location in Buffalo, New York.</lex>
+      <lex comment="good" lid="Id2">250 Delaware Avenue is located in Buffalo, New York.</lex>
+      <lex comment="good" lid="Id3">250 Delaware Avenue is in Buffalo, New York.</lex>
+    </entry>
+    <entry category="Building" eid="Id39" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | Building/floorArea | "120770.0"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | floorArea | 120770.0 (square metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The floor area of 300 North LaSalle is 120770.0 square metres.</lex>
+    </entry>
+    <entry category="Building" eid="Id40" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">300 North LaSalle is in Illinois.</lex>
+    </entry>
+    <entry category="Building" eid="Id43" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>320_South_Boston_Building | formerName | "Exchange National Bank Building"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>320_South_Boston_Building | formerName | "Exchange National Bank Building"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">320 South Boston Building was formerly called the Exchange National Bank Building.</lex>
+      <lex comment="good" lid="Id2">The previous name of 320 South Boston Building was the Exchange National Bank Building.</lex>
+    </entry>
+    <entry category="Building" eid="Id46" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>3Arena | buildingType | "Concert and events venue"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | buildingType | "Concert and events venue"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 3Arena is a concerts and events venue type building.</lex>
+      <lex comment="good" lid="Id2">The 3Arena hosts concerts and events.</lex>
+    </entry>
+    <entry category="Building" eid="Id49" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>3Arena | location | "North Wall Quay"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | location | "North Wall Quay"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 3Arena is located at the North Wall Quay.</lex>
+      <lex comment="good" lid="Id2">The 3Arena is located on North Wall Quay.</lex>
+      <lex comment="good" lid="Id3">The 3Arena is located at "North Wall Quay".</lex>
+    </entry>
+    <entry category="Building" eid="Id51" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>3Arena | location | North_Wall,_Dublin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | location | North_Wall,_Dublin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">3Arena is located at North Wall, Dublin.</lex>
+      <lex comment="good" lid="Id2">The 3Arena is located at North Wall, Dublin.</lex>
+    </entry>
+    <entry category="Building" eid="Id54" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | developer | Bella_Center</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | developer | Bella_Center</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AC Hotel Bella Sky, Copenhagen was developed by the Bella Center.</lex>
+      <lex comment="good" lid="Id2">The developer of the AC Hotel Bella Sky in Copenhagen is Bella Center.</lex>
+      <lex comment="good" lid="Id3">Bella Center were developers of AC Hotel Bella Sky Copenhagen.</lex>
+    </entry>
+    <entry category="Building" eid="Id58" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | owner | Bella_Center</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | owner | Bella_Center</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AC Hotel Bella Sky Copenhagen is owned by Bella Center.</lex>
+      <lex comment="good" lid="Id2">The owner of the AC Hotel Bella Sky Copenhagen is Bella Center.</lex>
+    </entry>
+    <entry category="Building" eid="Id64" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adare_Manor | architect | Lewis_Nockalls_Cottingham</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | architect | Lewis_Nockalls_Cottingham</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adare Manor was designed by the architect Lewis Nockalls Cottingham.</lex>
+      <lex comment="good" lid="Id2">Lewis Nockalls Cottingham is the architect of Adare Manor.</lex>
+      <lex comment="good" lid="Id3">Lewis N. Cottingham is the architect of Adare Manor.</lex>
+    </entry>
+    <entry category="Building" eid="Id65" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adare_Manor | architect | Philip_Charles_Hardwick</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | architect | Philip_Charles_Hardwick</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Philip Charles Hardwick was the architect of Adare Manor.</lex>
+      <lex comment="good" lid="Id2">Adare Manor's architect was Philip Charles Hardwick.</lex>
+      <lex comment="good" lid="Id3">The architect responsible for Adare Manor was Philip Charles Hardwick.</lex>
+    </entry>
+    <entry category="Building" eid="Id70" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addis_Ababa | country | Ethiopia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Addis Ababa is located in Ethiopia.</lex>
+      <lex comment="good" lid="Id2">Addis Ababa is in Ethiopia.</lex>
+    </entry>
+    <entry category="Building" eid="Id73" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Addis_Ababa_City_Hall | buildingType | Seat_of_local_government</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addis_Ababa_City_Hall | buildingType | Seat_of_local_government</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Addis Ababa City Hall is the seat of the local government.</lex>
+      <lex comment="good" lid="Id2">Addis Ababa City Hall is the seat of Local Government.</lex>
+    </entry>
+    <entry category="Building" eid="Id76" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Addis_Ababa_City_Hall | currentTenants | "Government of Addis Ababa"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addis_Ababa_City_Hall | currentTenants | "Government of Addis Ababa"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Government of Addis Ababa is the current tenant of the Addis Ababa City Hall.</lex>
+      <lex comment="good" lid="Id2">The Government of Addis Ababa is the current tenants of the Addis Ababa city hall.</lex>
+      <lex comment="good" lid="Id3">The " Government of Addis Ababa" are the current tenants of Addis Ababa City Hall.</lex>
+    </entry>
+    <entry category="Building" eid="Id79" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Addis_Ababa_City_Hall | location | Addis_Ababa</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Addis Ababa City Hall is located in Addis Ababa.</lex>
+    </entry>
+    <entry category="Building" eid="Id82" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adisham_Hall | architecturalStyle | Tudor_Revival_architecture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | architecturalStyle | Tudor_Revival_architecture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adisham Hall has the Tudor Revival architectural style.</lex>
+      <lex comment="good" lid="Id2">Adisham Hall has the architectural style 'Tudor Revival'.</lex>
+      <lex comment="good" lid="Id3">The Adisham Hall's style of architecture is Tudor Revival.</lex>
+    </entry>
+    <entry category="Building" eid="Id88" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ahmedabad | country | India</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmedabad | country | India</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmedabad is in India.</lex>
+      <lex comment="good" lid="Id2">Ahmedabad is located in India.</lex>
+    </entry>
+    <entry category="Building" eid="Id93" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | floorArea | "3746.66"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | Building/floorArea | "3746.66"^^&lt;http://dbpedia.org/datatype/squareMetre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | floorArea | 3746.66 (square metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Akita Museum of Art has a floor area of 3746.66 (square metres).</lex>
+      <lex comment="good" lid="Id2">The floor area of the Akita Museum of Art is 3746.66 square metres.</lex>
+      <lex comment="good" lid="Id3">The Akita Museum of Art has a floor area of 3746.66 square metres.</lex>
+    </entry>
+    <entry category="Building" eid="Id99" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | architect | Robert_A._M._Stern</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | architect | Robert_A._M._Stern</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Robert A.M. Stern is the architect for Alan B. Miller Hall.</lex>
+      <lex comment="good" lid="Id2">The architect of Alan B Miller Hall is Robert A M Stern.</lex>
+      <lex comment="good" lid="Id3">Alan B. Miller Hall was designed by Robert A.M. Stern.</lex>
+    </entry>
+    <entry category="Building" eid="Id101" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | startDate | "2007-03-30"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_B._Miller_Hall | buildingStartDate | "30 March 2007"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_B._Miller_Hall | buildingStartDate | "30 March 2007"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan B. Miller Hall's building start date was in 30th March 2007.</lex>
+      <lex comment="good" lid="Id2">They started to build Alan B Miller Hall on 30 March, 2007.</lex>
+    </entry>
+    <entry category="Building" eid="Id108" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_Giles_(architect) | birthPlace | England</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Giles_(architect) | placeOfBirth | England</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Giles_(architect) | birthPlace | England</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The architect Alfred Giles was born in England.</lex>
+      <lex comment="good" lid="Id2">Architect, Alfred Giles was born in England.</lex>
+    </entry>
+    <entry category="Building" eid="Id110" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | buildingEndDate | "1995"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | completionDate | 1995</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amdavad_ni_Gufa | completionDate | 1995</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amdavad ni Gufa was completed in 1995.</lex>
+    </entry>
+    <entry category="Building" eid="Id112" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | location | Ahmedabad</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | locationTown | Ahmedabad</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amdavad_ni_Gufa | location | Ahmedabad</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The location of Amdavad ni Gufa is Ahmedabad.</lex>
+      <lex comment="good" lid="Id2">Amdavad ni Gufa is located in Ahmedabad.</lex>
+    </entry>
+    <entry category="Building" eid="Id115" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ampara_Hospital | location | Ampara</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ampara_Hospital | location | Ampara</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Ampara Hospital is in Ampara.</lex>
+      <lex comment="good" lid="Id2">Ampara Hospital is located in Ampara.</lex>
+    </entry>
+    <entry category="Building" eid="Id120" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | location | ".Asherton, Texas"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asher_and_Mary_Isabelle_Richardson_House | location | Asherton,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asher and Mary Isabelle Richardson House is located in Asherton, Texas.</lex>
+    </entry>
+    <entry category="Building" eid="Id125" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asherton,_Texas | subdivisionName | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asherton,_Texas | isPartOf | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asherton, Texas is part of the United States.</lex>
+    </entry>
+    <entry category="Building" eid="Id128" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architecturalStyle | American_Craftsman</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | architecturalStyle | American_Craftsman</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Asilomar Conference Grounds have the architectural style of American Craftsman.</lex>
+    </entry>
+    <entry category="Building" eid="Id133" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | added | "1980-04-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | addedToTheNationalRegisterOfHistoricPlaces | "1980-04-23"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asser Levy Public Baths was added to the National Register of Historic Places on 1980-04-23.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths was added to the National Register of Historic Places on "1980-04-23".</lex>
+      <lex comment="good" lid="Id3">Asser Levy Public Baths was added to the National Register of Historic Places on 23rd April 1980.</lex>
+    </entry>
+    <entry category="Building" eid="Id135" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | "Asser Levy Place and East 23rd Street"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | "Asser Levy Place and East 23rd Street"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Asser Levy Public Baths is in Asser Levy Place and East 23rd Street.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths are located on Asser Levy Place and East 23rd Street.</lex>
+      <lex comment="good" lid="Id3">The Asser Levy Public Baths are located in Asser Levy Place, East 23rd Street.</lex>
+    </entry>
+    <entry category="Building" eid="Id138" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | Manhattan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | Manhattan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asser Levy Public Baths is located in Manhattan.</lex>
+    </entry>
+    <entry category="Building" eid="Id142" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Birmingham | leaderName | Andrew_Mitchell</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Birmingham | leader | Andrew_Mitchell</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrew Mitchell is the leader of Birmingham.</lex>
+      <lex comment="good" lid="Id2">Birmingham's leader is Andrew Mitchell.</lex>
+    </entry>
+    <entry category="Building" eid="Id145" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Birmingham | leaderName | Khalid_Mahmood_(British_politician)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Birmingham | leader | Khalid_Mahmood_(British_politician)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Khalid Mahmood (British politician) is one of the leaders of Birmingham.</lex>
+    </entry>
+    <entry category="Building" eid="Id147" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Birmingham | leaderName | Liberal_Democrats</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Birmingham | leader | Liberal_Democrats</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Liberal Democrats are the leaders of Birmingham.</lex>
+      <lex comment="good" lid="Id2">The leader of Birmingham are the Liberal Democrats.</lex>
+      <lex comment="good" lid="Id3">Liberal Democrats are leaders of Birmingham.</lex>
+    </entry>
+    <entry category="Building" eid="Id153" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Chicago | leaderName | Susana_Mendoza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chicago | leader | Susana_Mendoza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Susana Mendoza is the leader of Chicago.</lex>
+      <lex comment="good" lid="Id2">The leader of Chicago is Susana Mendoza.</lex>
+      <lex comment="good" lid="Id3">Susana Mendoza is a leader in Chicago.</lex>
+    </entry>
+    <entry category="Building" eid="Id158" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Cleveland | leaderName | Frank_G._Jackson</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Cleveland | leader | Frank_G._Jackson</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Frank G Jackson is a leader in Cleveland.</lex>
+      <lex comment="good" lid="Id2">The leader in Cleveland is Frank G Jackson.</lex>
+    </entry>
+    <entry category="Building" eid="Id165" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Denmark | leaderName | Lars_Løkke_Rasmussen</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Denmark | leader | Lars_Løkke_Rasmussen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Lars Lokke Rasmussen is Denmark's leader.</lex>
+      <lex comment="good" lid="Id2">The leader of Denmark is Lars Løkke Rasmussen.</lex>
+      <lex comment="good" lid="Id3">Lars Løkke Rasmussen is the prime minister of Denmark.</lex>
+    </entry>
+    <entry category="Building" eid="Id168" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Dublin | leaderTitle | Dáil_Éireann</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dublin | leaderTitle | Dáil_Éireann</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dáil Éireann is a leader in Dublin.</lex>
+    </entry>
+    <entry category="Building" eid="Id171" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Eastern_Province,_Sri_Lanka | leaderName | Austin_Fernando</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Eastern_Province,_Sri_Lanka | leader | Austin_Fernando</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of the Eastern Province, Sri Lanka is Austin Fernando.</lex>
+      <lex comment="good" lid="Id2">Austin Fernando is the leader of the Eastern Province of Sri Lanka.</lex>
+      <lex comment="good" lid="Id3">Austin Fernando is the name of the leader in the Eastern Province of Sri Lanka.</lex>
+    </entry>
+    <entry category="Building" eid="Id175" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>George_Winkler | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>George_Winkler | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">George Winkler is from the United States.</lex>
+      <lex comment="good" lid="Id2">George Winkler is from the United States of America.</lex>
+    </entry>
+    <entry category="Building" eid="Id176" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Gujarat | leaderName | Anandiben_Patel</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Gujarat | leader | Anandiben_Patel</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anandiben Patel is the leader of Gujarat.</lex>
+      <lex comment="good" lid="Id2">Anandiben Patel was the leader of Gujarat.</lex>
+    </entry>
+    <entry category="Building" eid="Id178" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Illinois | capital | Springfield,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Illinois | capital | Springfield,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The capital of Illinois is Springfield, Illinois.</lex>
+      <lex comment="good" lid="Id2">The capital of Illinois is Springfield.</lex>
+    </entry>
+    <entry category="Building" eid="Id179" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Illinois | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Illinois | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Illinois is in the United States.</lex>
+      <lex comment="good" lid="Id2">Illinois state is in the United States.</lex>
+      <lex comment="good" lid="Id3">Illinois is situated in the United States.</lex>
+    </entry>
+    <entry category="Building" eid="Id181" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>India | leader | Narendra_Modi</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Narendra Modi leads India.</lex>
+      <lex comment="good" lid="Id2">The leader of India is Narendra Modi.</lex>
+      <lex comment="good" lid="Id3">Narendra Modi is the prime minister of India.</lex>
+    </entry>
+    <entry category="Building" eid="Id186" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Japan | ethnicGroup | Koreans_in_Japan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Japan | ethnicGroup | Koreans_in_Japan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Japan has an ethnic group called Koreans in Japan.</lex>
+      <lex comment="good" lid="Id2">Japan has an ethnic group of Koreans.</lex>
+    </entry>
+    <entry category="Building" eid="Id189" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Japan | leader | Shinzō_Abe</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Japan | leader | Shinzō_Abe</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Japan is Shinzō Abe.</lex>
+      <lex comment="good" lid="Id2">Shinzo Abe is the leader of Japan.</lex>
+    </entry>
+    <entry category="Building" eid="Id192" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Julia_Morgan | birthPlace | California</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Julia_Morgan | birthPlace | California</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The birth place of Julia Morgan is California.</lex>
+      <lex comment="good" lid="Id2">Julia Morgan was born in California.</lex>
+    </entry>
+    <entry category="Building" eid="Id194" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Julia_Morgan | significantBuilding | Asilomar_State_Beach</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Julia_Morgan | significantBuildings | Asilomar_State_Beach</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Julia_Morgan | significantBuilding | Asilomar_State_Beach</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One of the significant buildings designed by Julia Morgan is the Asilomar State Beach.</lex>
+    </entry>
+    <entry category="Building" eid="Id198" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>London | leaderName | Boris_Johnson</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>London | leader | Boris_Johnson</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Boris Johnson is the leader in London.</lex>
+      <lex comment="good" lid="Id2">The leader of London is called Boris Johnson.</lex>
+    </entry>
+    <entry category="Building" eid="Id200" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>London | leaderTitle | Parliament_of_the_United_Kingdom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>London | leaderTitle | Parliament_of_the_United_Kingdom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Parliament of the United Kingdom is the leader of London.</lex>
+    </entry>
+    <entry category="Building" eid="Id202" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Manhattan | leaderName | Gale_Brewer</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Manhattan | leader | Gale_Brewer</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Manhattan is Gale Brewer.</lex>
+      <lex comment="good" lid="Id2">Gale Brewer is the leader of Manhattan.</lex>
+    </entry>
+    <entry category="Building" eid="Id208" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>New_York_City | isPartOf | Manhattan</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>New_York_City | subdivisionName | Manhattan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>New_York_City | isPartOf | Manhattan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Manhattan is part of New York City.</lex>
+      <lex comment="good" lid="Id2">New York City is part of Manhattan.</lex>
+    </entry>
+    <entry category="Building" eid="Id210" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Pacific_Grove,_California | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Pacific_Grove,_California | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Pacific Grove, California is in the United States.</lex>
+      <lex comment="good" lid="Id2">Pacific Grove, California is located in the United States.</lex>
+    </entry>
+    <entry category="Building" eid="Id214" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Republic_of_Ireland | languages | Irish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Republic_of_Ireland | language | Irish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Republic_of_Ireland | language | Irish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In the Republic of Ireland they speak Irish.</lex>
+      <lex comment="good" lid="Id2">Irish is one of the official language in the Republic of Ireland.</lex>
+      <lex comment="good" lid="Id3">Irish is the official language of the Republic of Ireland.</lex>
+    </entry>
+    <entry category="Building" eid="Id217" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>South_Africa | ethnicGroup | Asian_South_Africans</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>South_Africa | ethnicGroups | Asian_South_Africans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>South_Africa | ethnicGroup | Asian_South_Africans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In South Africa there is an ethnic group of Asian South Africans.</lex>
+      <lex comment="good" lid="Id2">One of the ethnic groups within South Africa is Asian South Africans.</lex>
+    </entry>
+    <entry category="Building" eid="Id221" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The capital of Sri Lanka is Sri Jayawardenepura Kotte.</lex>
+      <lex comment="good" lid="Id2">Sri Jayawardenepura Kotte is the capital of Sri Lanka.</lex>
+    </entry>
+    <entry category="Building" eid="Id225" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Kingdom | currency | Pound_sterling</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | currency | Pound_sterling</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United Kingdom's currency is Pound sterling.</lex>
+      <lex comment="good" lid="Id2">The currency of the United Kingdom is the Pound sterling.</lex>
+    </entry>
+    <entry category="Building" eid="Id229" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">An ethnic group of the United States is Asian Americans.</lex>
+      <lex comment="good" lid="Id2">Asian Americans are an ethnic group in the U.S.</lex>
+      <lex comment="good" lid="Id3">There is an ethnic group of Asian Americans in the United States.</lex>
+    </entry>
+    <entry category="Building" eid="Id232" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_States | leaderName | Barack_Obama</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of the United States was Barack Obama.</lex>
+      <lex comment="good" lid="Id2">Barack Obama is the leader of the U.S.</lex>
+      <lex comment="good" lid="Id3">Barack Obama is the leader of the United States.</lex>
+    </entry>
+    </entries>
+</benchmark>

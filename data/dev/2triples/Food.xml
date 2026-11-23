@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Food" eid="Id3" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | region | Lazio</otriple>
+        <otriple>Amatriciana_sauce | ingredient | Tomato</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | region | Lazio</mtriple>
+        <mtriple>Amatriciana_sauce | ingredient | Tomato</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tomato is an ingredient in Amatriciana sauce which comes from Lazio.</lex>
+      <lex comment="good" lid="Id2">Amatriciana sauce is from the Lazio region and tomato is one of the ingredients.</lex>
+      <lex comment="good" lid="Id3">Tomato is an ingredient in Amatriciana sauce which comes from the region of Lazio.</lex>
+    </entry>
+    <entry category="Food" eid="Id8" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | ingredient | Tomato</otriple>
+        <otriple>Arrabbiata_sauce | country | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | ingredient | Tomato</mtriple>
+        <mtriple>Arrabbiata_sauce | country | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tomatoes are found in Arrabbiata sauce which comes from Italy.</lex>
+      <lex comment="good" lid="Id2">Tomatoes are an ingredient of Arrabbiata sauce from Italy.</lex>
+      <lex comment="good" lid="Id3">Tomatoes are found in Arrabbiata sauce, which originated in Italy.</lex>
+    </entry>
+    <entry category="Food" eid="Id10" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Arròs_negre | region | Valencian_Community</otriple>
+        <otriple>Arròs_negre | ingredient | Cuttlefish</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arròs_negre | region | Valencian_Community</mtriple>
+        <mtriple>Arròs_negre | ingredient | Cuttlefish</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cuttlefish is an ingredient in Arros negre which comes from the region of Valencian Community.</lex>
+      <lex comment="good" lid="Id2">An ingredient of arros negre is cuttlefish, the dish comes from the Valencian community region.</lex>
+    </entry>
+    <entry category="Food" eid="Id16" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | "France, United States or China"@en</otriple>
+        <otriple>Baked_Alaska | ingredient | Christmas_pudding</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | country | "France, United States or China"</mtriple>
+        <mtriple>Baked_Alaska | ingredient | Christmas_pudding</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska is thought to have originated in the United States, France or China, and contains Christmas pudding as an ingredient.</lex>
+      <lex comment="good" lid="Id2">France, United States and China all claim to have invented Baked Alaska which can have Christmas pudding as an ingredient.</lex>
+      <lex comment="good" lid="Id3">Christmas pudding is an ingredient in Baked Alaska which is from France, the United States and China.</lex>
+    </entry>
+    <entry category="Food" eid="Id17" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | China</otriple>
+        <otriple>China | language | Standard_Chinese</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | country | China</mtriple>
+        <mtriple>China | language | Standard_Chinese</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska comes from China, where Standard Chinese is spoken.</lex>
+      <lex comment="good" lid="Id2">Standard Chinese is spoken in China where baked Alaska is a dish.</lex>
+    </entry>
+    <entry category="Food" eid="Id18" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Baked_Alaska | course | Dessert</otriple>
+        <otriple>Dessert | hasVariant | Cookie</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | course | Dessert</mtriple>
+        <mtriple>Dessert | dishVariation | Cookie</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska and cookies are types of dessert.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska and a cookie are both desserts.</lex>
+      <lex comment="good" lid="Id3">A Baked Alaska is a dessert along with cookies which you can also eat as a dessert.</lex>
+    </entry>
+    <entry category="Food" eid="Id23" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Chinese_Filipino</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Chinese_Filipino</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Chinese Filipino is an ethnic group in the Philippines, where batchoy is a traditional dish.</lex>
+      <lex comment="good" lid="Id2">Chinese Filipino are from the Philippines, where batchoy is eaten.</lex>
+      <lex comment="good" lid="Id3">Batchoy is a food from the Philippines, the country where there is an ethnic group called the Chinese Filipino.</lex>
+    </entry>
+    <entry category="Food" eid="Id25" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | Singapore</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | region | Singapore</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef kway teow is a dish of Singapore where Tony Tan is a leader.</lex>
+      <lex comment="good" lid="Id2">Tony Tan is the leader of Singapore, from where Beef kway teow originates.</lex>
+      <lex comment="good" lid="Id3">Beef kway teow originates from Singapore and its leader is Tony Tan.</lex>
+    </entry>
+    <entry category="Food" eid="Id28" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Binignit | ingredient | Sweet_potato</otriple>
+        <otriple>Binignit | mainIngredient | Banana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | ingredient | Sweet_potato</mtriple>
+        <mtriple>Binignit | mainIngredient | Banana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">An ingredient of Binignit is sweet potato, and one of the main ingredients is the banana.</lex>
+      <lex comment="good" lid="Id2">Banana is a main ingredient of Binignit and sweet potato is also an ingredient.</lex>
+      <lex comment="good" lid="Id3">The main ingredient of Binignit is banana, and also important is the inclusion of sweet potatoes.</lex>
+    </entry>
+    <entry category="Food" eid="Id33" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Bionico | hasVariant | Honey</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | dishVariation | Honey</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A popular dessert is Bionico and a variation of this dish can be honey.</lex>
+      <lex comment="good" lid="Id2">Honey can be used as a variation in Bionico which is a dessert.</lex>
+      <lex comment="good" lid="Id3">Honey can be added to bionico, a dessert dish.</lex>
+    </entry>
+    </entries>
+</benchmark>

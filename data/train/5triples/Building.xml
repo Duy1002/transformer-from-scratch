@@ -1,0 +1,1015 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Building" eid="Id2" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>103_Colmore_Row | location | Colmore_Row</otriple>
+        <otriple>103_Colmore_Row | completionDate | 1976</otriple>
+        <otriple>103_Colmore_Row | floorCount | 23</otriple>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>103_Colmore_Row | floorCount | "23"^^xsd:positiveInteger</otriple>
+        <otriple>103_Colmore_Row | location | Colmore_Row</otriple>
+        <otriple>103_Colmore_Row | completionDate | 1976</otriple>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>103_Colmore_Row | buildingEndDate | "1976"</otriple>
+        <otriple>103_Colmore_Row | location | Colmore_Row</otriple>
+        <otriple>103_Colmore_Row | floorCount | 23</otriple>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>103_Colmore_Row | buildingEndDate | "1976"</otriple>
+        <otriple>103_Colmore_Row | floorCount | "23"^^xsd:positiveInteger</otriple>
+        <otriple>103_Colmore_Row | location | Colmore_Row</otriple>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | birthPlace | Birmingham</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>103_Colmore_Row | floorCount | 23</mtriple>
+        <mtriple>103_Colmore_Row | location | Colmore_Row</mtriple>
+        <mtriple>103_Colmore_Row | completionDate | 1976</mtriple>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>John_Madin | birthPlace | Birmingham</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Madin, born in Birmingham, was the architect of the building located at 103 Colmore Row. The building was completed in 1976.</lex>
+      <lex comment="good" lid="Id2">Designed by, Birmingham born, architect, John Madin, 103 Colmore Row was completed in 1976. It is located in Colmore Row and has 23 floors.</lex>
+      <lex comment="good" lid="Id3">Architect John Madin (born in Birmingham) designed 103 Colmore Row in 1976 (located at Colmore Row and boasts 23 floors).</lex>
+    </entry>
+    <entry category="Building" eid="Id7" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | leader | Cyril_Ramaphosa</otriple>
+        <otriple>South_Africa | capital | Cape_Town</otriple>
+        <otriple>South_Africa | leaderName | Jacob_Zuma</otriple>
+        <otriple>South_Africa | ethnicGroup | White_South_African</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | capital | Cape_Town</otriple>
+        <otriple>South_Africa | leaderName | Cyril_Ramaphosa</otriple>
+        <otriple>South_Africa | leader | Jacob_Zuma</otriple>
+        <otriple>South_Africa | ethnicGroup | White_South_African</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | location | South_Africa</mtriple>
+        <mtriple>South_Africa | capital | Cape_Town</mtriple>
+        <mtriple>South_Africa | leader | Cyril_Ramaphosa</mtriple>
+        <mtriple>South_Africa | leader | Jacob_Zuma</mtriple>
+        <mtriple>South_Africa | ethnicGroup | White_South_African</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of South Africa is Cyril Ramaphosa and Jacob Zuma is also a leader in the country where one of the ethnic groups is the White South Africans. The country has the capital city of Cape Town and is the location of 11 Diagonal Street.</lex>
+      <lex comment="good" lid="Id2">11 Diagonal Street is located in South Africa, which has Cape Town as its capital. Among the country's leaders are Cyril Ramaphosa and Jacob Zuma, and white South Africans are one of the ethnic groups there .</lex>
+      <lex comment="good" lid="Id3">11 Diagonal Street is located in South Africa, where the capital city is Cape Town. Cyril Ramaphosa and Jacob Zuma are among the country's leaders, and ethnic groups include the white South Africans.</lex>
+    </entry>
+    <entry category="Building" eid="Id9" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | capital | Cape_Town</otriple>
+        <otriple>South_Africa | leaderName | Cyril_Ramaphosa</otriple>
+        <otriple>South_Africa | ethnicGroups | White_South_African</otriple>
+        <otriple>South_Africa | ethnicGroup | Asian_South_Africans</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | location | South_Africa</otriple>
+        <otriple>South_Africa | ethnicGroups | Asian_South_Africans</otriple>
+        <otriple>South_Africa | capital | Cape_Town</otriple>
+        <otriple>South_Africa | leaderName | Cyril_Ramaphosa</otriple>
+        <otriple>South_Africa | ethnicGroup | White_South_African</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | location | South_Africa</mtriple>
+        <mtriple>South_Africa | ethnicGroup | Asian_South_Africans</mtriple>
+        <mtriple>South_Africa | capital | Cape_Town</mtriple>
+        <mtriple>South_Africa | leader | Cyril_Ramaphosa</mtriple>
+        <mtriple>South_Africa | ethnicGroup | White_South_African</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The capital of South Africa is Cape town and the leader is Cyril Ramaphosa. There are various ethnic groups within South Africa which include both Asian South Africans and White South Africans. Additionally, 11 Diagonal Street is located in South Africa.</lex>
+      <lex comment="good" lid="Id2">Cyril Ramaphosa is the leader of the South Africa where two of the ethnic groups are the White South Africans and the Asian South Africans. The capital city is Cape Town and the country is the location of 11 Diagonal Street.</lex>
+      <lex comment="good" lid="Id3">11 Diagonal Street is located in South Africa, the capital of which is Cape Town; Asian South Africans and white South Africans are ethnic groups, and the country's leader is called Cyril Ramaphosa.</lex>
+    </entry>
+    <entry category="Building" eid="Id10" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | Cleveland</otriple>
+        <otriple>200_Public_Square | architect | HOK_(firm)</otriple>
+        <otriple>Cleveland | subdivisionName | Cuyahoga_County,_Ohio</otriple>
+        <otriple>Cleveland | isPartOf | Ohio</otriple>
+        <otriple>Cleveland | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | location | Cleveland</mtriple>
+        <mtriple>200_Public_Square | architect | HOK_(firm)</mtriple>
+        <mtriple>Cleveland | isPartOf | Cuyahoga_County,_Ohio</mtriple>
+        <mtriple>Cleveland | isPartOf | Ohio</mtriple>
+        <mtriple>Cleveland | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">200 Public Square is located in Cleveland, Cuyahoga County, Ohio, United States and was designed by HOK.</lex>
+      <lex comment="good" lid="Id2">200 Public Square in Cleveland, Cuyahoga County, Ohio, United States was designed by the architectural firm HOK.</lex>
+      <lex comment="good" lid="Id3">The firm HOK were the architects of 200 Public Square, which is located in Cleveland, Cuyahoga County, Ohio, United States.</lex>
+    </entry>
+    <entry category="Building" eid="Id14" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | Cleveland</otriple>
+        <otriple>Cleveland | isPartOf | Cuyahoga_County,_Ohio</otriple>
+        <otriple>Cleveland | leaderName | Frank_G._Jackson</otriple>
+        <otriple>Cleveland | country | United_States</otriple>
+        <otriple>Cleveland | governingBody | Cleveland_City_Council</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>200_Public_Square | location | Cleveland</otriple>
+        <otriple>Cleveland | subdivisionName | Cuyahoga_County,_Ohio</otriple>
+        <otriple>Cleveland | leaderName | Frank_G._Jackson</otriple>
+        <otriple>Cleveland | country | United_States</otriple>
+        <otriple>Cleveland | governingBody | Cleveland_City_Council</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | location | Cleveland</mtriple>
+        <mtriple>Cleveland | isPartOf | Cuyahoga_County,_Ohio</mtriple>
+        <mtriple>Cleveland | leader | Frank_G._Jackson</mtriple>
+        <mtriple>Cleveland | country | United_States</mtriple>
+        <mtriple>Cleveland | governingBody | Cleveland_City_Council</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cleveland is part of the Cuyahoga County in Ohio in the United States. The governing body is the Cleveland City Council and the leader is Frank G Jackson. It is also where 200 Public Square is located.</lex>
+      <lex comment="good" lid="Id2">200 Public Square is located in Cleveland, Cuyahoga County in Ohio, United States where the local leader is Frank G Jackson and the governing body is Cleveland City Council.</lex>
+      <lex comment="good" lid="Id3">200 Public square is in Cleveland, which is part of Cuyahoga County in Ohio, United States. The governing body of Cleveland is Cleveland City Council and the leader is Frank G Jackson.</lex>
+    </entry>
+    <entry category="Building" eid="Id16" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | Cleveland</otriple>
+        <otriple>Cleveland | subdivisionName | Cuyahoga_County,_Ohio</otriple>
+        <otriple>Cleveland | leaderName | Frank_G._Jackson</otriple>
+        <otriple>Cleveland | isPartOf | Ohio</otriple>
+        <otriple>Cleveland | governingBody | Cleveland_City_Council</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | location | Cleveland</mtriple>
+        <mtriple>Cleveland | isPartOf | Cuyahoga_County,_Ohio</mtriple>
+        <mtriple>Cleveland | leader | Frank_G._Jackson</mtriple>
+        <mtriple>Cleveland | isPartOf | Ohio</mtriple>
+        <mtriple>Cleveland | governingBody | Cleveland_City_Council</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">200 Public Square is in Cleveland which is part of Cuyahoga County in Ohio. The leader of Cleveland is Frank G Jackson and Cleveland's governing body is Cleveland City Council.</lex>
+      <lex comment="good" lid="Id2">200 Public Square is located in Cleveland, Cuyahoga County, Ohio which is governed by the Cleveland City Council and the leader Frank G Jackson.</lex>
+      <lex comment="good" lid="Id3">200 Public Square is located in Cleveland, Cuyahoga County, Ohio. The governing body for the city is Cleveland City Council and Frank G Jackson is a city leader.</lex>
+    </entry>
+    <entry category="Building" eid="Id17" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>200_Public_Square | location | Cleveland</otriple>
+        <otriple>Cleveland | leaderName | Frank_G._Jackson</otriple>
+        <otriple>Cleveland | isPartOf | Ohio</otriple>
+        <otriple>Cleveland | country | United_States</otriple>
+        <otriple>Cleveland | governingBody | Cleveland_City_Council</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>200_Public_Square | location | Cleveland</mtriple>
+        <mtriple>Cleveland | leader | Frank_G._Jackson</mtriple>
+        <mtriple>Cleveland | isPartOf | Ohio</mtriple>
+        <mtriple>Cleveland | country | United_States</mtriple>
+        <mtriple>Cleveland | governingBody | Cleveland_City_Council</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cleveland in Ohio, United States is governed by the City Council and Frank G Jackson. It is the location of 200 Public Square.</lex>
+      <lex comment="good" lid="Id2">200 Public Square is in Cleveland, Ohio, United States. The leader in Cleveland is Frank G Jackson, and its governing body is Cleveland City Council.</lex>
+    </entry>
+    <entry category="Building" eid="Id22" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | location | United_Kingdom</otriple>
+        <otriple>United_Kingdom | capital | London</otriple>
+        <otriple>United_Kingdom | demonym | British_people</otriple>
+        <otriple>London | leaderTitle | European_Parliament</otriple>
+        <otriple>United_Kingdom | leaderName | Elizabeth_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | location | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+        <mtriple>United_Kingdom | demonym | British_people</mtriple>
+        <mtriple>London | leaderTitle | European_Parliament</mtriple>
+        <mtriple>United_Kingdom | leader | Elizabeth_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">London is the capital of the UK which is led by Elizabeth II via the European Parliament. The native people are known as British and 20 Fenchurch Street is located within the country.</lex>
+      <lex comment="good" lid="Id2">20 Fenchurch Street is located in the United Kingdom, the capital city of which is London (which is led via the European Parliament). British people inhabit the UK and the leader is Elizabeth II.</lex>
+      <lex comment="good" lid="Id3">The United Kingdom is led by Elizabeth II and also the European Parliament. The native people are known as British and the capital of the country is London. The UK is also the location of 20 Fenchurch Street.</lex>
+    </entry>
+    <entry category="Building" eid="Id27" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Chicago</otriple>
+        <otriple>Chicago | country | United_States</otriple>
+        <otriple>Illinois | language | English_language</otriple>
+        <otriple>Chicago | isPartOf | Illinois</otriple>
+        <otriple>Chicago | leaderName | Susana_Mendoza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Chicago</mtriple>
+        <mtriple>Chicago | country | United_States</mtriple>
+        <mtriple>Illinois | language | English_language</mtriple>
+        <mtriple>Chicago | isPartOf | Illinois</mtriple>
+        <mtriple>Chicago | leader | Susana_Mendoza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chicago is led by Susana Mendoza and can be found in Illinois, United States. The language of Illinois is English and one of Chicago's landmarks is 300 North LaSalle.</lex>
+      <lex comment="good" lid="Id2">300 North LaSalle is in Chicago, Illinois in the U.S. Susana Mendoza leads Chicago. English is spoken in Illinois.</lex>
+      <lex comment="good" lid="Id3">Susana Mendoza is the leader of Chicago in Illinois, United States where the English language is spoken. The city is the location of 300 North LaSalle.</lex>
+    </entry>
+    <entry category="Building" eid="Id33" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Chicago</otriple>
+        <otriple>Chicago | leaderName | Rahm_Emanuel</otriple>
+        <otriple>Illinois | country | United_States</otriple>
+        <otriple>Illinois | capital | Springfield,_Illinois</otriple>
+        <otriple>Chicago | isPartOf | Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Chicago</mtriple>
+        <mtriple>Chicago | leader | Rahm_Emanuel</mtriple>
+        <mtriple>Illinois | country | United_States</mtriple>
+        <mtriple>Illinois | capital | Springfield,_Illinois</mtriple>
+        <mtriple>Chicago | isPartOf | Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">300 North LaSalle is located in Chicago, Illinois (the capital being Springfield) in the United States. Rahm Emanuel is a leader in Chicago.</lex>
+      <lex comment="good" lid="Id2">300 North LaSalle is located in Chicago where the leader is Rahm Emanuel. Chicago is part of Illinois, United States where the capital is Springfield.</lex>
+    </entry>
+    <entry category="Building" eid="Id35" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>300_North_LaSalle | location | Chicago</otriple>
+        <otriple>Illinois | country | United_States</otriple>
+        <otriple>Illinois | capital | Springfield,_Illinois</otriple>
+        <otriple>Chicago | isPartOf | Illinois</otriple>
+        <otriple>Chicago | leaderName | Susana_Mendoza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>300_North_LaSalle | location | Chicago</mtriple>
+        <mtriple>Illinois | country | United_States</mtriple>
+        <mtriple>Illinois | capital | Springfield,_Illinois</mtriple>
+        <mtriple>Chicago | isPartOf | Illinois</mtriple>
+        <mtriple>Chicago | leader | Susana_Mendoza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">300 North LaSalle is in Chicago, Illinois where the leader is Susana Mendoza. Illinois is in the United States and the capital is called Springfield.</lex>
+      <lex comment="good" lid="Id2">Susana Mendoza is a leader of Chicago, which is located in Chicago, Illinois in the United States and is the location of 300 North LaSalle. The capital of Illinois is Springfield.</lex>
+      <lex comment="good" lid="Id3">300 North LaSalle is located in Chicago, where one of the leaders is Susana Mendoza. Chicago is part of the state of Illinois, in the United States. The capital of that state is Springfield.</lex>
+    </entry>
+    <entry category="Building" eid="Id38" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>3Arena | height | "28.0"^^&lt;http://dbpedia.org/datatype/metre&gt;</otriple>
+        <otriple>3Arena | architect | Populous_(company)</otriple>
+        <otriple>3Arena | location | North_Wall,_Dublin</otriple>
+        <otriple>3Arena | buildingType | "Concert and events venue"@en</otriple>
+        <otriple>3Arena | completionDate | "December 2008"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | height | 28.0 (metres)</mtriple>
+        <mtriple>3Arena | architect | Populous_(company)</mtriple>
+        <mtriple>3Arena | location | North_Wall,_Dublin</mtriple>
+        <mtriple>3Arena | buildingType | "Concert and events venue"</mtriple>
+        <mtriple>3Arena | completionDate | "December 2008"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The company Populous were the architects of the 3Arena at North Wall, Dublin. The arena, which has a height of 28 metres, was completed in December 2008 and hosts concerts and events.</lex>
+      <lex comment="good" lid="Id2">Concerts and events are hosted at 3Arena which is 28 metres high and was completed in December 2008. It is located at North Wall, Dublin and designed by the architectural company Populous.</lex>
+      <lex comment="good" lid="Id3">3Arena in North Wall, Dublin, whose height is 28 metres, was designed by the company Populous and completed in December 2008. It hosts various concerts and events.</lex>
+    </entry>
+    <entry category="Building" eid="Id39" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>3Arena | height | "28.0"^^&lt;http://dbpedia.org/datatype/metre&gt;</otriple>
+        <otriple>3Arena | location | "East Link Bridge"@en</otriple>
+        <otriple>3Arena | architect | Populous_(company)</otriple>
+        <otriple>3Arena | buildingType | "Concert and events venue"@en</otriple>
+        <otriple>3Arena | completionDate | "December 2008"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | height | 28.0 (metres)</mtriple>
+        <mtriple>3Arena | location | "East Link Bridge"</mtriple>
+        <mtriple>3Arena | architect | Populous_(company)</mtriple>
+        <mtriple>3Arena | buildingType | "Concert and events venue"</mtriple>
+        <mtriple>3Arena | completionDate | "December 2008"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Populous is the architect of 3Arena at East Link Bridge, which is a concert and venue building 28 metres high, completed December 2008.</lex>
+      <lex comment="good" lid="Id2">Construction of the 3Arena, a concerts and events type building, was completed in December 2008. The arena, which is located at East link Bridge, is 28 metres tall and was designed by the company Populous.</lex>
+    </entry>
+    <entry category="Building" eid="Id44" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>3Arena | owner | Live_Nation_Entertainment</otriple>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | subdivisionName | Leinster</otriple>
+        <otriple>Dublin | leaderTitle | European_Parliament</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>3Arena | owner | Live_Nation_Entertainment</otriple>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | isPartOf | Leinster</otriple>
+        <otriple>Dublin | leaderTitle | European_Parliament</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | owner | Live_Nation_Entertainment</mtriple>
+        <mtriple>Dublin | country | Republic_of_Ireland</mtriple>
+        <mtriple>3Arena | location | Dublin</mtriple>
+        <mtriple>Dublin | isPartOf | Leinster</mtriple>
+        <mtriple>Dublin | leaderTitle | European_Parliament</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dublin, part of Leinster, is in the Republic of Ireland and is led by the European Parliament. 3Arena is located there and their owner is Live Nation Entertainment.</lex>
+      <lex comment="good" lid="Id2">3Arena (owned by Live Nation Entertainment) is located in European Parliament led Dublin (a part of Leinster of The Republic of Ireland).</lex>
+      <lex comment="good" lid="Id3">Live Nation Entertainment owns 3Arena in Dublin, Leinster, Republic of Ireland. Dublin is led by the European Parliament.</lex>
+    </entry>
+    <entry category="Building" eid="Id45" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>3Arena | owner | Live_Nation_Entertainment</otriple>
+        <otriple>Dublin | leaderName | Críona_Ní_Dhálaigh</otriple>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | isPartOf | Leinster</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>3Arena | owner | Live_Nation_Entertainment</otriple>
+        <otriple>Dublin | leaderName | Críona_Ní_Dhálaigh</otriple>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+        <otriple>3Arena | location | Dublin</otriple>
+        <otriple>Dublin | subdivisionName | Leinster</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | owner | Live_Nation_Entertainment</mtriple>
+        <mtriple>Dublin | leader | Críona_Ní_Dhálaigh</mtriple>
+        <mtriple>Dublin | country | Republic_of_Ireland</mtriple>
+        <mtriple>3Arena | location | Dublin</mtriple>
+        <mtriple>Dublin | isPartOf | Leinster</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">3Arena is owned by Live Nation Entertainment and it is located in Dublin, Leinster, the Republic of Ireland. Criona Ni Dhalaigh was Lord Mayor of Dublin.</lex>
+    </entry>
+    <entry category="Building" eid="Id51" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</otriple>
+        <otriple>Denmark | language | German_language</otriple>
+        <otriple>Denmark | leaderName | Margrethe_II_of_Denmark</otriple>
+        <otriple>Marriott_International | foundationPlace | Washington,_D.C.</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</mtriple>
+        <mtriple>Denmark | language | German_language</mtriple>
+        <mtriple>Denmark | leader | Margrethe_II_of_Denmark</mtriple>
+        <mtriple>Marriott_International | foundationPlace | Washington,_D.C.</mtriple>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | tenant | Marriott_International</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The tenant of the AC Hotel Bella Sky Copenhagen, Denmark is Marriott International, the company which was founded in Washington DC. One of the languages in Denmark is the German and the leader of the country is Margrethe II of Denmark.</lex>
+      <lex comment="good" lid="Id2">Marriott International (founded in Washington DC) is the tenant of AC Hotel Bella Sky Copenhagen, Denmark. Margrethe II of Denmark is the leader of the country and one of the languages spoken in Denmark is German.</lex>
+      <lex comment="good" lid="Id3">AC Hotel Bella Sky is in Copenhagen, Denmark, and has the Marriott International Hotel (founded in Washington, D.C.) as its tenant. One of the languages used in Denmark is German, and the country's leader is Margrethe II of Denmark.</lex>
+    </entry>
+    <entry category="Building" eid="Id56" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</otriple>
+        <otriple>Denmark | leaderName | Margrethe_II_of_Denmark</otriple>
+        <otriple>Marriott_International | foundationPlace | Washington,_D.C.</otriple>
+        <otriple>Denmark | capital | Copenhagen</otriple>
+        <otriple>AC_Hotel_Bella_Sky_Copenhagen | operator | Marriott_International</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | location | Denmark</mtriple>
+        <mtriple>Denmark | leader | Margrethe_II_of_Denmark</mtriple>
+        <mtriple>Marriott_International | foundationPlace | Washington,_D.C.</mtriple>
+        <mtriple>Denmark | capital | Copenhagen</mtriple>
+        <mtriple>AC_Hotel_Bella_Sky_Copenhagen | tenant | Marriott_International</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The current tenant of AC Hotel Bella Sky in Copenhagen, Denmark is the Marriott International Hotel. Marriott International was founded in Washington DC. Copenhagen is the Danish capital and the country is led by Margrethe II.</lex>
+      <lex comment="good" lid="Id2">The leader of Denmark is Margrethe II and the capital city is Copenhagen which is the location of the AC Hotel Bella Sky. The hotel is currently tenanted by Marriott International which was founded in Washington DC.</lex>
+    </entry>
+    <entry category="Building" eid="Id63" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Republic_of_Ireland | language | English_language</otriple>
+        <otriple>Adare_Manor | locationCountry | Republic_of_Ireland</otriple>
+        <otriple>Republic_of_Ireland | demonym | Irish_people</otriple>
+        <otriple>Republic_of_Ireland | languages | Irish_language</otriple>
+        <otriple>Republic_of_Ireland | currency | Euro</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adare_Manor | locationCountry | Republic_of_Ireland</otriple>
+        <otriple>Republic_of_Ireland | languages | English_language</otriple>
+        <otriple>Republic_of_Ireland | demonym | Irish_people</otriple>
+        <otriple>Republic_of_Ireland | language | Irish_language</otriple>
+        <otriple>Republic_of_Ireland | currency | Euro</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | country | Republic_of_Ireland</mtriple>
+        <mtriple>Republic_of_Ireland | language | English_language</mtriple>
+        <mtriple>Republic_of_Ireland | demonym | Irish_people</mtriple>
+        <mtriple>Republic_of_Ireland | language | Irish_language</mtriple>
+        <mtriple>Republic_of_Ireland | currency | Euro</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adare Manor is located in the Republic of Ireland, where the natives are known as Irish. English and Irish are the main languages used in Ireland, and its currency is the Euro.</lex>
+      <lex comment="good" lid="Id2">The Adare Manor is in the Republic of Ireland, where English and Irish are the main languages spoken by the Irish inhabitants. The currency of the Republic of Ireland is the euro.</lex>
+      <lex comment="good" lid="Id3">The official language of the Republic of Ireland is Irish, and in Ireland is Irish English. The native people of the Republic are the Irish and the currency is the euro. The Republic is the location of Adare Manor.</lex>
+    </entry>
+    <entry category="Building" eid="Id67" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Adisham_Hall | architecturalStyle | "Tudor and Jacabian"@en</otriple>
+        <otriple>Adisham_Hall | location | "Haputale, Sri Lanka"@en</otriple>
+        <otriple>Adisham_Hall | buildingEndDate | "1931"</otriple>
+        <otriple>Adisham_Hall | buildingStartDate | "1927"</otriple>
+        <otriple>Adisham_Hall | address | "St. Benedict's Monastery, Adisham, Haputhale, Sri Lanka"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | architecturalStyle | "Tudor and Jacabian"</mtriple>
+        <mtriple>Adisham_Hall | location | "Haputale, Sri Lanka"</mtriple>
+        <mtriple>Adisham_Hall | completionDate | 1931</mtriple>
+        <mtriple>Adisham_Hall | buildingStartDate | "1927"</mtriple>
+        <mtriple>Adisham_Hall | address | "St. Benedict's Monastery, Adisham, Haputhale, Sri Lanka"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The architecture style of Adisham Hall is Tudor and Jacabian. It was constructed from 1927 to 1931 and is located on St. Benedict's Monastery in Adisham, Haputale, Sri Lanka.</lex>
+      <lex comment="good" lid="Id2">Adisham Hall is located at St Benedict's Monastery, Adisham, Haputhale, Sri Lanka. Work on Adisham Hall, in the architectural style of "Tudor and Jacobean", began in 1927 and finished in 1931.</lex>
+    </entry>
+    <entry category="Building" eid="Id68" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | leader | Ranil_Wickremesinghe</otriple>
+        <otriple>Adisham_Hall | location | "Haputale, Sri Lanka"@en</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+        <otriple>Sri_Lanka | currency | Sri_Lankan_rupee</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adisham_Hall | locationCountry | Sri_Lanka</otriple>
+        <otriple>Adisham_Hall | location | "Haputale, Sri Lanka"@en</otriple>
+        <otriple>Sri_Lanka | leaderName | Ranil_Wickremesinghe</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+        <otriple>Sri_Lanka | currency | Sri_Lankan_rupee</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | country | Sri_Lanka</mtriple>
+        <mtriple>Adisham_Hall | location | "Haputale, Sri Lanka"</mtriple>
+        <mtriple>Sri_Lanka | leader | Ranil_Wickremesinghe</mtriple>
+        <mtriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</mtriple>
+        <mtriple>Sri_Lanka | currency | Sri_Lankan_rupee</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adisham Hall is located in Haputale which is in Sri Lanka and the capital of Sri Lanka is Sri Jayawardenepura Kotte and Ranil Wickremesinghe is a leader of Sri Lanka. Sri Lanka's currency is the Sri Lankan rupee.</lex>
+      <lex comment="good" lid="Id2">Adisham Hall is located at Haputale, Sri Lanka. The leader of Sri Lanka is Ranil Wickremesinghe, its capital is Sri Jayawardenepura Kotte, and the official currency is the Sri Lankan rupee.</lex>
+    </entry>
+    <entry category="Building" eid="Id72" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Adisham_Hall | location | "Haputale, Sri Lanka"@en</otriple>
+        <otriple>Adisham_Hall | architecturalStyle | Tudor_Revival_architecture</otriple>
+        <otriple>Adisham_Hall | buildingEndDate | "1931"</otriple>
+        <otriple>Adisham_Hall | buildingStartDate | "1927"</otriple>
+        <otriple>Adisham_Hall | address | "St. Benedict's Monastery, Adisham, Haputhale, Sri Lanka"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adisham_Hall | location | "Haputale, Sri Lanka"</mtriple>
+        <mtriple>Adisham_Hall | architecturalStyle | Tudor_Revival_architecture</mtriple>
+        <mtriple>Adisham_Hall | completionDate | 1931</mtriple>
+        <mtriple>Adisham_Hall | buildingStartDate | "1927"</mtriple>
+        <mtriple>Adisham_Hall | address | "St. Benedict's Monastery, Adisham, Haputhale, Sri Lanka"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The address of Adisham Hall is St Benedict's Monastery, Adisham, Haputale, Sri Lanka. Construction of the building, which has the architectural style 'Tudor Revival', commenced in 1927 and was completed in 1931.</lex>
+    </entry>
+    <entry category="Building" eid="Id75" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Akita,_Akita | subdivisionName | Akita_Prefecture</otriple>
+        <otriple>Japan | leader | Tarō_Asō</otriple>
+        <otriple>Akita,_Akita | country | Japan</otriple>
+        <otriple>Japan | ethnicGroup | Vietnamese_people_in_Japan</otriple>
+        <otriple>Akita_Museum_of_Art | location | Akita,_Akita</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita,_Akita | isPartOf | Akita_Prefecture</mtriple>
+        <mtriple>Japan | leader | Tarō_Asō</mtriple>
+        <mtriple>Akita,_Akita | country | Japan</mtriple>
+        <mtriple>Japan | ethnicGroup | Vietnamese_people_in_Japan</mtriple>
+        <mtriple>Akita_Museum_of_Art | location | Akita,_Akita</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Taro Aso is the leader of Japan which has the Vietnamese people as one of its ethnic groups. Japan's Akita Museum of Art is located in Akita, Akita Prefecture.</lex>
+      <lex comment="good" lid="Id2">The Vietnamese are an ethnic group in Japan where Taro Aso is the leader. The country is the location of the Akita Museum of Art in Akita, Akita Prefecture.</lex>
+    </entry>
+    <entry category="Building" eid="Id77" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | country | Japan</otriple>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita,_Akita</otriple>
+        <otriple>Akita,_Akita | subdivisionName | Akita_Prefecture</otriple>
+        <otriple>Japan | ethnicGroup | Brazilians_in_Japan</otriple>
+        <otriple>Japan | leader | Tarō_Asō</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | country | Japan</otriple>
+        <otriple>Akita,_Akita | subdivisionName | Akita_Prefecture</otriple>
+        <otriple>Japan | ethnicGroup | Brazilians_in_Japan</otriple>
+        <otriple>Japan | leader | Tarō_Asō</otriple>
+        <otriple>Akita_Museum_of_Art | location | Akita,_Akita</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | country | Japan</mtriple>
+        <mtriple>Akita_Museum_of_Art | location | Akita,_Akita</mtriple>
+        <mtriple>Akita,_Akita | isPartOf | Akita_Prefecture</mtriple>
+        <mtriple>Japan | ethnicGroup | Brazilians_in_Japan</mtriple>
+        <mtriple>Japan | leader | Tarō_Asō</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akita Museum of Art is an art museum in the city of Akita which is part of Akita Prefecture, Japan. One of the ethnic groups in Japan is the Brazilians and the leader of the country is Tarō Asō.</lex>
+      <lex comment="good" lid="Id2">One of the ethnic groups of Japan are the Brazilians and the country is led by Taro Aso. The Akita Museum of Art is located in the country at Akita, Akita Prefecture.</lex>
+      <lex comment="good" lid="Id3">The Brazilians are one of the ethnic groups in Japan which is led by Taro Aso. The Akita Museum of Art is located in Akita, Akita Prefecture.</lex>
+    </entry>
+    <entry category="Building" eid="Id82" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | country | Japan</otriple>
+        <otriple>Akita,_Akita | subdivisionName | Akita_Prefecture</otriple>
+        <otriple>Japan | leader | Tarō_Asō</otriple>
+        <otriple>Japan | ethnicGroup | Vietnamese_people_in_Japan</otriple>
+        <otriple>Akita_Museum_of_Art | location | Akita,_Akita</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | country | Japan</otriple>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita,_Akita</otriple>
+        <otriple>Akita,_Akita | subdivisionName | Akita_Prefecture</otriple>
+        <otriple>Japan | leader | Tarō_Asō</otriple>
+        <otriple>Japan | ethnicGroup | Vietnamese_people_in_Japan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | country | Japan</mtriple>
+        <mtriple>Akita_Museum_of_Art | location | Akita,_Akita</mtriple>
+        <mtriple>Akita,_Akita | isPartOf | Akita_Prefecture</mtriple>
+        <mtriple>Japan | leader | Tarō_Asō</mtriple>
+        <mtriple>Japan | ethnicGroup | Vietnamese_people_in_Japan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akita Museum of Art is an art museum in the city of Akita, Akita, a part of Akita Prefecture in Japan. The leader of the country is Tarō Asō, and Vietnamese people are an ethnic group from Japan.</lex>
+      <lex comment="good" lid="Id2">The Akita Museum of Art is located in Akita, Akita, Akita Prefecture, Japan. The country's leader is Tarō Asō, and Vietnamese people are an ethnic group from Japan.</lex>
+    </entry>
+    <entry category="Building" eid="Id85" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Akita_Museum_of_Art | country | Japan</otriple>
+        <otriple>Japan | leader | Akihito</otriple>
+        <otriple>Akita_Museum_of_Art | locationTown | Akita,_Akita</otriple>
+        <otriple>Akita,_Akita | subdivisionName | Akita_Prefecture</otriple>
+        <otriple>Japan | ethnicGroup | Filipinos_in_Japan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akita_Museum_of_Art | country | Japan</mtriple>
+        <mtriple>Japan | leader | Akihito</mtriple>
+        <mtriple>Akita_Museum_of_Art | location | Akita,_Akita</mtriple>
+        <mtriple>Akita,_Akita | isPartOf | Akita_Prefecture</mtriple>
+        <mtriple>Japan | ethnicGroup | Filipinos_in_Japan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Akita Museum of Art is in Akita, Akita in Japan which is ruled by Emperor Akihito. Akita, Akita is part of Akita Prefecture and one ethnic group in Japan is the Filipinos.</lex>
+    </entry>
+    <entry category="Building" eid="Id91" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | locationTown | Gujarat</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+        <otriple>Amdavad_ni_Gufa | location | Ahmedabad</otriple>
+        <otriple>Amdavad_ni_Gufa | architect | B._V._Doshi</otriple>
+        <otriple>Amdavad_ni_Gufa | buildingEndDate | "1995"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | location | Gujarat</otriple>
+        <otriple>Amdavad_ni_Gufa | locationTown | Ahmedabad</otriple>
+        <otriple>Amdavad_ni_Gufa | locationCountry | India</otriple>
+        <otriple>Amdavad_ni_Gufa | architect | B._V._Doshi</otriple>
+        <otriple>Amdavad_ni_Gufa | buildingEndDate | "1995"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amdavad_ni_Gufa | location | Gujarat</mtriple>
+        <mtriple>Amdavad_ni_Gufa | location | Ahmedabad</mtriple>
+        <mtriple>Amdavad_ni_Gufa | country | India</mtriple>
+        <mtriple>Amdavad_ni_Gufa | architect | B._V._Doshi</mtriple>
+        <mtriple>Amdavad_ni_Gufa | completionDate | 1995</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amdavad ni Gufa, designed by the architect B V Doshi, was completed in 1995 in Ahmedabad, Gujarat, India.</lex>
+    </entry>
+    <entry category="Building" eid="Id95" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ampara_Hospital | country | Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | region | Ampara_District</otriple>
+        <otriple>Ampara_Hospital | bedCount | "476"^^xsd:nonNegativeInteger</otriple>
+        <otriple>Ampara_Hospital | website | &lt;http://www.ghampara.gov.lk/&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | region | Ampara_District</otriple>
+        <otriple>Ampara_Hospital | bedCount | "476"^^xsd:nonNegativeInteger</otriple>
+        <otriple>Ampara_Hospital | country | "Sri Lanka"@en</otriple>
+        <otriple>Ampara_Hospital | website | &lt;http://www.ghampara.gov.lk/&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | region | Ampara_District</otriple>
+        <otriple>Ampara_Hospital | beds | 476</otriple>
+        <otriple>Ampara_Hospital | country | "Sri Lanka"@en</otriple>
+        <otriple>Ampara_Hospital | website | &lt;http://www.ghampara.gov.lk/&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ampara_Hospital | country | Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | region | Ampara_District</otriple>
+        <otriple>Ampara_Hospital | beds | 476</otriple>
+        <otriple>Ampara_Hospital | website | &lt;http://www.ghampara.gov.lk/&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ampara_Hospital | country | Sri_Lanka</mtriple>
+        <mtriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</mtriple>
+        <mtriple>Ampara_Hospital | region | Ampara_District</mtriple>
+        <mtriple>Ampara_Hospital | bedCount | 476</mtriple>
+        <mtriple>Ampara_Hospital | website | &lt;http://www.ghampara.gov.lk/&gt;</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Located in the region of Ampara District, in the Eastern Province of Sri Lanka, is Ampara Hospital. It has a bed count of 476 and has a website &lt;http://www.ghampara.gov.lk/&gt;.</lex>
+      <lex comment="good" lid="Id2">Ampara Hospital, which has a website &lt;http://www.ghampara.gov.lk/&gt;, has 476 beds and is located in Ampara District in the Eastern Province State of Sri Lanka.</lex>
+      <lex comment="good" lid="Id3">Ampara Hospital is located in the Ampara District region in the Eastern Province state of Sri Lanka, has 476 bed count and a website &lt;http://www.ghampara.gov.lk/&gt;.</lex>
+    </entry>
+    <entry category="Building" eid="Id97" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ampara_Hospital | country | Sri_Lanka</otriple>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Eastern_Province,_Sri_Lanka | governingBody | Eastern_Provincial_Council</otriple>
+        <otriple>Eastern_Province,_Sri_Lanka | leaderName | Austin_Fernando</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ampara_Hospital | country | Sri_Lanka</mtriple>
+        <mtriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</mtriple>
+        <mtriple>Eastern_Province,_Sri_Lanka | governingBody | Eastern_Provincial_Council</mtriple>
+        <mtriple>Eastern_Province,_Sri_Lanka | leader | Austin_Fernando</mtriple>
+        <mtriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ampara Hospital is in Sri Lanka and is situated in the Eastern Province state of Sri Lanka. Austin Fernando is the leader of the Eastern Province of Sri Lanka and the Eastern Provincial Council is the governing body of Eastern Province, Sri Lanka. Sri Jayawardenepura Kotte is the capital of Sri Lanka.</lex>
+    </entry>
+    <entry category="Building" eid="Id101" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ampara_Hospital | country | Sri_Lanka</otriple>
+        <otriple>Sri_Lanka | leader | Ranil_Wickremesinghe</otriple>
+        <otriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</otriple>
+        <otriple>Eastern_Province,_Sri_Lanka | leaderName | Austin_Fernando</otriple>
+        <otriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ampara_Hospital | country | Sri_Lanka</mtriple>
+        <mtriple>Sri_Lanka | leader | Ranil_Wickremesinghe</mtriple>
+        <mtriple>Ampara_Hospital | state | Eastern_Province,_Sri_Lanka</mtriple>
+        <mtriple>Eastern_Province,_Sri_Lanka | leader | Austin_Fernando</mtriple>
+        <mtriple>Sri_Lanka | capital | Sri_Jayawardenepura_Kotte</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Sri Lanka is Ranil Wickremesinghe and the capital is Sri Jayawardenepura Kotte. Ampara Hospital is located in the Eastern Province which is led by Austin Fernando.</lex>
+      <lex comment="good" lid="Id2">Sri Lanka's leader is called Ranil Wickremesinghe and the capital is Sri Jayawardenepura Kotte. The country is the location of Ampara Hospital in the Eastern Province which is led by Austin Fernando.</lex>
+    </entry>
+    <entry category="Building" eid="Id104" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</otriple>
+        <otriple>Julia_Morgan | birthPlace | San_Francisco</otriple>
+        <otriple>Julia_Morgan | significantBuilding | Los_Angeles_Herald-Examiner</otriple>
+        <otriple>Julia_Morgan | significantBuildings | Riverside_Art_Museum</otriple>
+        <otriple>Julia_Morgan | significantProject | Hearst_Castle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</mtriple>
+        <mtriple>Julia_Morgan | birthPlace | San_Francisco</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Los_Angeles_Herald-Examiner</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Riverside_Art_Museum</mtriple>
+        <mtriple>Julia_Morgan | significantProject | Hearst_Castle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Julia Morgan is an architect born in San Francisco who designed several significant projects. These include the Asilomar Conference Grounds, the landmark Californian building of the Los Angeles Herald-Examiner building, the Riverside Art Museum and Hearst Castle.</lex>
+      <lex comment="good" lid="Id2">The architect Julia Morgan, who was born in San Francisco, designed many significant buildings. These include the Asilomar Conference Grounds, the Los Angeles Herald Examiner building (a Californian landmark), the Riverside Art Museum and Hearst Castle.</lex>
+      <lex comment="good" lid="Id3">Julia Morgan (born in San Francisco) was the architect of the Asilomar Conference grounds, The Los Angeles Herald Examiner building, The Riverside Art Museum and Hearst Castle.</lex>
+    </entry>
+    <entry category="Building" eid="Id107" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</otriple>
+        <otriple>Julia_Morgan | significantBuilding | Los_Angeles_Herald-Examiner</otriple>
+        <otriple>Julia_Morgan | significantProject | Hearst_Castle</otriple>
+        <otriple>Julia_Morgan | birthPlace | California</otriple>
+        <otriple>Julia_Morgan | significantBuildings | Asilomar_State_Beach</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | architect | Julia_Morgan</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Los_Angeles_Herald-Examiner</mtriple>
+        <mtriple>Julia_Morgan | significantProject | Hearst_Castle</mtriple>
+        <mtriple>Julia_Morgan | birthPlace | California</mtriple>
+        <mtriple>Julia_Morgan | significantBuilding | Asilomar_State_Beach</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Architect Julia Morgan was born in California. She has designed many significant buildings, including the Los Angeles Herald Examiner building, Hearst Castle, the Asilomar Conference Grounds and the Asilomar State Beach.</lex>
+      <lex comment="good" lid="Id2">Julia Morgan was born in California and is the architect of many buildings including the Asilomar Conference Grounds, the Los Angeles Herald Examiner, Hearst Castle and Asilomar State Beach.</lex>
+    </entry>
+    <entry category="Building" eid="Id111" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Asilomar_Conference_Grounds | location | "Asilomar Blvd., Pacific Grove, California"@en</otriple>
+        <otriple>Asilomar_Conference_Grounds | added | "1987-02-27"^^xsd:date</otriple>
+        <otriple>Asilomar_Conference_Grounds | architecturalStyle | Arts_and_Crafts_movement</otriple>
+        <otriple>Asilomar_Conference_Grounds | nrhpReferenceNumber | "87000823"</otriple>
+        <otriple>Asilomar_Conference_Grounds | yearOfConstruction | "1913"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asilomar_Conference_Grounds | location | "Asilomar Blvd., Pacific Grove, California"</mtriple>
+        <mtriple>Asilomar_Conference_Grounds | addedToTheNationalRegisterOfHistoricPlaces | "1987-02-27"</mtriple>
+        <mtriple>Asilomar_Conference_Grounds | architecturalStyle | Arts_and_Crafts_movement</mtriple>
+        <mtriple>Asilomar_Conference_Grounds | NationalRegisterOfHistoricPlacesReferenceNumber | "87000823"</mtriple>
+        <mtriple>Asilomar_Conference_Grounds | yearOfConstruction | 1913</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asilomar Conference Grounds, constructed in 1913 in the Arts and Crafts Movement architectural style and located at Asilomar Blvd., Pacific Grove, California, was added to the National Register of Historic Places on February 27, 1987, has the reference number 87000823.</lex>
+      <lex comment="good" lid="Id2">The location of Asilomar Conference Grounds which were constructed in 1913 is Asilomar Blvd., Pacific Grove, California. They were added to the National Register of Historic Places on 27 February 1987 with the reference number "87000823", and were built in the Arts and Crafts Movement architectural style.</lex>
+    </entry>
+    <entry category="Building" eid="Id115" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | Manhattan</otriple>
+        <otriple>Asser_Levy_Public_Baths | architecturalStyle | Romanesque_Revival_architecture</otriple>
+        <otriple>Asser_Levy_Public_Baths | nrhpReferenceNumber | "80002709"</otriple>
+        <otriple>Asser_Levy_Public_Baths | yearOfConstruction | "1904"^^xsd:gYear</otriple>
+        <otriple>Asser_Levy_Public_Baths | added | "1980-04-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | Manhattan</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | architecturalStyle | Romanesque_Revival_architecture</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | NationalRegisterOfHistoricPlacesReferenceNumber | "80002709"</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | yearOfConstruction | 1904</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | addedToTheNationalRegisterOfHistoricPlaces | "1980-04-23"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Asser Levy Public Baths, built in 1904 with a Romanesque Revival architectural style, is located in Manhattan. It was registered in the National Register of Historic Places on 23/4/1980 with number 80002709.</lex>
+      <lex comment="good" lid="Id2">The Asser Levy Public Baths are in Manhattan and were constructed in 1904. The architectural style is Romanesque Revival and they were added to the National Register of Historic Places on 1980-04-23 and given the reference number 80002709.</lex>
+      <lex comment="good" lid="Id3">Built in 1904 and located in Manhattan, the Asser Levy Public Baths have the Romanesque Revival style of architecture. On 1980-04-23 It was added to the National Register of Historic Places under the reference number 80002709.</lex>
+    </entry>
+    <entry category="Building" eid="Id116" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | New_York_City</otriple>
+        <otriple>Asser_Levy_Public_Baths | architecturalStyle | Romanesque_Revival_architecture</otriple>
+        <otriple>Asser_Levy_Public_Baths | nrhpReferenceNumber | "80002709"</otriple>
+        <otriple>Asser_Levy_Public_Baths | yearOfConstruction | "1904"^^xsd:gYear</otriple>
+        <otriple>Asser_Levy_Public_Baths | added | "1980-04-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | New_York_City</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | architecturalStyle | Romanesque_Revival_architecture</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | NationalRegisterOfHistoricPlacesReferenceNumber | "80002709"</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | yearOfConstruction | 1904</mtriple>
+        <mtriple>Asser_Levy_Public_Baths | addedToTheNationalRegisterOfHistoricPlaces | "1980-04-23"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asser Levy Public Baths are located in New York City. They were constructed in 1904 and are in the architectural style of Romanesque Revival architecture. They were added to the National Register of Historic Places on 1980-04-23 with the reference number 80002709.</lex>
+      <lex comment="good" lid="Id2">Asser Levy Public Baths are located in New York City. They were constructed in 1904 and have the Romanesque Revival style of architecture. The Reference Number in the National Register of Historic Places is 80002709 and was added on 23rd April 1980.</lex>
+      <lex comment="good" lid="Id3">Asser Levy Public Baths were constructed in 1904 in the Romanesque Revival style of architecture. They are located in New York City and were added to the National Register of Historic Places on 1980-04-23 with the reference number of 80002709.</lex>
+    </entry>
+    <entry category="Building" eid="Id122" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Asser_Levy_Public_Baths | location | New_York_City</otriple>
+        <otriple>New_York_City | country | United_States</otriple>
+        <otriple>Manhattan | leaderName | Gale_Brewer</otriple>
+        <otriple>New_York_City | subdivisionName | Manhattan</otriple>
+        <otriple>New_York_City | isPartOf | New_Netherland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asser_Levy_Public_Baths | location | New_York_City</mtriple>
+        <mtriple>New_York_City | country | United_States</mtriple>
+        <mtriple>Manhattan | leader | Gale_Brewer</mtriple>
+        <mtriple>New_York_City | isPartOf | Manhattan</mtriple>
+        <mtriple>New_York_City | isPartOf | New_Netherland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Asser Levy Public Baths are located in New York City, (part of New Netherland) United States. Manhattan is one part of New York City and is led by Gale Brewer.</lex>
+      <lex comment="good" lid="Id2">The location of Asser Levy Public Baths is New York City in the United States. New York City was part of New Netherland, but now Manhattan, where Gale Brewer is the leader.</lex>
+      <lex comment="good" lid="Id3">New York City (part of New Netherland) is part of Gale Brewer led Manhattan (in the United States) and is the location of Asser Levy Public Baths.</lex>
+    </entry>
+    <entry category="Building" eid="Id127" shape="(X (X (X (X) (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Birmingham | postalCode | B_postcode_area</otriple>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | hometown | Birmingham</otriple>
+        <otriple>Birmingham | governingBody | Birmingham_City_Council</otriple>
+        <otriple>Birmingham | leaderName | Labour_Party_(UK)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Birmingham | postalCode | B_postcode_area</mtriple>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>John_Madin | origin | Birmingham</mtriple>
+        <mtriple>Birmingham | governingBody | Birmingham_City_Council</mtriple>
+        <mtriple>Birmingham | leader | Labour_Party_(UK)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Birmingham is led by the City Council and the Labour Party and has the B postcode. It is the hometown of the architect John Madin who designed 103 Colmore Row.</lex>
+      <lex comment="good" lid="Id2">The B postcode area is the postal code of Birmingham, which is led by the UK Labour Party and governed by Birmingham City Council. It is also the hometown of John Madin, the architect who designed 103 Colmore Row.</lex>
+      <lex comment="good" lid="Id3">The governing body of Birmingham (which has the B postcode) is the City Council led by the UK Labour Party. The city is the home town of John Madin, the architect who designed 103 Colmore Row.</lex>
+    </entry>
+    <entry category="Building" eid="Id129" shape="(X (X (X (X) (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Birmingham | postalCode | B_postcode_area</otriple>
+        <otriple>103_Colmore_Row | architect | John_Madin</otriple>
+        <otriple>John_Madin | hometown | Birmingham</otriple>
+        <otriple>Birmingham | leaderName | Khalid_Mahmood_(British_politician)</otriple>
+        <otriple>Birmingham | governingBody | Birmingham_City_Council</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Birmingham | postalCode | B_postcode_area</mtriple>
+        <mtriple>103_Colmore_Row | architect | John_Madin</mtriple>
+        <mtriple>John_Madin | origin | Birmingham</mtriple>
+        <mtriple>Birmingham | leader | Khalid_Mahmood_(British_politician)</mtriple>
+        <mtriple>Birmingham | governingBody | Birmingham_City_Council</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">103 Colmore Row was designed by the architect, John Madin, who was born in Birmingham. With the postcode ''B'', Birmingham is run by Birmingham City Council with Khalid Mahmood as one of its leaders.</lex>
+      <lex comment="good" lid="Id2">The governing body of Birmingham is the City Council along with the British politician Khalid Mahmood. The city, which has the B postcode, is the home town of John Madin who was the architect responsible for 103 Colmore Row.</lex>
+      <lex comment="good" lid="Id3">Birmingham on the B postcode area is governed by the Birmingham City council of which Khalid Mahmood is a member. 103 Colmore Row was designed by native son John Madin.</lex>
+    </entry>
+    <entry category="Building" eid="Id132" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ethiopia | leader | Hailemariam_Desalegn</otriple>
+        <otriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ethiopia | leaderName | Hailemariam_Desalegn</otriple>
+        <otriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ethiopia | leader | Hailemariam_Desalegn</mtriple>
+        <mtriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | location | Addis_Ababa</mtriple>
+        <mtriple>Addis_Ababa | country | Ethiopia</mtriple>
+        <mtriple>Ethiopia | language | Amharic</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Addis Ababa Stadium and Addis Ababa City Hall are both located in Addis Ababa, Ethiopia. The leader of Ethiopia is Hailemariam Desalegn and the language used in the country is Amharic.</lex>
+      <lex comment="good" lid="Id2">Hailemariam Desalegn is the leader of Ethiopia where the Amharic language is spoken. Addis Ababa is located in the country and is where the Addis Ababa Stadium and Addis Ababa City Hall are found.</lex>
+    </entry>
+    <entry category="Building" eid="Id133" shape="(X (X (X (X) (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ethiopia | leader | Mulatu_Teshome</otriple>
+        <otriple>Ethiopia | leaderName | Hailemariam_Desalegn</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ethiopia | leader | Hailemariam_Desalegn</otriple>
+        <otriple>Ethiopia | leaderName | Mulatu_Teshome</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ethiopia | leader | Hailemariam_Desalegn</mtriple>
+        <mtriple>Ethiopia | leader | Mulatu_Teshome</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | location | Addis_Ababa</mtriple>
+        <mtriple>Addis_Ababa | country | Ethiopia</mtriple>
+        <mtriple>Ethiopia | language | Amharic</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amharic is the language of Ethiopia, which is led by Mulatu Teshome and Hailemariam Desalegn and the location of Addis Ababa City Hall in Addis Ababa.</lex>
+      <lex comment="good" lid="Id2">Addis Ababa City Hall is located in Addis Ababa, Ethiopia, the country where the Amharic language is used. The leader of Ethiopia is Hailemariam Desalegn and another leader there is Mulatu Teshome.</lex>
+      <lex comment="good" lid="Id3">In Ethiopia the Amharic language is spoken. Ethiopia's leaders include Hailemariam Desalegn and Mulatu Teshome. Addis Ababa is an Ethiopian city where Addis Ababa City Hall is situated.</lex>
+    </entry>
+    <entry category="Building" eid="Id135" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ethiopia | leader | Mulatu_Teshome</otriple>
+        <otriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</otriple>
+        <otriple>Ethiopia | leaderName | Mulatu_Teshome</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Addis_Ababa | country | Ethiopia</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ethiopia | leader | Mulatu_Teshome</mtriple>
+        <mtriple>Addis_Ababa | isPartOf | Addis_Ababa_Stadium</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | location | Addis_Ababa</mtriple>
+        <mtriple>Addis_Ababa | country | Ethiopia</mtriple>
+        <mtriple>Ethiopia | language | Amharic</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amharic is a language in Ethiopia where the leader is Mulatu Teshome. Addis Ababa is located in the country and is where Addis Ababa City Hall and Addis Ababa Stadium are located.</lex>
+      <lex comment="good" lid="Id2">Addis Ababa is in in Ethiopia and has a City Hall and Stadium. Mulatu Teshome is an Ethiopian leader and the language is Amharic.</lex>
+      <lex comment="good" lid="Id3">Addis Ababa City Hall and Addis Ababa Stadium are located in Addis Ababa, Ethiopia. The leader of Ethiopia is Mulatu Teshome and the language used in the country is Amharic.</lex>
+    </entry>
+    <entry category="Building" eid="Id137" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ethiopia | leader | Hailemariam_Desalegn</otriple>
+        <otriple>Addis_Ababa_City_Hall | country | Ethiopia</otriple>
+        <otriple>Ethiopia | leaderName | Mulatu_Teshome</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ethiopia | leader | Mulatu_Teshome</otriple>
+        <otriple>Ethiopia | leaderName | Hailemariam_Desalegn</otriple>
+        <otriple>Addis_Ababa_City_Hall | country | Ethiopia</otriple>
+        <otriple>Addis_Ababa_City_Hall | location | Addis_Ababa</otriple>
+        <otriple>Ethiopia | language | Amharic</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ethiopia | leader | Mulatu_Teshome</mtriple>
+        <mtriple>Ethiopia | leader | Hailemariam_Desalegn</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | country | Ethiopia</mtriple>
+        <mtriple>Addis_Ababa_City_Hall | location | Addis_Ababa</mtriple>
+        <mtriple>Ethiopia | language | Amharic</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Addis Ababa City Hall is located in Addis Ababa, Ethiopia, where Amharic is the language spoken. Key leaders of Ethiopia include Hailemariam Desalegn and Mulatu Teshome.</lex>
+      <lex comment="good" lid="Id2">Hailemariam Desalegn is the leader of Ethiopia where Mulatu Teshome is also a leader. The Amharic language is found in the country which is the location of Addis Ababa City Hall in Addis Ababa.</lex>
+      <lex comment="good" lid="Id3">Leaders in Ethiopia are Mulatu Teshome and Hailemariam Desalegn. Addis Ababa City Hall is in Addis Ababa, Ethiopia and the language spoken there is Amharic.</lex>
+    </entry>
+    <entry category="Building" eid="Id140" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>London | leaderTitle | Parliament_of_the_United_Kingdom</otriple>
+        <otriple>20_Fenchurch_Street | location | United_Kingdom</otriple>
+        <otriple>United_Kingdom | capital | London</otriple>
+        <otriple>London | leaderName | Boris_Johnson</otriple>
+        <otriple>United_Kingdom | leader | Elizabeth_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>London | leaderTitle | Parliament_of_the_United_Kingdom</mtriple>
+        <mtriple>20_Fenchurch_Street | location | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+        <mtriple>London | leader | Boris_Johnson</mtriple>
+        <mtriple>United_Kingdom | leader | Elizabeth_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Elizabeth II is a leader of the United Kingdom and Boris Johnson is a leader in the capital city of London along with the Parliament of the United Kingdom. The country is the location of 20 Fenchurch Street.</lex>
+      <lex comment="good" lid="Id2">London, the capital of the UK, is led by the Parliament of the United Kingdom along with Boris Johnson. Elizabeth II is leader of the United Kingdom which is the location of 20 Fenchurch Street.</lex>
+    </entry>
+    <entry category="Building" eid="Id141" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>London | leaderTitle | Parliament_of_the_United_Kingdom</otriple>
+        <otriple>20_Fenchurch_Street | location | United_Kingdom</otriple>
+        <otriple>United_Kingdom | capital | London</otriple>
+        <otriple>United_Kingdom | demonym | British_people</otriple>
+        <otriple>London | leaderName | Boris_Johnson</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>London | leaderTitle | Parliament_of_the_United_Kingdom</mtriple>
+        <mtriple>20_Fenchurch_Street | location | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+        <mtriple>United_Kingdom | demonym | British_people</mtriple>
+        <mtriple>London | leader | Boris_Johnson</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The government of the UK is the Parliament and its capital is London. London's leader is Boris Johnson. 20 Fenchurch Street is located in the UK. The demonym for natives of the UK is the British people.</lex>
+      <lex comment="good" lid="Id2">20 Fenchurch Street is located in the United Kingdom, the capital of which is London. The leader of London is called Boris Johnson, the Parliament of the United Kingdom is also the leader of the city. Natives of the UK are called British people.</lex>
+    </entry>
+    <entry category="Building" eid="Id144" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leaderName | Joe_Biden</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leader | Joe_Biden</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+        <otriple>United_States | leaderName | Barack_Obama</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | Joe_Biden</mtriple>
+        <mtriple>250_Delaware_Avenue | location | United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Washington DC is the capital of the United States, home to 250 Delaware Avenue, and led by Barack Obama and Joe Biden. US is a presidential republic.</lex>
+    </entry>
+    <entry category="Building" eid="Id148" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+        <otriple>United_States | leaderName | Barack_Obama</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>250_Delaware_Avenue | location | United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">250 Delaware Avenue is located in the United States, where Washington DC is the capital. The leader of the United States is known as the President of the United States, and other key leaders include Paul Ryan and Barack Obama.</lex>
+      <lex comment="good" lid="Id2">The current leader of the United States which has the capital city of Washington DC is President Barack Obama. Another leader is Paul Ryan and the country is the location of 250 Delaware Avenue.</lex>
+    </entry>
+    <entry category="Building" eid="Id151" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>United_States | language | English_language</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leaderName | Paul_Ryan</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>250_Delaware_Avenue | location | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">250 Delaware Avenue is located in the United States, where a leader is Paul Ryan. Native Americans are an ethnic group in the United States, where the language spoken is English and the leader is President of the United States.</lex>
+    </entry>
+    <entry category="Building" eid="Id154" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | language | English_language</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leaderName | John_Roberts</otriple>
+        <otriple>250_Delaware_Avenue | location | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | language | English_language</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | John_Roberts</mtriple>
+        <mtriple>250_Delaware_Avenue | location | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">250 Delaware Avenue is located in the United States where the English language is spoken. One of the leaders is John Roberts and the country is led by the President. The Asian Americans are an ethnic group within the country.</lex>
+      <lex comment="good" lid="Id2">250 Delaware Avenue is located in the United States, where English is the official language, and an ethnic group present is Asians. The title of the leader is President of the United States; John Roberts is also a leader.</lex>
+    </entry>
+    </entries>
+</benchmark>

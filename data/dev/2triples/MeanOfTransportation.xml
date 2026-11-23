@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="MeanOfTransportation" eid="Id4" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AIDAstella | shipChristened | "--03-16"^^xsd:gMonthDay</otriple>
+        <otriple>AIDAstella | MeanOfTransportation/length | "253260.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AIDAstella | MeanOfTransportation/length | "253260.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+        <otriple>AIDAstella | christeningDate | "2013-03-16"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDAstella | christeningDate | 2013-03-16</mtriple>
+        <mtriple>AIDAstella | length | 253260.0 (millimetres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDAstella is 253.26m long and was launched March 16th 2013.</lex>
+      <lex comment="good" lid="Id2">The AIDAstella was christened on the 16th of March, 2013 and is 253260.0 millimetres long.</lex>
+      <lex comment="good" lid="Id3">AIDAstella is 253260.0 millimetres in length and was christened on 2013-03-16.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id6" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>ALV_X-1 | manufacturer | Alliant_Techsystems</otriple>
+        <otriple>Alliant_Techsystems | product | AGM-88_HARM</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ALV_X-1 | manufacturer | Alliant_Techsystems</mtriple>
+        <mtriple>Alliant_Techsystems | product | AGM-88_HARM</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alliant Techsystems makes the ALV X-1 and also produces the AgM-88 HARM.</lex>
+      <lex comment="good" lid="Id2">AGM-88 HARM is produced by Alliant Techsystems which is the manufacturer of the ALV X-1.</lex>
+      <lex comment="good" lid="Id3">The ALV X-1 and the AgM-88 HARM were manufactured by Alliant Techsystems.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id12" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Acura_TLX | manufacturer | Honda</otriple>
+        <otriple>Acura_TLX | engine | Acura_TLX__5</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Acura_TLX | manufacturer | Honda</otriple>
+        <otriple>Acura_TLX | engine | Inline-four_engine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | manufacturer | Honda</mtriple>
+        <mtriple>Acura_TLX | engine | Inline-four_engine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Honda is the manufacturer of the Acura TLX which has an Inline-four engine.</lex>
+      <lex comment="good" lid="Id2">The Acura TLX has an Inline-four engine and is made by Honda.</lex>
+      <lex comment="good" lid="Id3">The Acura TLX which has an Inline-four engine is manufactured by Honda.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id13" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Aleksey_Chirikov_(icebreaker) | shipBuilder | Finland</otriple>
+        <otriple>Finland | leaderName | Sauli_Niinistö</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Finland | leader | Sauli_Niinistö</otriple>
+        <otriple>Aleksey_Chirikov_(icebreaker) | builder | Finland</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksey_Chirikov_(icebreaker) | builder | Finland</otriple>
+        <otriple>Finland | leaderName | Sauli_Niinistö</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksey_Chirikov_(icebreaker) | builder | Finland</mtriple>
+        <mtriple>Finland | leader | Sauli_Niinistö</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The icebreaker Aleksey Chirikov was built in Finland, where Sauli Niinisto is a leader.</lex>
+      <lex comment="good" lid="Id2">The icebreaker ship Aleksey Chirikov was built in Finland which is led by Sauli Niinisto.</lex>
+      <lex comment="good" lid="Id3">Aleksey Chirikov, an icebreaker, was built in Finland whose leader is Sauli Niinistö.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id17" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alhambra_(1855) | shipBeam | "8.3 m"@en</otriple>
+        <otriple>Alhambra_(1855) | shipLaunch | "1855-05-31"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alhambra_(1855) | shipBeam | "8.3"^^xsd:double</otriple>
+        <otriple>Alhambra_(1855) | shipLaunch | "1855-05-31"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alhambra | shipBeam | 8.3 m</mtriple>
+        <mtriple>Alhambra | shipLaunch | 1855-05-31</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alhambra was launched May 31st 1855 and had a beam of 8.3m.</lex>
+      <lex comment="good" lid="Id2">The ship. Alhambra. was launched on the 31st May 1855 and has a ship beam of 8.3m.</lex>
+      <lex comment="good" lid="Id3">The Alhambra, with an 8.3m ship beam, was launched May 31, 1955.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id19" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>American_Motors | fate | Eagle_(automobile)</otriple>
+        <otriple>AMC_Matador | manufacturer | American_Motors</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Motors | fate | Eagle_(automobile)</mtriple>
+        <mtriple>AMC_Matador | manufacturer | American_Motors</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Eagle was the successor for American Motors who make the AMC Matador.</lex>
+      <lex comment="good" lid="Id2">American Motors Co, who manufactured the AMC Matador, was succeeded by Eagle.</lex>
+      <lex comment="good" lid="Id3">American Motors Co was succeeded by Eagle and manufactured AMC Matador.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id23" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aston_Martin_V8 | related | Aston_Martin_RHAM/1</otriple>
+        <otriple>Aston_Martin_V8 | successor | Aston_Martin_Virage</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aston_Martin_V8 | relatedMeanOfTransportation | Aston_Martin_RHAM/1</mtriple>
+        <mtriple>Aston_Martin_V8 | successor | Aston_Martin_Virage</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Aston Martin Virage succeeded the Aston Martin V8 which is a related means of transport to the Aston Martin RHAM/1.</lex>
+      <lex comment="good" lid="Id2">The Aston Martin V8, which was succeeded by the Aston Martin Virage, and the Aston Martin RHAM/1 are related means of transportation.</lex>
+      <lex comment="good" lid="Id3">The Aston Martin Virage succeeded the Aston Martin V8 which is related to the Aston Martin RHAM/1.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id26" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Audi_A1 | manufacturer | Audi</otriple>
+        <otriple>Audi_A1 | relatedMeanOfTransportation | SEAT_Ibiza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Audi_A1 | manufacturer | Audi</mtriple>
+        <mtriple>Audi_A1 | relatedMeanOfTransportation | SEAT_Ibiza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Seat Ibiza and the Audi A1, built by Audi, are both cars.</lex>
+      <lex comment="good" lid="Id2">The Seat Ibiza and the Audi manufactured Audi A1 are both cars and therefore a related means of transportation.</lex>
+      <lex comment="good" lid="Id3">The Audi A1, which is manufactured by Audi, and the Seat Ibiza are similar means of transport.</lex>
+    </entry>
+    </entries>
+</benchmark>

@@ -1,0 +1,937 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id6" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | almaMater | University_of_Adelaide</otriple>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Kingdom_of_Sarawak</otriple>
+        <otriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"@en</otriple>
+        <otriple>Abdul_Taib_Mahmud | successor | Abdul_Rahman_Ya'kub</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | almaMater | University_of_Adelaide</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Kingdom_of_Sarawak</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | successor | Abdul_Rahman_Ya'kub</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud was born in the kingdom of Sarawak. He resides in Demak Jaya, Jalan Bako, Kuching, Sarawak and his party is the Parti Pesaka Bumiputera Bersatu. His alma mater is University of Adelaide and his successor was Abdul Rahman Ya'kub.</lex>
+      <lex comment="good" lid="Id2">The University of Adelaide is the alma mater of Abdul Taib Mahmud, who was born in the Kingdom of Sarawak. Abdul Taib Mahmud's party is the Parti Pesaka Bumiputera Bersatu and his residence is Demak Jaya, Jalan Bako, Kuching, Sarawak. The successor of Abdul Taib Mahmud was Abdul Rahman Ya'kub.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud, who attended the University of Adelaide, was born in the Kingdom of Sarawak and resided in Demak Jaya, Jalan Bako, Kuching, Sarawak. His party was the Parti Pesaka Bumiputera Bersatu and he was succeeded by Abdul Rahman Ya'Kub.</lex>
+    </entry>
+    <entry category="Politician" eid="Id9" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | region | Asajaya</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthDate | "1936-05-21"^^xsd:date</otriple>
+        <otriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | region | Asajaya</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthDate | 1936-05-21</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Miri, Malaysia, is the birthplace of Abdul Taib Mahmud, whose date of birth is 1936-05-21. Abdul Taib Mahmud represented Asajaya and resides in Demak Jaya, Jalan Bako, Kuching, Sarawak. Abdul Taib Mahmud's party is the Parti Pesaka Bumiputera Bersatu.</lex>
+      <lex comment="good" lid="Id2">Abdul Taib Mahmud was born on 1936-05-21, in Miri, Malaysia. His party is the Parti Pesaka Bumiputera Bersatu and he represented the Asajaya region. Abdul Taib Mahmud resides in Demak Jaya, Jalan Bako, Kuching, Sarawak.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud was born in Miri, Malaysia on May 21st, 1936. His party is the Parti Pesaka Bumiputera Bersatu and he represented the Asajaya region. His current residence is Demak Jaya, Jalan Bako, Kuching, Sarawak.</lex>
+    </entry>
+    <entry category="Politician" eid="Id15" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | residence | Sarawak</otriple>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | region | Kota_Samarahan</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthDate | "1936-05-21"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | residence | Sarawak</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | region | Kota_Samarahan</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthDate | 1936-05-21</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born on 1936-05-21, in Miri, Malaysia, Abdul Taib Mahmud resides in Sarawak. He represented Kota Samarahan and his party is the Parti Pesaka Bumiputera Bersatu.</lex>
+      <lex comment="good" lid="Id2">Miri, Malaysia, is the birthplace of Abdul Taib Mahmud, who was born on 1936-05-21. Abdul Taib Mahmud resides in Sarawak and represented Kota Samarahan. Abdul Taib Mahmud's party is the Parti Pesaka Bumiputera Bersatu.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud was born on May 5th, 1936 in Miri, Malaysia and lives in Sarawak. Taib Mahmud represented the region of Kota Samarahan and belongs to the Parti Pesaka Bumiputera Bersatu.</lex>
+    </entry>
+    <entry category="Politician" eid="Id21" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | successor | Adenan_Satem</otriple>
+        <otriple>Adenan_Satem | birthPlace | Japanese_occupation_of_British_Borneo</otriple>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | residence | Kuching</otriple>
+        <otriple>Adenan_Satem | almaMater | University_of_Adelaide</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | successor | Adenan_Satem</mtriple>
+        <mtriple>Adenan_Satem | birthPlace | Japanese_occupation_of_British_Borneo</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | residence | Kuching</mtriple>
+        <mtriple>Adenan_Satem | almaMater | University_of_Adelaide</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud lives in Kuching, his alma mater is the University of Adelaide and he belongs to the Parti Pesaka Bumiputera Bersatu. He was succeeded by Adenan Satem who was born under the Japanese Occupation of British Borneo.</lex>
+      <lex comment="good" lid="Id2">University of Adelaide alum and Japanese Occupied British Borneo born Adenan Satem succeeded Parti Pesaka Bumiputera Bersatu's Abdul Taib Mahmud. Mahmud resides in Kuching.</lex>
+      <lex comment="good" lid="Id3">Adenan Satem attended the University of Adelaide and was born in the Japanese occupation of British Borneo. He was succeeded by Abdul Taib Mahmud who belongs to the Parti Pesaka Bumiputera Bersatu and lives in Kuching.</lex>
+    </entry>
+    <entry category="Politician" eid="Id25" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abel_Caballero | placeOfBirth | Galicia_(Spain)</otriple>
+        <otriple>Abel_Caballero | birthPlace | Ponteareas</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | leaderName | Felipe_VI_of_Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abel_Caballero | placeOfBirth | Ponteareas</otriple>
+        <otriple>Abel_Caballero | birthPlace | Galicia_(Spain)</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abel_Caballero | placeOfBirth | Ponteareas</otriple>
+        <otriple>Abel_Caballero | birthPlace | Galicia_(Spain)</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | leaderName | Felipe_VI_of_Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abel_Caballero | placeOfBirth | Galicia_(Spain)</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Abel_Caballero | birthPlace | Ponteareas</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | birthPlace | Galicia_(Spain)</mtriple>
+        <mtriple>Abel_Caballero | birthPlace | Ponteareas</mtriple>
+        <mtriple>Abel_Caballero | nationality | Spain</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Ponteareas, Galicia (Spain), Abel Caballero is a national of Spain. The country where the leader is Felipe VI of Spain and where the language is Spanish.</lex>
+      <lex comment="good" lid="Id2">Abel Caballero was born in Galicia, Ponteareas in Spain. The leader in Spain is Felipe VI and Spanish is the main Language.</lex>
+      <lex comment="good" lid="Id3">The Spanish language is spoken in Spain, where the leader is, Felipe VI of Spain. Abel Caballero is Spanish and was born in Ponteareas, Galicia in Spain.</lex>
+    </entry>
+    <entry category="Politician" eid="Id26" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | office | "Member of theConnecticut Senatefrom the26th District"</otriple>
+        <otriple>Abner_W._Sibal | party | Republican_Party_(United_States)</otriple>
+        <otriple>Abner_W._Sibal | successor | Donald_J._Irwin</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+        <otriple>Abner_W._Sibal | dateOfBirth | "1921-04-11"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | party | Republican_Party_(United_States)</otriple>
+        <otriple>Abner_W._Sibal | successor | Donald_J._Irwin</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+        <otriple>Abner_W._Sibal | birthDate | "1921-04-11"^^xsd:date</otriple>
+        <otriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | office | "Member of theConnecticut Senatefrom the26th District"</otriple>
+        <otriple>Abner_W._Sibal | party | Republican_Party_(United_States)</otriple>
+        <otriple>Abner_W._Sibal | successor | Donald_J._Irwin</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+        <otriple>Abner_W._Sibal | birthDate | "1921-04-11"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"</mtriple>
+        <mtriple>Abner_W._Sibal | party | Republican_Party_(United_States)</mtriple>
+        <mtriple>Abner_W._Sibal | successor | Donald_J._Irwin</mtriple>
+        <mtriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</mtriple>
+        <mtriple>Abner_W._Sibal | birthDate | 1921-04-11</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born Ridgewood, Queens, on 11 - 04 - 1921, Abner W. Sibal was a member of the Republican party of the United States. He worked as a member of the Connecticut Senate from the 26th District, and was succeeded by Donald J. Irwin.</lex>
+      <lex comment="good" lid="Id2">Republican Abner W. Sibal was born in Ridgewood, Queens on November 4th, 1921. He was a member of the Connecticut Senate from the 26th District and was succeeded by Donald J. Irwin.</lex>
+      <lex comment="good" lid="Id3">Abner W Sibal was born in Ridgewood, Queens on 11 April 1921. He was a member of the Republican party of the United States and of the Connecticut Senate from the 26th District before being succeeded by Donald J Irwin.</lex>
+    </entry>
+    <entry category="Politician" eid="Id29" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | party | Republican_Party_(United_States)</otriple>
+        <otriple>Abner_W._Sibal | successor | Marjorie_Farmer</otriple>
+        <otriple>Abner_W._Sibal | deathPlace | Alexandria,_Virginia</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+        <otriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | office | "Member of theConnecticut Senatefrom the26th District"</otriple>
+        <otriple>Abner_W._Sibal | party | Republican_Party_(United_States)</otriple>
+        <otriple>Abner_W._Sibal | successor | Marjorie_Farmer</otriple>
+        <otriple>Abner_W._Sibal | deathPlace | Alexandria,_Virginia</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"</mtriple>
+        <mtriple>Abner_W._Sibal | party | Republican_Party_(United_States)</mtriple>
+        <mtriple>Abner_W._Sibal | successor | Marjorie_Farmer</mtriple>
+        <mtriple>Abner_W._Sibal | deathPlace | Alexandria,_Virginia</mtriple>
+        <mtriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abner W. Sibal was born in Ridgewood, Queens and was a member of the U.S. Republican party. He was a member of the Connecticut Senate from the 26th District and his successor was, Marjorie Farmer. Abner W. Sibal died in Alexandria, Virginia.</lex>
+      <lex comment="good" lid="Id2">Connecticut Senate's 26th District Republican member Abner W. Sibal was succeeded by Marjorie Farmer. Sibal was born in Ridgewood, Queens and died in Alexandria, Virginia.</lex>
+    </entry>
+    <entry category="Politician" eid="Id30" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | deathPlace | New_York_City</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | New_York_City</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Native Americans are an ethnic group in the U.S. one of the nationals of which, was Abraham A. Ribicoff. He was born in the United States, was married to Ruth Ribicoff and died in New York City.</lex>
+      <lex comment="good" lid="Id2">One of the ethnic groups in the United States are the Native Americans. It was in this country that Abraham A Ribicoff was born and became a US National. He was married to Ruth Ribicoff and died in New York City.</lex>
+      <lex comment="good" lid="Id3">American Abraham A. Ribicoff was married to Ruth Ribicoff and he died in New York City. One of the country's ethnic groups is Native Americans.</lex>
+    </entry>
+    <entry category="Politician" eid="Id31" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | ","@en</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"@en</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | New_Britain,_Connecticut</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff was born in New Britain, Connecticut and married to Ruth Ribicoff. Abraham A. Ribicoff died in the United States, where one of the ethnic groups, is, African Americans.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was born in New Britain, Connecticut, was married to Ruth Ribicoff and he died in his native land. African Americans are among the many ethnic groups in the U.S.</lex>
+      <lex comment="good" lid="Id3">Abraham A. Ribicoff was born in New Britain, Connecticut was married to Ruth Ribicoff and died in the United States. The U.S. is home to many ethnic groups, including African Americans.</lex>
+    </entry>
+    <entry category="Politician" eid="Id38" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | "New York City, New York, U.S."@en</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | "New York City, New York, U.S."</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff was born in the United States and died in New York City. He was married to Casey Ribicoff. Native Americans are an ethnic group in the U.S.</lex>
+      <lex comment="good" lid="Id2">American Abraham A. Ribicoff was born in New York City and was married to Casey Ribicoff. Among the ethnic groups who live in the U.S. are Native Americans.</lex>
+    </entry>
+    <entry category="Politician" eid="Id43" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | Connecticut</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | Connecticut</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Connecticut, Abraham A. Ribicoff was an American. Casey Ribicoff was the wife of Abraham A. Ribicoff, who died in the United States. In the United States one of the ethnic groups is the Native Americans.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was from the United States (a country where Native Americans are an ethnic group) and born in Connecticut. He was married to Casey Ribicoff and died in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id49" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Native Americans are an ethnic group in the United States which was the birth place of, Abraham A. Ribicoff. His wife was Casey Ribicoff and he died in New York.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was born in and was a national of the United States. He married Casey Ribicoff and died in New York. Native Americans are one of the ethnic groups in the U.S.</lex>
+      <lex comment="good" lid="Id3">Native Americans are the ethnic group in the United States, the birthplace of Abraham A. Ribicoff. He was married to Casey Ribicoff and died in New York.</lex>
+    </entry>
+    <entry category="Politician" eid="Id53" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Adam_Holloway | birthPlace | "Faversham, Kent, England"@en</otriple>
+        <otriple>Adam_Holloway | office | "for Gravesham"@en</otriple>
+        <otriple>Adam_Holloway | activeYearsStartDate | "2005-05-05"^^xsd:date</otriple>
+        <otriple>Adam_Holloway | branch | Grenadier_Guards</otriple>
+        <otriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | birthPlace | "Faversham, Kent, England"</mtriple>
+        <mtriple>Adam_Holloway | office | Member_of_Parliament_for_Gravesham</mtriple>
+        <mtriple>Adam_Holloway | activeYearsStartDate | 2005-05-05</mtriple>
+        <mtriple>Adam_Holloway | militaryBranch | Grenadier_Guards</mtriple>
+        <mtriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Magdalene College Cambridge alum and Grenadier Guards veteran Adam Holloway was born 05/05/2005 in Faversham, Kent, England. He is the Member of Parliament for Gravesham.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway was born in Faversham Kent, England and began his career on 5th May 2005. His alma mater was Magdalene College in Cambridge. Adam Holloway, was in the Grenadier Guards, in the military and was the Member of Parliament for Gravesham.</lex>
+      <lex comment="good" lid="Id3">Adam Holloway was born in Faversham Kent, England, attended Magdalene College in Cambridge and began his career on May 5th, 2005. He served in the Grenadier Guards and was the MP for Gravesham.</lex>
+    </entry>
+    <entry category="Politician" eid="Id59" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Adam_Holloway | party | Conservative_Party_(UK)</otriple>
+        <otriple>Adam_Holloway | birthPlace | Faversham</otriple>
+        <otriple>Adam_Holloway | activeYearsStartDate | "2005-05-05"^^xsd:date</otriple>
+        <otriple>Adam_Holloway | branch | Grenadier_Guards</otriple>
+        <otriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | party | Conservative_Party_(UK)</mtriple>
+        <mtriple>Adam_Holloway | birthPlace | Faversham</mtriple>
+        <mtriple>Adam_Holloway | activeYearsStartDate | 2005-05-05</mtriple>
+        <mtriple>Adam_Holloway | militaryBranch | Grenadier_Guards</mtriple>
+        <mtriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">UK Conservative Party and Magdalene College in Cambridge alum Adam Holloway was a Grenadier Guard. He was born in Faversham and started his career 05/05/2005.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway, born in Faversham, began his career on 5th May 2005 and served in the Grenadier Guards. A member of the U.K. Conservative Party, Adam Holloway attended Magdalene College, Cambridge.</lex>
+      <lex comment="good" lid="Id3">Magdalene College in Cambridge alum and Grenadier Guard veteran Adam Holloway was born in Faversham. A UK Conservative Party member, his career began 05/05/2005.</lex>
+    </entry>
+    <entry category="Politician" eid="Id63" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | primeminister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | primeMinister | Konstantinos_Mitsotakis</otriple>
+        <otriple>Antonis_Samaras | deputy | Evangelos_Venizelos</otriple>
+        <otriple>Adonis_Georgiadis | birthPlace | Greece</otriple>
+        <otriple>Adonis_Georgiadis | successor | Makis_Voridis</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | inOfficeWhilePrimeMinister | Antonis_Samaras</mtriple>
+        <mtriple>Antonis_Samaras | inOfficeWhilePrimeMinister | Konstantinos_Mitsotakis</mtriple>
+        <mtriple>Antonis_Samaras | hasDeputy | Evangelos_Venizelos</mtriple>
+        <mtriple>Adonis_Georgiadis | birthPlace | Greece</mtriple>
+        <mtriple>Adonis_Georgiadis | successor | Makis_Voridis</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Makis Voridis' successor Adonis Georgiadis (born in Greece and succeeded by Makis Voridis) was in office during the leadership of Prime Minister Antonis Samaras. Samaras' leadership coincided with Prime Minister Konstantinos Mitsotakis' and his deputy was Evangelos Venizelos.</lex>
+      <lex comment="good" lid="Id2">Adonis Georgiadis was born in Greece, served in office at the same time as Antonis Samaras, and was succeeded by Makis Voridis. Samaras had Evangelos Venizelos as a deputy, and was in office when the Prime Minister was Konstantinos Mitsotakis.</lex>
+      <lex comment="good" lid="Id3">Greek born Adonis Georgiadis was in office while Antonis Samaras was Prime Minister and was succeeded by Makis Voridis. Samaras, who had the deputy Evangelos Venizelos, was in office while Konstantinos Mitsotakis was Prime Minister.</lex>
+    </entry>
+    <entry category="Politician" eid="Id69" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leaderName | Mark_Rutte</otriple>
+        <otriple>Agnes_Kant | residence | Doesburg</otriple>
+        <otriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+        <mtriple>Agnes_Kant | residence | Doesburg</mtriple>
+        <mtriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant is a national of the Netherlands which is led by Mark Rutte. She was a resident of Doesburg and a member of the Socialist Party led by Emile Roemer.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant was a national of the Netherlands, led by Mark Rutte, and resided in Doesburg. She was a member of the Socialist Party led by Emile Roemer.</lex>
+      <lex comment="good" lid="Id3">Agnes Kant is a member of the Socialist party in the Netherlands, and was a resident of Doesburg. The leader of the Netherlands is Mark Rutte. Emile Roemer is a leader in the Netherlands Socialist party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id70" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leaderName | Mark_Rutte</otriple>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+        <mtriple>Netherlands | currency | Euro</mtriple>
+        <mtriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Euro is the currency in the Netherlands, the leader of which, is Mark Rutte. A Netherlands national, Agnes Kant is a member of the Socialist Party in the Netherlands which is led by Emile Roemer.</lex>
+      <lex comment="good" lid="Id2">The currency in the Netherlands is the euro and the leader of the Netherlands is Mark Rutte. Agnes Kant, a national of the Netherlands, is a member of the Socialist Party in the Netherlands, the leader of which, is called Emile Roemer.</lex>
+      <lex comment="good" lid="Id3">Mark Rutte is the leader of the Netherlands where the currency is the euro. Agnes Kant is a national of the country and a member of the Socialist Party led by Emile Roemer.</lex>
+    </entry>
+    <entry category="Politician" eid="Id72" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Albert_B._White | birthYear | "1856"^^xsd:gYear</otriple>
+        <otriple>Albert_B._White | deathYear | "1941"^^xsd:gYear</otriple>
+        <otriple>Albert_B._White | dateOfBirth | "1856-09-22"^^xsd:date</otriple>
+        <otriple>Albert_B._White | placeOfDeath | Parkersburg,_West_Virginia</otriple>
+        <otriple>Albert_B._White | dateOfDeath | "1941-07-03"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | birthYear | 1856</mtriple>
+        <mtriple>Albert_B._White | deathYear | 1941</mtriple>
+        <mtriple>Albert_B._White | birthDate | 1856-09-22</mtriple>
+        <mtriple>Albert_B._White | deathPlace | Parkersburg,_West_Virginia</mtriple>
+        <mtriple>Albert_B._White | deathDate | 1941-07-03</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B White was born on 22 September 1856 and died on 3 July 1941 in Parkersburg, West Virginia.</lex>
+      <lex comment="good" lid="Id2">Born on the 22nd of September, 1856, Albert B White died at Parkersburg, West Virginia on 1941-07-03.</lex>
+    </entry>
+    <entry category="Politician" eid="Id76" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Albert_B._White | spouse | Agnes_Ward_White</otriple>
+        <otriple>Albert_B._White | birthPlace | Cleveland</otriple>
+        <otriple>Albert_B._White | deathPlace | Parkersburg,_West_Virginia</otriple>
+        <otriple>Albert_B._White | activeYearsEndDate | "1905-03-04"^^xsd:date</otriple>
+        <otriple>Albert_B._White | activeYearsStartDate | "1901-03-04"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | spouse | Agnes_Ward_White</mtriple>
+        <mtriple>Albert_B._White | birthPlace | Cleveland</mtriple>
+        <mtriple>Albert_B._White | deathPlace | Parkersburg,_West_Virginia</mtriple>
+        <mtriple>Albert_B._White | activeYearsEndDate | 1905-03-04</mtriple>
+        <mtriple>Albert_B._White | activeYearsStartDate | 1901-03-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B. White was born in Cleveland and died in Parkersburg, West Virginia. He was married to Agnes Ward White. He bagan his career on 4th March 1901, and ended it on March 4th 1905.</lex>
+      <lex comment="good" lid="Id2">Albert B White, who was born in Cleveland and married Agnes Ward White, had a career between 4 March 1901 and 4 March 1905. He eventually died at Parkersburg, West Virginia.</lex>
+      <lex comment="good" lid="Id3">Albert B. White, born in Cleveland and died in Parkersburg West Virginia, was married to Agnes Ward White. He started his career 03/04/1901 and retired 03/04/1905.</lex>
+    </entry>
+    <entry category="Politician" eid="Id81" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Albert_B._White | spouse | Agnes_Ward_White</otriple>
+        <otriple>Albert_B._White | successor | William_M._O._Dawson</otriple>
+        <otriple>Albert_B._White | office | "Governor of West Virginia"@en</otriple>
+        <otriple>Albert_B._White | activeYearsEndDate | "1905-03-04"^^xsd:date</otriple>
+        <otriple>Albert_B._White | activeYearsStartDate | "1901-03-04"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | spouse | Agnes_Ward_White</mtriple>
+        <mtriple>Albert_B._White | successor | William_M._O._Dawson</mtriple>
+        <mtriple>Albert_B._White | office | "Governor of West Virginia"</mtriple>
+        <mtriple>Albert_B._White | activeYearsEndDate | 1905-03-04</mtriple>
+        <mtriple>Albert_B._White | activeYearsStartDate | 1901-03-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B White, who was married to Agnes Ward White, had a career between 4 March 1901 and 4 March 1905. He was the Governor of West Virginia and his successor was William M O Dawson.</lex>
+      <lex comment="good" lid="Id2">Governor of West Virginia Albert B. White began his career 03/04/1901 and retired 03/04/1905, he was succeeded by William M.O. Dawson and married to Agnes Ward White.</lex>
+      <lex comment="good" lid="Id3">Agnes Ward White was the spouse of Albert B. White, who worked as the Governor of West Virginia. He started his career on March 4, 1901 and finished it on, March 4th, 1905. The successor to Albert B. White was William M.O. Dawson.</lex>
+    </entry>
+    <entry category="Politician" eid="Id84" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Albert_B._White | successor | William_M._O._Dawson</otriple>
+        <otriple>Albert_B._White | dateOfBirth | "1856-09-22"^^xsd:date</otriple>
+        <otriple>Albert_B._White | birthPlace | Cleveland</otriple>
+        <otriple>Albert_B._White | activeYearsEndDate | "1905-03-04"^^xsd:date</otriple>
+        <otriple>Albert_B._White | activeYearsStartDate | "1901-03-04"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | successor | William_M._O._Dawson</mtriple>
+        <mtriple>Albert_B._White | birthDate | 1856-09-22</mtriple>
+        <mtriple>Albert_B._White | birthPlace | Cleveland</mtriple>
+        <mtriple>Albert_B._White | activeYearsEndDate | 1905-03-04</mtriple>
+        <mtriple>Albert_B._White | activeYearsStartDate | 1901-03-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born on 22nd September 1856 in Cleveland, Albert B White's career began on March 4th 1901 and ended on March 4th 1905. His successor was William M O Dawson.</lex>
+      <lex comment="good" lid="Id2">Albert B. White, born 09/22/1856 in Cleveland, began his career 03/04/1901 and retired 03/04/1905. His successor was William M. O. Dawson.</lex>
+      <lex comment="good" lid="Id3">Albert B White was born in Cleveland on 22 September 1856. His career began on 4 March 1901 and ended on 4 March 1905 when he was succeeded by William M O Dawson.</lex>
+    </entry>
+    <entry category="Politician" eid="Id86" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | deathPlace | Doña_Ana_County,_New_Mexico</otriple>
+        <otriple>Albert_Jennings_Fountain | placeOfDeath | United_States</otriple>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York</otriple>
+        <otriple>Albert_Jennings_Fountain | dateOfDeath | "1896-02-01"^^xsd:date</otriple>
+        <otriple>Albert_Jennings_Fountain | placeOfBirth | Staten_Island</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | Doña_Ana_County,_New_Mexico</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | United_States</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathDate | 1896-02-01</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | Staten_Island</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain was born in Staten Island, New York and did on 1 February 1896 in Dona Ana County, New Mexico, United States.</lex>
+      <lex comment="good" lid="Id2">Born Staten Island, New York, Albert Jennings Fountain died, on 1896-02-01, in Dona Ana County, New Mexico, in the United States.</lex>
+      <lex comment="good" lid="Id3">Albert Jennings Fountain was born in Staten Island, New York. He died on 1 February 1896 in Dona Ana County, New Mexico, US.</lex>
+    </entry>
+    <entry category="Politician" eid="Id87" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | deathPlace | New_Mexico_Territory</otriple>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York_City</otriple>
+        <otriple>Albert_Jennings_Fountain | placeOfDeath | United_States</otriple>
+        <otriple>Albert_Jennings_Fountain | dateOfDeath | "1896-02-01"^^xsd:date</otriple>
+        <otriple>Albert_Jennings_Fountain | placeOfBirth | Staten_Island</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | placeOfDeath | New_Mexico_Territory</otriple>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York_City</otriple>
+        <otriple>Albert_Jennings_Fountain | deathPlace | United_States</otriple>
+        <otriple>Albert_Jennings_Fountain | dateOfDeath | "1896-02-01"^^xsd:date</otriple>
+        <otriple>Albert_Jennings_Fountain | placeOfBirth | Staten_Island</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | New_Mexico_Territory</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York_City</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | United_States</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathDate | 1896-02-01</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | Staten_Island</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">New York City born (in Staten Island), Albert Jennings Fountain died in the United States, on 1896-02-01, in the New Mexico Territory.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was born in New York City, U.S.A. on Staten Island. He died in the New Mexico Territory of the United States.</lex>
+      <lex comment="good" lid="Id3">Albert Jennings Fountain was born in Staten Island, New York City and died on 1896-02-01 in the New Mexico Territory, USA.</lex>
+    </entry>
+    <entry category="Politician" eid="Id91" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Buenos_Aires | governingBody | Buenos_Aires_City_Legislature</otriple>
+        <otriple>Alberto_Teisaire | nationality | Argentina</otriple>
+        <otriple>Argentina | leaderName | Gabriela_Michetti</otriple>
+        <otriple>Argentina | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Buenos_Aires | governingBody | Buenos_Aires_City_Legislature</mtriple>
+        <mtriple>Alberto_Teisaire | nationality | Argentina</mtriple>
+        <mtriple>Argentina | leader | Gabriela_Michetti</mtriple>
+        <mtriple>Argentina | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">They speak Spanish in Argentina, the country which is led by Gabriela Michetti and where Alberto Teisaire was from. Alberto Teisaire's place of death was Buenos Aires, which is governed by the Buenos Aires City Legislature.</lex>
+      <lex comment="good" lid="Id2">The language spoken in Argentina is Spanish and the leader is Gabriela Michetti. Alberto Teisaire was an Argentinian who died in Buenos Aires where the governing body is the Buenos Aires City Legislature.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire died in Buenos Aires which is governed by the Buenos Aires City Legislature. Argentina, is where they speak Spanish, and is led by Gabriela Michetti.</lex>
+    </entry>
+    <entry category="Politician" eid="Id93" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Buenos_Aires | leaderName | Diego_Santilli</otriple>
+        <otriple>Juan_Perón | spouse | Eva_Perón</otriple>
+        <otriple>Alberto_Teisaire | party | Justicialist_Party</otriple>
+        <otriple>Alberto_Teisaire | president | Juan_Perón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Buenos_Aires | leader | Diego_Santilli</mtriple>
+        <mtriple>Juan_Perón | spouse | Eva_Perón</mtriple>
+        <mtriple>Alberto_Teisaire | party | Justicialist_Party</mtriple>
+        <mtriple>Alberto_Teisaire | inOfficeWhilePresident | Juan_Perón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire, who died in Buenos Aires, belonged to the Justicialist Party and was in office while Juan Perón was president. Peron was married to Eva Peron and Diego Santilli was the leader of Buenos Aires.</lex>
+      <lex comment="good" lid="Id2">A member of the Justicialist Party, Alberto Teisaire, was in office while Juan Perón (spouse, Eva Peron) was president. Alberto Teisaire's place of death was Buenos Aires, where the leader is, Diego Santilli.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire belonged to the Justicialist Party and was in office while Juan Perón, the husband of Eva Peron, was president. Teisaire died in Buenos Aires where Diego Santilli is leader.</lex>
+    </entry>
+    <entry category="Politician" eid="Id99" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfDeath | Styria</otriple>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Tyrol_(state)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | deathPlace | Styria</mtriple>
+        <mtriple>Alfons_Gorbach | party | Austrian_People's_Party</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Austria</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach, a member of the Austrian People's Party, was born in Imst in the state of Tyrol. He died in Styria, Austria.</lex>
+      <lex comment="good" lid="Id2">Born in Imst, in the state of Tyrol, Alfons Gorbach, was a politician from the Austrian People's Party, who died in Styria.</lex>
+      <lex comment="good" lid="Id3">Alfons Gorbach's birthplace was Imst in the state of Tyrol. He was a member of the Austrian People's Party and died in Styria, Austria.</lex>
+    </entry>
+    <entry category="Politician" eid="Id100" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Styria</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Austria</otriple>
+        <otriple>Alfons_Gorbach | placeOfDeath | Graz</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfDeath | Styria</otriple>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Austria</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfDeath | Styria</otriple>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Austria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | deathPlace | Styria</mtriple>
+        <mtriple>Alfons_Gorbach | party | Austrian_People's_Party</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Graz</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Austria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach, born in Imst, Austria, was a politician from the Austrian People's Party, and died in Graz, in Styria.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach: was born in Imst, Austria, was a member of the Austrian People's Party, and died in Graz, in Styria.</lex>
+      <lex comment="good" lid="Id3">Alfons Gorbach was born in Imst, Austria. He died in Styria, Graz. He was a member of the Austrian People's party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id102" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+        <otriple>Alfons_Gorbach | placeOfDeath | Austria</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+        <otriple>Alfons_Gorbach | placeOfDeath | Austria</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Tyrol_(state)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | party | Austrian_People's_Party</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Austria</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Graz</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A member of the Austrian People's Party, Alfons Gorbach was born in Imst (Tyrol) and died in Graz (Austria).</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach, was born in Imst, in the state, Tyroland was a politician from the Austrian People's Party. He died in Graz, in Austria.</lex>
+      <lex comment="good" lid="Id3">Alfons Gorbach was born in Imst in the County of Tyrol. He died in Graz, Austria and during his life was a member of the Austrian People's Party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id104" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</otriple>
+        <otriple>Alfred_Moore_Scales | almaMater | University_of_North_Carolina_at_Chapel_Hill</otriple>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</otriple>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</otriple>
+        <otriple>Alfred_Moore_Scales | almaMater | University_of_North_Carolina_at_Chapel_Hill</otriple>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</mtriple>
+        <mtriple>Alfred_Moore_Scales | almaMater | University_of_North_Carolina_at_Chapel_Hill</mtriple>
+        <mtriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</mtriple>
+        <mtriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Democrat Alfred Moore Scales was Governor of North Carolina and was born in Reidsville, North Carolina. He attended the University of North Carolina in Chapel Hill and was succeeded by Daniel Gould Fowle.</lex>
+      <lex comment="good" lid="Id2">Born in Reidsville, North Carolina, Alfred Moore Scales, was Governor of North Carolina. He was a member of the U.S. Democratic Party and was succeeded by Daniel Gould Fowle. The alma mater of Alfred Moore Scales was the University of North Carolina at Chapel Hill.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales, who was born in Reidsville, North Carolina, graduated from the University of North Carolina at Chapel Hill and is a member of the Democratic Party. He became governor of North Carolina and was succeeded by Daniel Gould Fowle.</lex>
+    </entry>
+    <entry category="Politician" eid="Id105" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | activeYearsEndDate | "1857-03-03"^^xsd:date</otriple>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | activeYearsEndDate | 1857-03-03</mtriple>
+        <mtriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</mtriple>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+        <mtriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Vermont's 3rd Congressional District representative Alvah Sabin was born in Vermont (largest city: Burlington) and died in Sycamore, Illinois. He retired 03/03/1857.</lex>
+      <lex comment="good" lid="Id2">Vermont native Alvah Sabin represented the State's 3rd Congressional District and he died in Sycamore, Illinois after ending his career on March 3rd, 1857. Vermont's largest city is Burlington.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin represented Vermont's 3rd Congressional District and his career ended on March 3rd 1857. He was from Vermont, where the largest city is Burlington and he died in Sycamore, Illinois.</lex>
+    </entry>
+    <entry category="Politician" eid="Id107" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | activeYearsStartDate | "1853-03-04"^^xsd:date</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+        <otriple>Sycamore,_Illinois | region | DeKalb_County,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | activeYearsStartDate | 1853-03-04</mtriple>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+        <mtriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</mtriple>
+        <mtriple>Sycamore,_Illinois | region | DeKalb_County,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin started active service on 1853-03-04. He is from Vermont, where the largest city is Burlington. He died in Sycamore, which is located in DeKalb County, Illinois.</lex>
+      <lex comment="good" lid="Id2">Vermont (largest city: Burlington) born Alvah Sabin started active duty 03/04/1853. He died in Sycamore, Dekalb County, Illinois.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin active duties began 03/04/1853. He was born in Vermont and died in Sycamore, DeKalb County. Illinois. Burlington is Vermont's largest city.</lex>
+    </entry>
+    <entry category="Politician" eid="Id108" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</otriple>
+        <otriple>Alvah_Sabin | activeYearsEndDate | "1857-03-03"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | office | "Secretary of State of Vermont"</otriple>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | activeYearsEndDate | "1857-03-03"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</mtriple>
+        <mtriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+        <mtriple>Alvah_Sabin | activeYearsEndDate | 1857-03-03</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin was born in Georgia, Vermont. He represented Vermont's 3rd Congressional District and became the Secretary of State before ending his career on 3 March 1857.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin was born in Georgia, Vermont and worked as the Secretary of State of Vermont. He represented Vermont's 3rd Congressional District and his career ended on March 3rd 1857.</lex>
+      <lex comment="good" lid="Id3">Vermont's Secretary of State and 3rd Congressional District representative Alvah Sabin was born in Georgia, Vermont. He retired 03/03/1857.</lex>
+    </entry>
+    <entry category="Politician" eid="Id110" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Alvah_Sabin | successor | Homer_Elihu_Royce</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | office | "Secretary of State of Vermont"</otriple>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Alvah_Sabin | successor | Homer_Elihu_Royce</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</mtriple>
+        <mtriple>Alvah_Sabin | successor | Homer_Elihu_Royce</mtriple>
+        <mtriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin, born Georgia, Vermont, worked as the Secretary of State of Vermont and represented the state's third Congressional District. He died in Sycamore, Illinois and was succeeded by Homer Elihu Royce.</lex>
+      <lex comment="good" lid="Id2">Homer Elihu Royce was the successor to Alvah Sabin, who worked as the Secretary of State of Vermont and represented Vermont's 3rd Congressional District. Alvah Sabin was born in Georgia, Vermont and died in Sycamore, Illinois.</lex>
+      <lex comment="good" lid="Id3">Vermont Secretary of State and 3rd Congressional District representative Alvah Sabin was born in Georgia, Vermont and died in Sycamore, Illinois. He was succeeded by Homer Elihu Royce.</lex>
+    </entry>
+    <entry category="Politician" eid="Id111" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Alvah_Sabin | successor | Homer_Elihu_Royce</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | office | "Secretary of State of Vermont"</otriple>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Alvah_Sabin | successor | Homer_Elihu_Royce</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</mtriple>
+        <mtriple>Alvah_Sabin | successor | Homer_Elihu_Royce</mtriple>
+        <mtriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Homer Elihu Royce was the successor to Alvah Sabin, who born in Georgia, Vermont. His stae was Vermont, and he worked as the Secretary of State of Vermont. Alvah Sabin represented Vermont's 3rd Congressional District and was succeeded by, Homer Elihu Royce.</lex>
+      <lex comment="good" lid="Id2">State of Vermont secretary and 3rd Congressional District representative Alvah Sabin preceded Homer Elihu Royce. Sabin was born in Georgia, Vermont.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin was born in Georgia, Vermont and represented Vermont's 3rd Congressional District becoming Secretary of State. He was succeeded by Homer Elihu Royce.</lex>
+    </entry>
+    <entry category="Politician" eid="Id117" shape="(X (X (X)) (X (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>American_Civil_War | commander | Abraham_Lincoln</otriple>
+        <otriple>Alfred_Moore_Scales | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Alfred_Moore_Scales | battles | Battle_of_Fredericksburg</otriple>
+        <otriple>Battle_of_Fredericksburg | isPartOfMilitaryConflict | American_Civil_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Civil_War | commander | Abraham_Lincoln</mtriple>
+        <mtriple>Alfred_Moore_Scales | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Alfred_Moore_Scales | battle | Battle_of_Fredericksburg</mtriple>
+        <mtriple>Battle_of_Fredericksburg | isPartOfMilitaryConflict | American_Civil_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Native Americans are one of the ethnic groups in the United States, which is where Alfred Moore Scales was from. Alfred Moore Scales fought in the Battle of Fredericksburg, which was part of the American Civil War military conflict. A commander in the American Civil War was Abraham Lincoln.</lex>
+      <lex comment="good" lid="Id2">The battle of Fredericksburg was part of the American Civil War military conflict while Abraham Lincoln was a commander. One of the participants in the battle was Alfred Moore Scales who lived in the United States which has the Native Americans as an ethnic group.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales was an american who fought in the Battle of Fredericksburg in the American Civil War, a war in which Abraham Lincoln was a commander. Native Americans are one of the ethnic groups in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id123" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Austria-Hungary</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+        <otriple>Austria | language | Austrian_German</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austria | leader | Doris_Bures</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Austria-Hungary</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+        <mtriple>Austria | language | Austrian_German</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Austria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was born in Imst in Austria-Hungary. He died in Austria. The leader of Austria is Doris Bures and the language of Austria is Austrian German.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach was born in Imst, which was part of Austria-Hungary. He died in Austria, where Doris Bures is the leader and Austrian German is the language spoken.</lex>
+      <lex comment="good" lid="Id3">Doris Bures is a leader in Austria, where the language is Austrian German. Alfons Gorbach was born in Imst, in Austria-Hungary and died in Austria.</lex>
+    </entry>
+    <entry category="Politician" eid="Id127" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Tyrol_(state)</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Austria | language | Austrian_German</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</otriple>
+        <otriple>Austria | language | Austrian_German</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austria | leader | Doris_Bures</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+        <mtriple>Austria | language | Austrian_German</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Austria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was born in Imst in the state of Tyrol. He died in Austria which is led by Doris Bures and uses the Austrian german language.</lex>
+      <lex comment="good" lid="Id2">Doris Bures is the leader of Austria where the language is Austrian German. Alfons Gorbach, who was born in Imst in the state of Tyrol, died in the country.</lex>
+      <lex comment="good" lid="Id3">Austrian German is the language in Austria, the leader of which is Doris Bures. Alfons Gorbach's birthplace was Imst, in the state of Tyrol and his place of death was in Austria.</lex>
+    </entry>
+    <entry category="Politician" eid="Id130" shape="(X (X (X)) (X (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Battle_of_Chancellorsville | isPartOfMilitaryConflict | American_Civil_War</otriple>
+        <otriple>Alfred_Moore_Scales | battles | Battle_of_Chancellorsville</otriple>
+        <otriple>American_Civil_War | commander | Abraham_Lincoln</otriple>
+        <otriple>Alfred_Moore_Scales | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Battle_of_Chancellorsville | isPartOfMilitaryConflict | American_Civil_War</mtriple>
+        <mtriple>Alfred_Moore_Scales | battle | Battle_of_Chancellorsville</mtriple>
+        <mtriple>American_Civil_War | commander | Abraham_Lincoln</mtriple>
+        <mtriple>Alfred_Moore_Scales | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales came from the United States, where Native Americans are one of the ethnic groups. Alfred Moore Scales took part in the Battle of Chancellorsville, part of the American Civil War conflict, during which, Abraham Lincoln was a commander.</lex>
+      <lex comment="good" lid="Id2">Native Americans are an ethnic group in the United States, the country where Alfred Moore Scales lived. Alfred Moore Scales took part in the Battle of Chancellorsville, part of the American Civil War conflict. A commander in the American Civil War was Abraham Lincoln.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales came from the United States, where one of the ethnic groups are Native Americans. Alfred Moore Scales took part in the Battle of Chancellorsville, which was part of the American Civil War conflict. Abraham Lincoln was a commander in the American Civil War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id133" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Juan_Perón | party | Labour_Party_(Argentina)</otriple>
+        <otriple>Alberto_Teisaire | successor | Isaac_Rojas</otriple>
+        <otriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</otriple>
+        <otriple>Alberto_Teisaire | office | List_of_Provisional_Presidents_of_Argentine_Senate</otriple>
+        <otriple>Alberto_Teisaire | president | Juan_Perón</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Juan_Perón | party | Labour_Party_(Argentina)</otriple>
+        <otriple>Alberto_Teisaire | office | "Provisional President of the Argentine Senate"</otriple>
+        <otriple>Alberto_Teisaire | successor | Isaac_Rojas</otriple>
+        <otriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</otriple>
+        <otriple>Alberto_Teisaire | president | Juan_Perón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Juan_Perón | party | Labour_Party_(Argentina)</mtriple>
+        <mtriple>Alberto_Teisaire | office | "Provisional President of the Argentine Senate"</mtriple>
+        <mtriple>Alberto_Teisaire | successor | Isaac_Rojas</mtriple>
+        <mtriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</mtriple>
+        <mtriple>Alberto_Teisaire | inOfficeWhilePresident | Juan_Perón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire, born in Mendoza, Argentina, was in office while Juan Peron, a member of the Labour Party in Argentina, was President. Alberto Teisaire worked as a Provisional President of the Argentine Senate and Isaac Rojas was his the successor.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire, born in Mendoza in Argentina, worked as the Provisional President of the Argentine Senate. He was in office while Juan Peron, a member of the Labour Party, was President. Teisaire was succeeded by Isaac Rojas.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire, who was born in Mendoza, Argentina, worked as a Provisional President of the Argentine Senate while Labour Party member Juan Perón was President. Teisaire was succeeded in office by Isaac Rojas.</lex>
+    </entry>
+    <entry category="Politician" eid="Id138" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Ab_Klink | birthPlace | Stellendam</otriple>
+        <otriple>Ab_Klink | almaMater | "Leiden University"@en</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Ab_Klink | almaMater | Law</otriple>
+        <otriple>Ab_Klink | birthPlace | Stellendam</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Ab_Klink | almaMater | Leiden_University</otriple>
+        <otriple>Ab_Klink | birthPlace | Stellendam</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Netherlands | currency | Euro</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Stellendam</mtriple>
+        <mtriple>Ab_Klink | almaMater | Leiden_University</mtriple>
+        <mtriple>Ab_Klink | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Euro is the currency of the Netherlands, the leader of which, is Mark Rutte. From the Netherlands, Ab Klink was born in Stellendam and attended Leiden University.</lex>
+    </entry>
+    <entry category="Politician" eid="Id141" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Nigerian_Air_Force | aircraftTrainer | Aermacchi_MB-339</otriple>
+        <otriple>Abdulsalami_Abubakar | vicePresident | Mike_Akhigbe</otriple>
+        <otriple>Mike_Akhigbe | predecessor | Oladipo_Diya</otriple>
+        <otriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Air_Force</otriple>
+        <otriple>Mike_Akhigbe | successor | Atiku_Abubakar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Nigerian_Air_Force | trainerAircraft | Aermacchi_MB-339</mtriple>
+        <mtriple>Abdulsalami_Abubakar | inOfficeWhileVicePresident | Mike_Akhigbe</mtriple>
+        <mtriple>Mike_Akhigbe | predecessor | Oladipo_Diya</mtriple>
+        <mtriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Air_Force</mtriple>
+        <mtriple>Mike_Akhigbe | successor | Atiku_Abubakar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdulsalami Abubakar served in the Nigerian Air Force which uses the Aermacchi MB-339 as a trainer aircraft. The Vice President when Abubakar was in office was Mike Akhigbe who took over from Oladipo Diya and was later succeeded by Atiku Abubakar.</lex>
+      <lex comment="good" lid="Id2">Abdulsalami Abubakar was a member of the Nigerian Air Force where they use Aermacchi MB-339 as a trainer aircraft. He was in office while Mike Akhigbe was Vice President whose predecessor was Oladipo Diya and successor was Atiku Abubakar.</lex>
+      <lex comment="good" lid="Id3">The Nigerian Air Force uses training aircraft Aermacchi MB-339 and includes Abdulsalami Abubakar as a veteran. Abubaka held office during Vice President Mike Akhigbe's leadership. Akhigbe's was preceded by Oladipo Diya and succeeded Atiku Abubakar.</lex>
+    </entry>
+    <entry category="Politician" eid="Id145" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Abel_Caballero | birthPlace | Ponteareas</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | leaderName | Felipe_VI_of_Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Abel_Caballero | placeOfBirth | Ponteareas</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Abel_Caballero | birthPlace | Ponteareas</otriple>
+        <otriple>Abel_Caballero | nationality | Spain</otriple>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | currency | Euro</mtriple>
+        <mtriple>Abel_Caballero | birthPlace | Ponteareas</mtriple>
+        <mtriple>Abel_Caballero | nationality | Spain</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Spaniard Abel Caballero was born in Ponteareas. The country uses the Euro as its currency, Spanish is the spoken language and its leader is Felipe VI.</lex>
+      <lex comment="good" lid="Id2">The Euro is the currency of, and Spanish is the main language of, Spain, which is led by Felipe VI of Spain. Spanish, Abel Caballero was born in Ponteareas.</lex>
+      <lex comment="good" lid="Id3">Abel Caballero was born in Ponteareas, Spain, where the leader is Felipe VI. The main language used in Spain is Spanish, and euro is the currency.</lex>
+    </entry>
+    </entries>
+</benchmark>

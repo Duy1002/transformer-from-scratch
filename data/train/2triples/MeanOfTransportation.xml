@@ -1,0 +1,852 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="MeanOfTransportation" eid="Id2" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>1955_Dodge | engine | 230</otriple>
+        <otriple>1955_Dodge | bodyStyle | Hardtop</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1955_Dodge | engine | 230 (cubic inches)</mtriple>
+        <mtriple>1955_Dodge | bodyStyle | Hardtop</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 1955 Dodge has a hardtop and it engine is 230 cubic inches.</lex>
+      <lex comment="good" lid="Id2">The 1955 Dodge, has an engine size of 230 cubic inches and a hardtop.</lex>
+      <lex comment="good" lid="Id3">The engine size in the 1955 Dodge is 230 cubic inches and the vehicle has a hardtop.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id6" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>1955_Dodge | engine | 1955_Dodge__5</otriple>
+        <otriple>1955_Dodge | aka | "Dodge Coronet"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1955_Dodge | engine | V8_engine</mtriple>
+        <mtriple>1955_Dodge | alternativeName | "Dodge Coronet"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dodge Coronet is the alternative name for the 1955 Dodge which has a V8 engine.</lex>
+      <lex comment="good" lid="Id2">The 1955 Dodge, also named the Dodge Coronet, has a V8 engine.</lex>
+      <lex comment="good" lid="Id3">The 1955 Dodge has a V8 engine and is also named the Dodge Coronet.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id8" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>1955_Dodge | engine | 1955_Dodge__5</otriple>
+        <otriple>1955_Dodge | bodyStyle | Sedan_(automobile)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1955_Dodge | engine | V8_engine</mtriple>
+        <mtriple>1955_Dodge | bodyStyle | Sedan_(automobile)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 1955 Dodge is a sedan with a V8 engine.</lex>
+      <lex comment="good" lid="Id2">The 1955 Dodge is a sedan type vehicle that has a V8 engine.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id14" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>1955_Dodge | relatedMeanOfTransportation | Plymouth_Plaza</otriple>
+        <otriple>Plymouth_Plaza | manufacturer | Plymouth_(automobile)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1955_Dodge | relatedMeanOfTransportation | Plymouth_Plaza</mtriple>
+        <mtriple>Plymouth_Plaza | manufacturer | Plymouth_(automobile)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1955 Dodge and Plymouth Plaza, made by Plymouth, are related kinds of transportation.</lex>
+      <lex comment="good" lid="Id2">The Plymouth Plaza was manufactured by Plymouth and is a related kind of transport to the 1955 Dodge.</lex>
+      <lex comment="good" lid="Id3">The 1955 Dodge and the Plymouth Plaza are both cars.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id18" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>A-Rosa_Luna | topSpeed | "24.0"^^xsd:double</otriple>
+        <otriple>A-Rosa_Luna | shipDisplacement | "1850.0"^^&lt;http://dbpedia.org/datatype/tonne&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>A-Rosa_Luna | shipDisplacement | 1.85e+09</otriple>
+        <otriple>A-Rosa_Luna | topSpeed | "24.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A-Rosa_Luna | shipDisplacement | 1850.0 (tonnes)</mtriple>
+        <mtriple>A-Rosa_Luna | topSpeed | 24.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A-Rosa Luna has a ship displacement of 1850 tonnes and a top speed of 24.0.</lex>
+      <lex comment="good" lid="Id2">The A-Rosa Luna weighs 1850 tonnes and has a top speed of 24.0.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id22" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>AIDAluna | owner | AIDA_Cruises</otriple>
+        <otriple>AIDA_Cruises | location | Rostock</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AIDA_Cruises | location | Rostock</otriple>
+        <otriple>AIDAluna | shipOwner | AIDA_Cruises</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDA_Cruises | location | Rostock</mtriple>
+        <mtriple>AIDAluna | owner | AIDA_Cruises</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AIDA Cruises are located at Rostock and are the owners of the AIDAluna.</lex>
+      <lex comment="good" lid="Id2">AIDA Cruises, who own AIDAluna, are found at Rostock.</lex>
+      <lex comment="good" lid="Id3">The owner of AIDAluna is AIDA Cruise which is located in Rostock.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id23" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>AIDA_Cruises | location | Rostock</otriple>
+        <otriple>AIDAstella | shipOperator | AIDA_Cruises</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AIDAstella | operator | AIDA_Cruises</otriple>
+        <otriple>AIDA_Cruises | location | Rostock</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDA_Cruises | location | Rostock</mtriple>
+        <mtriple>AIDAstella | operator | AIDA_Cruises</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The operator of AIDAstella is AIDA Cruises, they are located at Rostock.</lex>
+      <lex comment="good" lid="Id2">The ship AIDAstella is operated by AIDA Cruises, who are located at Rostock.</lex>
+      <lex comment="good" lid="Id3">AIDA Cruises is in Rostock and operates the ship AIDAstella.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id27" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AIDAluna | maidenVoyage | "2009-03-22"^^xsd:date</otriple>
+        <otriple>AIDAluna | MeanOfTransportation/length | "252000.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AIDAluna | shipMaidenVoyage | "2009-03-22"^^xsd:date</otriple>
+        <otriple>AIDAluna | MeanOfTransportation/length | "252000.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDAluna | maidenVoyage | 2009-03-22</mtriple>
+        <mtriple>AIDAluna | length | 252000.0 (millimetres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDAluna is 252m long andhad its maiden voyage on March 22 2009.</lex>
+      <lex comment="good" lid="Id2">The AIDAluna is 252 metres long and had its maiden voyage on 22 March 2009.</lex>
+      <lex comment="good" lid="Id3">The AIDAluna, 252000.0 millimetres long, had her first voyage on March 22, 2009.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id33" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AIDAstella | MeanOfTransportation/length | "253260.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+        <otriple>AIDAstella | activeYearsStartDate | "2013-03-17"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDAstella | length | 253260.0 (millimetres)</mtriple>
+        <mtriple>AIDAstella | activeYearsStartDate | 2013-03-17</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDAstella, which is 253260.0 millimetres in length, began service on March 17th 2013.</lex>
+      <lex comment="good" lid="Id2">The AIDAstella service began on March 17th 2013 and is 253260.0 mms in length.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id35" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AIDAstella | shipClass | "Sphinx-class cruise ship"@en</otriple>
+        <otriple>AIDAstella | MeanOfTransportation/length | "253260.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDAstella | shipClass | "Sphinx-class cruise ship"</mtriple>
+        <mtriple>AIDAstella | length | 253260.0 (millimetres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AIDAstella is a "Sphinx-class" cruise ship 253260.0 millimetres in length.</lex>
+      <lex comment="good" lid="Id2">AIDAstella is a "Sphinx-class" cruise ship and is 253260.0 mms in length.</lex>
+      <lex comment="good" lid="Id3">The AIDAstella, which is 253260.0 millimetres long, is a Sphinx-class cruise ship.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id40" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>ALCO_RS-3 | builder | American_Locomotive_Company</otriple>
+        <otriple>ALCO_RS-3 | enginetype | V12_engine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ALCO_RS-3 | builder | American_Locomotive_Company</mtriple>
+        <mtriple>ALCO_RS-3 | engine | V12_engine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The ALCO RS-3 has a V12 engine and was built by the American Locomotive Company.</lex>
+      <lex comment="good" lid="Id2">The American Locomotive Company built the ALCO RS-3 with a V12 engine.</lex>
+      <lex comment="good" lid="Id3">The ALCO RS-3 has a V12 engine and is built by the American Locomotive Company.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id45" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>ALCO_RS-3 | builder | American_Locomotive_Company</otriple>
+        <otriple>American_Locomotive_Company | locationCountry | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ALCO_RS-3 | builder | American_Locomotive_Company</mtriple>
+        <mtriple>American_Locomotive_Company | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The ALCO RS-3 was built by the American Locomotive Company which is located in the U.S.</lex>
+      <lex comment="good" lid="Id2">The American Locomotive Company which is located in the US, built the ALCO RS-3.</lex>
+      <lex comment="good" lid="Id3">The builder of the ALCO RS-3 is the American Locomotive Company, the location of which is the U.S.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id51" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>ALV_X-1 | countryOrigin | United_States</otriple>
+        <otriple>United_States | demonym | Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ALV_X-1 | countryOrigin | United_States</mtriple>
+        <mtriple>United_States | demonym | Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ALV X-1 came from the United States where Americans live.</lex>
+      <lex comment="good" lid="Id2">The country of origin of the ALV X-1 is the United States, where Americans live.</lex>
+      <lex comment="good" lid="Id3">The Americans live in the United States which is where the ALV X-1 originates.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id57" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>ALV_X-1 | manufacturer | Alliant_Techsystems</otriple>
+        <otriple>Alliant_Techsystems | product | XM25_CDTE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ALV_X-1 | manufacturer | Alliant_Techsystems</mtriple>
+        <mtriple>Alliant_Techsystems | product | XM25_CDTE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alliant Techsystems produces the ALV X-1 and the XM25 CDTE.</lex>
+      <lex comment="good" lid="Id2">Alliant Techsystems produces the XM25 CDTE and makes the ALV X-1.</lex>
+      <lex comment="good" lid="Id3">The ALV X-1 was manufactured by Alliant Techsystems, who produce the XM25 CDTE.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id58" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>ALV_X-1 | launches | 1</otriple>
+        <otriple>ALV_X-1 | MeanOfTransportation/diameter | "1.524"^^&lt;http://dbpedia.org/datatype/metre&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>ALV_X-1 | MeanOfTransportation/diameter | "1.524"^^&lt;http://dbpedia.org/datatype/metre&gt;</otriple>
+        <otriple>ALV_X-1 | totalLaunches | "1"^^xsd:nonNegativeInteger</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>ALV_X-1 | diameter | "5.0"^^&lt;http://dbpedia.org/datatype/foot&gt;</otriple>
+        <otriple>ALV_X-1 | totalLaunches | "1"^^xsd:nonNegativeInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ALV_X-1 | totalLaunches | 1</mtriple>
+        <mtriple>ALV_X-1 | diameter | 1.524 (metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The ALV X-1 rocket had a total of one launch and a diameter of 1.524 metres.</lex>
+      <lex comment="good" lid="Id2">The 1.524m wide rocke ALV X-1 has been launched once.</lex>
+      <lex comment="good" lid="Id3">The ALV X-1 rocket has a diameter of 1.524 metres and was launched once.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id61" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AMC_Matador | assembly | Kenosha,_Wisconsin</otriple>
+        <otriple>AMC_Matador | modelYears | 1971</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AMC_Matador | assembly | Kenosha,_Wisconsin</mtriple>
+        <mtriple>AMC_Matador | modelYears | 1971</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AMC Matador includes the model year of 1971 and was assembled in Kenosha, Wisconsin.</lex>
+      <lex comment="good" lid="Id2">The AMC Matador model was manufactured during 1971 and was assembled in Kenosha, Wisconsin.</lex>
+      <lex comment="good" lid="Id3">The AMC Matador model was manufactured during 1971 and assembled on the line at Kenosha, Wisconsin.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id66" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AMC_Matador | assembly | Thames,_New_Zealand</otriple>
+        <otriple>AMC_Matador | modelYears | 1971</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AMC_Matador | assembly | Thames,_New_Zealand</mtriple>
+        <mtriple>AMC_Matador | modelYears | 1971</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1971 is one of the model years of the AMC Matador which is assembled in Thames, New Zealand.</lex>
+      <lex comment="good" lid="Id2">The AMC Matador was assembled in Thames, New Zealand including the 1971 model year.</lex>
+      <lex comment="good" lid="Id3">The AMC Matador, produced in 1971, was made in Thames in New Zealand.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id71" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>ARA_Veinticinco_de_Mayo_(V-2) | length | "192.0"^^xsd:double</otriple>
+        <otriple>ARA_Veinticinco_de_Mayo_(V-2) | shipBeam | "24.4"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ARA_Veinticinco_de_Mayo_(V-2) | length | 192000.0 (millimetres)</mtriple>
+        <mtriple>ARA_Veinticinco_de_Mayo_(V-2) | shipBeam | 24.4</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The ARA Veinticinco de Mayo (V-2) is 192000.0 millimetres long and has a ship beam which measures 24.4.</lex>
+      <lex comment="good" lid="Id2">The ARA Veinticinco de Mayo (V-2) has a ship beam length of 24.4 and is 192000 mms long.</lex>
+      <lex comment="good" lid="Id3">The ARA Veinticinco de Mayo V-2, at a length of 192000.0 millimetres, has ship's beam which measures 24.4.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id76" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | designCompany | Gruppo_Bertone</otriple>
+        <otriple>Gruppo_Bertone | foundation | Italy</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | designCompany | Gruppo_Bertone</otriple>
+        <otriple>Gruppo_Bertone | foundationPlace | Italy</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Gruppo_Bertone | foundationPlace | Italy</otriple>
+        <otriple>Abarth_1000_GT_Coupé | designer | Gruppo_Bertone</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abarth_1000_GT_Coupé | designCompany | Gruppo_Bertone</mtriple>
+        <mtriple>Gruppo_Bertone | foundationPlace | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gruppo Bertone was founded in Italy and designed the Abarth 1000 GT Coupé.</lex>
+      <lex comment="good" lid="Id2">The Abarth 1000 GT Coupe was designed by Gruppo Bertone who originated in Italy.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id78" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | designCompany | Gruppo_Bertone</otriple>
+        <otriple>Gruppo_Bertone | locationCountry | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abarth_1000_GT_Coupé | designCompany | Gruppo_Bertone</mtriple>
+        <mtriple>Gruppo_Bertone | country | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gruppo Bertone, located in Italy, was the designer of the Abarth 1000 GT Coupe.</lex>
+      <lex comment="good" lid="Id2">The Abarth 1000 GT Coupé was designed by the Italian company, Gruppo Bertone.</lex>
+      <lex comment="good" lid="Id3">Gruppo Bertone is located in Italy and designed the Abarth 1000 GT Coupe.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id80" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | manufacturer | Abarth</otriple>
+        <otriple>Abarth | foundedBy | Carlo_Abarth</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abarth_1000_GT_Coupé | manufacturer | Abarth</mtriple>
+        <mtriple>Abarth | foundedBy | Carlo_Abarth</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Carlo Abarth founded Abarth Company that made the Abarth 1000 GT Coupé.</lex>
+      <lex comment="good" lid="Id2">Manufacturer of the Abarth 1000 GT Coupé is Abarth, founded by Carlo Abarth.</lex>
+      <lex comment="good" lid="Id3">The Abarth 1000 GT Coupe was made by Abarth which was founded by Carlo Abarth.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id84" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | productionStartYear | "1958"^^xsd:gYear</otriple>
+        <otriple>Abarth_1000_GT_Coupé | bodyStyle | Coupé</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abarth_1000_GT_Coupé | productionStartYear | 1958</mtriple>
+        <mtriple>Abarth_1000_GT_Coupé | bodyStyle | Coupé</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Abarth 1000 GT has a Coupé body style and its production began in 1958.</lex>
+      <lex comment="good" lid="Id2">The Abarth 1000 GT has a coupe bodystyle and production began in 1958.</lex>
+      <lex comment="good" lid="Id3">The Abarth 1000 GT Coupe has a Coupe body style and its production started in the Year, 1958.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id86" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | wheelbase | "2.16"^^xsd:double</otriple>
+        <otriple>Abarth_1000_GT_Coupé | bodyStyle | Coupé</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abarth_1000_GT_Coupé | wheelbase | 2160.0 (millimetres)</mtriple>
+        <mtriple>Abarth_1000_GT_Coupé | bodyStyle | Coupé</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Abarth 1000 GT Coupe has a Coupe body style and a 2160 millimetre wheelbase.</lex>
+      <lex comment="good" lid="Id2">The Abarth 1000 GT Coupe is a coupe with a wheelbase measuring 2160mm.</lex>
+      <lex comment="good" lid="Id3">The Abarth 1000 GT has a Coupé body style, and its wheelbase is 2160.0 millimetres.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id89" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Acura_TLX | assembly | Marysville,_Ohio</otriple>
+        <otriple>Acura_TLX | engine | Acura_TLX__5</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | assembly | Marysville,_Ohio</mtriple>
+        <mtriple>Acura_TLX | engine | Inline-four_engine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Acura TLX has an Inline-four engine and is assembled in Marysville, Ohio.</lex>
+      <lex comment="good" lid="Id2">The Acura TLX is assembled in Marysville, Ohio and has an Inline-four engine.</lex>
+      <lex comment="good" lid="Id3">The Acura TLX has an Inline-four engine and was assembled in Marysville, Ohio.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id92" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Acura_TLX | engine | Honda_K_engine</otriple>
+        <otriple>Honda_K_engine | manufacturer | Honda</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | engine | Honda_K_engine</mtriple>
+        <mtriple>Honda_K_engine | manufacturer | Honda</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Acura TLX has a K engine made by Honda.</lex>
+      <lex comment="good" lid="Id2">The Acura TLX has a Honda K engine manufactured by Honda.</lex>
+      <lex comment="good" lid="Id3">The Acura TLX has a Honda K engine which is made by Honda.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id94" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Acura_TLX | manufacturer | Honda</otriple>
+        <otriple>Acura_TLX | engine | "2.4"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | manufacturer | Honda</mtriple>
+        <mtriple>Acura_TLX | engine | 2.4 (litres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Acura TLX with a 2.4 l engine is produced by Honda.</lex>
+      <lex comment="good" lid="Id2">Honda makes the Acura TLX which has a 2.4 litre engine.</lex>
+      <lex comment="good" lid="Id3">The Acura TLX has a 2.4 litre engine and is manufactured by Honda.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id98" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Acura_TLX | manufacturer | Honda</otriple>
+        <otriple>Honda | division | Acura</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | manufacturer | Honda</mtriple>
+        <mtriple>Honda | division | Acura</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Acura is a division of Honda which is the manufacturer of the Acura TLX.</lex>
+      <lex comment="good" lid="Id2">Honda makes the Acura TLX since Acura is a part of the Honda Co.</lex>
+      <lex comment="good" lid="Id3">Acura is a division of Honda who make the Acura TLX.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id104" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aleksey_Chirikov_(icebreaker) | shipBeam | "21.2"^^xsd:double</otriple>
+        <otriple>Aleksey_Chirikov_(icebreaker) | builder | Helsinki</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksey_Chirikov_(icebreaker) | shipBeam | 21.2</mtriple>
+        <mtriple>Aleksey_Chirikov_(icebreaker) | builder | Helsinki</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Aleksey Chirikov icebreaker was built in Helsinki and has a 21.2 m long ship beam.</lex>
+      <lex comment="good" lid="Id2">The icebreaker Aleksey Chirikov was built in Helsinki and has a ship beam of 21.2 m.</lex>
+      <lex comment="good" lid="Id3">The icebreaker Aleksey Chirikov was built in Helsinki and has a ship beam of 21.2.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id107" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alfa_Romeo_164 | assembly | Arese</otriple>
+        <otriple>Alfa_Romeo_164 | related | Saab_9000</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfa_Romeo_164 | assembly | Arese</mtriple>
+        <mtriple>Alfa_Romeo_164 | relatedMeanOfTransportation | Saab_9000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alfa Romeo 164, assembled inArese, and the Saab 9000 are related means of transport in that they are both cars.</lex>
+      <lex comment="good" lid="Id2">The Alfa Romeo 164, assembled in Arese, and the Saab 9000 are similar means of transport.</lex>
+      <lex comment="good" lid="Id3">The Alfa Romeo 164, assembled in Arese, and the Saab 9000 are similar vehicles.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id110" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alfa_Romeo_164 | bodyStyle | Sedan_(automobile)</otriple>
+        <otriple>Alfa_Romeo_164 | engine | Alfa_Romeo_164__2</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfa_Romeo_164 | bodyStyle | Sedan_(automobile)</mtriple>
+        <mtriple>Alfa_Romeo_164 | engine | Straight-four_engine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alfa Romeo 164 is a sedan with a straight-four engine.</lex>
+      <lex comment="good" lid="Id2">The Alfa Romeo 164 is a sedan and has a straight-four engine.</lex>
+      <lex comment="good" lid="Id3">The Alfa Romeo 164 is a sedan with a straight four engine.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id116" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alhambra_(1855) | shipOwner | P&amp;O_(company)</otriple>
+        <otriple>P&amp;O_(company) | location | London</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>P&amp;O_(company) | location | London</otriple>
+        <otriple>Alhambra_(1855) | owner | P&amp;O_(company)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alhambra | owner | P&amp;O_(company)</mtriple>
+        <mtriple>P&amp;O_(company) | location | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alhambra is owned by London based P&amp;O company.</lex>
+      <lex comment="good" lid="Id2">Alhambra is owned by the P &amp; O company which is located in London.</lex>
+      <lex comment="good" lid="Id3">The Alhambra is owned by the London based, P&amp;O company.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id121" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alhambra_(1855) | shipPower | "Geared steam engine Humphrys, Tennant and Dykes 140hp"@en</otriple>
+        <otriple>Alhambra_(1855) | MeanOfTransportation/length | "63800.0"^^&lt;http://dbpedia.org/datatype/millimetre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alhambra | shipPower | "Geared steam engine Humphrys, Tennant and Dykes 140hp"</mtriple>
+        <mtriple>Alhambra | length | 63800.0 (millimetres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alhambra had a Geared steam engine Humphrys, Tennant and Dykes 140hp and a length of 63800.0 millimetres.</lex>
+      <lex comment="good" lid="Id2">The Alhambra is 63800.0 millimetres long and had a Humphrys, Tennant and Dykes 140hp geared steam engine.</lex>
+      <lex comment="good" lid="Id3">The Alhambra was 63800.0 mms in length and had a Geared steam engine Humphrys, Tennant and Dykes 140hp.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id127" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alvis_Speed_25 | transmission | "and all-syncromesh, centre change lever, open tubular propellor shaft"</otriple>
+        <otriple>Alvis_Speed_25 | engine | "25.63"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvis_Speed_25 | transmission | "single plate clutch, separate 4-speed gearbox all-silent"</otriple>
+        <otriple>Alvis_Speed_25 | engine | "25.63"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvis_Speed_25 | transmission | "with metal joints (arranged in a straight line), spiral bevel fully floating back axle"</otriple>
+        <otriple>Alvis_Speed_25 | engine | "31.48"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvis_Speed_25 | transmission | "with metal joints (arranged in a straight line), spiral bevel fully floating back axle"</otriple>
+        <otriple>Alvis_Speed_25 | engine | "25.63"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvis_Speed_25 | transmission | "single plate clutch, separate 4-speed gearbox all-silent"</otriple>
+        <otriple>Alvis_Speed_25 | engine | "31.48"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvis_Speed_25 | transmission | "single plate clutch, separate 4-speed gearbox all-silent and all-syncromesh, centre change lever, open tubular propellor shaft with metal joints , spiral bevel fully floating back axle"</mtriple>
+        <mtriple>Alvis_Speed_25 | engine | 31.48 tax horsepower</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alvis Speed 25 has a 31.48 tax horsepower engine and an impressive transmission which possesses a single plate clutch, separate 4-speed gearbox all-silent and all-syncromesh, centre change lever, open tubular propellor shaft with metal joints, and spiral bevel fully floating back axle.</lex>
+      <lex comment="good" lid="Id2">With a 31.48 tax horsepower engine, the Alvis Speed 25, has a transmission system which comprises a single plate clutch, separate 4-speed gearbox all-silent and all-syncromesh, centre change lever, open tubular propellor shaft with metal joints and spiral bevel fully floating back axle.</lex>
+      <lex comment="good" lid="Id3">The Alvis Speed 25 has an engine capable of producing 31.48 tax horsepower and the transmission system comprises a single plate clutch, separate 4-speed gearbox all-silent and all-syncromesh, centre change lever, open tubular propellor shaft with metal joints and spiral bevel fully floating back axle.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id128" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>American_Motors | subsidiary | Wheel_Horse</otriple>
+        <otriple>AMC_Matador | manufacturer | American_Motors</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Motors | subsidiary | Wheel_Horse</mtriple>
+        <mtriple>AMC_Matador | manufacturer | American_Motors</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AMC Matador is made by American Motors and has The Wheel Horse Co. as its subsidiary.</lex>
+      <lex comment="good" lid="Id2">The Wheel Horse is a subsidiary of American Motors which makes the AMC Matador.</lex>
+      <lex comment="good" lid="Id3">Wheel Horse is a subsidiary of American Motors which makes the AMC Matador.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id132" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>American_submarine_NR-1 | topSpeed | "8.334"^^xsd:double</otriple>
+        <otriple>American_submarine_NR-1 | shipBeam | "4.8"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>American_submarine_NR-1 | topSpeed | "8.334"^^xsd:double</otriple>
+        <otriple>American_submarine_NR-1 | shipBeam | "*\n* at stern stabilizers."@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>American_submarine_NR-1 | topSpeed | "8.334"^^xsd:double</otriple>
+        <otriple>American_submarine_NR-1 | shipBeam | "3.8"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_submarine_NR-1 | topSpeed | 8.334</mtriple>
+        <mtriple>American_submarine_NR-1 | shipBeam | 3.8 m</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The American submarine NR-1 has a beam of 3.8m and a top speed of 8334 km/h.</lex>
+      <lex comment="good" lid="Id2">The American submarine, NR-1, has a top speed of 8.334 km/h and a ship beam of 3.8 m.</lex>
+      <lex comment="good" lid="Id3">The American sub NR-1 has a beam of 3.8m and a top speed of 8.334.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id138" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Antares_(rocket) | launchSite | Mid-Atlantic_Regional_Spaceport</otriple>
+        <otriple>Antares_(rocket) | comparable | Delta_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antares_(rocket) | launchSite | Mid-Atlantic_Regional_Spaceport</mtriple>
+        <mtriple>Antares_(rocket) | comparable | Delta_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Antares rocket is comparable with the Delta II and was launched from the Mid-Atlantic Regional Spaceport.</lex>
+      <lex comment="good" lid="Id2">The rocket Antares was launched from the Mid-Atlantic Regional Spaceport and is similar to the Delta II rocket.</lex>
+      <lex comment="good" lid="Id3">The rocket Antares, which is comparable to Delta II, was launched from the Mid-Atlantic Regional Spaceport.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id140" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Antares_(rocket) | sites | Mid-Atlantic_Regional_Spaceport_Launch_Pad_0</otriple>
+        <otriple>Antares_(rocket) | finalFlight | "2013-09-18"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antares_(rocket) | launchSite | Mid-Atlantic_Regional_Spaceport_Launch_Pad_0</mtriple>
+        <mtriple>Antares_(rocket) | finalFlight | 2013-09-18</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Antares rocket was last launched at the Mid-Atlantic Regional Spaceport Launch Pad 0 on September 18th 2013.</lex>
+      <lex comment="good" lid="Id2">The launch site of the Antares rocket was the Mid-Atlantic Regional Spaceport Launch Pad 0 and it made its final voyage on September 18, 2013.</lex>
+      <lex comment="good" lid="Id3">The launch site of the Antares rocket was the Mid-Atlantic Regional Spaceport Launch Pad 0 and its final flight was on the 18th of September 2013.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id143" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Antares_(rocket) | maidenFlight | "2013-04-21"^^xsd:date</otriple>
+        <otriple>Antares_(rocket) | sites | Mid-Atlantic_Regional_Spaceport_Launch_Pad_0</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antares_(rocket) | maidenFlight | 2013-04-21</mtriple>
+        <mtriple>Antares_(rocket) | launchSite | Mid-Atlantic_Regional_Spaceport_Launch_Pad_0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Antares rocket was first launched on April 21, 2013 at the Mid-Atlantic Regional Spaceport Launch Pad 0.</lex>
+      <lex comment="good" lid="Id2">The Antares rocket had its maiden flight on April 21st 2013 and was launched at the Mid-Atlantic Regional Spaceport Launch Pad 0.</lex>
+      <lex comment="good" lid="Id3">The Antares maiden flight was on 21 April 2013 and it was launched from the Mid-Atlantic Regional Spaceport Launch Pad 0.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id147" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Argentina | capital | Buenos_Aires</otriple>
+        <otriple>ARA_Veinticinco_de_Mayo_(V-2) | country | Argentina</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Argentina | capital | Buenos_Aires</mtriple>
+        <mtriple>ARA_Veinticinco_de_Mayo_(V-2) | country | Argentina</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ARA Veinticinco de Mayo (V-2) derives from Argentina, whose capital is Buenos Aires.</lex>
+      <lex comment="good" lid="Id2">Buenos Aires is the capital of Argentina where the ARA Veinticinco De Mayo (V-2) comes from.</lex>
+      <lex comment="good" lid="Id3">ARA Veinticinco de Mayo (V-2) derives from Argentina, the capital of which, is Buenos Aires.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id151" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ariane_5 | sites | ELA-3</otriple>
+        <otriple>ELA-3 | operator | Arianespace</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ariane_5 | launchSite | ELA-3</mtriple>
+        <mtriple>ELA-3 | operator | Arianespace</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Ariane 5 was launched at the ELA-3, operated by Arianespace.</lex>
+      <lex comment="good" lid="Id2">The launch site of the Ariane 5 was ELA-3 launchpad which is operated by Arianespace.</lex>
+      <lex comment="good" lid="Id3">The Ariane 5 was launched from ELA-3, operated by Arianespace.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id154" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Ariane_5 | manufacturer | Arianespace</otriple>
+        <otriple>Ariane_5 | sites | Guiana_Space_Centre</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ariane_5 | manufacturer | Arianespace</mtriple>
+        <mtriple>Ariane_5 | launchSite | Guiana_Space_Centre</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arianespace is the manufacturer of Ariane 5 and is launched from the Guiana Space Centre.</lex>
+      <lex comment="good" lid="Id2">Arianespace is the manufacturer of Ariane 5 which was launched from the Guiana Space Centre.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id156" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Ariane_5 | partial | 2</otriple>
+        <otriple>Ariane_5 | MeanOfTransportation/diameter | "5.4"^^&lt;http://dbpedia.org/datatype/metre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ariane_5 | partialFailures | 2</mtriple>
+        <mtriple>Ariane_5 | diameter | 5.4 (metres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Ariane 5 is 5.4m wide and has had 2 partial failures.</lex>
+      <lex comment="good" lid="Id2">The Ariane 5 has a diameter of 5.4 metres and has had 2 partial failures.</lex>
+      <lex comment="good" lid="Id3">The 5.4m wide Ariane 5 has had 2 partial failures.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id161" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Aston_Martin_V8 | related | Aston_Martin_DBS</otriple>
+        <otriple>Aston_Martin_DBS | manufacturer | Aston_Martin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aston_Martin_V8 | relatedMeanOfTransportation | Aston_Martin_DBS</mtriple>
+        <mtriple>Aston_Martin_DBS | manufacturer | Aston_Martin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Aston Martin V8 and Aston Martin DBS (manufactured by Aston Martin) are a related means of transport.</lex>
+      <lex comment="good" lid="Id2">The Aston Martin V8 and DBS are similar and made by Aston Martin.</lex>
+      <lex comment="good" lid="Id3">The Aston Martin V8 and the Aston Martin DBS, manufactured by Aston Martin, are related means of transport.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id164" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aston_Martin_V8 | related | Aston_Martin_DBS</otriple>
+        <otriple>Aston_Martin_V8 | assembly | Newport_Pagnell</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aston_Martin_V8 | relatedMeanOfTransportation | Aston_Martin_DBS</mtriple>
+        <mtriple>Aston_Martin_V8 | assembly | Newport_Pagnell</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Aston Martin V8 is a similar vehicle to the DBS and is assembled in Newport Pagnell.</lex>
+      <lex comment="good" lid="Id2">The Aston Martin DBS is a related means of transport to the Aston Martin V8, the assembly of which, is located in Newport Pagnell.</lex>
+      <lex comment="good" lid="Id3">The Aston Martin V8 was assembled at Newport Pagnell and is a related means of transport to the Aston Martin DBS.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id167" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aston_Martin_V8 | related | Aston_Martin_RHAM/1</otriple>
+        <otriple>Aston_Martin_V8 | assembly | Newport_Pagnell</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aston_Martin_V8 | relatedMeanOfTransportation | Aston_Martin_RHAM/1</mtriple>
+        <mtriple>Aston_Martin_V8 | assembly | Newport_Pagnell</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Aston Martin RHAM/1 is related to the Aston Martin V8, the assembly of which, is located in Newport Pagnell.</lex>
+      <lex comment="good" lid="Id2">The Aston Martin V8, which is assembled at Newport Pagnell, is related to the Aston Martin RHAM/1.</lex>
+      <lex comment="good" lid="Id3">The Aston Martin V8, which was assembled at Newport Pagnell, is related to the Aston Martin RHAM/1.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id168" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Aston_Martin_Virage | related | Aston_Martin_DBS</otriple>
+        <otriple>Aston_Martin_V8 | successor | Aston_Martin_Virage</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aston_Martin_Virage | relatedMeanOfTransportation | Aston_Martin_DBS</mtriple>
+        <mtriple>Aston_Martin_V8 | successor | Aston_Martin_Virage</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Aston Martin Virage which succeeded the V8, and the Aston Martin DBS are similar vehicles.</lex>
+      <lex comment="good" lid="Id2">The Aston Martin V8 was succeeded by the Aston Martin Virage which is a related vehicle to the Aston Martin DBS.</lex>
+      <lex comment="good" lid="Id3">The Aston Martin V8 was succeeded by the Aston Martin Virage which is related to the Aston Martin DBS.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id170" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Atlas_II | countryOrigin | United_States</otriple>
+        <otriple>Atlas_II | sites | Vandenberg_AFB_Space_Launch_Complex_3</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlas_II | countryOrigin | United_States</mtriple>
+        <mtriple>Atlas_II | launchSite | Vandenberg_AFB_Space_Launch_Complex_3</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlas II, from the United States, has its launchpad at Vandenberg AFB Space Launch Complex 3.</lex>
+      <lex comment="good" lid="Id2">The Atlas II originated from the U.S and is launched from the Vandenberg AFB Space Launch Complex 3.</lex>
+      <lex comment="good" lid="Id3">The Atlas II originated from the US and was launched at the Vandenberg AFB Space Launch Complex 3.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id174" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Atlas_II | countryOrigin | United_States</otriple>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlas_II | countryOrigin | United_States</mtriple>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlas II originates from the United States where the leader has the title President of the United States.</lex>
+      <lex comment="good" lid="Id2">The Atlas II is from the United States, where the leader is the President of the United States.</lex>
+      <lex comment="good" lid="Id3">The Atlas II originated from the United States, where the leader is the President of the United States.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id177" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Atlas_II | sites | Vandenberg_AFB_Space_Launch_Complex_3</otriple>
+        <otriple>Vandenberg_AFB_Space_Launch_Complex_3 | operator | United_States_Air_Force</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlas_II | launchSite | Vandenberg_AFB_Space_Launch_Complex_3</mtriple>
+        <mtriple>Vandenberg_AFB_Space_Launch_Complex_3 | operator | United_States_Air_Force</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Atlas II is launched from the Vandenberg AFB Space Launch Complex 3, which is operated by the US Air Force.</lex>
+      <lex comment="good" lid="Id2">The Atlas II rocket’s launch site is Vandenberg AFB Space Launch Complex 3 which is operated by the United States Air Force.</lex>
+      <lex comment="good" lid="Id3">The Atlas II was launched at the Vandenberg AFB Space Launch Complex 3 run by the US Air Force.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id178" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Atlas_II | sites | Vandenberg_Air_Force_Base</otriple>
+        <otriple>Atlas_II | manufacturer | Lockheed_Martin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlas_II | launchSite | Vandenberg_Air_Force_Base</mtriple>
+        <mtriple>Atlas_II | manufacturer | Lockheed_Martin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Manufactured by Lockheed Martin, the Atlas II was launched at the Vandenberg Air Force Base.</lex>
+      <lex comment="good" lid="Id2">The Atlas II, manufactured by Lockheed Martin, was launched from Vandenberg Air Force Base.</lex>
+      <lex comment="good" lid="Id3">The Atlas II was manufactured by Lockheed Martin and launched from Vandenberg Air Force Base.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id182" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Atlas_II | manufacturer | Lockheed_Martin</otriple>
+        <otriple>Lockheed_Martin | location | Bethesda,_Maryland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlas_II | manufacturer | Lockheed_Martin</mtriple>
+        <mtriple>Lockheed_Martin | location | Bethesda,_Maryland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Atlas II was manufactured by Lockheed Martin located in Bethesda, Maryland.</lex>
+      <lex comment="good" lid="Id2">The Atlas II was manufactured by Lockheed Martin who are located in Bethesda, Maryland.</lex>
+      <lex comment="good" lid="Id3">The manufacturer of the Atlas II is Lockheed Martin which is located in Bethesda, Maryland.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id184" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Audi_A1 | engine | Audi_A1__4</otriple>
+        <otriple>Audi_A1 | assembly | Audi_Brussels</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Audi_A1 | engine | Audi_A1__5</otriple>
+        <otriple>Audi_A1 | assembly | Audi_Brussels</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Audi_A1 | engine | 1.2 (litres)</mtriple>
+        <mtriple>Audi_A1 | assembly | Audi_Brussels</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Audi A1 is built by Audi Brussels and has a 1.2 litre engine.</lex>
+      <lex comment="good" lid="Id2">The Audi A1 has a 1.2 litre engine and is assembled at Audi Brussels.</lex>
+      <lex comment="good" lid="Id3">The Audi A1 is assembled by Audi Brussels and has a 1.2 litre engine.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id189" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Audi_A1 | relatedMeanOfTransportation | SEAT_Ibiza</otriple>
+        <otriple>SEAT_Ibiza | related | Volkswagen_Polo_Mk3</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Audi_A1 | relatedMeanOfTransportation | SEAT_Ibiza</mtriple>
+        <mtriple>SEAT_Ibiza | relatedMeanOfTransportation | Volkswagen_Polo_Mk3</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Audi A1, the Seat Ibiza and the Volkswagen Polo Mk3 are similar and therefore related means of transportation.</lex>
+      <lex comment="good" lid="Id2">The Seat Ibiza and the Audi A1 are both cars and the former is related to the VW Polo Mk3.</lex>
+      <lex comment="good" lid="Id3">The cars, the Seat Ibiza, Volkswagen Polo Mk3 and Audi A1 are considered related means of transportation as they are similar types of vehicle.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id191" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Caterpillar_Inc. | location | Peoria,_Illinois</otriple>
+        <otriple>AIDAluna | powerType | Caterpillar_Inc.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Caterpillar_Inc. | location | Peoria,_Illinois</mtriple>
+        <mtriple>AIDAluna | powerType | Caterpillar_Inc.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AIDAluna, which is powered by Caterpillar Inc. is located in Peoria, Illinois.</lex>
+      <lex comment="good" lid="Id2">Caterpillar Inc. is located in Peoria, Illinois and their engine powers the AIDAluna.</lex>
+      <lex comment="good" lid="Id3">The power type of the AIDAluna is the Caterpillar Inc. engine, who are located in Peoria, Illinois.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id193" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Costa_Crociere | location | Genoa</otriple>
+        <otriple>AIDAstella | owner | Costa_Crociere</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Costa_Crociere | location | Genoa</otriple>
+        <otriple>AIDAstella | shipOwner | Costa_Crociere</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Costa_Crociere | location | Genoa</mtriple>
+        <mtriple>AIDAstella | owner | Costa_Crociere</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDAstella is owned by Costa Crociere which is in Genoa.</lex>
+      <lex comment="good" lid="Id2">Costa Crociere is the owner of the AIDAstella and are located in Genoa.</lex>
+      <lex comment="good" lid="Id3">The AIDAstella is owned by Costa Crociere who are located in Genoa.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id199" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Fiat_Croma | related | Saab_9000</otriple>
+        <otriple>Alfa_Romeo_164 | relatedMeanOfTransportation | Fiat_Croma</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Fiat_Croma | relatedMeanOfTransportation | Saab_9000</mtriple>
+        <mtriple>Alfa_Romeo_164 | relatedMeanOfTransportation | Fiat_Croma</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alfa Romeo 164 and the Fiat Croma are similar means of transport and the latter is also related to the Saab 9000.</lex>
+      <lex comment="good" lid="Id2">The Alfa Romeo 164, Saab 9000 and the Fiat Croma are all cars and as such, are related means of transport.</lex>
+      <lex comment="good" lid="Id3">The Fiat Croma, which is a similar means of transport to the Alfa Romeo 164, is also a related means of transport to the Saab 9000.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id201" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>MTU_Friedrichshafen | locationCity | Friedrichshafen</otriple>
+        <otriple>A-Rosa_Luna | powerType | MTU_Friedrichshafen</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>MTU_Friedrichshafen | city | Friedrichshafen</mtriple>
+        <mtriple>A-Rosa_Luna | powerType | MTU_Friedrichshafen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The A-Rosa Luna is powered by a MTU Friedrichshafen engine in Friedrichshafen.</lex>
+      <lex comment="good" lid="Id2">The A-Rosa Luna is powered by MTU Friedrichshafen made engines, located in Friedrichshafen.</lex>
+      <lex comment="good" lid="Id3">The A-Rosa Luna is powered by a MTU Friedrichshafen engine which was created in the city of Friedrichshafen.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id206" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Sovcomflot | keyPerson | Sergey_Naryshkin</otriple>
+        <otriple>Aleksey_Chirikov_(icebreaker) | shipOperator | Sovcomflot</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksey_Chirikov_(icebreaker) | operator | Sovcomflot</otriple>
+        <otriple>Sovcomflot | keyPerson | Sergey_Naryshkin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Sovcomflot | keyPerson | Sergey_Naryshkin</mtriple>
+        <mtriple>Aleksey_Chirikov_(icebreaker) | operator | Sovcomflot</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sergey Naryshkin is a key person at Sovcomflot, the operator of the icebreaker, Aleksey Chirikov.</lex>
+      <lex comment="good" lid="Id2">Sergey Naryshkin is a key person at the company Sovcomflot who operate the Aleksey Chirikov icebreaker.</lex>
+      <lex comment="good" lid="Id3">Sergey Naryshkin is a key emplyee at Sovcomflot which operates the icebreaker Aleksey Chirikov.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id207" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>Atlas_II | countryOrigin | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>Atlas_II | countryOrigin | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Atlas II came from the U.S. the capital city of which is Washington D.C.</lex>
+      <lex comment="good" lid="Id2">Atlas II originates from the United States which has Washington D.C. as its capital.</lex>
+      <lex comment="good" lid="Id3">Washington D.C. is the capital of the United States, the country where the Atlas II is from.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id211" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>ALV_X-1 | countryOrigin | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>ALV_X-1 | countryOrigin | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ALV X-1 hails from the United States, the leader of which, is titled, President of the United States.</lex>
+      <lex comment="good" lid="Id2">The U.S. is the origin of the ALV X-1 and has the President as its leader.</lex>
+      <lex comment="good" lid="Id3">ALV X-1 hails from the US which is led by the President of the United States.</lex>
+    </entry>
+  </entries>
+</benchmark>

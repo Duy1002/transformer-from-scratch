@@ -1,0 +1,897 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Food" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ajoblanco | ingredient | Olive_oil</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ajoblanco | ingredient | Olive_oil</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Olive oil is an ingredient in Ajoblanco.</lex>
+    </entry>
+    <entry category="Food" eid="Id11" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Almond | order | Rosids</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Almond | order | Rosids</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Almond is part of the order of Rosids.</lex>
+      <lex comment="good" lid="Id2">Almonds are from the order Rosids.</lex>
+    </entry>
+    <entry category="Food" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Italy is the country Amatriciana sauce comes from.</lex>
+      <lex comment="good" lid="Id2">Amatriciana sauce is a traditional Italian sauce.</lex>
+      <lex comment="good" lid="Id3">Amatriciana sauce can be found in Italy.</lex>
+    </entry>
+    <entry category="Food" eid="Id14" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | variations | "Onion, garlic, black pepper, chili"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | dishVariation | "Onion, garlic, black pepper, chili"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A variation of Amatriciana sauce includes onion, garlic, black pepper, and chili.</lex>
+      <lex comment="good" lid="Id2">A variation of Amatriciana sauce contains onion, garlic, black pepper, chili.</lex>
+    </entry>
+    <entry category="Food" eid="Id19" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | ingredient | Tomato</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | ingredient | Tomato</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amatriciana sauce has tomato as one of its ingredients.</lex>
+      <lex comment="good" lid="Id2">Tomato is an ingredient in Amatriciana sauce.</lex>
+      <lex comment="good" lid="Id3">Tomato is an ingredient of Amatriciana sauce.</lex>
+    </entry>
+    <entry category="Food" eid="Id20" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | mainIngredient | "Tomatoes, guanciale, cheese , olive oil"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | ingredientName | "Tomatoes,guanciale, cheese (Pecorino Romano),olive oil"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | mainIngredient | "Tomatoes, guanciale, cheese, olive oil"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tomatoes, guanciale, cheese, olive oil are the main ingredients of Amatriciana sauce.</lex>
+    </entry>
+    <entry category="Food" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | country | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arem-arem is a food found in Indonesia.</lex>
+      <lex comment="good" lid="Id2">Arem arem originates from the country of Indonesia.</lex>
+      <lex comment="good" lid="Id3">The country of Indonesia commonly serves Arem-arem.</lex>
+    </entry>
+    <entry category="Food" eid="Id26" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arem-arem | hasVariant | Lemper</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | dishVariation | Lemper</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Lemper is a dish variation of Arem-Arem.</lex>
+      <lex comment="good" lid="Id2">Lemper is a variation of Arem arem.</lex>
+    </entry>
+    <entry category="Food" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arem-arem | ingredientName | "compressed rice cooked inbanana leafwith vegetables or minced meat fillings"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arem-arem | mainIngredient | "compressed rice cooked in banana leaf with vegetables or minced meat fillings"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | mainIngredient | "compressed rice cooked in banana leaf with vegetables or minced meat fillings"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The main ingredients of Arem-arem are compressed rice cooked in banana leaf with vegetables or minced meat fillings.</lex>
+    </entry>
+    <entry category="Food" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | ingredient | Garlic</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | ingredient | Garlic</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Garlic is an ingredient in arrabbiata sauce.</lex>
+      <lex comment="good" lid="Id2">An ingredient of arrabbiata sauce is garlic.</lex>
+    </entry>
+    <entry category="Food" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | ingredient | Tomato</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | ingredient | Tomato</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tomato is an ingredient in Arrabbiata sauce.</lex>
+      <lex comment="good" lid="Id2">Tomatoes are found in Arrabbiata sauce.</lex>
+      <lex comment="good" lid="Id3">Arrabbiata sauce includes tomatoes.</lex>
+    </entry>
+    <entry category="Food" eid="Id36" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | region | "Rome"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | region | Rome</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arrabbiata sauce originates from the region of Rome.</lex>
+      <lex comment="good" lid="Id2">Arrabbiata sauce is a traditional dish from Rome.</lex>
+      <lex comment="good" lid="Id3">Arrabbiata sauce is from the Rome region.</lex>
+    </entry>
+    <entry category="Food" eid="Id40" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arròs_negre | mainIngredient | "White rice, cuttlefish or squid, cephalopod ink, cubanelle peppers"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arròs_negre | mainIngredient | "White rice, cuttlefish or squid, cephalopod ink, cubanelle peppers"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The main ingredients in arròs negre are white rice, cuttlefish or squid, cephalopod ink and cubanelle peppers.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of Arròs negre are white rice, cuttlefish or squid, cephalopod ink, cubanelle peppers.</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Arros negre are white rice, cuttlefish or squid, cephalopod ink, cubanelle peppers.</lex>
+    </entry>
+    <entry category="Food" eid="Id41" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asam_pedas | alternateName | "Asam padeh"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | alternativeName | "Asam padeh"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The alternative name for asam pedas is asam padeh.</lex>
+      <lex comment="good" lid="Id2">Asam padeh is also known as Asam pedas.</lex>
+      <lex comment="good" lid="Id3">An alternative name for Asam pedas is Asam padeh.</lex>
+    </entry>
+    <entry category="Food" eid="Id43" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asam_pedas | country | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | country | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Indonesia is the country Asam pedas comes from.</lex>
+      <lex comment="good" lid="Id2">Asam pedas is a dish that is popular in Indonesia.</lex>
+      <lex comment="good" lid="Id3">The Asam pedas is popular in Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id46" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asam_pedas | ingredientName | "Fish cooked in sour and hot sauce"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asam_pedas | mainIngredient | "Fish cooked in sour and hot sauce"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | mainIngredient | "Fish cooked in sour and hot sauce"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The main ingredients of Asam pedas are fish cooked in sour and hot sauce.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of asam pedas consist of fish cooked in a sour and hot sauce.</lex>
+      <lex comment="good" lid="Id3">Asam pedas is a dish of fish cooked in a sour and hot sauce.</lex>
+    </entry>
+    <entry category="Food" eid="Id50" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Avocado | family | Lauraceae</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Avocado | family | Lauraceae</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The avocado is a member of the Lauraceae family.</lex>
+      <lex comment="good" lid="Id2">Avocado is part of the Lauraceae family.</lex>
+      <lex comment="good" lid="Id3">The avocado plant belongs to the Lauraceae family.</lex>
+    </entry>
+    <entry category="Food" eid="Id53" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet is a food found in Java.</lex>
+      <lex comment="good" lid="Id2">The country of Ayam penyet is Java.</lex>
+    </entry>
+    <entry category="Food" eid="Id56" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | "Nationwide, also can be found in Malaysia and Singapore"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | region | "Nationwide, also can be found in Malaysia and Singapore"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet can be found nationwide and also in Malaysia and Singapore.</lex>
+      <lex comment="good" lid="Id2">Ayam penyet is made nationwide, and can also be found in Malaysia and Singapore.</lex>
+    </entry>
+    <entry category="Food" eid="Id59" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>BLT | ingredient | Lettuce</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>BLT | ingredient | Lettuce</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One of the ingredients of the BLT sandwich is Lettuce.</lex>
+      <lex comment="good" lid="Id2">Lettuce is an ingredient in a BLT.</lex>
+    </entry>
+    <entry category="Food" eid="Id62" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | ingredient | Bacon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | ingredient | Bacon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon is an ingredient in a Bacon Explosion.</lex>
+      <lex comment="good" lid="Id2">Bacon is an ingredient in the dish 'Bacon Explosion'.</lex>
+    </entry>
+    <entry category="Food" eid="Id66" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | mainIngredient | Sausage</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | mainIngredient | Sausage</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sausage is a main ingredient of Bacon Explosion.</lex>
+      <lex comment="good" lid="Id2">Sausage is a main ingredient in bacon explosion.</lex>
+    </entry>
+    <entry category="Food" eid="Id71" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bacon_sandwich | ingredient | Bacon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | ingredient | Bacon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A bacon sandwich includes the ingredient bacon.</lex>
+    </entry>
+    <entry category="Food" eid="Id74" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bacon_sandwich | ingredient | Condiment</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | ingredient | Condiment</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Condiments are an ingredient in a bacon sandwich.</lex>
+      <lex comment="good" lid="Id2">Condiments are used in the preparation of a bacon sandwich.</lex>
+      <lex comment="good" lid="Id3">Condiments are ingredients in bacon sandwiches.</lex>
+    </entry>
+    <entry category="Food" eid="Id80" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska is a dish from the United States.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska is a dish found in the U.S.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska is from the United States.</lex>
+    </entry>
+    <entry category="Food" eid="Id83" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Baked_Alaska | ingredient | Meringue</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | ingredient | Meringue</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Meringue is an ingredient of a Baked Alaska.</lex>
+    </entry>
+    <entry category="Food" eid="Id86" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Baked_Alaska | region | "Paris, New York or Hong Kong"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | region | "Paris, New York or Hong Kong"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hong Kong or New York or Paris are the regions where Baked Alaska is found.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska comes from either Paris, New York or Hong Kong.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska is popular in Paris, New York and Hong Kong.</lex>
+    </entry>
+    <entry category="Food" eid="Id91" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | ingredientName | "Ground almond, jam, butter, eggs"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Some main ingredients in Bakewell pudding are ground almonds, jam, butter and eggs.</lex>
+      <lex comment="good" lid="Id2">Bakewell pudding has ground almond, jam, butter and eggs as main ingredients.</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Bakewell pudding are ground almond, jam, butter, eggs.</lex>
+    </entry>
+    <entry category="Food" eid="Id94" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakewell_tart | ingredient | Fruit_preserves</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_tart | ingredient | Fruit_preserves</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Fruit preserves are an ingredient in the bakewell tart.</lex>
+      <lex comment="good" lid="Id2">Fruit preserves are an ingredient in Bakewell tart.</lex>
+    </entry>
+    <entry category="Food" eid="Id95" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakewell_tart | ingredient | Shortcrust_pastry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_tart | ingredient | Shortcrust_pastry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">An ingredient of bakewell tart is shortcrust pastry.</lex>
+      <lex comment="good" lid="Id2">Shortcrust pastry is a main ingredient of a Bakewell tart.</lex>
+      <lex comment="good" lid="Id3">Shortcrust pastry is a key ingredient in a Bakewell tart.</lex>
+    </entry>
+    <entry category="Food" eid="Id97" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakso | country | Chinese_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | country | Chinese_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is from the Chinese cuisine.</lex>
+      <lex comment="good" lid="Id2">Bakso is made in China.</lex>
+    </entry>
+    <entry category="Food" eid="Id98" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakso | country | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | country | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Indonesia is the country Bakso comes from.</lex>
+      <lex comment="good" lid="Id2">Bakso is a dish from the country of Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id102" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakso | ingredient | Tapioca</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | ingredient | Tapioca</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tapioca is an ingredient in bakso.</lex>
+    </entry>
+    <entry category="Food" eid="Id105" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakso | region | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | region | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is a food found in Indonesia.</lex>
+      <lex comment="good" lid="Id2">Bakso is food found in Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id110" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Fried_egg</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Fried_egg</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Fried egg is an ingredient of Bandeja paisa.</lex>
+      <lex comment="good" lid="Id2">Fried egg is one of the ingredients of Bandeja paisa.</lex>
+      <lex comment="good" lid="Id3">Fried egg is an ingredient in bandeja paisa.</lex>
+    </entry>
+    <entry category="Food" eid="Id112" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Hogao</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Hogao</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hogao is an ingredient of Bandeja paisa.</lex>
+    </entry>
+    <entry category="Food" eid="Id117" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredientName | "red beans,pork belly, whiterice,ground meat,chicharon,fried egg,plantain(patacones),chorizo, arepa, hogao sauce,black pudding(morcilla),avocadoandlemon"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | mainIngredient | "red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The main ingredients in bandeja paisa are red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of Bandeja paisa are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon".</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Bandeja paisa are red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+    </entry>
+    <entry category="Food" eid="Id123" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Strawberry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | dishVariation | Strawberry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Strawberries can be added to barny cakes.</lex>
+      <lex comment="good" lid="Id2">A variation of Barny Cakes is to use Strawberry.</lex>
+    </entry>
+    <entry category="Food" eid="Id127" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor comes from the country of Indonesia.</lex>
+      <lex comment="good" lid="Id2">Batagor is found in Indonesia.</lex>
+      <lex comment="good" lid="Id3">Batagor is found in the country of Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id131" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Batchoy | course | Soup</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | course | Soup</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batchoy is a dish served as a soup course.</lex>
+      <lex comment="good" lid="Id2">Batchoy is a type of soup.</lex>
+    </entry>
+    <entry category="Food" eid="Id132" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Batchoy | ingredient | Beef</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | ingredient | Beef</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef is an ingredient of Batchoy.</lex>
+      <lex comment="good" lid="Id2">Beef is an ingredient in batchoy.</lex>
+    </entry>
+    <entry category="Food" eid="Id135" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Batchoy | mainIngredient | "noodles, pork organs, vegetables, chicken, shrimp, beef"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batchoy | ingredientName | "noodles,porkorgans,vegetables,chicken,shrimp,beef"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | mainIngredient | "noodles, pork organs, vegetables, chicken, shrimp, beef"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The main ingredients of batchoy are noodles, pork organs, vegetables, chicken, shrimp, and beef.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of Batchoy are noodles, pork organs, vegetables, chicken, shrimp and beef.</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Batchoy are noodles, pork organs, vegetables, chicken, shrimp, beef.</lex>
+    </entry>
+    <entry category="Food" eid="Id140" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | ingredient | Oyster_sauce</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | ingredient | Oyster_sauce</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Oyster sauce is an ingredient in Beef kway teow.</lex>
+      <lex comment="good" lid="Id2">Oyster sauce is contained in Beef kway teow.</lex>
+    </entry>
+    <entry category="Food" eid="Id144" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef kway teow is a dish that is popular nationwide in Singapore and Indonesia.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow is available nationwide in Singapore and Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id147" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bhajji | ingredient | Gram_flour</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | ingredient | Gram_flour</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gram flour is an ingredient in Bhajji.</lex>
+      <lex comment="good" lid="Id2">Gram flour is an ingredient of a Bhajji.</lex>
+    </entry>
+    <entry category="Food" eid="Id148" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bhajji | ingredient | Vegetable</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | ingredient | Vegetable</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bhajji includes the ingredient vegetables.</lex>
+    </entry>
+    <entry category="Food" eid="Id150" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bhajji are found in the region of Karnataka.</lex>
+      <lex comment="good" lid="Id2">Bhajji come from the Karnataka region.</lex>
+      <lex comment="good" lid="Id3">Bhajji is from the Karnataka region.</lex>
+    </entry>
+    <entry category="Food" eid="Id154" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Binignit | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Binignit should be served as the dessert course.</lex>
+      <lex comment="good" lid="Id2">Binignit is a type of dessert.</lex>
+      <lex comment="good" lid="Id3">Binignit is a dessert.</lex>
+    </entry>
+    <entry category="Food" eid="Id155" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Binignit | ingredient | Banana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | ingredient | Banana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Banana is an ingredient in binignit.</lex>
+    </entry>
+    <entry category="Food" eid="Id159" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Binignit | mainIngredient | Banana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | mainIngredient | Banana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One of the main ingredients in binignit is banana.</lex>
+      <lex comment="good" lid="Id2">The main ingredient of Binignit is banana.</lex>
+    </entry>
+    <entry category="Food" eid="Id160" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Binignit | mainIngredient | Coconut_milk</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | mainIngredient | Coconut_milk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One of the main ingredients of binignit is coconut milk.</lex>
+      <lex comment="good" lid="Id2">The main ingredient of Binignit is coconut milk.</lex>
+    </entry>
+    <entry category="Food" eid="Id161" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Binignit | mainIngredient | Sago</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | mainIngredient | Sago</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One of the main ingredients in Binignit is sago.</lex>
+      <lex comment="good" lid="Id2">Sago is the main ingredient in binignit.</lex>
+      <lex comment="good" lid="Id3">Sago is the main ingredient of binignit.</lex>
+    </entry>
+    <entry category="Food" eid="Id164" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Binignit | region | Mindanao</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | region | Mindanao</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Binignit comes from the region Mindanao.</lex>
+    </entry>
+    <entry category="Food" eid="Id167" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bionico | hasVariant | Honey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | dishVariation | Honey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Honey can be used as a variation in the dish Bionico.</lex>
+      <lex comment="good" lid="Id2">Honey can be added to bionico.</lex>
+    </entry>
+    <entry category="Food" eid="Id169" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bionico | ingredient | Granola</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | ingredient | Granola</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico requires granola as one of its ingredients.</lex>
+      <lex comment="good" lid="Id2">Granola is an ingredient of Bionico.</lex>
+    </entry>
+    <entry category="Food" eid="Id172" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sour cream, chopped fruits, condensed milk, granola, raisins and shredded coconut are the main ingredients in Bionico.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of Bionico are chopped fruits, sour cream, condensed milk, granola, shredded coconut and raisins.</lex>
+      <lex comment="good" lid="Id3">Chopped Fruits, sour cream, condensed milk, granola, shredded coconut and raisins are the main ingredients in bionico.</lex>
+    </entry>
+    <entry category="Food" eid="Id175" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Catalonia | leaderName | Parliament_of_Catalonia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Catalonia | leader | Parliament_of_Catalonia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Catalonia is led by the Parliament of Catalonia.</lex>
+      <lex comment="good" lid="Id2">The leaders of Catalonia are the Parliament of Catalonia.</lex>
+    </entry>
+    <entry category="Food" eid="Id180" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>China | language | Standard_Chinese</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>China | language | Standard_Chinese</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Standard Chinese is the language of China.</lex>
+      <lex comment="good" lid="Id2">Standard Chinese is a language in China.</lex>
+    </entry>
+    <entry category="Food" eid="Id181" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Derbyshire_Dales | subdivisionName | Derbyshire</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Derbyshire_Dales | isPartOf | Derbyshire</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Derbyshire_Dales | isPartOf | Derbyshire</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Derbyshire Dales is found in the County of Derbyshire.</lex>
+      <lex comment="good" lid="Id2">Derbyshire Dales is part of Derbyshire.</lex>
+      <lex comment="good" lid="Id3">The Derbyshire Dales is part of Derbyshire.</lex>
+    </entry>
+    <entry category="Food" eid="Id185" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>France | language | French_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>France | language | French_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The French language is spoken in France.</lex>
+      <lex comment="good" lid="Id2">French is the national language of France.</lex>
+      <lex comment="good" lid="Id3">French is a language spoken in France.</lex>
+    </entry>
+    <entry category="Food" eid="Id190" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Fried_chicken | mainIngredient | Chicken</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Fried_chicken | mainIngredient | Chicken</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A main ingredient of fried chicken is chicken.</lex>
+      <lex comment="good" lid="Id2">The main ingredient of fried chicken is chicken.</lex>
+    </entry>
+    <entry category="Food" eid="Id191" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Guadalajara | country | Mexico</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Guadalajara | country | Mexico</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Guadalajara is in the country of Mexico.</lex>
+      <lex comment="good" lid="Id2">Guadalajara is located in Mexico.</lex>
+    </entry>
+    <entry category="Food" eid="Id197" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Indonesia | capital | Jakarta</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Indonesia | capital | Jakarta</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The capital of Indonesia is Jakarta.</lex>
+      <lex comment="good" lid="Id2">Jakarta is the capital of Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id199" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Indonesia | leaderName | Joko_Widodo</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Indonesia | leader | Joko_Widodo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Indonesia | leader | Joko_Widodo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Joko Widodo is the leader of Indonesia.</lex>
+      <lex comment="good" lid="Id2">Joko Widodo is the leader in Indonesia.</lex>
+      <lex comment="good" lid="Id3">Indonesia's leader's name is Joko Widodo.</lex>
+    </entry>
+    <entry category="Food" eid="Id200" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Italy | capital | Rome</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | capital | Rome</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rome is the capital of Italy.</lex>
+      <lex comment="good" lid="Id2">The capital of Italy is Rome.</lex>
+    </entry>
+    <entry category="Food" eid="Id207" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Java | ethnicGroup | Javanese_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Java | ethnicGroup | Javanese_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Javanese people are an ethnic group of Java.</lex>
+      <lex comment="good" lid="Id2">The Javanese people are an ethnic group in Java.</lex>
+    </entry>
+    <entry category="Food" eid="Id211" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Lemon | order | Sapindales</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Lemon | order | Sapindales</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A lemon is included in the order of Sapindales.</lex>
+      <lex comment="good" lid="Id2">Lemon comes from the plant order Sapindales.</lex>
+      <lex comment="good" lid="Id3">Lemons are classified in the order sapindales.</lex>
+    </entry>
+    <entry category="Food" eid="Id216" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Malaysia | leader | Abdul_Halim_of_Kedah</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Malaysia | leader | Abdul_Halim_of_Kedah</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Malaysia is Abdul Halim of Kedah.</lex>
+      <lex comment="good" lid="Id2">Abdul Halim of Kedah is the leader of Malaysia.</lex>
+    </entry>
+    <entry category="Food" eid="Id218" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Malaysia | leader | Arifin_Zakaria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Malaysia | leader | Arifin_Zakaria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arifin Zakaria is the name of the leader of Malaysia.</lex>
+      <lex comment="good" lid="Id2">Arifin Zakaria is the leader of Malaysia.</lex>
+    </entry>
+    <entry category="Food" eid="Id222" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Mexico | leader | Enrique_Peña_Nieto</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Mexico | leaderName | Enrique_Peña_Nieto</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Mexico | leader | Enrique_Peña_Nieto</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Mexico is Enrique Peña Nieto.</lex>
+      <lex comment="good" lid="Id2">Enrique Pena Nieto is a leader in Mexico.</lex>
+      <lex comment="good" lid="Id3">Enrique Pena Nieto is the leader of Mexico.</lex>
+    </entry>
+    <entry category="Food" eid="Id223" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Mondelez_International | foundationPlace | Chicago</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Mondelez_International | foundationPlace | Chicago</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mondelez International was founded in Chicago.</lex>
+    </entry>
+    <entry category="Food" eid="Id227" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Pakora | hasVariant | Paneer</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Pakora | dishVariation | Paneer</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Pakora can be varied by using paneer.</lex>
+    </entry>
+    <entry category="Food" eid="Id228" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroups | Chinese_Filipino</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroup | Chinese_Filipino</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | ethnicGroup | Chinese_Filipino</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Chinese Filipino is an ethnic group in the Philippines.</lex>
+      <lex comment="good" lid="Id2">Chinese Filipino people are from the Philippines.</lex>
+    </entry>
+    <entry category="Food" eid="Id231" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroup | Moro_people</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroups | Moro_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | ethnicGroup | Moro_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Moro people are an ethnic group in the Philippines.</lex>
+      <lex comment="good" lid="Id2">Moro people is an ethnic group in the Philippines.</lex>
+      <lex comment="good" lid="Id3">People of Moro ethnicity are from the Philippines.</lex>
+    </entry>
+    <entry category="Food" eid="Id237" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Shumai | ingredient | Shiitake</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Shumai | ingredient | Shiitake</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Shiitake is an ingredient of Shumai.</lex>
+    </entry>
+    <entry category="Food" eid="Id240" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Singapore | language | Standard_Chinese</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Singapore | language | Standard_Chinese</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Standard Chinese is a language spoken in Singapore.</lex>
+      <lex comment="good" lid="Id2">Standard Chinese is spoken in Singapore.</lex>
+    </entry>
+    <entry category="Food" eid="Id245" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Spain | demonym | Spaniards</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | demonym | Spaniards</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Spaniards are from Spain.</lex>
+      <lex comment="good" lid="Id2">Spaniards is the name for the people of Spain.</lex>
+    </entry>
+    <entry category="Food" eid="Id247" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Spain | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In Spain the language spoken is the Spanish language.</lex>
+      <lex comment="good" lid="Id2">The Spanish language is spoken in Spain.</lex>
+      <lex comment="good" lid="Id3">The language of Spain is Spanish.</lex>
+    </entry>
+    <entry category="Food" eid="Id249" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Sumatra | ethnicGroup | Acehnese_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Sumatra | ethnicGroup | Acehnese_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One the ethnic groups on Sumatra is the Acehnese people.</lex>
+      <lex comment="good" lid="Id2">Acehnese people form one of the ethnic groups in Sumatra.</lex>
+      <lex comment="good" lid="Id3">Acehnese people are an ethnic group in Sumatra.</lex>
+    </entry>
+    <entry category="Food" eid="Id252" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Sweet_potato | division | Flowering_plant</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Sweet_potato | unrankedDivisio | Flowering_plant</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Sweet_potato | division | Flowering_plant</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sweet potato belongs to flowering plants.</lex>
+    </entry>
+    <entry category="Food" eid="Id256" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Tomato | genus | Solanum</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Tomato | genus | Solanum</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tomato belongs to the genus Solanum.</lex>
+    </entry>
+    <entry category="Food" eid="Id258" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Kingdom | capital | London</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">London is the Capital of the United Kingdom.</lex>
+      <lex comment="good" lid="Id2">London is the capital city of the United Kingdom.</lex>
+      <lex comment="good" lid="Id3">London is the capital of the UK.</lex>
+    </entry>
+    <entry category="Food" eid="Id262" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">African Americans are an ethnic group in the United States.</lex>
+      <lex comment="good" lid="Id2">African Americans are one of the ethnic groups in the United States.</lex>
+      <lex comment="good" lid="Id3">African Americans are an ethnic group in the U.S.</lex>
+    </entry>
+    <entry category="Food" eid="Id266" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Barack Obama is a leader of the United States.</lex>
+      <lex comment="good" lid="Id2">Barack Obama is the leader of the United States.</lex>
+      <lex comment="good" lid="Id3">Barack Obama is the leader of United States.</lex>
+    </entry>
+    </entries>
+</benchmark>

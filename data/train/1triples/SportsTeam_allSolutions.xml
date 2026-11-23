@@ -1,0 +1,803 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="SportsTeam" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1._FC_Köln | season | 2014–15_Bundesliga</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1._FC_Köln | season | 2014–15_Bundesliga</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1. FC Köln were in the 2014–15 Bundesliga season.</lex>
+      <lex comment="good" lid="Id2">FC Köln played the 2014-15 season in the Bundesliga.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Cesena | ground | Cesena</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Cesena | ground | Cesena</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.C. Cesena ground is in Cesena.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Cesena | manager | Massimo_Drago</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Cesena | manager | Massimo_Drago</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Massimo Drago has been the manager of A C Cesena.</lex>
+      <lex comment="good" lid="Id2">Massimo Drago manages A.C. Cesena.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Cesena | capacity | 23900</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Cesena | numberOfMembers | 23900</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.C. Cesena has 23900 members.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Chievo_Verona | ground | "Verona, Italy"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Chievo_Verona | ground | "Verona, Italy"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Verona, Italy is the home to A.C. Chievo Verona.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id18" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Chievo_Verona | league | Serie_A</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Chievo_Verona | league | Serie_A</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AC Chievo Verona play in the Serie A league.</lex>
+      <lex comment="good" lid="Id2">A.C. Chievo Verona is in the league, Serie A.</lex>
+      <lex comment="good" lid="Id3">A.C. Chievo Verona play in Serie A.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id21" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Chievo_Verona | season | 2014–15_Serie_A</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Chievo_Verona | season | 2014–15_Serie_A</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.C. Chievo Verona played the 2014-15 season in Serie A.</lex>
+      <lex comment="good" lid="Id2">A.C. Chievo Verona were in the 2014–15 Serie A season.</lex>
+      <lex comment="good" lid="Id3">A.C. Chievo Verona were in Serie A in 2014-15.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Lumezzane | league | "Lega Pro/A"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Lumezzane | league | "Lega Pro/A"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.C. Lumezzane is in the Lega Pro/A league.</lex>
+      <lex comment="good" lid="Id2">A.C Lumezzane play in the Lega Pro/A.</lex>
+      <lex comment="good" lid="Id3">A.C. Lumezzane play in Lega Pro/A.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Lumezzane | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Lumezzane | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AC Lumezzane played in the 2014 season.</lex>
+      <lex comment="good" lid="Id2">I am interested in the 2014 A.C. Lumezzane season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id29" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.D._Isidro_Metapán | fullname | "Isidro Metapán"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.D._Isidro_Metapán | fullName | "Isidro Metapán"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The full name of A.D. Isidro Metapan is Isidro Metapan.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id32" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.D._Isidro_Metapán | ground | Metapán</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.D._Isidro_Metapán | ground | Metapán</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.D. Isidro Metapán's ground is in Metapán.</lex>
+      <lex comment="good" lid="Id2">A.D. Isidro Metapán is playing in its ground at Metapán.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.D._Isidro_Metapán | manager | Jorge_Humberto_Rodríguez</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.D._Isidro_Metapán | manager | Jorge_Humberto_Rodríguez</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jorge Humberto Rodriguez has been manager of A D Isidro Metapán.</lex>
+      <lex comment="good" lid="Id2">Jorge Humberto Rodríguez manages the A.D. Isidro Metapan.</lex>
+      <lex comment="good" lid="Id3">A.D. Isidro Metapan's manager is Jorge Humberto Rodriguez.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id37" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.E_Dimitra_Efxeinoupolis | league | A_EPSTH_2nd_GROUP</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.E_Dimitra_Efxeinoupolis | league | A_EPSTH_2nd_GROUP</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.E Dimitra Efxeinoupolis is in the league, EPSTH 2nd GROUP.</lex>
+      <lex comment="good" lid="Id2">A.E Dimitra Efxeinoupolis play in the A EPSTH 2nd GROUP.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id45" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.F.C._Blackpool | season | 2014–15_North_West_Counties_Football_League</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.F.C._Blackpool | season | 2014–15_North_West_Counties_Football_League</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In the season 2014-2015 Blackpool played in the North West Counties Football League.</lex>
+      <lex comment="good" lid="Id2">AFC Blackpool played in the 2014-15 North West Counties Football League season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id49" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.F.C._Fylde | ground | "Warton, Fylde, Lancashire"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.F.C._Fylde | ground | "Warton, Fylde, Lancashire"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.F.C. Fylde are based at Warton, Fylde, Lancashire.</lex>
+      <lex comment="good" lid="Id2">A.F.C. Fylde's ground is in Warton, Fylde, Lancashire.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id51" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.F.C._Fylde | ground | Warton,_Fylde</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.F.C._Fylde | ground | Warton,_Fylde</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AFC Fylde's ground is located in Warton, Fylde.</lex>
+      <lex comment="good" lid="Id2">A.F.C. Fylde ground is Warton Fylde.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id54" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.F.C._Fylde | capacity | "3180"^^xsd:nonNegativeInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.F.C._Fylde | numberOfMembers | 3180</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AFC Fylde has 3180 members.</lex>
+      <lex comment="good" lid="Id2">A.F.C. Fylde has 3180 members.</lex>
+      <lex comment="good" lid="Id3">A.F.C Fylde has 3180 members.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id60" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Gubbio_1910 | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Gubbio_1910 | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AS Gubbio 1910 competed in the 2014 season.</lex>
+      <lex comment="good" lid="Id2">A.S Gubbio 1910 played in the 2014 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id61" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Gubbio_1910 | season | 2014–15_Lega_Pro</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Gubbio_1910 | season | 2014–15_Lega_Pro</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.S. Gubbio 1910 was a part of the 2014–15 Lega Pro season.</lex>
+      <lex comment="good" lid="Id2">A.S. Gubbio 1910 were in the Lega Pro in the 2014-15 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id64" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Livorno_Calcio | ground | "Livorno, Italy"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Livorno_Calcio | ground | "Livorno, Italy"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Livorno, Italy is the location of the ground of AS Livorno Calcio.</lex>
+      <lex comment="good" lid="Id2">A.S. Livorno Calcio is based in Livorno, Italy.</lex>
+      <lex comment="good" lid="Id3">A.S. Livorno Calcio's ground is in Livorno, Italy.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id68" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Livorno_Calcio | manager | Christian_Panucci</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Livorno_Calcio | manager | Christian_Panucci</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.S. Livorno Calcio is managed by Christian Panucci.</lex>
+      <lex comment="good" lid="Id2">A.S. Livorno Calcio are managed by Christian Panucci.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id72" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Roma | fullname | "Associazione Sportiva Roma S.p.A."@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Roma | fullName | "Associazione Sportiva Roma S.p.A."</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The "Associazione Sportiva Roma S.p.A." is the non-abbreviated name of A.S. Roma.</lex>
+      <lex comment="good" lid="Id2">A.S. Roma's full name is Associazione Sportiva Roma S.p.A.</lex>
+      <lex comment="good" lid="Id3">The full name of A.S. Roma is Associazione Sportiva Roma S.p.A.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id75" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Roma | ground | Stadio_Olimpico</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Roma | ground | Stadio_Olimpico</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A.S Roma ground is Stadio Olimpico.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id76" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Roma | league | Serie_A</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Roma | league | Serie_A</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AS Roma play in the Serie A league.</lex>
+      <lex comment="good" lid="Id2">A.S. Roma play in Serie A.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id79" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.S._Roma | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.S._Roma | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AS Roma competed in the 2014 season.</lex>
+      <lex comment="good" lid="Id2">A.S. Roma was in the 2014 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id80" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>ACF_Fiorentina | fullname | "ACF Fiorentina S.p.A."@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ACF_Fiorentina | fullName | "ACF Fiorentina S.p.A."</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The full name of ACF Fiorentia is "ACF Fiorentina S.p.A."</lex>
+      <lex comment="good" lid="Id2">The full name of ACF Fiorentina is ACF Fiorentina S.p.A.</lex>
+      <lex comment="good" lid="Id3">ACF Fiorentina full name is ACF Fiorentina S.p.A.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id84" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>ACF_Fiorentina | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ACF_Fiorentina | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ACF Fiorentina competed in the 2014 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id87" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AEK_Athens_F.C. | ground | Olympic_Stadium_(Athens)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AEK_Athens_F.C. | ground | Olympic_Stadium_(Athens)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Olympic Stadium (Athens) is the home ground of AEK Athens FC.</lex>
+      <lex comment="good" lid="Id2">The ground for AEK Athens FC is the Olympic Stadium (Athens).</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id91" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AEK_Athens_F.C. | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AEK_Athens_F.C. | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AEK Athens FC played in the 2014 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id93" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AFC_Ajax | capacity | "53502"^^xsd:nonNegativeInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AFC_Ajax | numberOfMembers | 53502</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AFC Ajax has 53502 members.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id98" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AFC_Ajax_(amateurs) | ground | Amsterdam</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AFC_Ajax_(amateurs) | ground | Amsterdam</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AFC Ajax is based in Amsterdam.</lex>
+      <lex comment="good" lid="Id2">The ground of AFC Ajax (amateurs) can be found in Amsterdam.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id99" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AFC_Ajax_(amateurs) | ground | Sportpark_De_Toekomst</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AFC_Ajax_(amateurs) | ground | Sportpark_De_Toekomst</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AFC Ajax (amateurs)'s ground is Sportpark De Toekomst.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id102" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AFC_Ajax_(amateurs) | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AFC_Ajax_(amateurs) | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AFC Ajax (Amateurs) competed in the 2014 season.</lex>
+      <lex comment="good" lid="Id2">AFC Ajax (amateurs) played in the 2014 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id105" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AZAL_Arena | location | Shuvalan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AZAL_Arena | location | Shuvalan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AZAL Arena is located in Shuvalan.</lex>
+      <lex comment="good" lid="Id2">AZAL Arena is located in Shuvalan.</lex>
+      <lex comment="good" lid="Id3">The AZAL Arena is in Shuvalan.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id109" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AZAL_PFK | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AZAL_PFK | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AZAL PFK competed in the season 2014.</lex>
+      <lex comment="good" lid="Id2">AZAL PFK are in season 2014.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id111" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AZ_Alkmaar | fullname | "Alkmaar Zaanstreek"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AZ_Alkmaar | fullName | "Alkmaar Zaanstreek"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AZ Alkmaar full name is "Alkmaar Zaanstreek".</lex>
+      <lex comment="good" lid="Id2">Alkmaar Zaanstreek is the full name of AZ Alkmaar.</lex>
+      <lex comment="good" lid="Id3">AZ Alkmaar's full name is Alkmaar Zaanstreek.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id116" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AZ_Alkmaar | season | 2014</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AZ_Alkmaar | season | 2014</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AZ Alkmaar played in the 2014 season.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id121" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Agremiação_Sportiva_Arapiraquense | nickname | "''Alvinegro"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agremiação_Sportiva_Arapiraquense | nickname | "''Alvinegro"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvinegro is the nickname of Agremiação Sportiva Arapiraquense.</lex>
+      <lex comment="good" lid="Id2">Alvinegro is the nickname for Agremiação Sportiva Arapiraquense.</lex>
+      <lex comment="good" lid="Id3">The nickname of Agremiacao Sportiva Arapiraquense is "Alvinegro".</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id123" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Agremiação_Sportiva_Arapiraquense | capacity | "17000"^^xsd:nonNegativeInteger</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agremiação_Sportiva_Arapiraquense | numberOfMembers | 17000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agremiação Sportiva Arapiraquense has 17000 members.</lex>
+      <lex comment="good" lid="Id2">Agremiação Sportiva Arapiraquense club has 17000 members.</lex>
+      <lex comment="good" lid="Id3">Agremiacao Sportiva Arapiraquense has 17000 members.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id129" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akron_Summit_Assault | ground | Akron,_Ohio</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akron_Summit_Assault | ground | Akron,_Ohio</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Akron Summit Assault team is based in Akron, Ohio.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id131" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akron_Summit_Assault | manager | Denzil_Antonio</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akron_Summit_Assault | manager | Denzil_Antonio</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Denzil Antonio was the manager of Akron Summit Assault.</lex>
+      <lex comment="good" lid="Id2">Denzil Antonio is the manager of Akron Summit Assault.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id137" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Blackpool | leaderName | Conservative_Party_(UK)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Blackpool | leader | Conservative_Party_(UK)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Blackpool is the Conservative Party (UK).</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id141" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Campeonato_Brasileiro_Série_C | country | Brazil</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Campeonato_Brasileiro_Série_C | country | Brazil</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Campeonato Brasileiro Série C is from Brazil.</lex>
+      <lex comment="good" lid="Id2">Campeonato Brasileiro Serie C is based in Brazil.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id143" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Christian_Panucci | team | A.S._Roma</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Christian_Panucci | clubs | A.S._Roma</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Christian_Panucci | club | A.S._Roma</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Christian Panucci plays at the A.S. Roma.</lex>
+      <lex comment="good" lid="Id2">Christian Panucci is in the A.S. Roma club.</lex>
+      <lex comment="good" lid="Id3">Christian Panucci plays for A.S. Roma.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id145" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Christian_Panucci | team | Italy_national_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Christian_Panucci | club | Italy_national_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Christian Panucci played for the Italy national football team.</lex>
+      <lex comment="good" lid="Id2">Christian Panucci plays for the Italy national football team.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id148" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Dave_Challinor | clubs | Bury_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Dave_Challinor | team | Bury_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dave_Challinor | club | Bury_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dave Challinor played football for Bury FC.</lex>
+      <lex comment="good" lid="Id2">Dave Challinor played for Bury F.C.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id152" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Estádio_Municipal_Coaracy_da_Mata_Fonseca | location | Alagoas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Estádio_Municipal_Coaracy_da_Mata_Fonseca | location | Alagoas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Estadio Municipal Coaracy da Mata Fonseca is located in Alagoas.</lex>
+      <lex comment="good" lid="Id2">The Estádio Municipal Coaracy da Mata Fonseca is located in Alagoas.</lex>
+      <lex comment="good" lid="Id3">Estadio Municipal Coaracy da Mata Fonseca is situated in Alagoas.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id158" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Frank_de_Boer | managerClub | Netherlands_national_football_team</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Frank_de_Boer | team | Netherlands_national_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Frank_de_Boer | club | Netherlands_national_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Frank de Boer played for the Netherlands national football team.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id163" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Greece | leader | Alexis_Tsipras</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Greece | leaderName | Alexis_Tsipras</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Greece | leader | Alexis_Tsipras</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Greece's leader is Alexis Tsipras.</lex>
+      <lex comment="good" lid="Id2">Alexis Tsipras heads Greece.</lex>
+      <lex comment="good" lid="Id3">The leader of Greece is Alexis Tsipras.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id167" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Gus_Poyet | team | Real_Zaragoza</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Gus_Poyet | clubs | Real_Zaragoza</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Gus_Poyet | club | Real_Zaragoza</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gus Poyet is associated with the Real Zaragoza, a football club.</lex>
+      <lex comment="good" lid="Id2">Gus Poyet is in the Real Zaragoza club.</lex>
+      <lex comment="good" lid="Id3">Gus Poyet's club is Real Zaragoza.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id171" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Italy | leader | Pietro_Grasso</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Italy | leaderName | Pietro_Grasso</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | leader | Pietro_Grasso</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Italy's leader is Pietro Grasso.</lex>
+      <lex comment="good" lid="Id2">Pietro Grasso is the leader in Italy.</lex>
+      <lex comment="good" lid="Id3">The leader of Italy is Pietro Grasso.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id177" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Jens_Härtel | managerClub | Berliner_AK_07</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Jens_Härtel | club | Berliner_AK_07</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jens Härtel played for Berliner AK 07.</lex>
+      <lex comment="good" lid="Id2">Jens Hartel club is Berliner AK 07.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id182" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>John_van_den_Brom | clubs | AFC_Ajax</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>John_van_den_Brom | team | AFC_Ajax</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_van_den_Brom | club | AFC_Ajax</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John van den Brom plays for AFC Ajax.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id184" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>John_van_den_Brom | managerClub | Jong_Ajax</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_van_den_Brom | club | Jong_Ajax</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John van den Brom is in the Jong Ajax club.</lex>
+      <lex comment="good" lid="Id2">John van den Brom plays for Jong Ajax.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id190" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Jorge_Humberto_Rodríguez | clubs | C.D._FAS</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Jorge_Humberto_Rodríguez | team | C.D._FAS</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Jorge_Humberto_Rodríguez | club | C.D._FAS</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jorge Humberto Rodriguez plays for the C.D. FAS.</lex>
+      <lex comment="good" lid="Id2">Jorge Humberto Rodríguez is in C.D. FAS.</lex>
+      <lex comment="good" lid="Id3">Jorge Humberto Rodriguez plays for C.D. FAS.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id195" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Luciano_Spalletti | team | Virtus_Entella</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Luciano_Spalletti | clubs | Virtus_Entella</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Luciano_Spalletti | club | Virtus_Entella</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Luciano Spalletti was at the club Virtus Entella.</lex>
+      <lex comment="good" lid="Id2">Luciano Spalletti plays for Virtus Entella.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id196" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Massimo_Drago | team | A.C._Cesena</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Massimo_Drago | club | A.C._Cesena</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Massimo Drago is in the A.C. Cesena club.</lex>
+      <lex comment="good" lid="Id2">Massimo Drago plays for A.C. Cesena.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id203" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Michele_Marcolini | team | A.C._Chievo_Verona</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Michele_Marcolini | clubs | A.C._Chievo_Verona</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Michele_Marcolini | club | A.C._Chievo_Verona</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Michele Marcolini plays for A.C. Chievo Verona.</lex>
+      <lex comment="good" lid="Id2">Michele Marcolini club is A.C. Chievo Verona.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id206" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Michele_Marcolini | team | Torino_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Michele_Marcolini | clubs | Torino_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Michele_Marcolini | club | Torino_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Michele Marcolini owns Torino F.C.</lex>
+      <lex comment="good" lid="Id2">Michele Marcolini is at the Torino F.C. club.</lex>
+      <lex comment="good" lid="Id3">Michele Marcolini plays for Torino F.C.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id207" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Michele_Marcolini | placeOfBirth | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Michele_Marcolini | birthPlace | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Michele Marcolini was born in Italy.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id209" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>National_League_North | champions | Barrow_A.F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>National_League_North | champions | Barrow_A.F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Barrow AFC are previous champions of the National League North.</lex>
+      <lex comment="good" lid="Id2">Barrow A.F.C. team won the championship before in the National League North.</lex>
+      <lex comment="good" lid="Id3">Barrow A.F.C. are the National League North Champions.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id210" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Olympic_Stadium_(Athens) | location | Athens</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Olympic_Stadium_(Athens) | location | Athens</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Olympic Stadium (Athens) is located in the city of Athens.</lex>
+      <lex comment="good" lid="Id2">The Olympic Stadium (Athens) is located in Athens.</lex>
+      <lex comment="good" lid="Id3">The Olympic Stadium is in Athens.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id215" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Paulo_Sousa | team | Portugal_national_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Paulo_Sousa | club | Portugal_national_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paulo Sousa plays for the Portugal national football team.</lex>
+      <lex comment="good" lid="Id2">Paulo Sousa is a member of the Portugal National Football Team.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id217" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Peter_Stöger | team | FC_Admira_Wacker_Mödling</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Peter_Stöger | clubs | FC_Admira_Wacker_Mödling</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Peter_Stöger | club | FC_Admira_Wacker_Mödling</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Peter Stöger's club is the FC Admira Wacker Mödling.</lex>
+      <lex comment="good" lid="Id2">Peter Stöger is a player in FC Admira Wacker Mödling.</lex>
+      <lex comment="good" lid="Id3">Peter Stoger plays for FC Admira Wacker Modling.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id222" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Peter_Stöger | managerClub | SC_Wiener_Neustadt</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Peter_Stöger | club | SC_Wiener_Neustadt</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Peter Stöger is affiliated with the SC Wiener Neustadt club.</lex>
+      <lex comment="good" lid="Id2">Peter Stöger played for SC Wiener Neustadt.</lex>
+      <lex comment="good" lid="Id3">Peter Stoger plays for SC Wiener Neustadt.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id228" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Rolando_Maran | managerClub | Unione_Triestina_2012_S.S.D.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Rolando_Maran | club | Unione_Triestina_2012_S.S.D.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rolando Maran is in the Unione Triestina 2012 S.S.D. club.</lex>
+      <lex comment="good" lid="Id2">Rolando Maran plays for Unione Triestina 2012 S.S.D.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id232" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Serie_A | champions | Juventus_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Serie_A | champions | Juventus_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Juventus FC have been Serie A champions.</lex>
+      <lex comment="good" lid="Id2">Juventus F.C. are former champions of Serie A.</lex>
+      <lex comment="good" lid="Id3">The Serie A champions are Juventus F.C.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id234" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Serie_B | champions | Carpi_F.C._1909</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Serie_B | champions | Carpi_F.C._1909</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Carpi FC 1909 are previous champions of Serie B.</lex>
+      <lex comment="good" lid="Id2">Carpi FC 1909 are the champions of Serie B.</lex>
+      <lex comment="good" lid="Id3">Carpi F.C. 1909 won the Serie B championship before.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id236" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Sportpark_De_Toekomst | operator | AFC_Ajax</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Sportpark_De_Toekomst | operator | AFC_Ajax</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sportpark De Toekomst is operated by AFC Ajax.</lex>
+      <lex comment="good" lid="Id2">AFC Ajax operate Sportpark De Toekomst.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id241" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | team | A.F.C._Blackpool</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | managerClub | A.F.C._Blackpool</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Stuart_Parker_(footballer) | club | A.F.C._Blackpool</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stuart Parker is a footballer in the A.F.C Blackpool club.</lex>
+      <lex comment="good" lid="Id2">Stuart Parker (footballer) has represented AFC Blackpool.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id243" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | team | Blackpool_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Stuart_Parker_(footballer) | club | Blackpool_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stuart Parker (footballer) plays for Blackpool F.C.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id246" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | clubs | Irlam_Town_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | team | Irlam_Town_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Stuart_Parker_(footballer) | club | Irlam_Town_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The footballer Stuart Parker is attached to Irlam Town Football Club.</lex>
+      <lex comment="good" lid="Id2">Stuart Parker is a member of the Irlam Town F.C.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id248" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | team | Runcorn_F.C._Halton</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | clubs | Runcorn_F.C._Halton</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Stuart_Parker_(footballer) | club | Runcorn_F.C._Halton</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stuart Parker (footballer) was a player for Runcorn FC Halton.</lex>
+      <lex comment="good" lid="Id2">Stuart Parker (footballer) plays for Runcorn F.C. Halton.</lex>
+    </entry>
+    <entry category="SportsTeam" eid="Id250" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | clubs | Stockport_County_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Stuart_Parker_(footballer) | team | Stockport_County_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Stuart_Parker_(footballer) | club | Stockport_County_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stuart Parker (footballer) once played for Stockport County FC.</lex>
+      <lex comment="good" lid="Id2">Stuart Parker's football club was Stockport County F.C.</lex>
+      <lex comment="good" lid="Id3">Stuart Parker (footballer) plays for Stockport County F.C.</lex>
+    </entry>
+    </entries>
+</benchmark>

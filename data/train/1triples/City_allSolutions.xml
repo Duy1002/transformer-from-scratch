@@ -1,0 +1,802 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="City" eid="Id1" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abilene,_Texas | areaWater | 1.42e+07</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abilene,_Texas | areaOfWater | 14.2 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">There are 14.2 square kilometers of water in Abilene, Texas.</lex>
+      <lex comment="good" lid="Id2">Abilene, Texas has a water area of 14.2 square kilometres.</lex>
+      <lex comment="good" lid="Id3">Abilene, Texas has an area of water that is 14.2 square kilometres.</lex>
+    </entry>
+    <entry category="City" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abilene,_Texas | isPartOf | Jones_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abilene,_Texas | isPartOf | Jones_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abilene is part of Jones County in Texas.</lex>
+      <lex comment="good" lid="Id2">Abilene is part of Jones County, Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adams_Township,_Madison_County,_Indiana | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adams_Township,_Madison_County,_Indiana | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adams Township is in Madison County, in Indiana, in the United States.</lex>
+      <lex comment="good" lid="Id2">Adams Township, Madison County, Indiana is in the United States.</lex>
+      <lex comment="good" lid="Id3">Adams Township, Madison County, Indiana is located within the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id10" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akron,_Ohio | areaWater | "880000.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akron,_Ohio | areaOfWater | 0.88 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akron in Ohio has .88 square kilometres of water.</lex>
+      <lex comment="good" lid="Id2">The area of water with Akron, Ohio, is .88 sq. km.</lex>
+      <lex comment="good" lid="Id3">There is 0.88 square km of water in Akron, Ohio.</lex>
+    </entry>
+    <entry category="City" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akron,_Ohio | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akron,_Ohio | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akron, Ohio is located in the U.S.</lex>
+      <lex comment="good" lid="Id2">Akron, Ohio is located within the United States.</lex>
+      <lex comment="good" lid="Id3">The country of Akron, Ohio, is United States.</lex>
+    </entry>
+    <entry category="City" eid="Id17" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Akron,_Ohio | populationDensity | "1239.35"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akron,_Ohio | populationDensity | 1239.3 (inhabitants per square kilometre)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The population density, of Akron (Ohio), is 1239.3 inhabitants per square kilometre.</lex>
+      <lex comment="good" lid="Id2">The population density of Akron, Ohio is 1239.3 inhabitants per square km.</lex>
+    </entry>
+    <entry category="City" eid="Id19" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albany,_Georgia | areaTotal | "144.7"^^&lt;http://dbpedia.org/datatype/squareKilometre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albany,_Georgia | areaTotal | 144.7 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The total area, of Albany (Georgia), is 144.7 square kilometres.</lex>
+      <lex comment="good" lid="Id2">Albany, Georgia has a total area of 144.7 SqKm.</lex>
+      <lex comment="good" lid="Id3">The total area of Albany, Georgia is 144.7 square kilometres.</lex>
+    </entry>
+    <entry category="City" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albany,_Georgia | subdivisionName | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albany,_Georgia | isPartOf | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albany, Georgia is in the United States.</lex>
+      <lex comment="good" lid="Id2">Albany is in Georgia which is a part of the United States.</lex>
+      <lex comment="good" lid="Id3">Albany, Georgia, is in the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id27" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albany,_Oregon | areaWater | "540000.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albany,_Oregon | areaOfWater | 0.54 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">There is .54 square kilometers of water in Albany, Oregon.</lex>
+      <lex comment="good" lid="Id2">Albany, Oregon has a water area of 0,54 square kilometres.</lex>
+      <lex comment="good" lid="Id3">The area of water in Albany, Oregon, is 0.54 (square kilometres).</lex>
+    </entry>
+    <entry category="City" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albuquerque,_New_Mexico | areaCode | "505, 575"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albuquerque,_New_Mexico | areaCode | 505, 575</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albuquerque, New Mexico has area codes 505 and 575.</lex>
+      <lex comment="good" lid="Id2">The area codes in Albuquerque, New Mexico are 505 and 575.</lex>
+    </entry>
+    <entry category="City" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albuquerque,_New_Mexico | areaTotal | "490.9"^^&lt;http://dbpedia.org/datatype/squareKilometre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albuquerque,_New_Mexico | areaTotal | 490.9 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albuquerque, in New Mexico, has a total are of 490.9 square kilometres.</lex>
+      <lex comment="good" lid="Id2">The total area of Albuquerque, New Mexico is 490.9 square kilometres.</lex>
+    </entry>
+    <entry category="City" eid="Id39" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albuquerque,_New_Mexico | leaderName | "Richard J. Berry"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albuquerque,_New_Mexico | leader | Richard_J._Berry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader, of Albuquerque (New Mexico), is Richard J. Berry.</lex>
+      <lex comment="good" lid="Id2">Richard J. Berry is the leader of Albuquerque, New Mexico.</lex>
+      <lex comment="good" lid="Id3">The leader of Albuquerque in New Mexico is Richard J Berry.</lex>
+    </entry>
+    <entry category="City" eid="Id43" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albuquerque_City_Council | leader | Richard_J._Berry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albuquerque_City_Council | leader | Richard_J._Berry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albuquerque City Council is led by Richard J. Berry.</lex>
+      <lex comment="good" lid="Id2">The leader of the Albuquerque City Council is Richard J. Berry.</lex>
+      <lex comment="good" lid="Id3">Richard J Berry is the leader of Albuquerque City Council.</lex>
+    </entry>
+    <entry category="City" eid="Id45" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alexandria,_Indiana | areaTotal | 6.81e+06</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alexandria,_Indiana | areaTotal | 6.81 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alexandria, in Indiana, has a total area of 6,81 square kilometres.</lex>
+      <lex comment="good" lid="Id2">Alexandria in Indiana occupies 6.81 square kilometers.</lex>
+      <lex comment="good" lid="Id3">The total area of Alexandria, Indiana is 6.81 square kilometres.</lex>
+    </entry>
+    <entry category="City" eid="Id50" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alexandria,_Indiana | populationDensity | "755.3"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alexandria,_Indiana | populationDensity | 755.3 (inhabitants per square kilometre)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alexandria, Indiana has a population density of 755.3 inhabitants per square kilometre.</lex>
+      <lex comment="good" lid="Id2">The population density of Alexandria, Indiana is 755.3 inhabitants per sq km.</lex>
+      <lex comment="good" lid="Id3">The population density of Alexandria, Indiana, is 755.3 (inhabitants per square kilometer).</lex>
+    </entry>
+    <entry category="City" eid="Id52" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alpharetta,_Georgia | areaWater | "100000.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alpharetta,_Georgia | areaOfWater | 1.0 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alpharetta, Georgia has an area of water 1.0 sq km.</lex>
+      <lex comment="good" lid="Id2">Alpharetta, Georgia has a total area of water of 1.0 sq km.</lex>
+      <lex comment="good" lid="Id3">The area of water in Alpharetta, Georgia, is 1.0 (square kilometres).</lex>
+    </entry>
+    <entry category="City" eid="Id56" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alpharetta,_Georgia | isPartOf | Fulton_County,_Georgia</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alpharetta,_Georgia | subdivisionName | Fulton_County,_Georgia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alpharetta,_Georgia | isPartOf | Fulton_County,_Georgia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alpharetta, is part of Fulton County, in Georgia.</lex>
+      <lex comment="good" lid="Id2">Fulton County is the location of Alpharetta, Georgia.</lex>
+      <lex comment="good" lid="Id3">Alpharetta is part of Fulton County in Georgia.</lex>
+    </entry>
+    <entry category="City" eid="Id58" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alpharetta,_Georgia | populationDensity | "992.6"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alpharetta,_Georgia | populationDensity | 992.6 (inhabitants per square kilometre)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">There are 992.6 people per square kilometres in Alpharetta, Georgia.</lex>
+      <lex comment="good" lid="Id2">Alpharetta, Georgia has a population density of 992.6 inhabitants per square kilometre.</lex>
+      <lex comment="good" lid="Id3">The population density in Alpharetta, Georgia is 992.6 inhabitants per sq km.</lex>
+    </entry>
+    <entry category="City" eid="Id59" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amarillo,_Texas | areaCode | "806"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amarillo,_Texas | areaCode | 806</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The area code for Amarillo, Texas is 806.</lex>
+      <lex comment="good" lid="Id2">806 is the area code for Amarillo, Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id61" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amarillo,_Texas | isPartOf | Texas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amarillo,_Texas | subdivisionName | "Texas"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amarillo,_Texas | isPartOf | Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amarillo is a city in Texas.</lex>
+      <lex comment="good" lid="Id2">Amarillo is part of Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id65" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anaheim,_California | areaCode | "657/714"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anaheim,_California | areaCode | 657, 714</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">657 and 714 are area codes for Anaheim, CA.</lex>
+      <lex comment="good" lid="Id2">Anaheim in California has the area code: 657, 714.</lex>
+    </entry>
+    <entry category="City" eid="Id70" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anaheim,_California | isPartOf | California</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anaheim,_California | isPartOf | California</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anaheim is part of California.</lex>
+    </entry>
+    <entry category="City" eid="Id73" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anaheim,_California | leaderTitle | California_State_Assembly</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anaheim,_California | leaderTitle | California_State_Assembly</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anaheim, California is led by the California State Assembly.</lex>
+    </entry>
+    <entry category="City" eid="Id79" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | elevation | "268.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anderson,_Indiana | elevationAboveTheSeaLevel | 268.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anderson Indiana has an elevation of 268.0 above sea level.</lex>
+      <lex comment="good" lid="Id2">Anderson, Indiana is located at 268.0 above sea level.</lex>
+      <lex comment="good" lid="Id3">The elevation above the sea level for Anderson, Indiana, is 268.0.</lex>
+    </entry>
+    <entry category="City" eid="Id80" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | isPartOf | Adams_Township,_Madison_County,_Indiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anderson,_Indiana | isPartOf | Adams_Township,_Madison_County,_Indiana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anderson is part of Adams Township, Madison County, Indiana.</lex>
+      <lex comment="good" lid="Id2">Anderson is located within Adams Township, Madison County, Indiana.</lex>
+    </entry>
+    <entry category="City" eid="Id81" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | subdivisionName | Anderson_Township,_Madison_County,_Indiana</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | isPartOf | Anderson_Township,_Madison_County,_Indiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anderson,_Indiana | isPartOf | Anderson_Township,_Madison_County,_Indiana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anderson, Indiana is part of Anderson Township, Madison County, Indiana.</lex>
+      <lex comment="good" lid="Id2">Anderson is part of Anderson Township, Madison County, Indiana.</lex>
+      <lex comment="good" lid="Id3">Anderson, Indiana, is part of the Anderson Township, Madison County in Indiana.</lex>
+    </entry>
+    <entry category="City" eid="Id85" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | subdivisionName | Madison_County,_Indiana</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | isPartOf | Madison_County,_Indiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anderson,_Indiana | isPartOf | Madison_County,_Indiana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anderson in Madison County is in Indiana.</lex>
+      <lex comment="good" lid="Id2">Anderson is located in Madison County, Indiana.</lex>
+      <lex comment="good" lid="Id3">Anderson is part of Madison County, Indiana.</lex>
+    </entry>
+    <entry category="City" eid="Id87" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | leaderName | Democratic_Party_(United_States)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anderson,_Indiana | leader | Democratic_Party_(United_States)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anderson, Indiana is led by the Democratic Party of the US.</lex>
+    </entry>
+    <entry category="City" eid="Id90" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Angola,_Indiana | areaTotal | "16.55"^^&lt;http://dbpedia.org/datatype/squareKilometre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Angola,_Indiana | areaTotal | 16.55 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Angola, in Indiana, has a total area of 16.55 square kilometres.</lex>
+      <lex comment="good" lid="Id2">The total area of Angola, Indiana, is 16.55 square kilometres.</lex>
+    </entry>
+    <entry category="City" eid="Id94" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Angola,_Indiana | subdivisionName | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Angola,_Indiana | isPartOf | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Angola is part of Indiana which is in the United States.</lex>
+      <lex comment="good" lid="Id2">Angola, Indiana is part of the U.S.</lex>
+      <lex comment="good" lid="Id3">Angola in Indiana is part of the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id95" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Angola,_Indiana | populationDensity | "524.5"^^&lt;http://dbpedia.org/datatype/inhabitantsPerSquareKilometre&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Angola,_Indiana | populationDensity | 524.5 (inhabitants per square kilometre)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The population density of Angola, Indiana, is 524.5 (inhabitants per square kilometre).</lex>
+      <lex comment="good" lid="Id2">The population density of Angola, Indiana is 524.5 inhabitants per sq km.</lex>
+      <lex comment="good" lid="Id3">The population density in Angola, Indiana, is 524.5 (inhabitants per square kilometre).</lex>
+    </entry>
+    <entry category="City" eid="Id98" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ann_Arbor,_Michigan | isPartOf | Michigan</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ann_Arbor,_Michigan | subdivisionName | Michigan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ann_Arbor,_Michigan | isPartOf | Michigan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ann Arbor is in Michigan.</lex>
+      <lex comment="good" lid="Id2">Ann Arbor is part of Michigan.</lex>
+    </entry>
+    <entry category="City" eid="Id99" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ann_Arbor,_Michigan | subdivisionName | Washtenaw_County,_Michigan</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ann_Arbor,_Michigan | isPartOf | Washtenaw_County,_Michigan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ann_Arbor,_Michigan | isPartOf | Washtenaw_County,_Michigan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ann Arbor is part of Washtenaw County in Michigan.</lex>
+      <lex comment="good" lid="Id2">Ann Arbor, Michigan is part of Washtenaw County.</lex>
+    </entry>
+    <entry category="City" eid="Id103" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Antioch,_California | utcOffset | "&amp;minus;8"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antioch,_California | utcOffset | "-8"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Antioch in California has a UTC offset of -8.</lex>
+      <lex comment="good" lid="Id2">The UTC offset for Antioch, California is -8.</lex>
+      <lex comment="good" lid="Id3">The UTC offset in Antioch, California, is -8.</lex>
+    </entry>
+    <entry category="City" eid="Id107" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Antioch,_California | leaderTitle | "United States representatives"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antioch,_California | leaderTitle | United_States_House_of_Representatives</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States House of Representatives is the leader of Antioch, California.</lex>
+      <lex comment="good" lid="Id2">Antioch, California is led by the United States House of Representatives.</lex>
+      <lex comment="good" lid="Id3">The leader title of Antioch, California, is United States House of Representatives.</lex>
+    </entry>
+    <entry category="City" eid="Id110" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arlington,_Texas | areaCode | "682, 817,214, 469, 972"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arlington,_Texas | areaCode | 682, 817, 214, 469, 972</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Area codes for Arlington, Texas are: 682, 817, 214, 469 and 972.</lex>
+      <lex comment="good" lid="Id2">The area codes for Arlington, Texas are 682, 817, 214, 469 and 972.</lex>
+      <lex comment="good" lid="Id3">The area codes for Arlington, Texas are 682, 817, 214, 469, 972.</lex>
+    </entry>
+    <entry category="City" eid="Id112" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arlington,_Texas | areaTotal | 2.58222e+08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arlington,_Texas | areaTotal | 258.2 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The total area of Arlington (Texas) is 258.2 square kilometres.</lex>
+      <lex comment="good" lid="Id2">Arlington Texas has an area of 258.2 SqK.</lex>
+      <lex comment="good" lid="Id3">The total area of Arlington in Texas is 258.2 square kilometres.</lex>
+    </entry>
+    <entry category="City" eid="Id113" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arlington,_Texas | subdivisionName | Tarrant_County,_Texas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arlington,_Texas | isPartOf | Tarrant_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arlington,_Texas | isPartOf | Tarrant_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arlington is part of Tarrant County in Texas.</lex>
+      <lex comment="good" lid="Id2">Arlington, Tarrant County, is in Texas.</lex>
+      <lex comment="good" lid="Id3">Arlington is part of Tarrant County, Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id115" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Atlanta | areaCode | 404</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlanta | areaCode | 404</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlanta has the area code of 404.</lex>
+      <lex comment="good" lid="Id2">Atlanta has an area code of 404.</lex>
+      <lex comment="good" lid="Id3">The area code for Atlanta is 404.</lex>
+    </entry>
+    <entry category="City" eid="Id117" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Atlanta | areaLand | 3.449e+08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlanta | areaOfLand | 344.9 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlanta covers 344.9 square kilometres.</lex>
+      <lex comment="good" lid="Id2">Atlanta covers an area of 344.9 (square kilometres).</lex>
+    </entry>
+    <entry category="City" eid="Id123" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Atlanta | isPartOf | Georgia_(U.S._state)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlanta | isPartOf | Georgia_(U.S._state)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlanta, is a part of the U.S. state, Georgia.</lex>
+      <lex comment="good" lid="Id2">Atlanta is part of Georgia in the U.S.</lex>
+      <lex comment="good" lid="Id3">Atlanta is located within the US state of Georgia.</lex>
+    </entry>
+    <entry category="City" eid="Id130" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Atlantic_City,_New_Jersey | leaderTitle | "Clerk"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlantic_City,_New_Jersey | leaderTitle | Clerk_(municipal_official)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader's title in Atlantic City (New Jersey) is Clerk, which is a municipal official.</lex>
+      <lex comment="good" lid="Id2">A Clerk (municipal official) is the leader of Atlantic City, N.J.</lex>
+      <lex comment="good" lid="Id3">The municipal official titled the Clerk leads Atlantic City, New Jersey.</lex>
+    </entry>
+    <entry category="City" eid="Id133" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Attica,_Indiana | areaTotal | 4.14e+06</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Attica,_Indiana | areaTotal | 4.14 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Attica in Indiana, has a total area of 4.14 square kilometres.</lex>
+      <lex comment="good" lid="Id2">The area of Attica Indiana is 4.14 SqKm.</lex>
+      <lex comment="good" lid="Id3">Attica, Indiana has a total area of 4.14 sq km.</lex>
+    </entry>
+    <entry category="City" eid="Id135" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Attica,_Indiana | isPartOf | Indiana</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Attica,_Indiana | subdivisionName | Indiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Attica,_Indiana | isPartOf | Indiana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Attica is part of Indiana.</lex>
+      <lex comment="good" lid="Id2">Attica is part of the state of Indiana.</lex>
+    </entry>
+    <entry category="City" eid="Id140" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Auburn,_Alabama | areaWater | 1.7e+06</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Auburn,_Alabama | areaOfWater | 1.7 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1.7 square kilometres is the area of water in Auburn, Alabama.</lex>
+      <lex comment="good" lid="Id2">Auburn, Alabama has an area of water that is 1.7 km.</lex>
+      <lex comment="good" lid="Id3">There is a total area of 1.7 square kilometres of water in Auburn, Alabama.</lex>
+    </entry>
+    <entry category="City" eid="Id146" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Auburn,_Washington | isPartOf | King_County,_Washington</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Auburn,_Washington | subdivisionName | King_County,_Washington</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Auburn,_Washington | isPartOf | King_County,_Washington</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">King County is the location of Auburn, Washington.</lex>
+      <lex comment="good" lid="Id2">Auburn is part of King County in Washington.</lex>
+      <lex comment="good" lid="Id3">Auburn is part of King County, Washington.</lex>
+    </entry>
+    <entry category="City" eid="Id150" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Auburn,_Washington | leaderTitle | "Mayor"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Auburn,_Washington | leaderTitle | Mayor</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mayor is the title of the leader of Auburn, in Washington.</lex>
+      <lex comment="good" lid="Id2">The Mayor is the leader in Auburn, Washington.</lex>
+      <lex comment="good" lid="Id3">The title of the leader in Auburn, Washington is the Mayor.</lex>
+    </entry>
+    <entry category="City" eid="Id154" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Austin,_Texas | areaLand | 6.86088e+08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | areaOfLand | 686.0 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Austin, Texas has a land area of 686 square kilometres.</lex>
+      <lex comment="good" lid="Id2">Austin, Texas has a area of land that measures 686.0 (square kilometers).</lex>
+      <lex comment="good" lid="Id3">Austin, Texas covers 686.0 square kilometres of land.</lex>
+    </entry>
+    <entry category="City" eid="Id158" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Austin,_Texas | subdivisionName | Travis_County,_Texas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Austin,_Texas | isPartOf | Travis_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | isPartOf | Travis_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Austin is part of Travis County, in Texas.</lex>
+      <lex comment="good" lid="Id2">Austin is located in Travis County, Texas.</lex>
+      <lex comment="good" lid="Id3">Austin is part of Travis County, Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id159" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Austin,_Texas | subdivisionName | Williamson_County,_Texas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Austin,_Texas | isPartOf | Williamson_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | isPartOf | Williamson_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Austin is part of Williamson County, in Texas.</lex>
+      <lex comment="good" lid="Id2">Austin Texas is part of Williamson County.</lex>
+      <lex comment="good" lid="Id3">Austin is part of Williamson County, Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id161" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Austin,_Texas | leaderTitle | "Mayor"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | leaderTitle | Mayor</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader in Austin Texas is the Mayor.</lex>
+      <lex comment="good" lid="Id2">The leader of Austin, Texas is called the Mayor.</lex>
+      <lex comment="good" lid="Id3">Austin Texas is led by a Mayor.</lex>
+    </entry>
+    <entry category="City" eid="Id166" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>California | language | Vietnamese_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>California | language | Vietnamese_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Vietnamese is a language spoken in California.</lex>
+      <lex comment="good" lid="Id2">One of the languages spoken in California is Vietnamese.</lex>
+      <lex comment="good" lid="Id3">Vietnamese is one of the languages being spoken in California.</lex>
+    </entry>
+    <entry category="City" eid="Id170" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>California_State_Senate | location | California_State_Capitol</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>California_State_Senate | location | California_State_Capitol</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The California State Senate is located at the California State Capitol.</lex>
+      <lex comment="good" lid="Id2">The California State Senate is located in the California State Capitol.</lex>
+    </entry>
+    <entry category="City" eid="Id174" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Democratic_Party_(United_States) | headquarter | South_Capitol_Street</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Democratic_Party_(United_States) | headquarters | South_Capitol_Street</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Democratic_Party_(United_States) | headquarter | South_Capitol_Street</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Democratic Party of the U.S. headquarters on South Capitol Street.</lex>
+      <lex comment="good" lid="Id2">The headquarters of the Democratic Party (United States) is at South Capitol Street.</lex>
+    </entry>
+    <entry category="City" eid="Id179" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Fulton_County,_Georgia | countySeat | Atlanta</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Fulton_County,_Georgia | countySeat | Atlanta</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlanta is the county seat of Fulton County, Georgia.</lex>
+    </entry>
+    <entry category="City" eid="Id181" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Hays_County,_Texas | countySeat | San_Marcos,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hays_County,_Texas | countySeat | San_Marcos,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">San Marcos is the county seat of Hays County, Texas.</lex>
+      <lex comment="good" lid="Id2">Hays County Texas county seat is San Marcos Texas.</lex>
+    </entry>
+    <entry category="City" eid="Id183" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Indiana | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Indiana | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Indiana is the United States.</lex>
+      <lex comment="good" lid="Id2">Indiana is in the U.S.</lex>
+      <lex comment="good" lid="Id3">Indiana is located within the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id187" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>King_County,_Washington | largestCity | Seattle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>King_County,_Washington | largestCity | Seattle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Seattle is the largest city in King County, in Washington.</lex>
+      <lex comment="good" lid="Id2">Seattle is the largest city in King County Washington.</lex>
+      <lex comment="good" lid="Id3">Seattle is the largest city in King County, Washington.</lex>
+    </entry>
+    <entry category="City" eid="Id191" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Linn_County,_Oregon | largestCity | Albany,_Oregon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Linn_County,_Oregon | largestCity | Albany,_Oregon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albany is the largest city in Linn County, Oregon.</lex>
+      <lex comment="good" lid="Id2">Albany is the largest city in Linn county which is in Oregon.</lex>
+      <lex comment="good" lid="Id3">The largest city in Linn County, Oregon, is Albany.</lex>
+    </entry>
+    <entry category="City" eid="Id194" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Michigan | capital | Lansing,_Michigan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Michigan | capital | Lansing,_Michigan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Lansing is the capital of Michigan.</lex>
+      <lex comment="good" lid="Id2">The capital of Michigan is Lansing.</lex>
+    </entry>
+    <entry category="City" eid="Id197" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Michigan | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Michigan | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Spanish is one of the languages spoken in Michigan.</lex>
+      <lex comment="good" lid="Id2">Spanish is a language spoken in Michigan.</lex>
+      <lex comment="good" lid="Id3">The Spanish language is spoken in Michigan.</lex>
+    </entry>
+    <entry category="City" eid="Id198" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Monroe_Township,_Madison_County,_Indiana | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Monroe_Township,_Madison_County,_Indiana | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Monroe Township, Madison County, Indiana is in the U.S.</lex>
+      <lex comment="good" lid="Id2">Monroe Township, Madison County, Indiana is situated within the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id203" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>New_Mexico | language | Navajo_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>New_Mexico | language | Navajo_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Navajo language, is one of the languages spoken in New Mexico.</lex>
+      <lex comment="good" lid="Id2">The Navajo language is spoken in New Mexico.</lex>
+      <lex comment="good" lid="Id3">Navajo is a language in New Mexico.</lex>
+    </entry>
+    <entry category="City" eid="Id207" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Oregon | capital | Salem,_Oregon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Oregon | capital | Salem,_Oregon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Salem is the capital of Oregon.</lex>
+    </entry>
+    <entry category="City" eid="Id213" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Randall_County,_Texas | countySeat | Canyon,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Randall_County,_Texas | countySeat | Canyon,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Canyon, is the county seat of Randall County, which is in Texas.</lex>
+      <lex comment="good" lid="Id2">Randall County is a county located in Texas with the county seat being Canyon.</lex>
+    </entry>
+    <entry category="City" eid="Id216" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Taylor_County,_Texas | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Taylor_County,_Texas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Taylor County is in Texas, in the United States.</lex>
+      <lex comment="good" lid="Id2">Taylor County, Texas is in the US.</lex>
+      <lex comment="good" lid="Id3">Taylor County, Texas is located within the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id224" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Travis_County,_Texas | largestCity | Austin,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Travis_County,_Texas | largestCity | Austin,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Austin is the largest city in Travis County, Texas.</lex>
+      <lex comment="good" lid="Id2">Austin, Texas is the largest city in Travis County, Texas.</lex>
+      <lex comment="good" lid="Id3">The largest city in Travis County, Texas, is Austin.</lex>
+    </entry>
+    <entry category="City" eid="Id227" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | demonym | Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | demonym | Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Americans live in the U.S.</lex>
+      <lex comment="good" lid="Id2">Americans are the people occupying the U.S.</lex>
+      <lex comment="good" lid="Id3">The inhabitants of the United States are known as Americans.</lex>
+    </entry>
+    <entry category="City" eid="Id228" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">African Americans are an ethnic group in the United States.</lex>
+      <lex comment="good" lid="Id2">African Americans are an ethnic group within the United States.</lex>
+      <lex comment="good" lid="Id3">One of the ethnic groups in the United States are the African Americans.</lex>
+    </entry>
+    <entry category="City" eid="Id232" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">English is the language spoken in the United States.</lex>
+      <lex comment="good" lid="Id2">English is the language of the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id236" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States_House_of_Representatives | location | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States_House_of_Representatives | location | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States house of Representatives is in the Unites States.</lex>
+      <lex comment="good" lid="Id2">The United States House of Representatives is located within the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id238" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Washington_(state) | capital | Olympia,_Washington</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Washington_(state) | capital | Olympia,_Washington</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Olympia is the capital of Washington.</lex>
+      <lex comment="good" lid="Id2">The Washington state capital is Olympia.</lex>
+      <lex comment="good" lid="Id3">Olympia is the capital of Washington (state).</lex>
+    </entry>
+    </entries>
+</benchmark>

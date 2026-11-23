@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="CelestialBody" eid="Id6" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>101_Helena | Planet/orbitalPeriod | "1516.6700000000003"^^&lt;http://dbpedia.org/datatype/day&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>101_Helena | orbitalPeriod | 1.3104e+08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>101_Helena | orbitalPeriod | 1516.6700000000003 (days)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">101 Helena has an orbital period of 1516.6700000000003 days.</lex>
+      <lex comment="good" lid="Id2">The orbital period for 101 Helena is 1516.6700000000003 (days).</lex>
+      <lex comment="good" lid="Id3">101 Helena has an orbit of 1516.6700000000003 days.</lex>
+    </entry>
+    <entry category="CelestialBody" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1036_Ganymed | Planet/temperature | "160.0"^^&lt;http://dbpedia.org/datatype/kelvin&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>1036_Ganymed | temperature | "160.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1036_Ganymed | temperature | 160.0 (kelvins)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1036 Ganymed has a temperature of 160.0 kelvins.</lex>
+      <lex comment="good" lid="Id2">The celestial body known as 1036 Ganymed has a temperature of 160 kelvins.</lex>
+      <lex comment="good" lid="Id3">The temperature of 1036 Ganymed is 160 kelvins.</lex>
+    </entry>
+    <entry category="CelestialBody" eid="Id10" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>107_Camilla | discoverer | N._R._Pogson</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>107_Camilla | discoverer | N._R._Pogson</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">107 Camilla was discovered by N.R. Pogson.</lex>
+      <lex comment="good" lid="Id2">N.R. Pogson was the discoverer of 107 Camilla.</lex>
+    </entry>
+    <entry category="CelestialBody" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>109_Felicitas | periapsis | 2.83326e+11</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>109_Felicitas | periapsis | 283326000000.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">109 Felicitas has a periapsis of 283326000000.0.</lex>
+      <lex comment="good" lid="Id2">The periapsis of 109 Felicitas is 283326000000.0.</lex>
+    </entry>
+    <entry category="CelestialBody" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>109_Felicitas | Planet/temperature | "170.0"^^&lt;http://dbpedia.org/datatype/kelvin&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>109_Felicitas | temperature | "170.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>109_Felicitas | temperature | 170.0 (kelvins)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">109 Felicitas has a temperature of 170 kelvins.</lex>
+      <lex comment="good" lid="Id2">The celestial body known as 109 Felicitas has a temperature of 170 kelvins.</lex>
+      <lex comment="good" lid="Id3">The temperature of the asteroid called 109 Felicitas is 170.0 kelvins.</lex>
+    </entry>
+    <entry category="CelestialBody" eid="Id18" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>1101_Clematis | periapsis | 4.45895e+11</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1101_Clematis | periapsis | 445895000000.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The periapsis of 1101 Clematis is 445895000000.0.</lex>
+      <lex comment="good" lid="Id2">1101 Clematis has a periapsis of 445895000000.0.</lex>
+      <lex comment="good" lid="Id3">1101 Clematis has a periapsis of 445895000000.</lex>
+    </entry>
+    <entry category="CelestialBody" eid="Id20" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>110_Lydia | periapsis | 3.77016e+11</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>110_Lydia | periapsis | 377016000000.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">110 Lydia has a periapsis measurement of 377016000000.0.</lex>
+      <lex comment="good" lid="Id2">110 Lydia has a periapsis of 377016000000.0.</lex>
+      <lex comment="good" lid="Id3">The periapsis of 110 Lydia is 377016000000.0.</lex>
+    </entry>
+    </entries>
+</benchmark>

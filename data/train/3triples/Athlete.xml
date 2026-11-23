@@ -1,0 +1,985 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Athlete" eid="Id6" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | Germany_national_under-21_football_team</otriple>
+        <otriple>Aaron_Hunt | youthclubs | Goslarer_SC_08</otriple>
+        <otriple>Aaron_Hunt | clubs | SV_Werder_Bremen</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | Germany_national_under-21_football_team</mtriple>
+        <mtriple>Aaron_Hunt | youthclub | Goslarer_SC_08</mtriple>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt's club is the Germany national under-21 football team, his youth club was Goslarer SC 08 and he also played for SV Werder Bremen.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt played for the Goslarer SC 08 youth team but he currently plays for SV Werder Bremen and his club is the Germany national under-21 football team.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt's club is the Germany national under-21 football team and he's played for the Goslarer SC 08 youth team as well as for SV Werder Bremen.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id8" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | Goslarer_SC_08</otriple>
+        <otriple>Aaron_Hunt | youthclubs | SV_Werder_Bremen</otriple>
+        <otriple>Aaron_Hunt | clubs | Hamburger_SV</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | Goslarer_SC_08</mtriple>
+        <mtriple>Aaron_Hunt | youthclub | SV_Werder_Bremen</mtriple>
+        <mtriple>Aaron_Hunt | club | Hamburger_SV</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt previously played for Hamburger SV, but now belongs to the youth club SV Werder Bremen and plays for Goslarer SC 08.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt belongs to the youth club SV Werder Bremen and the Goslarer SC 08. He plays for Hamburger SV.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt is in the youth club SV Werder Bremen and also plays for the clubs Hamburger SV and Goslarer SC 08.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id9" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | Hamburger_SV</otriple>
+        <otriple>Aaron_Hunt | clubs | SV_Werder_Bremen_II</otriple>
+        <otriple>Aaron_Hunt | youthclubs | Goslarer_SC_08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | Hamburger_SV</mtriple>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen_II</mtriple>
+        <mtriple>Aaron_Hunt | youthclub | Goslarer_SC_08</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt's youth club was Goslarer SC 08 and he has played for Hamburger SV and SV Werder Bremen II.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt, who played youth football for Goslarer SC 08, later played for Hamburger SV and SV Werder Bremen II.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id11" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | SV_Werder_Bremen</otriple>
+        <otriple>Aaron_Hunt | clubs | Hamburger_SV</otriple>
+        <otriple>SV_Werder_Bremen | manager | Viktor_Skrypnyk</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen</mtriple>
+        <mtriple>Aaron_Hunt | club | Hamburger_SV</mtriple>
+        <mtriple>SV_Werder_Bremen | manager | Viktor_Skrypnyk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Viktor Skrypnyk is the manager of SV Werder Bremen, the club Aaron Hunt (who plays for Hamburger SV), used to play for.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt, who plays for the club, Hamburger SV, also plays for Viktor Skrypnyk managed, SV Werder Bremen.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt has played for, Viktor Skrypnyk managed, SV Werder Bremen and Hamburger SV.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id12" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | clubs | SV_Werder_Bremen_II</otriple>
+        <otriple>Aaron_Hunt | team | Goslarer_SC_08</otriple>
+        <otriple>Aaron_Hunt | youthclubs | SV_Werder_Bremen</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen_II</mtriple>
+        <mtriple>Aaron_Hunt | club | Goslarer_SC_08</mtriple>
+        <mtriple>Aaron_Hunt | youthclub | SV_Werder_Bremen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt, who plays for Goslarer SC 08 and SV Werder Bremen II, previously played for the latter's youth team.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunter played for SV Werder Bremen II and currently plays for Goslarer SC 08 while belonging to the youth club SV Weder Bremen.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt has played football for SV Werder Bremen youth team, SV Werder Bremen II senior team and also Goslarer SC 08.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id16" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | VfL_Wolfsburg</otriple>
+        <otriple>Aaron_Hunt | youthclubs | Goslarer_SC_08</otriple>
+        <otriple>Aaron_Hunt | clubs | Hamburger_SV</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | VfL_Wolfsburg</mtriple>
+        <mtriple>Aaron_Hunt | youthclub | Goslarer_SC_08</mtriple>
+        <mtriple>Aaron_Hunt | club | Hamburger_SV</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt, who plays for Vfl Wolfsburg, has previously payed for both, the Goslarer SC 08 youth team and Hamburger SV.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt, who previously played for the Goslarer SC 08 youth team is currently playing for VfL Wolfsburg and Hamburger SV.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt has played for Hamburger SV and his youth club was Goslarer SC 08. Aaron Hunt's club is VfL Wolfsburg.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id19" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Abel_Hernández | clubs | Peñarol</otriple>
+        <otriple>Peñarol | manager | Jorge_Orosmán_da_Silva</otriple>
+        <otriple>Abel_Hernández | team | Uruguay_Olympic_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | club | Peñarol</mtriple>
+        <mtriple>Peñarol | manager | Jorge_Orosmán_da_Silva</mtriple>
+        <mtriple>Abel_Hernández | club | Uruguay_Olympic_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Uruguay Olympic football team member Abel Hernandez plays for the club Penarol, which is managed by Jorge Orosmán da Silva.</lex>
+      <lex comment="good" lid="Id2">Abel Hernandez is in the Uruguay Olympic football team but his club is Penarol managed by Jorge Orosman da Silva.</lex>
+      <lex comment="good" lid="Id3">Peñarol is the club of Abel Hernández, who plays for the Uruguay Olympic football team. Jorge Orosmán da Silva is the manager of Peñarol.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id22" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Abel_Hernández | youthclubs | Peñarol</otriple>
+        <otriple>Abel_Hernández | clubs | Central_Español</otriple>
+        <otriple>Abel_Hernández | team | Uruguay_national_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | youthclub | Peñarol</mtriple>
+        <mtriple>Abel_Hernández | club | Central_Español</mtriple>
+        <mtriple>Abel_Hernández | club | Uruguay_national_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In his youth, Abel Hernández played for Peñarol and Central Español but he currently plays for the Uruguay national football team.</lex>
+      <lex comment="good" lid="Id2">Abel Hernandez, was a member of Penarol's youth club and now belongs to the clubs, Central Español and the Uruguay National football team.</lex>
+      <lex comment="good" lid="Id3">Uruguay international footballer Abel Hernández was a member of Peñarol's youth team and later played for Central Español.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id25" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Abner_(footballer) | team | Brazil_national_under-17_football_team</otriple>
+        <otriple>Abner_(footballer) | clubs | Real_Madrid_Castilla</otriple>
+        <otriple>Abner_(footballer) | dateOfBirth | "1996-05-30"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_(footballer) | club | Brazil_national_under-17_football_team</mtriple>
+        <mtriple>Abner_(footballer) | club | Real_Madrid_Castilla</mtriple>
+        <mtriple>Abner_(footballer) | birthDate | 1996-05-30</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The footballer Abner was born on 30 May 1996 and plays for both the Brazilian national under 17 football team and Real Madrid Castilla.</lex>
+      <lex comment="good" lid="Id2">Abner was born 30th May 1996 and played for the Real Madrid Castilla and the Brazilian national under 17 football teams.</lex>
+      <lex comment="good" lid="Id3">Abner was born on 30 May 1996 and played for the Brazilian national under 17 football team as well as Real Madrid Castilla.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id29" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Abner_(footballer) | clubs | Real_Madrid_Castilla</otriple>
+        <otriple>Abner_(footballer) | team | Coritiba_Foot_Ball_Club</otriple>
+        <otriple>Abner_(footballer) | dateOfBirth | "1996-05-30"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_(footballer) | club | Real_Madrid_Castilla</mtriple>
+        <mtriple>Abner_(footballer) | club | Coritiba_Foot_Ball_Club</mtriple>
+        <mtriple>Abner_(footballer) | birthDate | 1996-05-30</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The footballer Abner was born on 30/05/1996 and plays for Real Madrid Castilla and the Coritiba football club.</lex>
+      <lex comment="good" lid="Id2">Abner, who was born on 30 May 1996, formerly played for Real Madrid Castilla, and now for Coritiba FC.</lex>
+      <lex comment="good" lid="Id3">Born, 30th May 1996, the footballer, Abner, plays for Coritiba Football Club and for Real Madrid Castilla.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id30" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adam_Maher | team | Netherlands_national_under-17_football_team</otriple>
+        <otriple>Adam_Maher | placeOfBirth | Netherlands</otriple>
+        <otriple>Adam_Maher | clubs | AZ_Alkmaar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Maher | club | Netherlands_national_under-17_football_team</mtriple>
+        <mtriple>Adam_Maher | birthPlace | Netherlands</mtriple>
+        <mtriple>Adam_Maher | club | AZ_Alkmaar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Maher, whose club is AZ Alkmaar, was born in the Netherlands and played for the country's national under 17 football team.</lex>
+      <lex comment="good" lid="Id2">Netherlands born Adam Maher played for their national under 17 football team and is connected to the AZ Alkmaar club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id31" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adam_Maher | placeOfBirth | Diemen</otriple>
+        <otriple>Adam_Maher | clubs | PSV_Eindhoven</otriple>
+        <otriple>Adam_Maher | team | AZ_Alkmaar</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_Maher | team | PSV_Eindhoven</otriple>
+        <otriple>Adam_Maher | placeOfBirth | Diemen</otriple>
+        <otriple>Adam_Maher | clubs | AZ_Alkmaar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Maher | club | PSV_Eindhoven</mtriple>
+        <mtriple>Adam_Maher | birthPlace | Diemen</mtriple>
+        <mtriple>Adam_Maher | club | AZ_Alkmaar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Maher's birthplace is Diemen and he belongs to the clubs PSV Eindhoven and AZ Alkmaar.</lex>
+      <lex comment="good" lid="Id2">Adam Maher was born in Diemen and he is connected to the AZ Alkmaar club but his club is PSV Eindhoven.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id34" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | placeOfBirth | Charlottetown</otriple>
+        <otriple>Adam_McQuaid | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Adam_McQuaid | height | "1.9558"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | birthPlace | Charlottetown</mtriple>
+        <mtriple>Adam_McQuaid | birthYear | 1986</mtriple>
+        <mtriple>Adam_McQuaid | height | 1.9558</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid's height is 1.9558 and he was born in Charlottetown in 1986.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid was born in 1986 in Charlottetown. He is 1.9558 m tall.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid was born in Charlottetown in 1986. His height is 1.9558 meters.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id36" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | placeOfBirth | Prince_Edward_Island</otriple>
+        <otriple>Adam_McQuaid | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Adam_McQuaid | height | "1.9558"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | birthPlace | Prince_Edward_Island</mtriple>
+        <mtriple>Adam_McQuaid | birthYear | 1986</mtriple>
+        <mtriple>Adam_McQuaid | height | 1.9558</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid, who is 1.9558m in height, was born on Prince Edward Island in 1986.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid, who is 1.9558 m tall, was born on Prince Edward Island, in 1986.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id41" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | dateOfBirth | "1976-07-01"^^xsd:date</otriple>
+        <otriple>Ahmad_Kadhim_Assad | team | Al-Naft</otriple>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Al-Jaish_SC_(Syria)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | dateOfBirth | "1976-07-01"^^xsd:date</otriple>
+        <otriple>Ahmad_Kadhim_Assad | team | Al-Jaish_SC_(Syria)</otriple>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Al-Naft</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | birthDate | 1976-07-01</mtriple>
+        <mtriple>Ahmad_Kadhim_Assad | club | Al-Jaish_SC_(Syria)</mtriple>
+        <mtriple>Ahmad_Kadhim_Assad | club | Al-Naft</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad was born on 1st July 1976, is in the Al-Naft Club and plays for Al-Jaish SC in Syria.</lex>
+      <lex comment="good" lid="Id2">Born on the 01-07-1976, Ahmad Kadhim Assad, whose club is Al-Naft, plays for the Syrian club Al Jaish SC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id44" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | Esteghlal_Ahvaz_F.C.</otriple>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Al_Shorta_SC</otriple>
+        <otriple>Esteghlal_Ahvaz_F.C. | manager | Adnan_Hamad</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | Esteghlal_Ahvaz_F.C.</mtriple>
+        <mtriple>Ahmad_Kadhim_Assad | club | Al_Shorta_SC</mtriple>
+        <mtriple>Esteghlal_Ahvaz_F.C. | manager | Adnan_Hamad</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad plays for Al Shorta SC but used to play for Esteghlal Ahvaz F.C., which was managed by Adnan Hamad.</lex>
+      <lex comment="good" lid="Id2">Ahmad Kadhim Assad belongs to the clubs, Esteghlal Ahvaz F C and Al Shorta SC. The former, has Adnan Hamad as the manager.</lex>
+      <lex comment="good" lid="Id3">Ahmad Kadhim Assad plays for Al Shorta SC and his club is Esteghlal Ahvaz F C, which is managed by Adnan Hamad.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id47" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Steel_Azin_F.C.</otriple>
+        <otriple>Ahmad_Kadhim_Assad | dateOfBirth | "1976-07-01"^^xsd:date</otriple>
+        <otriple>Ahmad_Kadhim_Assad | team | Al-Jaish_SC_(Syria)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | Steel_Azin_F.C.</otriple>
+        <otriple>Ahmad_Kadhim_Assad | dateOfBirth | "1976-07-01"^^xsd:date</otriple>
+        <otriple>Ahmad_Kadhim_Assad | clubs | Al-Jaish_SC_(Syria)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | Steel_Azin_F.C.</mtriple>
+        <mtriple>Ahmad_Kadhim_Assad | birthDate | 1976-07-01</mtriple>
+        <mtriple>Ahmad_Kadhim_Assad | club | Al-Jaish_SC_(Syria)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born on 01-07-1976, Ahmad Kadhim Assad has played for both Steel Azin FC and Al-Jaish SC (Syria).</lex>
+    </entry>
+    <entry category="Athlete" eid="Id53" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Adams | clubs | Ferencvárosi_TC</otriple>
+        <otriple>Akeem_Adams | team | Trinidad_and_Tobago_national_under-17_football_team</otriple>
+        <otriple>Akeem_Adams | placeOfBirth | "Point Fortin, Trinidad and Tobago"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Adams | club | Ferencvárosi_TC</mtriple>
+        <mtriple>Akeem_Adams | club | Trinidad_and_Tobago_national_under-17_football_team</mtriple>
+        <mtriple>Akeem_Adams | birthPlace | "Point Fortin, Trinidad and Tobago"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Adams was born in Point Fortin, Trinidad and Tobago and his clubs are the Ferencvarosi TC and the Trinidad and Tobago national under 17 football team.</lex>
+      <lex comment="good" lid="Id2">Akeem Adams, who was born in Point Fortin, Trinidad and Tobago, played for his country's national under 17 football team and currently for Ferencvarosi TC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id60" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+        <otriple>Akeem_Ayers | birthYear | "1989"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+        <mtriple>Akeem_Ayers | birthYear | 1989</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers, who was born in 1989, made his debut for the Tennessee Titans and formerly also played for the Los Angeles Rams.</lex>
+      <lex comment="good" lid="Id2">Born in 1989, Akeem Ayers, former Los Angeles Rams member, debuted with the Tennessee Titans.</lex>
+      <lex comment="good" lid="Id3">Akeem Ayers was born in 1989 and started with the Tennessee Titans team. He also was with the Los Angeles Rams team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id65" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | History_of_the_St._Louis_Rams</otriple>
+        <otriple>Akeem_Ayers | dateOfBirth | "1989-07-10"^^xsd:date</otriple>
+        <otriple>Akeem_Ayers | birthYear | "1989"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | St._Louis_Rams</mtriple>
+        <mtriple>Akeem_Ayers | birthDate | 1989-07-10</mtriple>
+        <mtriple>Akeem_Ayers | birthYear | 1989</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers was born on July 10th, 1989 and he used to play for the St. Louis Rams.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers was born on 10th July 1989 and his former team is the St. Louis Rams.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id68" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | History_of_the_St._Louis_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+        <otriple>Akeem_Ayers | birthYear | "1989"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | St._Louis_Rams</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+        <mtriple>Akeem_Ayers | birthYear | 1989</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Former St Louis Rams player, Akeem Ayers, was born in 1989. The debut team of Akeem Ayers was the Tennessee Titans.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers was born in 1989 and he's played with the Tennessee Titans and the St. Louis Rams.</lex>
+      <lex comment="good" lid="Id3">Born in 1989, Akeem Ayers made his debut for the Tennessee Titans and later played for the St Louis Rams.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id72" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Dent | debutTeam | Atlanta_Falcons</otriple>
+        <otriple>Akeem_Dent | formerTeam | Houston_Texans</otriple>
+        <otriple>Atlanta_Falcons | locationCity | Atlanta</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Dent | debutTeam | Atlanta_Falcons</otriple>
+        <otriple>Akeem_Dent | formerTeam | Houston_Texans</otriple>
+        <otriple>Atlanta_Falcons | city | Atlanta</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Dent | debutTeam | Atlanta_Falcons</mtriple>
+        <mtriple>Akeem_Dent | formerTeam | Houston_Texans</mtriple>
+        <mtriple>Atlanta_Falcons | city | Atlanta</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent's first team was the Atlanta based Atlanta Falcons. He later played for the Houston Texans.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent debuted with the Atlanta Falcons, who play in Atlanta. He used to play for the Houston Texans.</lex>
+      <lex comment="good" lid="Id3">Akeem Dent's former team was the Houston Texans but he debuted with the Atlanta Falcons who play in the city of Atlanta.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id79" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | Jacksonville_Dolphins</otriple>
+        <otriple>Akeem_Priestley | clubs | Sheikh_Russel_KC</otriple>
+        <otriple>Akeem_Priestley | youthclubs | Connecticut_Huskies</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | club | Jacksonville_Dolphins</mtriple>
+        <mtriple>Akeem_Priestley | club | Sheikh_Russel_KC</mtriple>
+        <mtriple>Akeem_Priestley | youthclub | Connecticut_Huskies</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley is in the Jacksonville Dolphins club and he plays for the Connecticut Huskies youth team as well as for Sheikh Russel KC.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley is in the Jacksonville Dolphins club and the Connecticut Huskies youth team. He played for the Sheikh Russel KC club.</lex>
+      <lex comment="good" lid="Id3">Akeem Priestley plays for Jacksonville Dolphins, Sheikh Russel KC and the Connecticut Huskies youth team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id83" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | Orange_County_Blues_FC</otriple>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+        <otriple>Akeem_Priestley | clubs | Dayton_Dutch_Lions</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+        <otriple>Akeem_Priestley | clubs | Orange_County_Blues_FC</otriple>
+        <otriple>Akeem_Priestley | team | Dayton_Dutch_Lions</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | club | Orange_County_Blues_FC</mtriple>
+        <mtriple>Orange_County_Blues_FC | manager | Oliver_Wyss</mtriple>
+        <mtriple>Akeem_Priestley | club | Dayton_Dutch_Lions</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley has played for Orange County Blues FC. managed by Oliver Wyss, and for Dayton Dutch Lions.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley plays for both the Dayton Dutch Lions and the Orange County Blues FC. The manager of the Orange County Blues FC is Oliver Wyss.</lex>
+      <lex comment="good" lid="Id3">Akeem Priestley has played for Dayton Dutch Lions and Orange County Blues FC, the latter of which is managed by Oliver Wyss.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id85" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | Orange_County_Blues_FC</otriple>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+        <otriple>Akeem_Priestley | clubs | Sheikh_Russel_KC</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+        <otriple>Akeem_Priestley | clubs | Orange_County_Blues_FC</otriple>
+        <otriple>Akeem_Priestley | team | Sheikh_Russel_KC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | club | Orange_County_Blues_FC</mtriple>
+        <mtriple>Orange_County_Blues_FC | manager | Oliver_Wyss</mtriple>
+        <mtriple>Akeem_Priestley | club | Sheikh_Russel_KC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley plays for Sheikh Russel KC and also Orange County Blues FC managed by Oliver Wyss.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley formerly played for Sheikh Russel KC but currently for Orange County Blues FC who are managed by Oliver Wyss.</lex>
+      <lex comment="good" lid="Id3">Akeem Priestley, who played for Sheikh Russel KC, is connected to the Orange County Blues Football Club. The manager of the Orange County Blues FC is Oliver Wyss.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id87" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Akeem_Priestley | youthclubs | Jacksonville_Dolphins</otriple>
+        <otriple>Akeem_Priestley | team | Jamaica_national_football_team</otriple>
+        <otriple>Akeem_Priestley | clubs | Dayton_Dutch_Lions</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Priestley | youthclub | Jacksonville_Dolphins</mtriple>
+        <mtriple>Akeem_Priestley | club | Jamaica_national_football_team</mtriple>
+        <mtriple>Akeem_Priestley | club | Dayton_Dutch_Lions</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley is in the Jacksonville Dolphins youth club and plays for the Jamaica national football team in the Dayton Dutch Lions.</lex>
+      <lex comment="good" lid="Id2">Akeem Priestley plays for Dayton Dutch Lions in the Jamaican National football team. His youth club is the Jacksonville Dolphins.</lex>
+      <lex comment="good" lid="Id3">Akeem Priestley's club is Dayton Dutch Lions and he played for the Jacksonville Dolphins youth team and the Jamaican national football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id89" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Zawra'a_SC</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Kharaitiyat_SC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Kharaitiyat_SC | ground | Al_Khor</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Zawra'a_SC</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul Zahra plays for Al Kharaitiyat SC, which is located in Al Khor. He also played for Al-Zawra'a SC.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul Zahra plays for Al Kharaitiyat SC which is in Al Khor. His club is also Al-Zawra'a SC.</lex>
+      <lex comment="good" lid="Id3">Al-Zawra'a SC member, Alaa Abdul Zahra is also a member of Al Khor located, AL Kharaitiyat SC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id92" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | placeOfBirth | Iraq</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Kharaitiyat_SC</otriple>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Khor_Sports_Club</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | birthPlace | Iraq</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Khor_Sports_Club</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Iraqi bron, Alaa Abdul-Zahra, is in the Al-Khor Sports Club and his club is AL Kharaitiyat SC.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul Zahra was born in Iraq and he plays for the Al Kharaitiyat SC as well as the Al-Khor Sports Club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id96" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | placeOfBirth | Iraq</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Iraq_national_under-23_football_team</otriple>
+        <otriple>Alaa_Abdul-Zahra | clubs | Sanat_Mes_Kerman_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | birthPlace | Iraq</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Iraq_national_under-23_football_team</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Sanat_Mes_Kerman_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Iraq born Alaa Abdul Zahra plays for the Iraq national under-23 football team and for Sanat Mes Kerman FC.</lex>
+      <lex comment="good" lid="Id2">Iraqi born Alaa Abdul Zahra is a member of both the Iraq national under 23 football team and the Sanat Mes Kerman FC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id101" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al_Shorta_SC</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Kharaitiyat_SC</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al_Kharaitiyat_SC</otriple>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Shorta_SC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+        <mtriple>Al_Kharaitiyat_SC | ground | Al_Khor</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Shorta_SC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul-Zahra has played for Al Shorta SC and AL Kharaitiyat SC, whose ground is in Al Khor.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul Zahra plays for Al Shorta SC. His club is AL Kharaitiyat SC, which has its ground at, Al Khor.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul-Zahra's clubs are Al Shorta SC and AL Kharaitiyat SC, whose home grounds are in Al Khor.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id105" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Accrington_Stanley_F.C.</otriple>
+        <otriple>Accrington_Stanley_F.C. | ground | Accrington</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Aldershot_Town_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Accrington_Stanley_F.C.</mtriple>
+        <mtriple>Accrington_Stanley_F.C. | ground | Accrington</mtriple>
+        <mtriple>Alan_Martin_(footballer) | club | Aldershot_Town_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin is a footballer for Aldershot Town FC, having previously played for Accrington Stanley FC which is based in Accrington.</lex>
+      <lex comment="good" lid="Id2">Aldershot Town F.C. footballer, Alan Martin, played football for Accrington Stanley F.C., the ground of which, is Accrington.</lex>
+      <lex comment="good" lid="Id3">Aldershot Town FC, footballer, Alan Martin, plays for the club, Accrington Stanley F.C., the ground of which, is Accrington.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id111" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Accrington_Stanley_F.C.</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | dateOfBirth | "1989-01-01"^^xsd:date</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Hamilton_Academical_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Accrington_Stanley_F.C.</mtriple>
+        <mtriple>Alan_Martin_(footballer) | birthDate | 1989-01-01</mtriple>
+        <mtriple>Alan_Martin_(footballer) | club | Hamilton_Academical_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The footballer Alan Martin, who was born on 1 January 1989, formerly played for Accrington Stanley FC and is now with Hamilton Academical FC.</lex>
+      <lex comment="good" lid="Id2">Born on January 1st 1989, the footballer Alan Martin played for Hamilton Academicals FC and Accrington Stanley FC.</lex>
+      <lex comment="good" lid="Id3">Footballer, Alan Martin, was born on 01/01/1989. He played football for Hamilton Academical F.C. and plays for the club, Accrington Stanley F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id115" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Hamilton_Academical_F.C.</otriple>
+        <otriple>Hamilton_Academical_F.C. | ground | New_Douglas_Park</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Clyde_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Hamilton_Academical_F.C.</mtriple>
+        <mtriple>Hamilton_Academical_F.C. | ground | New_Douglas_Park</mtriple>
+        <mtriple>Alan_Martin_(footballer) | club | Clyde_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin previously played football at Hamilton Academical FC based at New Douglas Park, and now plays for Clyde FC.</lex>
+      <lex comment="good" lid="Id2">Alan Martin plays football for the Clyde FC club and also Hamilton Academical FC whose ground is New Douglas Park.</lex>
+      <lex comment="good" lid="Id3">Alan Martin, who played football for Clyde F.C., is a footballer for the Hamilton Academical FC. New Douglas Park is the ground for Hamilton Academical F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id116" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Motherwell_F.C.</otriple>
+        <otriple>Motherwell_F.C. | ground | Fir_Park</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Accrington_Stanley_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Motherwell_F.C.</mtriple>
+        <mtriple>Motherwell_F.C. | ground | Fir_Park</mtriple>
+        <mtriple>Alan_Martin_(footballer) | club | Accrington_Stanley_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin played for Accrington Stanley FC and currently for Motherwell FC at their ground of Fir Park.</lex>
+      <lex comment="good" lid="Id2">Alan Martin plays football for Accrington Stanley F.C., having previously played for Motherwell F.C. whose home ground is Fir Park.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id121" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aleksandr_Chumakov | birthYear | "1948"^^xsd:gYear</otriple>
+        <otriple>Aleksandr_Chumakov | placeOfBirth | Moscow</otriple>
+        <otriple>Aleksandr_Chumakov | team | FC_Torpedo_Moscow</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Chumakov | birthYear | 1948</mtriple>
+        <mtriple>Aleksandr_Chumakov | birthPlace | Moscow</mtriple>
+        <mtriple>Aleksandr_Chumakov | club | FC_Torpedo_Moscow</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Chumakov, who played for FC Torpedo Moscow, was born in Moscow, in 1948.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Chumakov was born in 1948, in Moscow, Russia. The club Aleksandr Chumakov plays for is FC Torpedo Moscow.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Chumakov was born in Moscow, Russia in 1948 and has played for FC Torpedo Moscow.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id124" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Aleksandr_Chumakov | clubs | FC_Torpedo_Moscow</otriple>
+        <otriple>Aleksandr_Chumakov | team | Soviet_Union_national_football_team</otriple>
+        <otriple>FC_Torpedo_Moscow | manager | Valery_Petrakov</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Chumakov | club | FC_Torpedo_Moscow</mtriple>
+        <mtriple>Aleksandr_Chumakov | club | Soviet_Union_national_football_team</mtriple>
+        <mtriple>FC_Torpedo_Moscow | manager | Valery_Petrakov</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Chumakov played for FC Torpedo Moscow and the Soviet Union national football team. FC Torpedo Moscow is managed by Valery Petrakov.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Chumakov plays for the Soviet Union national football team and FC Torpedo Moscow who are managed by Valery Petrakov.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Chumakov was a member of the Soviet Union national football team. He played for FC Torpedo Moscow, the manager of which, is Valery Petrakov.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id130" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Amkar_Perm</otriple>
+        <otriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</otriple>
+        <otriple>Aleksandr_Prudnikov | youthclubs | FC_Spartak_Moscow</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Amkar_Perm</mtriple>
+        <mtriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</mtriple>
+        <mtriple>Aleksandr_Prudnikov | youthclub | FC_Spartak_Moscow</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov, who played for FC Spartak Moscow youth team at their Otkrytiye Arena ground, now plays for the FC Amkar Perm.</lex>
+      <lex comment="good" lid="Id2">FC Amkar Perm football club player, Aleksandr Prudnikov, was a member of the youth side of FC Spartak Moscow, which has Otkrytiye Arena as a home ground.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov has played for the youth team of FC Spartak Moscow whose grounds are the Otkrytiye Arena and for FC Amkar Perm.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id134" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | team | FC_Spartak_Moscow</otriple>
+        <otriple>Aleksandr_Prudnikov | dateOfBirth | "1989-02-24"^^xsd:date</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | "→ Tom Tomsk"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Spartak_Moscow</mtriple>
+        <mtriple>Aleksandr_Prudnikov | birthDate | 1989-02-24</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Tom_Tomsk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born, 1989-02-24, Aleksandr Prudnikov, plays for FC Spartak Moscow and FC Tom Tomsk.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov was born on 24th February 1989 and he plays for FC Spartak Moscow as well as FC Tom Tomsk.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov, who was born on 24 February 1989, plays for FC Tom Tomsk and is a member of the FC Spartak Moscow club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id138" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+        <otriple>Aleksandre_Guruli | clubs | FC_Karpaty_Lviv</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | FC_Karpaty_Lviv</otriple>
+        <otriple>Aleksandre_Guruli | clubs | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | FC_Karpaty_Lviv</mtriple>
+        <mtriple>Aleksandre_Guruli | club | Olympique_Lyonnais</mtriple>
+        <mtriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli, who plays for FC Karpaty Lviv club, formerly played for Olympique Lyonnais whose home games are played at the Parc Olympique Lyonnais.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli played for the Olympique Lyonnais club who play at the Parc Olympique Lyonnais, while at home. He is now a member of the FC Karpaty Lviv.</lex>
+      <lex comment="good" lid="Id3">Aleksandre Guruli plays for FC Karpaty Lviv club and the Olympique Lyonnais club. The latter club plays its home games at the Parc Olympique Lyonnais.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id140" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | FC_Karpaty_Lviv</otriple>
+        <otriple>Aleksandre_Guruli | Person/height | "0.0"^^&lt;http://dbpedia.org/datatype/centimetre&gt;</otriple>
+        <otriple>Aleksandre_Guruli | clubs | AZAL_PFK</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | FC_Karpaty_Lviv</mtriple>
+        <mtriple>Aleksandre_Guruli | height | 178.0 (centimetres)</mtriple>
+        <mtriple>Aleksandre_Guruli | club | AZAL_PFK</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">178.0 centimetre tall, Aleksandre Guruli, played for AZAL PFK and plays for FC Karpaty Lviv club.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli, who is 178 cm tall played for the FC Karpaty Lviv and the AZAL PFK.</lex>
+      <lex comment="good" lid="Id3">Aleksandre Guruli, who is 178 cm tall, formerly played for FC Karpaty Lviv and currently for AZAL PFK.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id145" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | clubs | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+        <otriple>Aleksandre_Guruli | team | FC_Dila_Gori</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | Olympique_Lyonnais</mtriple>
+        <mtriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</mtriple>
+        <mtriple>Aleksandre_Guruli | club | FC_Dila_Gori</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli plays for FC Dila Gori and his club is Olympique Lyonnais who play their home games at the Parc Olympique Lyonnais.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli, who plays for FC Dila Gori, played for the Olympique Lyonnais club, the home ground of which, is the Parc Olympique Lyonnais stadium.</lex>
+      <lex comment="good" lid="Id3">Aleksandre Guruli's club is FC Dila Gori and he played for the Olympique Lyonnais club whose home ground is the Parc Olympique Lyonnais stadium.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id146" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+        <otriple>Aleksandre_Guruli | clubs | FC_Dinamo_Batumi</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | clubs | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+        <otriple>Aleksandre_Guruli | team | FC_Dinamo_Batumi</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | Olympique_Lyonnais</mtriple>
+        <mtriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</mtriple>
+        <mtriple>Aleksandre_Guruli | club | FC_Dinamo_Batumi</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli played for FC Dinamo Batumi and the Olympique Lyonnais club whose home ground is the Parc Olympique Lyonnais stadium.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli's club is Olympique Lyonnais, whose home ground is the Parc Olympique Lyonnais stadium. He also plays for FC Dinamo Batumi.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id149" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | placeOfBirth | Anzio</otriple>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-17_football_team</otriple>
+        <otriple>Alessio_Romagnoli | clubs | "→ Sampdoria"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | birthPlace | Anzio</mtriple>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-17_football_team</mtriple>
+        <mtriple>Alessio_Romagnoli | club | U.C._Sampdoria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli was born in Anzio. He was in the club Italy national under 17's and has represented the club U.C. Sampdoria.</lex>
+      <lex comment="good" lid="Id2">Alessio Romagnoli was born in Anzio and is in the Italy national under 17's club. He is with the UC Sampdoria.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli, who was born in Anzio, is in the Italian national under 17 team and plays for UC Sampdoria.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id156" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-16_football_team</otriple>
+        <otriple>Alessio_Romagnoli | clubs | A.C._Milan</otriple>
+        <otriple>Alessio_Romagnoli | placeOfBirth | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-16_football_team</mtriple>
+        <mtriple>Alessio_Romagnoli | club | A.C._Milan</mtriple>
+        <mtriple>Alessio_Romagnoli | birthPlace | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Italian born Alessio Romagnoli played for the Italian national under 16 football team and is a member of the A.C. Milan club.</lex>
+      <lex comment="good" lid="Id2">Italian born Alessio Romagnoli represented his country at Under 16 level and later played for AC Milan.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli, who plays for A.C. Milan, was born in Italy and played for the Italy national under 16 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id158" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-16_football_team</otriple>
+        <otriple>Alessio_Romagnoli | clubs | "→ Sampdoria"@en</otriple>
+        <otriple>Alessio_Romagnoli | placeOfBirth | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-16_football_team</mtriple>
+        <mtriple>Alessio_Romagnoli | club | U.C._Sampdoria</mtriple>
+        <mtriple>Alessio_Romagnoli | birthPlace | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Italian born, Alessio Romagnoli, is connected to UC Sampdoria and played for Italy's national under 16's football team.</lex>
+      <lex comment="good" lid="Id2">Italian born, Alessio Romagnoli, who played for the Italian national under 16 football team, plays for the club U.C. Sampdoria.</lex>
+      <lex comment="good" lid="Id3">Italian born, Alessio Romagnoli, who played for the Italian national under-16 football team, plays for the club U.C. Sampdoria.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id160" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | nationalteam | Italy_national_under-16_football_team</otriple>
+        <otriple>Italy_national_under-16_football_team | coach | Daniele_Zoratto</otriple>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-19_football_team</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Italy_national_under-16_football_team | coach | Daniele_Zoratto</otriple>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-16_football_team</otriple>
+        <otriple>Alessio_Romagnoli | nationalteam | Italy_national_under-19_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-16_football_team</mtriple>
+        <mtriple>Italy_national_under-16_football_team | coach | Daniele_Zoratto</mtriple>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-19_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli's present club is the Italy national under 19 football team but he also played for the country's under 16 football team coached by Daniele Zoratto.</lex>
+      <lex comment="good" lid="Id2">Alessio Romagnoli used to play for the Italy national under-19 football team and is in the country's under 16 team coached by Daniele Zoratto.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli's club is the Italy national under 19 football team and he is in the Italy national under 16's football team coached by Daniele Zoratto.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id164" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | nationalteam | Italy_national_under-17_football_team</otriple>
+        <otriple>Italy_national_under-17_football_team | coach | Alessandro_Dal_Canto</otriple>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-19_football_team</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-17_football_team</mtriple>
+        <mtriple>Italy_national_under-17_football_team | coach | Alessandro_Dal_Canto</mtriple>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-19_football_team</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli plays for the Italy national under-17 football team, which is coached by, Alessandro Dal Canto. Alessio Romagnoli's club is the Italy national under 19 football team.</lex>
+      <lex comment="good" lid="Id2">Alessio Romagnoli is in the club Italy national under 17's coached by Alessandro Dal Canto, and has also played for the Italian national under-19 football team.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli used to play for the Italy national under-19 football team and currently plays for the Italy national under-17 football team, which is coached by Alessandro Dal Canto.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id166" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | team | Italy_national_under-19_football_team</otriple>
+        <otriple>Alessio_Romagnoli | clubs | "→ Sampdoria"@en</otriple>
+        <otriple>Alessio_Romagnoli | placeOfBirth | Italy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | Italy_national_under-19_football_team</mtriple>
+        <mtriple>Alessio_Romagnoli | club | U.C._Sampdoria</mtriple>
+        <mtriple>Alessio_Romagnoli | birthPlace | Italy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli, born in Italy, used to play for the Italy national under-19 football team. He now plays for the club U.C. Sampdoria.</lex>
+      <lex comment="good" lid="Id2">Italian born Alessio Romagnoli's club is the country's national under 19 football team but he has also represented UC Sampdoria.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli, born in Italy, plays for the Italy national under 19 football team and is connected to UC Sampdoria.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id168" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alex_Plante | birthYear | "1989"^^xsd:gYear</otriple>
+        <otriple>Alex_Plante | team | Anyang_Halla</otriple>
+        <otriple>Alex_Plante | placeOfBirth | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Plante | birthYear | 1989</mtriple>
+        <mtriple>Alex_Plante | club | Anyang_Halla</mtriple>
+        <mtriple>Alex_Plante | birthPlace | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Plante, whose club is Anyang Halla, was born in Canada in 1989.</lex>
+      <lex comment="good" lid="Id2">Alex Plante, whose club is, Anyang Halla, was born in 1989, in Canada.</lex>
+      <lex comment="good" lid="Id3">Born in 1989 in Canada, Alex Plante played for the club Anyang Halla.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id171" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alex_Tyus | placeOfBirth | St._Louis</otriple>
+        <otriple>St._Louis | leaderName | Francis_G._Slay</otriple>
+        <otriple>St._Louis | isPartOf | Kingdom_of_France</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Tyus | birthPlace | St._Louis</mtriple>
+        <mtriple>St._Louis | leader | Francis_G._Slay</mtriple>
+        <mtriple>St._Louis | isPartOf | Kingdom_of_France</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">St Louis, which is part of the Kingdom of France and is led by Francis G Slay, is the birth place of Alex Tyus.</lex>
+      <lex comment="good" lid="Id2">St Louis, which is part of the Kingdom of France, is led by Francis G Slay and is the birthplace of Alex Tyus.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id177" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Alex_Tyus | league | Turkish_Basketball_Super_League</otriple>
+        <otriple>Alex_Tyus | team | Maccabi_Tel_Aviv_B.C.</otriple>
+        <otriple>Maccabi_Tel_Aviv_B.C. | coach | Žan_Tabak</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Tyus | league | Turkish_Basketball_Super_League</mtriple>
+        <mtriple>Alex_Tyus | club | Maccabi_Tel_Aviv_B.C.</mtriple>
+        <mtriple>Maccabi_Tel_Aviv_B.C. | coach | Žan_Tabak</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Tyus's club is Maccabi Tel Aviv BC in the Turkish Basketball Super League whose coach is Zan Tabak.</lex>
+      <lex comment="good" lid="Id2">Alex Tyus plays under coach Zan Tabak for Maccabi Tel Aviv BC in the Turkish Basketball Super League.</lex>
+      <lex comment="good" lid="Id3">Playing in the Turkish Basketball Super League, Alex Tyus, plays for the club, Maccabi Tel Aviv B.C. which is coached by, Zan Tabak.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id180" shape="(X (X (X) (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Canada | ethnicGroup | Black_Canadians</otriple>
+        <otriple>Canada | leaderName | Elizabeth_II</otriple>
+        <otriple>Adam_McQuaid | placeOfBirth | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Canada | ethnicGroup | Black_Canadians</mtriple>
+        <mtriple>Canada | leader | Elizabeth_II</mtriple>
+        <mtriple>Adam_McQuaid | birthPlace | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid was born in Canada where Elizabeth II is the leader. It is also where Black Canadians are one of the ethnic groups.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid was born in Canada, where the leader is Elizabeth II and black Canadians are an ethnic group.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid was born in Canada, which is led by Elizabeth II and where Black Canadians are one of the ethnic groups.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id185" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Spartak_Moscow</otriple>
+        <otriple>Aleksandr_Prudnikov | team | FC_Anzhi_Makhachkala</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Spartak_Moscow</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Anzhi_Makhachkala</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov plays for FC Anzhi Makhachkala and also for FC Spartak Moscow who play at the Otkrytiye Arena.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov plays for FC Spartak Moscow whose home ground is Otkrytiye Arena. Mr. Prudnikov's club is also FC Anzhi Makhachkala.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov plays for FC Anzhi Makhachkala. His club is, FC Spartak Moscow, that play at the Otkrytiye Arena.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id190" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</otriple>
+        <otriple>Aleksandr_Prudnikov | youthclubs | FC_Spartak_Moscow</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Kuban_Krasnodar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</mtriple>
+        <mtriple>Aleksandr_Prudnikov | youthclub | FC_Spartak_Moscow</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Kuban_Krasnodar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov, who plays for FC Kuban Krasnodar, was a member of the youth side of FC Spartak Moscow, which play at the Otkrytiye Arena.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov plays for FC Kuban Krasnodar and is also a member of the youth side of FC Spartak Moscow whose ground is the Otkrytiye Arena.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id192" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</otriple>
+        <otriple>Aleksandr_Prudnikov | youthclubs | FC_Spartak_Moscow</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | "→ Terek Grozny"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Spartak_Moscow | ground | Otkrytiye_Arena</mtriple>
+        <mtriple>Aleksandr_Prudnikov | youthclub | FC_Spartak_Moscow</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Terek_Grozny</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">FC Terek Grozny club member, Aleksandr Prudnikov, played for the youth football club, FC Spartak Moscow, at the Otkrytiye Arena.</lex>
+      <lex comment="good" lid="Id2">Otkrytiye Arena is the home ground of FC Spartak Moscow, where Aleksandr Prudnikov played as a youth. He now plays for FC Terek Grozny.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov is a member of the youth side of FC Spartak Moscow whose home ground is Otkrytiye Arena, but he previously played for FC Terek Grozny.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id195" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>FC_Terek_Grozny | ground | Grozny</otriple>
+        <otriple>Aleksandr_Prudnikov | team | FC_Terek_Grozny</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Kuban_Krasnodar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Terek_Grozny | ground | Grozny</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Terek_Grozny</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Kuban_Krasnodar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov is in the FC Terek Grozny club which is located in Grozny. He plays for the FC Kuban Krasnodar.</lex>
+      <lex comment="good" lid="Id2">FC Kuban Krasnodar player, Aleksandr Prudnikov, plays for FC Terek Grozny, the ground of which is based, at Grozny.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov plays for FC Terek Grozny and for the FC Kuban Krasnodar. The former football club is in Grozny.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id199" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Los_Angeles_Rams | city | Los_Angeles</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Los_Angeles_Rams | locationCity | Los_Angeles</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Los_Angeles_Rams | city | Los_Angeles</mtriple>
+        <mtriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers, who made his debut for the Tennessee Titans, used to play for the Los Angeles Rams which play in Los Angeles.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers debuted for the Tennessee Titans and his team is the LA based, Los Angeles Rams.</lex>
+      <lex comment="good" lid="Id3">Akeem Ayers, who made his debut with the Tennessee Titans, formerly played for the Los Angeles Rams who play in Los Angeles.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id201" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Moscow | leaderName | Sergey_Sobyanin</otriple>
+        <otriple>Aleksandr_Chumakov | placeOfBirth | Moscow</otriple>
+        <otriple>Aleksandr_Chumakov | deathPlace | "Moscow, Russia"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Moscow | leader | Sergey_Sobyanin</mtriple>
+        <mtriple>Aleksandr_Chumakov | birthPlace | Moscow</mtriple>
+        <mtriple>Aleksandr_Chumakov | deathPlace | "Moscow, Russia"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Chumakov was born and died in Moscow, Russia. A leader in Moscow is Sergey Sobyanin.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Chumakov's birth place is Moscow and he died in Moscow, in Russia. The leader of Moscow is Sergey Sobyanin.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Chumakov's birth place is Moscow and he died in Moscow, Russia, where the leader is Sergey Sobyanin.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id203" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+        <otriple>Akeem_Priestley | clubs | Orange_County_Blues_FC</otriple>
+        <otriple>Akeem_Priestley | team | Harbour_View_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Priestley | team | Orange_County_Blues_FC</otriple>
+        <otriple>Orange_County_Blues_FC | manager | Oliver_Wyss</otriple>
+        <otriple>Akeem_Priestley | clubs | Harbour_View_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Orange_County_Blues_FC | manager | Oliver_Wyss</mtriple>
+        <mtriple>Akeem_Priestley | club | Orange_County_Blues_FC</mtriple>
+        <mtriple>Akeem_Priestley | club | Harbour_View_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Priestley's club is Harbour View FC and he plays for Orange County Blues FC, which is managed by Oliver Wyss.</lex>
+      <lex comment="good" lid="Id2">Oliver Wyss is the manager of Orange County Blues FC. Akeem Priestley, whose club is Harbour View F.C., is connected to the Orange County Blues Football Club.</lex>
+      <lex comment="good" lid="Id3">Akeem Priestley's club is Harbour View FC and he plays for Orange County Blues FC under their manager Oliver Wyss.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id207" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>PSV_Eindhoven | manager | Phillip_Cocu</otriple>
+        <otriple>Adam_Maher | team | AZ_Alkmaar</otriple>
+        <otriple>Adam_Maher | clubs | PSV_Eindhoven</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_Maher | team | PSV_Eindhoven</otriple>
+        <otriple>PSV_Eindhoven | manager | Phillip_Cocu</otriple>
+        <otriple>Adam_Maher | clubs | AZ_Alkmaar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>PSV_Eindhoven | manager | Phillip_Cocu</mtriple>
+        <mtriple>Adam_Maher | club | AZ_Alkmaar</mtriple>
+        <mtriple>Adam_Maher | club | PSV_Eindhoven</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Maher belongs to the clubs, AZ Alkmaar and PSV Eindhoven. The latter is managed by, Phillip Cocu.</lex>
+      <lex comment="good" lid="Id2">Adam Maher, is connected to the AZ Alkmaar club. His club is PSV Eindhoven, the manager of which, is Phillip Cocu.</lex>
+      <lex comment="good" lid="Id3">Adam Maher, whose club is PSV Eindhoven managed by Phillip Cocu, is connected to the AZ Alkmaar club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id211" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Tennessee_Titans | locationCity | Nashville,_Tennessee</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Tennessee_Titans | city | Nashville,_Tennessee</mtriple>
+        <mtriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers made his debut for the Tennessee Titans who are based in the city of Nashville, Tennessee. He later played for the Los Angeles Rams.</lex>
+      <lex comment="good" lid="Id2">Former Los Angeles Rams player, Akeem Ayers, debuted with the Tennessee Titans, which are based in the city of Nashville, Tennessee.</lex>
+      <lex comment="good" lid="Id3">Akeem Ayers former team is the Los Angeles Rams and his debut team was the Tennessee Titans which are based in the city of Nashville, Tennessee.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id216" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>VfL_Wolfsburg | manager | Dieter_Hecking</otriple>
+        <otriple>Aaron_Hunt | clubs | VfL_Wolfsburg</otriple>
+        <otriple>Aaron_Hunt | team | Goslarer_SC_08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>VfL_Wolfsburg | manager | Dieter_Hecking</mtriple>
+        <mtriple>Aaron_Hunt | club | VfL_Wolfsburg</mtriple>
+        <mtriple>Aaron_Hunt | club | Goslarer_SC_08</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Goslarer SC 08 club member, Aaron Hunt, plays for Vfl Wolfsburg, the manager of which, is Dieter Hecking.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt's clubs are Goslarer SC 08 and also VfL Wolfsburg managed by Dieter Hecking.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt plays for Goslarer SC 08 and his club is VfL Wolfsburg which is managed by Dieter Hecking.</lex>
+    </entry>
+  </entries>
+</benchmark>

@@ -1,0 +1,169 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id4" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | region | Asajaya</otriple>
+        <otriple>Abdul_Taib_Mahmud | residence | Kuching</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | region | Asajaya</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | residence | Kuching</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud was born in Miri, Malaysia and he lives in Kuching. His party is the Parti Pesaka Bumiputera Bersatu and he represented Asajaya.</lex>
+      <lex comment="good" lid="Id2">Mirir, Malaysia born Abdul Taib Mahmud, who lives in Kuching, represented the Asajaya region and was a member of the Parti Pesaka Bumiputera Bersatu.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud, who was born in Miri, Malaysia and lives in Kuching, was a member of the Parti Pesaka Bumiputera Bersatu and represented Asajaya.</lex>
+    </entry>
+    <entry category="Politician" eid="Id9" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abel_Caballero | office | "Member of theCongress of Deputies"</otriple>
+        <otriple>Abel_Caballero | birthPlace | Galicia_(Spain)</otriple>
+        <otriple>Abel_Caballero | placeOfBirth | Spain</otriple>
+        <otriple>Abel_Caballero | party | Spanish_Socialist_Workers'_Party</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | office | "Member of the Congress of Deputies"</mtriple>
+        <mtriple>Abel_Caballero | birthPlace | Galicia_(Spain)</mtriple>
+        <mtriple>Abel_Caballero | birthPlace | Spain</mtriple>
+        <mtriple>Abel_Caballero | party | Spanish_Socialist_Workers'_Party</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Caballero was born in Galicia, Spain, belongs to the Spanish Socialist Workers' Party, and worked as a Member of the Congress of Deputies.</lex>
+      <lex comment="good" lid="Id2">Abel Caballero, who belongs to the Spanish Socialist Workers' Party, is a member of the Congress of Deputies. Caballero was born in Galicia, Spain.</lex>
+      <lex comment="good" lid="Id3">Abel Caballero was born in Galicia in Spain. He worked as a Member of the Congress of Deputies and is a member of the Spanish Socialist Workers' Party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id12" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</otriple>
+        <otriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | New_York_City</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</mtriple>
+        <mtriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | New_York_City</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John N Dempsey's predecessor Abraham A Ribicoff was born in the United States, worked as the United States Secretary of Health, Education and Welfare and died in New York City.</lex>
+      <lex comment="good" lid="Id2">Abraham A Ribicoff, who was born in the US and died in New York City, worked as the United States Secretary of Health, Education and Welfare and was succeeded by John N Dempsey.</lex>
+      <lex comment="good" lid="Id3">United States Secretary of Health, Education and Welfare member Abraham A Ribicoff, born in the U.S and died in New York City, preceded John N Dempsey.</lex>
+    </entry>
+    <entry category="Politician" eid="Id14" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Adam_Koc | battles | Polish–Soviet_War</otriple>
+        <otriple>Poland | language | Kashubian_language</otriple>
+        <otriple>Polish–Soviet_War | commander | Joseph_Stalin</otriple>
+        <otriple>Adam_Koc | nationality | Poland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | battle | Polish–Soviet_War</mtriple>
+        <mtriple>Poland | language | Kashubian_language</mtriple>
+        <mtriple>Polish–Soviet_War | commander | Joseph_Stalin</mtriple>
+        <mtriple>Adam_Koc | nationality | Poland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Pole Adam Koc fought in the Polish–Soviet War. A commander of that war was Joseph Stalin and one of the languages spoken in Poland is Kashubian.</lex>
+      <lex comment="good" lid="Id2">Adam Koc's nationality is Polish and he fought in the Polish-Soviet War. Joseph Stalin was a commander in that war. The Kashubian language is spoken in Poland.</lex>
+      <lex comment="good" lid="Id3">Adam Koc is from Poland, where the Kashubian language is spoken. He fought in the Polish-Soviet War where Joseph Stalin was a commander.</lex>
+    </entry>
+    <entry category="Politician" eid="Id19" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | primeminister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | successor | Konstantinos_Mitsotakis</otriple>
+        <otriple>New_Democracy_(Greece) | colour | Blue</otriple>
+        <otriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | primeMinister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | successor | Konstantinos_Mitsotakis</otriple>
+        <otriple>New_Democracy_(Greece) | colour | Blue</otriple>
+        <otriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | inOfficeWhilePrimeMinister | Antonis_Samaras</mtriple>
+        <mtriple>Antonis_Samaras | successor | Konstantinos_Mitsotakis</mtriple>
+        <mtriple>New_Democracy_(Greece) | colour | Blue</mtriple>
+        <mtriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis, a member of the Greek New Democracy Party (the party's colour is blue), was in office while Antonis Samaras was Prime Minister. Konstantinos Mitsotakis was the successor to Antonis Samaras.</lex>
+      <lex comment="good" lid="Id2">Adonis Georgiadis, is a member of the Greek New Democracy Party, the colour of which is blue. Adonis Georgiadis was in office while Antonis Samaras, was Prime Minister. Konstantinos Mitsotakis was the successor to Antonis Samaras.</lex>
+      <lex comment="good" lid="Id3">Adonis Georgiadis was a member of the New Democracy Party in Greece under Prime Minister Antonis Samaras. Samaras was succeeded by Konstantinos Mitsotakis and the party's colours are blue.</lex>
+    </entry>
+    <entry category="Politician" eid="Id20" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Airey_Neave | battles | Battle_of_France</otriple>
+        <otriple>Airey_Neave | birthPlace | Knightsbridge</otriple>
+        <otriple>Airey_Neave | activeYearsStartDate | "1974-03-04"^^xsd:date</otriple>
+        <otriple>Airey_Neave | activeYearsEndDate | "1979-03-30"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | battle | Battle_of_France</mtriple>
+        <mtriple>Airey_Neave | birthPlace | Knightsbridge</mtriple>
+        <mtriple>Airey_Neave | activeYearsStartDate | 1974-03-04</mtriple>
+        <mtriple>Airey_Neave | activeYearsEndDate | 1979-03-30</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Knightsbridge, Airey Neave; began his career on March 4th 1974, fought in the Battle of France, and ended his career on 30th March 1979.</lex>
+      <lex comment="good" lid="Id2">Airey Neave was born in Knightsbridge and began his career on March 4th 1974. He fought in the Battle of France and ended his career on March 30th 1979.</lex>
+      <lex comment="good" lid="Id3">Knightsbridge born Airey Neave, who fought in the Battle of France, had a career which lasted from March 4th 1974 to 30th March 1979.</lex>
+    </entry>
+    <entry category="Politician" eid="Id24" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | profession | Rear_admiral</otriple>
+        <otriple>Alberto_Teisaire | successor | Isaac_Rojas</otriple>
+        <otriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</otriple>
+        <otriple>Alberto_Teisaire | dateOfBirth | "1891-05-20"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | profession | Rear_admiral</mtriple>
+        <mtriple>Alberto_Teisaire | successor | Isaac_Rojas</mtriple>
+        <mtriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</mtriple>
+        <mtriple>Alberto_Teisaire | birthDate | 1891-05-20</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire, born on May 20, 1891, was a Rear Admiral originating from Mendoza, Argentina. He preceded Isaac Rojas.</lex>
+      <lex comment="good" lid="Id2">Alberto teisaire was born in Mendoza, Argentina on May 20th, 1891, and worked as a Rear Admiral, later succeeded by Isaac Rojas.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire was born on May 20th 1891 in Mendoza, Argentina and became a Rear Admiral. He was succeeded by Isaac Rojas.</lex>
+    </entry>
+    <entry category="Politician" eid="Id28" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Allan_Shivers | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Allan_Shivers | successor | Price_Daniel</otriple>
+        <otriple>Allan_Shivers | birthPlace | Lufkin,_Texas</otriple>
+        <otriple>Allan_Shivers | office | "Governor of Texas"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allan_Shivers | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Allan_Shivers | successor | Price_Daniel</mtriple>
+        <mtriple>Allan_Shivers | birthPlace | Lufkin,_Texas</mtriple>
+        <mtriple>Allan_Shivers | office | "Governor of Texas"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allan Shivers was born in Lufkin, Texas and served in the Democratic Party in the U.S. He worked as the Governor of Texas and was succeeded by, Price Daniel.</lex>
+      <lex comment="good" lid="Id2">U.S. Democratic Party member and Texas Governor, Allan Shivers, was born in Lufkin, Texas. He was succeeded by Price Daniel.</lex>
+      <lex comment="good" lid="Id3">United States Democratic Party member and Governor of Texas Allan Shivers was born in Lufkin, Texas and succeeded by Price Daniel.</lex>
+    </entry>
+    <entry category="Politician" eid="Id30" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | placeOfDeath | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</mtriple>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+        <mtriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin was from Vermont where the largest city is Burlington. He represented Vermont's 3rd Congressional District and eventually died in Sycamore, Illinois.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin represented Vermont's 3rd Congressional District. The state's largest city is Burlington and Sabin died in Sycamore, Illinois.</lex>
+    </entry>
+    </entries>
+</benchmark>

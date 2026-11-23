@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="ComicsCharacter" eid="Id3" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Ballistic_(DC_Comics) | creators | Doug_Moench</otriple>
+        <otriple>Ballistic_(DC_Comics) | alterEgo | "Kelvin Mao"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ballistic_(DC_Comics) | creator | Doug_Moench</otriple>
+        <otriple>Ballistic_(DC_Comics) | alterEgo | "Kelvin Mao"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ballistic_(comicsCharacter) | creator | Doug_Moench</mtriple>
+        <mtriple>Ballistic_(comicsCharacter) | alternativeName | "Kelvin Mao"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Doug Moench was the creator of the comic character Ballistic, who has the alternative name Kelvin Mao.</lex>
+      <lex comment="good" lid="Id2">Ballistic (also known as Kelvin Mao) is a fictional comic superhero created by Doug Moench.</lex>
+      <lex comment="good" lid="Id3">Doug Moench created the character Ballistic, the fictional superhero whose alter ego is Kelvin Mao.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id6" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Jerry_Ordway | nationality | Americans</otriple>
+        <otriple>Bibbo_Bibbowski | creator | Jerry_Ordway</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bibbo_Bibbowski | creators | Jerry_Ordway</otriple>
+        <otriple>Jerry_Ordway | nationality | Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bibbo_Bibbowski | creator | Jerry_Ordway</mtriple>
+        <mtriple>Jerry_Ordway | nationality | Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bibbo Bibbowski was created by American, Jerry Ordway.</lex>
+      <lex comment="good" lid="Id2">The creator of Bibbo Bibbowski is Jerry Ordway, an American.</lex>
+      <lex comment="good" lid="Id3">Jerry Ordway, an American, is the creator of Bibbo Bibbowski.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id8" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Blockbuster_(DC_Comics) | creators | Roger_Stern</otriple>
+        <otriple>Blockbuster_(DC_Comics) | creator | Tom_Lyle</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Blockbuster_(DC_Comics) | creator | Roger_Stern</otriple>
+        <otriple>Blockbuster_(DC_Comics) | creators | Tom_Lyle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Blockbuster_(comicsCharacter) | creator | Roger_Stern</mtriple>
+        <mtriple>Blockbuster_(comicsCharacter) | creator | Tom_Lyle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The comic character Blockbuster was created by Roger Stern and Tom Lyle.</lex>
+      <lex comment="good" lid="Id2">Blockbuster is a comic book character which was created by both Roger Stern and Tom Lyle.</lex>
+      <lex comment="good" lid="Id3">The comic book character Blockbuster was created by Roger Stern and Tom Lyle.</lex>
+    </entry>
+    </entries>
+</benchmark>

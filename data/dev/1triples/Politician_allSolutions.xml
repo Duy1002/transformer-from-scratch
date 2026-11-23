@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id2" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battle | Battle_of_Mine_Run</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Mine_Run</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Battle of Mine Run was one fought by Aaron S Daggett.</lex>
+      <lex comment="good" lid="Id2">Aaron S. Daggett fought in the Battle of Mine Run.</lex>
+      <lex comment="good" lid="Id3">The Battle of Mine Run was one of the battles that Aaron S. Daggett fought at.</lex>
+    </entry>
+    <entry category="Politician" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdul_Rahman_Ya'kub | governor | Tuanku_Bujang_Tuanku_Othman</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Rahman_Ya'kub | inOfficeWhileVicePresident | Tuanku_Bujang_Tuanku_Othman</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Rahman Ya'kub was in office while Tuanku Bujang Tuanku Othman was Vice President.</lex>
+      <lex comment="good" lid="Id2">Abdul Rahman Ya'kub was in office whilst Tuanku Bujang Tuanku Othman was Vice President.</lex>
+    </entry>
+    <entry category="Politician" eid="Id6" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | successor | Adenan_Satem</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | successor | Adenan_Satem</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud successor was Adenan Satem.</lex>
+      <lex comment="good" lid="Id2">Adenan Satem succeeded Abdul Taib Mahmud.</lex>
+    </entry>
+    <entry category="Politician" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Army</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Army</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdulsalami Abubakar served in the Nigerian Army.</lex>
+    </entry>
+    <entry category="Politician" eid="Id11" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | successor | Anthony_J._Celebrezze</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | successor | Anthony_J._Celebrezze</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The successor to Abraham A. Ribicoff is Anthony J. Celebrezze.</lex>
+      <lex comment="good" lid="Id2">Anthony J. Celebrezze succeeded Abraham A. Ribicoff.</lex>
+      <lex comment="good" lid="Id3">Abraham A. Ribicoff's successor was Anthony J. Celebrezze.</lex>
+    </entry>
+    <entry category="Politician" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Koc | deathPlace | New_York_City</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | deathPlace | New_York_City</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Koc died in New York City.</lex>
+    </entry>
+    <entry category="Politician" eid="Id19" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Airey_Neave | birthPlace | "Knightsbridge, London"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | birthPlace | "Knightsbridge, London"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Knightsbridge, London is the birthplace of Airey Neave.</lex>
+      <lex comment="good" lid="Id2">Airey Neave was born in Knightsbridge, London.</lex>
+    </entry>
+    <entry category="Politician" eid="Id23" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | battle | Overland_Campaign</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | battles | Overland_Campaign</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | battle | Overland_Campaign</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales fought in the Overland Campaign.</lex>
+    </entry>
+    <entry category="Politician" eid="Id26" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | activeYearsEndDate | "1857-03-03"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | activeYearsEndDate | 1857-03-03</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin ended their career on 1857-03-03.</lex>
+    </entry>
+    <entry category="Politician" eid="Id30" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Austria | language | Austrian_German</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austria | language | Austrian_German</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In Austria, the language is Austrian German.</lex>
+      <lex comment="good" lid="Id2">The language in Austria is Austrian German.</lex>
+      <lex comment="good" lid="Id3">The spoken language of Austria is Austrian German.</lex>
+    </entry>
+    <entry category="Politician" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Mike_Akhigbe | predecessor | Oladipo_Diya</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Mike_Akhigbe | predecessor | Oladipo_Diya</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Oladipo Diya was Mike Akhigbe's predecessor.</lex>
+      <lex comment="good" lid="Id2">Oladipo Diya was the predecessor of Mike Akhigbe.</lex>
+    </entry>
+    </entries>
+</benchmark>

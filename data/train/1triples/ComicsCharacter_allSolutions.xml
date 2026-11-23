@@ -1,0 +1,316 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="ComicsCharacter" eid="Id2" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Airman_(comics) | creators | George_Kapitan</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Airman_(comics) | creator | George_Kapitan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airman_(comicsCharacter) | creator | George_Kapitan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The creator of Airman, (comics character) is George Kapitan.</lex>
+      <lex comment="good" lid="Id2">The creator of Airman (comics character) is George Kapitan.</lex>
+      <lex comment="good" lid="Id3">George Kapitan created the comic character Airman.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id9" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arion_(comics) | creators | Paul_Kupperberg</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arion_(comics) | creator | Paul_Kupperberg</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arion_(comicsCharacter) | creator | Paul_Kupperberg</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paul Kupperberg is the creator of the comic character, Arion.</lex>
+      <lex comment="good" lid="Id2">The comic book character Arion was created by Paul Kupperberg.</lex>
+      <lex comment="good" lid="Id3">The comic character Arion was created by Paul Kupperberg.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aurakles | alterEgo | "Aurakles"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aurakles | alternativeName | "Aurakles"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aurakles is also known as ''Aurakles''.</lex>
+      <lex comment="good" lid="Id2">An alternative name for Aurakles is Aurakles.</lex>
+      <lex comment="good" lid="Id3">Aurakles alternative name is also Aurakles.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id18" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>BBC | foundedBy | John_Reith,_1st_Baron_Reith</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>BBC | foundedBy | John_Reith,_1st_Baron_Reith</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">BBC was founded by John Reith 1st Baron Reith.</lex>
+      <lex comment="good" lid="Id2">The BBC was founded by John Reith, 1st Baron Reith.</lex>
+      <lex comment="good" lid="Id3">1st Baron, John Reith was the founder of the BBC.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id20" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>BBC | keyPeople | Tony_Hall,_Baron_Hall_of_Birkenhead</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>BBC | keyPerson | Tony_Hall,_Baron_Hall_of_Birkenhead</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A key person at the BBC is Baron Hall of Birkenhead, Tony Hall.</lex>
+      <lex comment="good" lid="Id2">A key person at the BBC is Tony Hall, Baron Hall of Birkenhead.</lex>
+      <lex comment="good" lid="Id3">Tony Hall, the Baron Hall of Birkenhead, is a key person with the BBC.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id21" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>BBC | locationCity | Broadcasting_House</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>BBC | city | Broadcasting_House</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The location of the BBC is the Broadcasting House in London.</lex>
+      <lex comment="good" lid="Id2">The BBC headquarters is called Broadcasting House.</lex>
+      <lex comment="good" lid="Id3">Broadcasting House is the home of the BBC which is based in London.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id25" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Balder_(comics) | creators | Stan_Lee</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Balder_(comics) | creator | Stan_Lee</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Balder_(comicsCharacter) | creator | Stan_Lee</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stan Lee created the comic character Balder.</lex>
+      <lex comment="good" lid="Id2">The comic character, Balder, was created by Stan Lee.</lex>
+      <lex comment="good" lid="Id3">The comic character Balder was created by Stan Lee.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id27" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ballistic_(DC_Comics) | creators | "Michael Manley"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ballistic_(comicsCharacter) | creator | "Michael Manley"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The comic character Ballistic was created by Michael Manley.</lex>
+      <lex comment="good" lid="Id2">The comic book character Ballistic was created by Michael Manley.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id29" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bananaman | creator | John_Geering</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bananaman | creator | John_Geering</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Geering is the creator of Bananaman.</lex>
+      <lex comment="good" lid="Id2">The TV character Bananaman was created by John Geering.</lex>
+      <lex comment="good" lid="Id3">The fictional comic superhero Bananaman was created by John Geering.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id31" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bananaman | lastAired | "1986-04-15"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bananaman | lastAired | "1986-04-15"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bananaman last aired on April 15th 1986.</lex>
+      <lex comment="good" lid="Id2">Bananaman last aired on 15th April 1986.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id34" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bananaman | starring | Tim_Brooke-Taylor</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bananaman | starring | Tim_Brooke-Taylor</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tim Brooke-Taylor starred in Bananaman.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id40" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ben_Urich | creators | Roger_McKenzie_(comics)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ben_Urich | creator | Roger_McKenzie_(comics)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ben_Urich | creator | Roger_McKenzie_(comic_book_writer)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The comic book writer, Roger McKenzie, is the creator of Ben Urich.</lex>
+      <lex comment="good" lid="Id2">Ben Urich was created by the comic book writer Roger McKenzie.</lex>
+      <lex comment="good" lid="Id3">The Comic book character Ben Urich was created by Roger McKenzie.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id46" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Big_Hero_6_(film) | starring | Jamie_Chung</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Big_Hero_6_(film) | starring | Jamie_Chung</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The film Big Hero 6 starred Jamie Chung.</lex>
+      <lex comment="good" lid="Id2">The film Big Hero 6, stars Jamie Chung.</lex>
+      <lex comment="good" lid="Id3">Jamie Chung starred in the film Big Hero 6.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id49" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Big_Hero_6_(film) | starring | Scott_Adsit</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Big_Hero_6_(film) | starring | Scott_Adsit</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The film, Big hero 6, stars Scott Adsit.</lex>
+      <lex comment="good" lid="Id2">Scott Adsit starred in the film Big Hero 6.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id54" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Blockbuster_(DC_Comics) | creators | Carmine_Infantino</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Blockbuster_(DC_Comics) | creator | Carmine_Infantino</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Blockbuster_(comicsCharacter) | creator | Carmine_Infantino</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The comic character, Blockbuster, was created by Carmine Infantino.</lex>
+      <lex comment="good" lid="Id2">The creator of Blockbuster (comics character) is Carmine Infantino.</lex>
+      <lex comment="good" lid="Id3">The comic character Blockbuster was created by Carmine Infantino.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id57" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Blockbuster_(DC_Comics) | creator | Tom_Lyle</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Blockbuster_(DC_Comics) | creators | Tom_Lyle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Blockbuster_(comicsCharacter) | creator | Tom_Lyle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The comic character, Blockbuster, was created by Tom Lyle.</lex>
+      <lex comment="good" lid="Id2">The creator of Blockbuster (comics character) is Tom Lyle.</lex>
+      <lex comment="good" lid="Id3">The comic character Blockbuster was created by Tom Lyle.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id59" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bolt_(DC_Comics) | creators | Ernie_Colón</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bolt_(DC_Comics) | creator | Ernie_Colón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bolt_(comicsCharacter) | creator | Ernie_Colón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bolt is created by Ernie Colon.</lex>
+      <lex comment="good" lid="Id2">Ernie Colón was one of the creators of the comic character Bolt.</lex>
+      <lex comment="good" lid="Id3">The comic character Bolt was created by Ernie Colon.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id63" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Black_Knight_(Dane_Whitman) | alterEgo | "Dane Whitman"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dane_Whitman_Black_Knight_(comicsCharacter) | alternativeName | "Dane Whitman"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dane Whitman is the alternative name for the comic character, Dane Whitman Black Knight.</lex>
+      <lex comment="good" lid="Id2">The comic character Dane Whitman Black Knight is also known as simply Dane Whitman.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id69" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Duncan_Rouleau | nationality | Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Duncan_Rouleau | nationality | Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The nationality of Duncan Rouleau is American.</lex>
+      <lex comment="good" lid="Id2">Duncan Rouleau is American.</lex>
+      <lex comment="good" lid="Id3">Duncan Rouleau is an American.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id74" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Jack_Kirby | nationality | Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Jack_Kirby | nationality | Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jack Kirby is an American.</lex>
+      <lex comment="good" lid="Id2">Jack Kirby's nationality is American.</lex>
+      <lex comment="good" lid="Id3">Jack Kirby was an American.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id77" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>John_Buscema | award | Academy_of_Comic_Book_Arts</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_Buscema | award | Academy_of_Comic_Book_Arts</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Buscema was awarded an award by the Academy of Comic Book Arts.</lex>
+      <lex comment="good" lid="Id2">John Buscema has been awarded by the Academy of Comic Book Arts.</lex>
+      <lex comment="good" lid="Id3">John Buscema won an award at the Academy of Comic Book Arts.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id80" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>John_Buscema | nationality | Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_Buscema | nationality | Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">American was the nationality of John Buscema.</lex>
+      <lex comment="good" lid="Id2">John Buscema is an American.</lex>
+      <lex comment="good" lid="Id3">John Buscema's nationality is American.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id81" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Len_Wein | award | Academy_of_Comic_Book_Arts</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Len_Wein | award | Academy_of_Comic_Book_Arts</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Len Wein collected an award from the Academy of Comic Book Arts.</lex>
+      <lex comment="good" lid="Id2">Len Wein has won awards from the Academy of Comic Book Arts.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id85" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Paris_Cullins | nationality | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Paris_Cullins | nationality | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paris Cullins is a United States national.</lex>
+      <lex comment="good" lid="Id2">The nationality of Paris Cullins is United States.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id90" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Sheldon_Moldoff | award | Inkpot_Award</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Sheldon_Moldoff | awards | Inkpot_Award</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Sheldon_Moldoff | award | Inkpot_Award</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sheldon Moldoff won the Inkpot Award.</lex>
+      <lex comment="good" lid="Id2">Sheldon Moldoff has won the Inkpot Award.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id93" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arrow_(comics) | alterEgo | "Rick Parker"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>The_Arrow_(comicsCharacter) | alternativeName | "Rick Parker"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rick Parker, is the alternative name for the comic character, the Arrow.</lex>
+      <lex comment="good" lid="Id2">The alternative name for The Arrow (comics character) is "Rick Parker".</lex>
+      <lex comment="good" lid="Id3">The comic book character The Arrow's alter ego is Rick Parker.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id97" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Tim_Brooke-Taylor | birthPlace | England</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Tim_Brooke-Taylor | birthPlace | England</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tim Brooke-Taylor was born in England.</lex>
+      <lex comment="good" lid="Id2">England is the birth place of Tim Brooke-Taylor.</lex>
+    </entry>
+    </entries>
+</benchmark>

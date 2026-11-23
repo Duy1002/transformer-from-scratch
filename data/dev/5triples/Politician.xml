@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id4" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>Casey_Ribicoff | birthPlace | Chicago</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>Casey_Ribicoff | birthPlace | Chicago</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">American Abraham A. Ribicoff died in the United States and was married to Casey Ribicoff who was born in Chicago. Native Americans are one of several ethnic groups in the U.S.</lex>
+      <lex comment="good" lid="Id2">Abraham A Ribicoff was born and died in the United States, a country where one of the ethnic groups are the Native Americans. He was married to Casey Ribicoff who was born in Chicago.</lex>
+      <lex comment="good" lid="Id3">Native Americans are the ethnic group in the United States, the country Abraham A. Ribicoff was a national of. Bornin Chicago, Casey Ribicoff was the wife of Abraham A. Ribcoff, who died in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id7" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leaderName | Mark_Rutte</otriple>
+        <otriple>Agnes_Kant | office | Parliamentary_group_leader</otriple>
+        <otriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+        <mtriple>Agnes_Kant | office | Parliamentary_group_leader</mtriple>
+        <mtriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant, from the Netherlands, where the leader is Mark Rutte, worked as a Parliamentary group leader. She is a member of the Netherlands Socialist Party, whose leader is Emile Roemer.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant, of Netherlands, is a member of the country's Socialist Party which is led by Emile Roemer. Kant was a Parliamentary group leader. in the country which is led by Mark Rutte.</lex>
+    </entry>
+    <entry category="Politician" eid="Id10" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Buenos_Aires | governingBody | Buenos_Aires_City_Legislature</otriple>
+        <otriple>Alberto_Teisaire | nationality | Argentina</otriple>
+        <otriple>Buenos_Aires | leaderName | Gabriela_Michetti</otriple>
+        <otriple>Argentina | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Buenos_Aires | governingBody | Buenos_Aires_City_Legislature</mtriple>
+        <mtriple>Alberto_Teisaire | nationality | Argentina</mtriple>
+        <mtriple>Buenos_Aires | leader | Gabriela_Michetti</mtriple>
+        <mtriple>Argentina | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire was from Argentina where Spanish is spoken. He died in Buenos Aires, where the leader is Gabriela Michetti and the governing body is the Buenos Aires City Legislature.</lex>
+      <lex comment="good" lid="Id2">The language of Argentina is Spanish. Argentinian, Alberto Teisaire, died in Buenos Aires. The city is led by Gabriela Michetti and is governed by the Buenos Aires City Legislature.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire was Argentinian and died in Buenos Aires. The governing body in Buenos Aires is the Buenos Aires City Legislature and the leader is Gabriela Michetti. The language of Argentina is Spanish.</lex>
+    </entry>
+    <entry category="Politician" eid="Id11" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Buenos_Aires | governingBody | Buenos_Aires_City_Legislature</otriple>
+        <otriple>Buenos_Aires | leaderName | Horacio_Rodríguez_Larreta</otriple>
+        <otriple>Alberto_Teisaire | nationality | Argentina</otriple>
+        <otriple>Argentina | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Buenos_Aires | governingBody | Buenos_Aires_City_Legislature</mtriple>
+        <mtriple>Buenos_Aires | leader | Horacio_Rodríguez_Larreta</mtriple>
+        <mtriple>Alberto_Teisaire | nationality | Argentina</mtriple>
+        <mtriple>Argentina | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The governing body in Buenos Aires is the Buenos Aires City Legislature and the city is led by Horacio Rodríguez Larreta. It is the death place of the Alberto Teisaire who was from Argentina where the language spoken is Spanish.</lex>
+      <lex comment="good" lid="Id2">Spanish is spoken in Argentina the country Alberto Teisaire came from. He died in Buenos Aires, where the governing body is, the Buenos Aires City Legislature. The leader of Buenos Aires is Horacio Rodríguez Larreta.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire was Argentinian and died in Buenos Aires, where they speak Spanish. The leader in Buenos Aires is Horacio Rodríguez Larreta and the city is governed by the Buenos Aires City Legislature.</lex>
+    </entry>
+    <entry category="Politician" eid="Id16" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | party | Whig_Party_(United_States)</otriple>
+        <otriple>Whig_Party_(United_States) | leader | Daniel_Webster</otriple>
+        <otriple>Alvah_Sabin | region | Vermont</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | party | Whig_Party_(United_States)</otriple>
+        <otriple>Whig_Party_(United_States) | leader | Daniel_Webster</otriple>
+        <otriple>Alvah_Sabin | region | Vermont</otriple>
+        <otriple>Vermont | largestcity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | party | Whig_Party_(United_States)</otriple>
+        <otriple>Whig_Party_(United_States) | leader | Daniel_Webster</otriple>
+        <otriple>Alvah_Sabin | region | Vermont</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | placeOfDeath | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | party | Whig_Party_(United_States)</mtriple>
+        <mtriple>Whig_Party_(United_States) | leader | Daniel_Webster</mtriple>
+        <mtriple>Alvah_Sabin | region | Vermont</mtriple>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Burlington is the largest city in Vermont, which is the state Alvah Sabin represented. Alvah Sabin (died in Sycamore, Illinois) was a member of the United States Whig Party, which was led by Daniel Webster.</lex>
+      <lex comment="good" lid="Id2">Vermont, where the largest city is Burlington, was represented by Alvah Sabin who died in Sycamore, Illinois. He belonged to the Whig Party (United States) which is led by Daniel Webster.</lex>
+      <lex comment="good" lid="Id3">Burlington is the largest city in Vermont, the state that Alvah Sabin represented. He was a member of the United States Whig Party, which was led by Daniel Webster. Alvah Sabin died in Sycamore, Illinois.</lex>
+    </entry>
+    </entries>
+</benchmark>

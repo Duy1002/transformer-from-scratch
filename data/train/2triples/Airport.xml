@@ -1,0 +1,827 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Airport" eid="Id6" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aarhus_Airport | operator | Aktieselskab</otriple>
+        <otriple>Aarhus_Airport | runwayLength | "2701.75"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aarhus_Airport | operator | Aktieselskab</otriple>
+        <otriple>Aarhus_Airport | runwayLength | "2702.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aarhus_Airport | operatingOrganisation | Aktieselskab</mtriple>
+        <mtriple>Aarhus_Airport | runwayLength | 2702.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aarhus Airport is operated by Aktieselskab and the runway length is 2702.0.</lex>
+      <lex comment="good" lid="Id2">The Aarhus Airport, with a runway length of 2702, is operated by Aktieselskab.</lex>
+      <lex comment="good" lid="Id3">The Aarhus airport, which has a runway length of 2702.0, is operated by Aktieselskab.</lex>
+    </entry>
+    <entry category="Airport" eid="Id10" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aarhus_Airport | runwayLength | "2776.73"^^xsd:double</otriple>
+        <otriple>Aarhus_Airport | operator | Aktieselskab</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aarhus_Airport | runwayLength | 2776.0</mtriple>
+        <mtriple>Aarhus_Airport | operatingOrganisation | Aktieselskab</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aarhus Airport, operated by Aktieselskab, has a runway length of 2776.</lex>
+      <lex comment="good" lid="Id2">Aktieselskab is the operating organisation for Aarhus Airport which has a runway length of 2776.0 metres.</lex>
+      <lex comment="good" lid="Id3">The Aktieselskab organisation operates Aarhus Airport, which has a runway length of 2776.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id16" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | city | Abilene,_Texas</otriple>
+        <otriple>Abilene,_Texas | isPartOf | Jones_County,_Texas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</otriple>
+        <otriple>Abilene,_Texas | isPartOf | Jones_County,_Texas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</otriple>
+        <otriple>Abilene,_Texas | subdivisionName | Jones_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</mtriple>
+        <mtriple>Abilene,_Texas | isPartOf | Jones_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Abilene regional airport serves Abilene, Jones County, Texas.</lex>
+      <lex comment="good" lid="Id2">Abilene Regional Airport serves the city of Abilene which is part of Jones County, Texas.</lex>
+      <lex comment="good" lid="Id3">Abilene Regional Airport serves the city of Abilene, Jones County, Texas.</lex>
+    </entry>
+    <entry category="Airport" eid="Id19" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Adirondack_Regional_Airport | r1LengthF | 6573</otriple>
+        <otriple>Adirondack_Regional_Airport | elevation | "506.882"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adirondack_Regional_Airport | r1LengthF | 6573</otriple>
+        <otriple>Adirondack_Regional_Airport | elevation | "507.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adirondack_Regional_Airport | 1stRunwayLengthFeet | 6573</mtriple>
+        <mtriple>Adirondack_Regional_Airport | elevationAboveTheSeaLevel | 507</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adirondack Regional Airport is 507 metres above sea level and the 1st runway is 6573 ft in length.</lex>
+      <lex comment="good" lid="Id2">Adirondack Regional Airport is 507 metres above sea level and its 1st runway has a length of 6573 metres.</lex>
+      <lex comment="good" lid="Id3">Adirondack Regional Airport is 507 metres above sea level and the length of the first runway is 6,573 feet.</lex>
+    </entry>
+    <entry category="Airport" eid="Id22" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Adirondack_Regional_Airport | faa | "SLK"@en</otriple>
+        <otriple>Adirondack_Regional_Airport | elevation | "506.882"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adirondack_Regional_Airport | faa | "SLK"@en</otriple>
+        <otriple>Adirondack_Regional_Airport | elevation | "507.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adirondack_Regional_Airport | locationIdentifier | "SLK"</mtriple>
+        <mtriple>Adirondack_Regional_Airport | elevationAboveTheSeaLevel | 507</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adirondack Regional Airport is 507 metres above sea level and has SLK as its location identifier.</lex>
+      <lex comment="good" lid="Id2">SLK is the I.D. of the Adirondack Regional Airport which is 507 metres above sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id23" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Alcobendas</otriple>
+        <otriple>Alcobendas | country | Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Alcobendas</mtriple>
+        <mtriple>Alcobendas | country | Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suárez Madrid Barajas Airport is found in Alcobendas, Spain.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suárez Madrid–Barajas Airport is in Alcobendas, Spain.</lex>
+    </entry>
+    <entry category="Airport" eid="Id29" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Paracuellos_de_Jarama</otriple>
+        <otriple>Paracuellos_de_Jarama | country | Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Paracuellos_de_Jarama</mtriple>
+        <mtriple>Paracuellos_de_Jarama | country | Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suárez Madrid–Barajas Airport can be found in Paracuellos de Jarama Spain.</lex>
+      <lex comment="good" lid="Id2">The Adolfo Suárez Madrid–Barajas Airport is in Paracuellos de Jarama, Spain.</lex>
+    </entry>
+    <entry category="Airport" eid="Id31" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</otriple>
+        <otriple>San_Sebastián_de_los_Reyes | country | Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</mtriple>
+        <mtriple>San_Sebastián_de_los_Reyes | country | Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suarez Madrid-Barajas airport is located at San Sebastian de los Reyes, in Spain.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suárez Madrid–Barajas Airport is found in San Sebastián de los Reyes, Spain.</lex>
+      <lex comment="good" lid="Id3">The Adolfo Suárez Madrid–Barajas Airport is located in San Sebastián de los Reyes, Spain.</lex>
+    </entry>
+    <entry category="Airport" eid="Id34" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | "4349.0"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | "4348.89"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | 4349.0</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The runway length of Adolfo Suárez Madrid–Barajas Airport which is located at San Sebastian de los Reyes, is 4,349.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suarez Madrid-Barajas Airport is located in San Sebastian de los Reyes and its runway is 4349 metres long.</lex>
+    </entry>
+    <entry category="Airport" eid="Id37" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | elevationF | 2988</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | elevationF | 2988</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | "São José dos Pinhais, Brazil"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Afonso_Pena_International_Airport | elevationAboveTheSeaLevelInFeet | 2988</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Afonso Pena International Airport in São José dos Pinhais, is 2988 feet above sea level.</lex>
+      <lex comment="good" lid="Id2">Afonso Pena International Airport, located in Sao Jose dos Pinhais, is elevated 2988 feet above sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id39" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | operator | Infraero</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | operator | Infraero</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | "São José dos Pinhais, Brazil"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Afonso_Pena_International_Airport | operatingOrganisation | Infraero</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Afonso Pena International Airport, operated by Infraero, is located in Sao Jose dos Pinhais.</lex>
+      <lex comment="good" lid="Id2">Afonso Pena International Airport in Sao Jose dos Pinhais is operated by Infraero.</lex>
+      <lex comment="good" lid="Id3">Afonso Pena International Airport is located in Sao Jose dos Pinhais and Infraero is the operating organisation.</lex>
+    </entry>
+    <entry category="Airport" eid="Id42" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Agra_Airport | iataLocationIdentifier | "AGR"</otriple>
+        <otriple>Agra_Airport | location | Agra</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | iataLocationIdentifier | "AGR"</mtriple>
+        <mtriple>Agra_Airport | location | Agra</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AGR is the ATA Location Identifier for Agra Airport, Agra.</lex>
+      <lex comment="good" lid="Id2">AGR is the ATA Location Identifier for Agra Airport which is located in Agra.</lex>
+      <lex comment="good" lid="Id3">AGR is the IATA I.D. of the Agra Airport which is located in Agra.</lex>
+    </entry>
+    <entry category="Airport" eid="Id45" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Agra_Airport | location | India</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "(Location of airport in India)"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agra_Airport | location | India</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | location | India</mtriple>
+        <mtriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agra airport is located in India and the ICAO location identifier is VIAG.</lex>
+      <lex comment="good" lid="Id2">The location identifier for Agra Airport, India is VIAG.</lex>
+      <lex comment="good" lid="Id3">The ICAO Location Identifier of Agra Airport which is in India is VIAG.</lex>
+    </entry>
+    <entry category="Airport" eid="Id48" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "(Location of airport in India)"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+        <mtriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agra Airport is in Uttar Pradesh with the ICAO Location Identifier of VIAG.</lex>
+      <lex comment="good" lid="Id2">Agra Airport is located in Uttar Pradesh and its ICAO identifier is VIAG.</lex>
+    </entry>
+    <entry category="Airport" eid="Id53" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</otriple>
+        <otriple>Al-Taqaddum_Air_Base | elevation | "83.82"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Al-Taqaddum_Air_Base | city | Fallujah</otriple>
+        <otriple>Al-Taqaddum_Air_Base | elevation | "83.82"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</mtriple>
+        <mtriple>Al-Taqaddum_Air_Base | elevationAboveTheSeaLevel | 84.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Al Taqaddum air base is 84 metres above sea level and serves the city of Fallujah.</lex>
+      <lex comment="good" lid="Id2">Al-Taqaddum Air Base is 84 metres above sea level and serves the city of Fallujah.</lex>
+    </entry>
+    <entry category="Airport" eid="Id56" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al-Taqaddum_Air_Base | runwayLength | "4019.0"^^xsd:double</otriple>
+        <otriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Al-Taqaddum_Air_Base | runwayLength | "4019.09"^^xsd:double</otriple>
+        <otriple>Al-Taqaddum_Air_Base | city | Fallujah</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Al-Taqaddum_Air_Base | runwayLength | "4019.0"^^xsd:double</otriple>
+        <otriple>Al-Taqaddum_Air_Base | city | Fallujah</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Al-Taqaddum_Air_Base | runwayLength | "4019.09"^^xsd:double</otriple>
+        <otriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al-Taqaddum_Air_Base | runwayLength | 4019.0</mtriple>
+        <mtriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The runway length of Al-Taqaddum air base is 4019.0 and it serves the city of Fallujah.</lex>
+    </entry>
+    <entry category="Airport" eid="Id57" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | location | "Al Anbar Province, Iraq"@en</otriple>
+        <otriple>Al_Asad_Airbase | runwayLength | "3078.48"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | location | "Al Anbar Province, Iraq"</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayLength | 3078.48</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Asad Airbase is located in Al Anbar Province, Iraq, its runway is 3078.48 long.</lex>
+      <lex comment="good" lid="Id2">Located at Al Anbar Province, in Iraq, Al Asad Airbase has a runway with the length of 3078.48 metres.</lex>
+      <lex comment="good" lid="Id3">Al Asad airbase is located at Al Anbar Province, Iraq and has a runway length of 3078.48.</lex>
+    </entry>
+    <entry category="Airport" eid="Id60" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | location | Iraq</otriple>
+        <otriple>Al_Asad_Airbase | runwayLength | "3090.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | location | Iraq</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayLength | 3090.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Asad Airbase in Iraq has a runway length of 3090.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id62" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | location | Iraq</otriple>
+        <otriple>Al_Asad_Airbase | runwayLength | "3992.88"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | location | Iraq</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayLength | 3992.88</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Asad Airbase is in Iraq and the length of the runway is 3992.88.</lex>
+      <lex comment="good" lid="Id2">The runway length of Al Asad Airbase, Iraq, is 3,992.88.</lex>
+    </entry>
+    <entry category="Airport" eid="Id67" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | operator | United_States_Air_Force</otriple>
+        <otriple>United_States_Air_Force | battle | Korean_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | operatingOrganisation | United_States_Air_Force</mtriple>
+        <mtriple>United_States_Air_Force | battle | Korean_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The USAF, which fought in the Korean War, operates Al Asad airbase.</lex>
+      <lex comment="good" lid="Id2">The United States Air Force fought battles in the Korean war and operates the Al Asad Airbase.</lex>
+    </entry>
+    <entry category="Airport" eid="Id71" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alcobendas | leaderParty | People's_Party_(Spain)</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Alcobendas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcobendas | leaderParty | People's_Party_(Spain)</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Alcobendas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suárez Madrid–Barajas Airport is located in Alcobendas where the leader party is the Peoples Party (Spain).</lex>
+      <lex comment="good" lid="Id2">Adolfo Suárez Madrid–Barajas Airport is in Alcobendas where the Peoples Party (Spain) is the leader party.</lex>
+      <lex comment="good" lid="Id3">Adolfo Suárez Madrid Barajas Airport is found in Alcobendas where the leader party is the Peoples Party (Spain).</lex>
+    </entry>
+    <entry category="Airport" eid="Id75" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alderney_Airport | r1Surface | Poaceae</otriple>
+        <otriple>Alderney_Airport | runwayLength | "733.044"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alderney_Airport | 1stRunwaySurfaceType | Poaceae</mtriple>
+        <mtriple>Alderney_Airport | runwayLength | 733.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alderney Airport has a runway with a length of 733.0 metres and its 1st runway is made from Poaceae.</lex>
+      <lex comment="good" lid="Id2">The Alderney Airport has a runway length of 733 and its 1st runway surface is poaceae.</lex>
+      <lex comment="good" lid="Id3">The Alderney Airport runway has a length of 733 and the surface of its 1st runway is poaceae.</lex>
+    </entry>
+    <entry category="Airport" eid="Id79" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alderney_Airport | city | Alderney</otriple>
+        <otriple>Alderney | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alderney_Airport | cityServed | Alderney</mtriple>
+        <mtriple>Alderney | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alderney Airport serves the English speaking city of Alderney.</lex>
+      <lex comment="good" lid="Id2">The English language is spoken in Alderney which is served by Alderney airport.</lex>
+    </entry>
+    <entry category="Airport" eid="Id84" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | location | Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayLength | "3310.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | location | Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | runwayLength | 3310.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The runway length of Allama Iqbal International Airport in Pakistan is 3,310.</lex>
+      <lex comment="good" lid="Id2">Allama Iqbal International airport is located in Pakistan and the runway length is 3310.0.</lex>
+      <lex comment="good" lid="Id3">Allama Iqbal International airport, with a runway length of 3310.0, is located in Pakistan.</lex>
+    </entry>
+    <entry category="Airport" eid="Id85" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | location | Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayLength | "3360.12"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | location | Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | runwayLength | 3360.12</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allama Iqbal international airport has a runway length of 3360.12 and is located in Pakistan.</lex>
+      <lex comment="good" lid="Id2">The runway at Allama Iqbal International Airport in Pakistan has a length of 3360.12.</lex>
+    </entry>
+    <entry category="Airport" eid="Id92" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Pakistan_Civil_Aviation_Authority | location | Jinnah_International_Airport</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | operatingOrganisation | Pakistan_Civil_Aviation_Authority</mtriple>
+        <mtriple>Pakistan_Civil_Aviation_Authority | location | Jinnah_International_Airport</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jinnah International Airport is the location of the HQ of the Pakistan Civil Aviation Authority, who govern Allama Iqbal International Airport.</lex>
+      <lex comment="good" lid="Id2">The Pakistan Civil Aviation Authority is located at Jinnah International Airport and is the operating organisation of the Allama Iqbal International Airport.</lex>
+      <lex comment="good" lid="Id3">The Pakistan Civil Aviation Authority which is located at Jinnah International airport, is the operating organisation of the Allama Iqbal International Airport.</lex>
+    </entry>
+    <entry category="Airport" eid="Id99" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alpena_County_Regional_Airport | location | Wilson_Township,_Alpena_County,_Michigan</otriple>
+        <otriple>Wilson_Township,_Alpena_County,_Michigan | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alpena_County_Regional_Airport | location | Wilson_Township,_Alpena_County,_Michigan</mtriple>
+        <mtriple>Wilson_Township,_Alpena_County,_Michigan | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alpena County Regional Airport is found in Wilson Township, Alpena County, Michigan United States.</lex>
+      <lex comment="good" lid="Id2">Alpena County Regional Airport is located in the Wilson Township, Alpena County, Michigan, USA.</lex>
+    </entry>
+    <entry category="Airport" eid="Id102" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | r4Surface | "Asphalt"@en</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | elevation | "-3.3528"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amsterdam_Airport_Schiphol | 4thRunwaySurfaceType | "Asphalt"</mtriple>
+        <mtriple>Amsterdam_Airport_Schiphol | elevationAboveTheSeaLevel | -3.3528</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amsterdam Airport Schiphol is 3.3528 below sea level and its fourth runway is made from asphalt.</lex>
+      <lex comment="good" lid="Id2">Amsterdam Airport Schiphol is -3.3528 metres above sea level and the 4th runway is made of asphalt.</lex>
+    </entry>
+    <entry category="Airport" eid="Id104" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | r5Surface | "Asphalt"@en</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | elevation | "-3.3528"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amsterdam_Airport_Schiphol | 5thRunwaySurfaceType | "Asphalt"</mtriple>
+        <mtriple>Amsterdam_Airport_Schiphol | elevationAboveTheSeaLevel | -3.3528</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amsterdam airport Schiphol is -3.3528 above sea level and the 5th runway has an asphalt surface.</lex>
+      <lex comment="good" lid="Id2">Amsterdam Airport Schiphol is at an elevation of -3.3528 from sea level and the 5th runway is made of asphalt.</lex>
+      <lex comment="good" lid="Id3">Amsterdam Airport Schiphol, which is at an elevation of -3.3528 from sea level, has a fifth runway with an asphalt surface.</lex>
+    </entry>
+    <entry category="Airport" eid="Id106" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | cityServed | Amsterdam</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | runwayLength | "3400.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | city | Amsterdam</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | runwayLength | "3400.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amsterdam_Airport_Schiphol | cityServed | Amsterdam</mtriple>
+        <mtriple>Amsterdam_Airport_Schiphol | runwayLength | 3400.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amsterdam Airport Schiphol, with a runway length of 3400.0, serves the city of Amsterdam.</lex>
+      <lex comment="good" lid="Id2">Serving the city of Amsterdam, Amsterdam Airport Schiphol's runway length is 3400.0 metres.</lex>
+      <lex comment="good" lid="Id3">Amsterdam Airport Schiphol serves the city of Amsterdam and has a runway that is 3400 metres long.</lex>
+    </entry>
+    <entry category="Airport" eid="Id108" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | city | Amsterdam</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | runwayLength | "3500.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | cityServed | Amsterdam</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | runwayLength | "3500.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amsterdam_Airport_Schiphol | cityServed | Amsterdam</mtriple>
+        <mtriple>Amsterdam_Airport_Schiphol | runwayLength | 3500.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The runway length of Amsterdam Airport Schiphol, which serves the city of Amsterdam, is 3500.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id110" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Amsterdam_Airport_Schiphol | elevation | "-3.3528"^^xsd:double</otriple>
+        <otriple>Amsterdam_Airport_Schiphol | location | Haarlemmermeer</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amsterdam_Airport_Schiphol | elevationAboveTheSeaLevel | -3.3528</mtriple>
+        <mtriple>Amsterdam_Airport_Schiphol | location | Haarlemmermeer</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Amsterdam Airport Schiphol in Haarlemmermeer is -3.3528 metres above sea level.</lex>
+      <lex comment="good" lid="Id2">Amsterdam Airport Schiphol, located in Haarlemmermeer, is at an elevation of -3.3528 from sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id114" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | r4LengthF | 25</otriple>
+        <otriple>Andrews_County_Airport | elevation | "973.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | r4LengthF | 25</otriple>
+        <otriple>Andrews_County_Airport | elevation | "967.435"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | 4thRunwayLengthFeet | 25</mtriple>
+        <mtriple>Andrews_County_Airport | elevationAboveTheSeaLevel | 973.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrews County Airport is 973.0 above sea level and the 4th runway has a length of 25 feet.</lex>
+      <lex comment="good" lid="Id2">Andrews County Airport is 973 metres above sea level and its 4th runway is 25ft.</lex>
+    </entry>
+    <entry category="Airport" eid="Id118" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Texas | demonym | Texan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | location | Texas</mtriple>
+        <mtriple>Texas | demonym | Texan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrews County Airport is located in Texas, where the inhabitants have the demonym Texan.</lex>
+      <lex comment="good" lid="Id2">Andrews County Airport is located in Texas where the inhabitants are called Texans.</lex>
+      <lex comment="good" lid="Id3">Andrews County Airport is located in Texas where the locals are called Texans.</lex>
+    </entry>
+    <entry category="Airport" eid="Id126" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Ícolo_e_Bengo | subdivisionName | Luanda_Province</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Angola_International_Airport | location | Ícolo_e_Bengo</mtriple>
+        <mtriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Angola International Airport can be found in Ícolo e Bengo, which is in the Luanda Province.</lex>
+      <lex comment="good" lid="Id2">Angola International Airport is located at Ícolo e Bengo, part of Luanda Province.</lex>
+      <lex comment="good" lid="Id3">Angola International airport is located in Icolo e Bengo, in the Luanda Province.</lex>
+    </entry>
+    <entry category="Airport" eid="Id130" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | city | Antwerp</otriple>
+        <otriple>Antwerp | mayor | Bart_De_Wever</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antwerp_International_Airport | cityServed | Antwerp</mtriple>
+        <mtriple>Antwerp | mayor | Bart_De_Wever</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bart De Wever is the mayor of Antwerp, which is served by Antwerp International airport.</lex>
+      <lex comment="good" lid="Id2">Bart De Wever is mayor of Antwerp, home of the Antwerp International Airport.</lex>
+    </entry>
+    <entry category="Airport" eid="Id131" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | elevation | "12.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | elevation | "11.8872"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antwerp_International_Airport | operatingOrganisation | Flemish_Government</mtriple>
+        <mtriple>Antwerp_International_Airport | elevationAboveTheSeaLevel | 12.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Antwerp International Airport, which is 12 metres above sea level, is operated by the Flemish Government.</lex>
+      <lex comment="good" lid="Id2">Antwerp International Airport has an elevation of 12.0 metres above sea level and is operated by the Flemish government.</lex>
+      <lex comment="good" lid="Id3">The Antwerp International Airport is operated by the Flemish Government and is 12 metres above sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id133" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.151"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antwerp_International_Airport | operatingOrganisation | Flemish_Government</mtriple>
+        <mtriple>Antwerp_International_Airport | runwayLength | 600.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Antwerp International Airport is operated by the Flemish government and its runway is 600 long.</lex>
+      <lex comment="good" lid="Id2">Antwerp International airport, operated by the Flemish government, has a runway length of 600 feet.</lex>
+      <lex comment="good" lid="Id3">The Antwerp International Airport is operated by the Flemish Government and its runway is 600 long.</lex>
+    </entry>
+    <entry category="Airport" eid="Id138" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.151"^^xsd:double</otriple>
+        <otriple>Antwerp_International_Airport | operator | "Flemish department of Mobility and Public Works"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antwerp_International_Airport | runwayLength | 600.0</mtriple>
+        <mtriple>Antwerp_International_Airport | operatingOrganisation | "Flemish department of Mobility and Public Works"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Antwerp International Airport is operated by the Flemish department of Mobility and Public Works; its runway length is 600.</lex>
+      <lex comment="good" lid="Id2">The Flemish Department of Mobility and Public Works is the operator of Antwerp International Airport, which has a runway length of 600.0.</lex>
+      <lex comment="good" lid="Id3">Antwerp International Airport has a runway length of 600.0 and is operated by Flemish Department of Mobility and Public Works.</lex>
+    </entry>
+    <entry category="Airport" eid="Id144" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Appleton_International_Airport | location | Greenville,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Appleton_International_Airport | location | Greenville,_Wisconsin</mtriple>
+        <mtriple>Greenville,_Wisconsin | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Appleton International airport is located in Greenville, Wisconsin, in the United States.</lex>
+      <lex comment="good" lid="Id2">Appleton International Airport can be found in Greenville, Wisconsin, United States.</lex>
+      <lex comment="good" lid="Id3">The Appleton International Airport is in Greenville, Wisconsin, United States.</lex>
+    </entry>
+    <entry category="Airport" eid="Id151" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ardmore_Airport_(New_Zealand) | r3Surface | Poaceae</otriple>
+        <otriple>Poaceae | unrankedDivisio | Flowering_plant</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ardmore_Airport_(New_Zealand) | r3Surface | Poaceae</otriple>
+        <otriple>Poaceae | division | Flowering_plant</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ardmore_Airport_(New_Zealand) | 3rdRunwaySurfaceType | Poaceae</mtriple>
+        <mtriple>Poaceae | division | Flowering_plant</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The third runway at Ardmore Airport (New Zealand) is made of Poaceae, which belongs to the division of flowering plants.</lex>
+      <lex comment="good" lid="Id2">New Zealand's Ardmore Airport has a third type of runway surface, Poaceae which belongs to the division of flowering plants.</lex>
+    </entry>
+    <entry category="Airport" eid="Id157" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | r3LengthF | 2953</otriple>
+        <otriple>Ashgabat_International_Airport | elevation | "210.922"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | r3LengthF | 2953</otriple>
+        <otriple>Ashgabat_International_Airport | elevation | "211.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ashgabat_International_Airport | 3rdRunwayLengthFeet | 2953</mtriple>
+        <mtriple>Ashgabat_International_Airport | elevationAboveTheSeaLevelInMetres | 211</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ashgabat international airport is 211 metres above sea level and the 3rd runway has a length of 2953 feet.</lex>
+      <lex comment="good" lid="Id2">The Ashgabat International Airport is 211 metres above sea level and its 3rd runway has length of 2953 feet.</lex>
+      <lex comment="good" lid="Id3">Ashgabat International Airport's is 211 metres above sea level and its 3rd runway is 2953 ft in length.</lex>
+    </entry>
+    <entry category="Airport" eid="Id159" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | location | Ashgabat</otriple>
+        <otriple>Ashgabat_International_Airport | elevation | "210.922"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | location | Ashgabat</otriple>
+        <otriple>Ashgabat_International_Airport | elevation | "211.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ashgabat_International_Airport | location | Ashgabat</mtriple>
+        <mtriple>Ashgabat_International_Airport | elevationAboveTheSeaLevelInMetres | 211</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ashgabat International Airport is located in Ashgabat and it is 211 metres above sea level.</lex>
+      <lex comment="good" lid="Id2">Ashgabat International Airport in Ashgabat is 211 m above sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id161" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | operator | Turkmenistan_Airlines</otriple>
+        <otriple>Turkmenistan_Airlines | headquarter | Ashgabat</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | operator | Turkmenistan_Airlines</otriple>
+        <otriple>Turkmenistan_Airlines | headquarters | Ashgabat</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ashgabat_International_Airport | operatingOrganisation | Turkmenistan_Airlines</mtriple>
+        <mtriple>Turkmenistan_Airlines | headquarter | Ashgabat</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The operating organization for Ashgabat International Airport is called Turkmenistan Airlines who have their headquarters in Ashgabat.</lex>
+      <lex comment="good" lid="Id2">Ashgabat International Airport is operated by Turkmenistan Airlines, whose headquarters are located in Ashgabat.</lex>
+    </entry>
+    <entry category="Airport" eid="Id166" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Athens | country | Greece</otriple>
+        <otriple>Athens_International_Airport | city | Athens</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Athens_International_Airport | cityServed | Athens</otriple>
+        <otriple>Athens | country | Greece</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Athens_International_Airport | cityServed | Athens</mtriple>
+        <mtriple>Athens | country | Greece</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Athens International Airport serves the city of Athens which is a city in Greece.</lex>
+      <lex comment="good" lid="Id2">Athens International Airport serves the city of Athens, Greece.</lex>
+    </entry>
+    <entry category="Airport" eid="Id167" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Athens_International_Airport | city | Athens</otriple>
+        <otriple>Athens_International_Airport | runwayLength | "3999.89"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Athens_International_Airport | cityServed | Athens</otriple>
+        <otriple>Athens_International_Airport | runwayLength | "3999.89"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Athens_International_Airport | city | Athens</otriple>
+        <otriple>Athens_International_Airport | runwayLength | "4000.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Athens_International_Airport | cityServed | Athens</otriple>
+        <otriple>Athens_International_Airport | runwayLength | "4000.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Athens_International_Airport | cityServed | Athens</mtriple>
+        <mtriple>Athens_International_Airport | runwayLength | 4000.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Athens international airport serves the city of Athens and has a runway length of 4000.</lex>
+      <lex comment="good" lid="Id2">Athens International Airport serves the city of Athens and its runway length is 4000.</lex>
+    </entry>
+    <entry category="Airport" eid="Id168" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Athens_International_Airport | location | Spata</otriple>
+        <otriple>Athens_International_Airport | elevation | "94.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Athens_International_Airport | location | Spata</otriple>
+        <otriple>Athens_International_Airport | elevation | "93.8784"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Athens_International_Airport | location | Spata</mtriple>
+        <mtriple>Athens_International_Airport | elevationAboveTheSeaLevelInMetres | 94</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Athens International Airport is located in Spata and is 94 metres above sea level.</lex>
+      <lex comment="good" lid="Id2">Athens International Airport, which is 94 metres above sea level, is in Spata.</lex>
+      <lex comment="good" lid="Id3">Athens International Airport is located in Spata, at 94 m above the sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id170" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | subdivisionName | Atlantic_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | isPartOf | Atlantic_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | Atlantic_County,_New_Jersey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlantic City International Airport is in Egg Harbor Township which is part of Atlantic County, New Jersey.</lex>
+      <lex comment="good" lid="Id2">Atlantic City International Airport is located at Egg Harbour Township, which is located in Atlantic County, New Jersey, United States.</lex>
+      <lex comment="good" lid="Id3">Atlantic City International Airport is in Egg Harbor Township, NJ, which is part of Atlantic County.</lex>
+    </entry>
+    <entry category="Airport" eid="Id172" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | operator | "Port Authority of New York and New Jersey &amp; SJTA"@en</otriple>
+        <otriple>Atlantic_City_International_Airport | runwayDesignation | "13/31"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | operator | Port_Authority_of_New_York_and_New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | runwayDesignation | "13/31"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlantic_City_International_Airport | operatingOrganisation | Port_Authority_of_New_York_and_New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | runwayName | "13/31"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">13/31 is the name of a runway at Atlantic City International Airport, operated by Port Authorities of New York and New Jersey.</lex>
+      <lex comment="good" lid="Id2">The Port Authority of New York and New Jersey is the operating organisation of Atlantic City International airport, which has the runway name of 13/31.</lex>
+      <lex comment="good" lid="Id3">Atlantic City International Airport, operated by the Port Authority of New York and New Jersey, has a runway named "13/31".</lex>
+    </entry>
+    <entry category="Airport" eid="Id178" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>ENAIRE | locationCity | Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | operator | ENAIRE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>ENAIRE | city | Madrid</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | operatingOrganisation | ENAIRE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ENAIRE is the operating organisation for Adolfo Suarez Madrid-Barajas airport in Madrid.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suarez Madrid-Barajas Airport is operated by ENAIRE, Madrid.</lex>
+      <lex comment="good" lid="Id3">The Adolfo Suárez Madrid–Barajas Airport is operated by ENAIRE in Madrid.</lex>
+    </entry>
+    <entry category="Airport" eid="Id183" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Lake_Placid,_New_York | isPartOf | Essex_County,_New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | city | Lake_Placid,_New_York</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Lake_Placid,_New_York | isPartOf | Essex_County,_New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | cityServed | Lake_Placid,_New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Lake_Placid,_New_York | isPartOf | Essex_County,_New_York</mtriple>
+        <mtriple>Adirondack_Regional_Airport | cityServed | Lake_Placid,_New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adirondack Regional Airport serves the city of Lake Placid, New York which is part of Essex County, New York.</lex>
+      <lex comment="good" lid="Id2">Lake Placid, New York is part of Essex County, NY and it is served by the Adirondack Regional Airport.</lex>
+      <lex comment="good" lid="Id3">Lake Placid, is part of Essex County, New York and is served by the Adirondack Regional Airport.</lex>
+    </entry>
+    <entry category="Airport" eid="Id185" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Madrid | isPartOf | Community_of_Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Madrid</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Madrid | isPartOf | Community_of_Madrid</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Madrid</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suarez Madrid-Barajas Airport is located in Madrid, which is part of the community of Madrid.</lex>
+      <lex comment="good" lid="Id2">The Adolfo Suárez Madrid–Barajas Airport is in Madrid, which is part of the community known by the same name.</lex>
+    </entry>
+    <entry category="Airport" eid="Id190" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Poaceae | order | Commelinids</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | r2Surface | Poaceae</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Poaceae | order | Commelinids</mtriple>
+        <mtriple>Ardmore_Airport_(New_Zealand) | 2ndRunwaySurfaceType | Poaceae</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Poaceae is the order of Commelinids, it is also the surface type of the second runway of Ardmore Airport, New Zealand.</lex>
+      <lex comment="good" lid="Id2">The 2nd runway at Ardmore Airport (New Zealand) is made of Poaceae which belongs to the order of Commelinids.</lex>
+    </entry>
+    <entry category="Airport" eid="Id192" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Saranac_Lake,_New_York | isPartOf | Harrietstown,_New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | city | Saranac_Lake,_New_York</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Saranac_Lake,_New_York | isPartOf | Harrietstown,_New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Saranac_Lake,_New_York | subdivisionName | Harrietstown,_New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Saranac_Lake,_New_York | isPartOf | Harrietstown,_New_York</mtriple>
+        <mtriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adirondack Regional Airport serves the city of Saranac Lake, New York which is part of Harrietstown, N.Y.</lex>
+      <lex comment="good" lid="Id2">Adirondack Regional Airport serves the city of Saranac Lake, New York which is part of Harrietstown, New York.</lex>
+      <lex comment="good" lid="Id3">Adirondack Regional Airport serves the city of Saranac Lake in Harrietstown, New York.</lex>
+    </entry>
+    <entry category="Airport" eid="Id193" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Saranac_Lake,_New_York | subdivisionName | United_States</otriple>
+        <otriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Saranac_Lake,_New_York | isPartOf | United_States</mtriple>
+        <mtriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adirondack Regional Airport serves the city of Saranac Lake, New York, in the United States.</lex>
+      <lex comment="good" lid="Id2">Adirondack Regional Airport serves the city of Saranac Lake, New York, U.S.</lex>
+      <lex comment="good" lid="Id3">Adirondack Regional Airport serves the city of Saranac Lake, New York which is part of the U.S.</lex>
+    </entry>
+  </entries>
+</benchmark>

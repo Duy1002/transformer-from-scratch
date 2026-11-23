@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="City" eid="Id2" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Albany,_Oregon | isPartOf | Oregon</otriple>
+        <otriple>Oregon | largestCity | Portland,_Oregon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albany,_Oregon | isPartOf | Oregon</mtriple>
+        <mtriple>Oregon | largestCity | Portland,_Oregon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Portland is the largest city in Oregon which also includes Albany.</lex>
+      <lex comment="good" lid="Id2">Portland is the largest city in Oregon, the state which is home to Albany.</lex>
+      <lex comment="good" lid="Id3">Albany is a city in Oregon along with Portland which is the largest.</lex>
+    </entry>
+    <entry category="City" eid="Id6" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Anderson,_Indiana | isPartOf | Anderson_Township,_Madison_County,_Indiana</otriple>
+        <otriple>Anderson_Township,_Madison_County,_Indiana | country | United_States</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Anderson_Township,_Madison_County,_Indiana | country | United_States</otriple>
+        <otriple>Anderson,_Indiana | subdivisionName | Anderson_Township,_Madison_County,_Indiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anderson,_Indiana | isPartOf | Anderson_Township,_Madison_County,_Indiana</mtriple>
+        <mtriple>Anderson_Township,_Madison_County,_Indiana | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anderson is part of Anderson Township, Madison County, Indiana in the United States.</lex>
+      <lex comment="good" lid="Id2">Anderson, Indiana is part of Anderson Township, Madison County, Indiana, in the United States.</lex>
+      <lex comment="good" lid="Id3">Anderson is part of the Anderson Township, Madison County in Indiana United States.</lex>
+    </entry>
+    <entry category="City" eid="Id12" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Attica,_Indiana | subdivisionName | Indiana</otriple>
+        <otriple>Attica,_Indiana | country | United_States</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Attica,_Indiana | isPartOf | Indiana</otriple>
+        <otriple>Attica,_Indiana | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Attica,_Indiana | isPartOf | Indiana</mtriple>
+        <mtriple>Attica,_Indiana | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Attica is located in the state of Indiana in the U.S.</lex>
+      <lex comment="good" lid="Id2">Attica is part of Indiana in the US.</lex>
+      <lex comment="good" lid="Id3">Attica is part of Indiana in the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id15" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Austin,_Texas | areaLand | 6.86088e+08</otriple>
+        <otriple>Austin,_Texas | areaTotal | 7.03959e+08</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Austin,_Texas | areaTotal | "703.9587683893247"^^&lt;http://dbpedia.org/datatype/squareKilometre&gt;</otriple>
+        <otriple>Austin,_Texas | areaLand | 6.86088e+08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | areaOfLand | 686.0 (square kilometres)</mtriple>
+        <mtriple>Austin,_Texas | areaTotal | 703.95 (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The area of Austin, Texas is 703.95km2 and the land area is 686km2.</lex>
+      <lex comment="good" lid="Id2">Austin, Texas has a total area of 703.95 sq km including a land area of 686 sq km.</lex>
+    </entry>
+    <entry category="City" eid="Id16" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Austin,_Texas | country | United_States</otriple>
+        <otriple>Austin,_Texas | isPartOf | Travis_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | country | United_States</mtriple>
+        <mtriple>Austin,_Texas | isPartOf | Travis_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Austin is part of Travis County, Texas, is United States.</lex>
+      <lex comment="good" lid="Id2">Austin is part of Travis County, which is in Texas, United States.</lex>
+      <lex comment="good" lid="Id3">Austin is part of Travis County, in Texas, located within the country of the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id18" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Austin,_Texas | isPartOf | Texas</otriple>
+        <otriple>Austin,_Texas | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austin,_Texas | isPartOf | Texas</mtriple>
+        <mtriple>Austin,_Texas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Austin is located in Texas, in the country of the United States.</lex>
+      <lex comment="good" lid="Id2">Austin is part of the state of Texas in the United States.</lex>
+      <lex comment="good" lid="Id3">Austin is part of the state of Texas, in the United States.</lex>
+    </entry>
+    <entry category="City" eid="Id21" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Texas | language | English_language</otriple>
+        <otriple>Arlington,_Texas | isPartOf | Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Texas | language | English_language</mtriple>
+        <mtriple>Arlington,_Texas | isPartOf | Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arlington is part of Texas when English is spoken.</lex>
+      <lex comment="good" lid="Id2">Arlington is part of the state of Texas, where English is used.</lex>
+      <lex comment="good" lid="Id3">Arlington is part of the state of Texas where the English language is spoken.</lex>
+    </entry>
+    </entries>
+</benchmark>

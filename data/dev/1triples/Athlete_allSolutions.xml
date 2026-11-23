@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Athlete" eid="Id1" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>A.C._Milan | chairman | Silvio_Berlusconi</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A.C._Milan | chairman | Silvio_Berlusconi</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Chairman of A C Milan is Silvio Berlusconi.</lex>
+      <lex comment="good" lid="Id2">Silvio Berlusconi is the chairman of A.C. Milan.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id6" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Maher | birthPlace | "Ait Ikkou, Morocco"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Maher | birthPlace | "Ait Ikkou, Morocco"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Maher was born in Ait Ikkou, Morocco.</lex>
+      <lex comment="good" lid="Id2">Ait Ikkou, Morocco is the birth place of Adam Maher.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | birthPlace | Charlottetown</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_McQuaid | placeOfBirth | Charlottetown</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | birthPlace | Charlottetown</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid was born in Charlottetown.</lex>
+      <lex comment="good" lid="Id2">Charlottetown was the birthplace of Adam McQuaid.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id10" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | team | PAS_Tehran_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmad_Kadhim_Assad | clubs | PAS_Tehran_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmad_Kadhim_Assad | club | PAS_Tehran_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmad Kadhim Assad played for the club PAS Tehran F.C.</lex>
+      <lex comment="good" lid="Id2">Ahmad Kadhim Assad plays for PAS Tehran FC.</lex>
+      <lex comment="good" lid="Id3">Ahmad Kadhim Assad plays for PAS Tehran F.C.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | birthPlace | Baghdad</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | birthPlace | Baghdad</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul-Zahra was born in Baghdad.</lex>
+      <lex comment="good" lid="Id2">Baghdad is the birth place of Alaa Abdul-Zahra.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul Zahra was born in Baghdad.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id22" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alex_Plante | placeOfBirth | Manitoba</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alex_Plante | birthPlace | Manitoba</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Plante | birthPlace | Manitoba</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Plante was born in Manitoba.</lex>
+      <lex comment="good" lid="Id2">Alex Plante's birthplace is Manitoba.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id23" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alex_Plante | height | "1.9304"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Plante | height | 1.9304</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Plante is 1.9304m tall.</lex>
+      <lex comment="good" lid="Id2">Alex Plante is 1.9304 m tall.</lex>
+      <lex comment="good" lid="Id3">Alex Plante is 1.9304 metres tall.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id27" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Columbus_Blue_Jackets | city | Columbus,_Ohio</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Columbus_Blue_Jackets | locationCity | Columbus,_Ohio</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Columbus_Blue_Jackets | city | Columbus,_Ohio</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Columbus Blue Jackets' city is Columbus, Ohio.</lex>
+      <lex comment="good" lid="Id2">The Columbus Blue Jackets are based in the city of Columbus, Ohio.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id29" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>FC_Tom_Tomsk | league | Russian_Football_National_League</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Tom_Tomsk | league | Russian_Football_National_League</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The league FC Tom Tomsk plays in the Russian Football National League.</lex>
+      <lex comment="good" lid="Id2">FC Tom Tomsk play in the Russian National Football League.</lex>
+      <lex comment="good" lid="Id3">FC Tom Tomsk play in the Russian Football National League.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id31" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Florida_Panthers | generalManager | Dale_Tallon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Florida_Panthers | generalManager | Dale_Tallon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The general manager of Florida Panthers is Dale Tallon.</lex>
+      <lex comment="good" lid="Id2">Florida Panthers' general manager is Dale Tallon.</lex>
+      <lex comment="good" lid="Id3">Dale Tallon is the general manager of the Florida Panthers.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id34" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Peñarol | manager | Jorge_Orosmán_da_Silva</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Peñarol | manager | Jorge_Orosmán_da_Silva</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Peñarol's manager is Jorge Orosmán da Silva.</lex>
+      <lex comment="good" lid="Id2">The manager of Peñarol is Jorge Orosmán da Silva.</lex>
+      <lex comment="good" lid="Id3">Jorge Orosmán da Silva is the manager of Peñarol.</lex>
+    </entry>
+    </entries>
+</benchmark>

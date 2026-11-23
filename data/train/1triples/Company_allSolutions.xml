@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Company" eid="Id2" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AmeriGas | foundingYear | 1959-01-01</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | foundingDate | 1959-01-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas was founded on 01-01-1959.</lex>
+      <lex comment="good" lid="Id2">AmeriGas was founded on January 1, 1959.</lex>
+      <lex comment="good" lid="Id3">AmeriGas was founded on 1959-01-01.</lex>
+    </entry>
+    <entry category="Company" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Brazil | areaTotal | 8514840000000.0</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Brazil | areaTotal | 8514837.141576303</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Brazil | areaTotal | 8514837.14  (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The total area of Brazil is 8514837.14 square kilometres.</lex>
+      <lex comment="good" lid="Id2">Brazil has a total area of 8514837.14 square kilometres.</lex>
+      <lex comment="good" lid="Id3">The total area of Brazil is 8514837.14 (square kilometres).</lex>
+      <lex comment="good" lid="Id4">Brazil has a total area of 8514837.14 (square kilometers).</lex>
+    </entry>
+    <entry category="Company" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Chinabank | foundationPlace | Insular_Government_of_the_Philippine_Islands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | foundationPlace | Insular_Government_of_the_Philippine_Islands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank was founded in the Insular Government of the Philippine Islands.</lex>
+      <lex comment="good" lid="Id2">Chinabank's foundation place is the Insular Government of the Philippine Islands.</lex>
+      <lex comment="good" lid="Id3">Chinabank's founding place was the Insular Government of the Philippine Islands.</lex>
+    </entry>
+    <entry category="Company" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Chinabank | numberOfLocations | 295</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Chinabank | numberOfLocations | 505</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | numberOfLocations | 295</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank has 295 locations.</lex>
+      <lex comment="good" lid="Id2">Chinabank has 295 branches.</lex>
+      <lex comment="good" lid="Id3">Chinabank has 295 banking centers.</lex>
+    </entry>
+    <entry category="Company" eid="Id19" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Felipe_Gozon | alias | "Atty. Felipe L. Gozon, FLG"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Felipe_Gozon | alternativeName | "Atty. Felipe L. Gozon, FLG"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Felipe Gozon is also known by Attorney Felipe L. Gozon, FLG.</lex>
+      <lex comment="good" lid="Id2">Felipe Gozon's alternative name is Atty. Felipe L. Gozon, FLG.</lex>
+      <lex comment="good" lid="Id3">Felipe Gozon is also known as Atty. Felipe L. Gozon, FLG.</lex>
+    </entry>
+    <entry category="Company" eid="Id22" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>GMA_Network_(company) | locationCity | Diliman</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_Network_(company) | city | Diliman</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA Network is a company located in the city of Diliman.</lex>
+      <lex comment="good" lid="Id2">GMA Network is a company based in Diliman.</lex>
+      <lex comment="good" lid="Id3">GMA Network is located in Diliman.</lex>
+    </entry>
+    <entry category="Company" eid="Id23" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>GMA_Network_Center | cost | 4.6E7</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_Network_Center | cost | 46000000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The GMA Network Center costs 46000000.</lex>
+      <lex comment="good" lid="Id2">GMA Network Center costs $46,000,000.</lex>
+      <lex comment="good" lid="Id3">GMA Network Center costs 46,000,000.</lex>
+      <lex comment="good" lid="Id4">The GMA Network Center is worth $46,000,000.</lex>
+    </entry>
+    <entry category="Company" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>GMA_New_Media | foundingYear | 2000-01-01</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | foundingDate | 2000-01-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media was founded on 01/01/2000.</lex>
+      <lex comment="good" lid="Id2">GMA New Media was founded on 01-01-2000.</lex>
+      <lex comment="good" lid="Id3">GMA New Media was founded on January 1, 2000.</lex>
+      <lex comment="good" lid="Id4">The founding date of GMA New Media is 01-01-2000.</lex>
+    </entry>
+    <entry category="Company" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>GMA_New_Media | location | Quezon_City</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | location | Quezon_City</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media is located in the city of Quezon.</lex>
+      <lex comment="good" lid="Id2">GMA New Media is located in Quezon City.</lex>
+      <lex comment="good" lid="Id3">GMA New Media headquarters are located in Quezon City.</lex>
+      <lex comment="good" lid="Id4">The location of GMA New Media is Quezon City.</lex>
+    </entry>
+    <entry category="Company" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Hypermarcas | industry | Pharmaceuticals</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | industry | Pharmaceuticals</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas is in the pharmaceuticals industry.</lex>
+      <lex comment="good" lid="Id2">Hypermarcas is a pharmaceutical company.</lex>
+      <lex comment="good" lid="Id3">Hypermarcas is in the pharmaceutical industry.</lex>
+    </entry>
+    <entry category="Company" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Hypermarcas | location | São_Paulo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | location | São_Paulo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas is located in São Paulo.</lex>
+      <lex comment="good" lid="Id2">Hypermarcas is located in Sao Paulo.</lex>
+    </entry>
+    <entry category="Company" eid="Id40" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Hypermarcas | type | S.A._(corporation)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | type | S.A._(corporation)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas is a type of S.A (corporation).</lex>
+      <lex comment="good" lid="Id2">Hypermarcas is an S.A. corporation.</lex>
+      <lex comment="good" lid="Id3">Hypermarcas is a type of S.A. corporation.</lex>
+      <lex comment="good" lid="Id4">Hypermarcas is an S.A. company.</lex>
+    </entry>
+    <entry category="Company" eid="Id47" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Manila | type | Capital_city</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Manila | type | Capital_city</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Manila is the capital.</lex>
+      <lex comment="good" lid="Id2">Manila is the capital city.</lex>
+      <lex comment="good" lid="Id3">Manila is a capital city.</lex>
+    </entry>
+    <entry category="Company" eid="Id54" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Philippines | leaderTitle | President</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | leaderTitle | President</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The President is the leader title of the Philippines.</lex>
+      <lex comment="good" lid="Id2">The leader of the Philippines has the title of President.</lex>
+      <lex comment="good" lid="Id3">The title of the leader of the Philippines is president.</lex>
+    </entry>
+    <entry category="Company" eid="Id57" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Philippines | officialLanguage | Philippine_English</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | officialLanguage | Philippine_English</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Philippine English is the official language of the Philippines.</lex>
+      <lex comment="good" lid="Id2">The official language of the Philippines is Philippine English.</lex>
+    </entry>
+    <entry category="Company" eid="Id60" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Quezon_City | leaderParty | Liberal_Party_(Philippines)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Quezon_City | leaderParty | Liberal_Party_(Philippines)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader party of Quezon City is the Liberal Party.</lex>
+      <lex comment="good" lid="Id2">The leader party for Quezon City is the Liberal Party (Philippines).</lex>
+      <lex comment="good" lid="Id3">The leader Party of Quezon City is the Liberal Party of the Philippines.</lex>
+      <lex comment="good" lid="Id4">The leader party of Quezon City in the Philippines is the Liberal Party.</lex>
+    </entry>
+    <entry category="Company" eid="Id63" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Swords,_Dublin | isPartOf | Leinster</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Swords,_Dublin | isPartOf | Leinster</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Swords, Dublin is part of Leinster.</lex>
+    </entry>
+    <entry category="Company" eid="Id65" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Swords,_Dublin | part | Kinsealy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Swords,_Dublin | part | Kinsealy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Kinsealy is a part of Swords.</lex>
+      <lex comment="good" lid="Id2">Kinsealy is a part of Swords, Dublin.</lex>
+      <lex comment="good" lid="Id3">Kinsealy is part of Swords, Dublin.</lex>
+    </entry>
+    <entry category="Company" eid="Id69" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Trane | netIncome | 5.563E8</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | netIncome | 556300000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane has a net income of $556,300,000.</lex>
+      <lex comment="good" lid="Id2">Trane has a net income of about $556 million.</lex>
+      <lex comment="good" lid="Id3">The net income of Trane is $556,300,000.</lex>
+    </entry>
+    <entry category="Company" eid="Id70" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Trane | numberOfEmployees | 29000</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | numberOfEmployees | 29000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The number of employees in Trane is 29,000.</lex>
+      <lex comment="good" lid="Id2">There are 29000 people employed by Trane.</lex>
+      <lex comment="good" lid="Id3">The number of employees at Trane is 29,000.</lex>
+      <lex comment="good" lid="Id4">Trane has 29,000 employees.</lex>
+    </entry>
+    <entry category="Company" eid="Id74" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Trane | type | Subsidiary</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | type | Subsidiary</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane is a subsidiary company.</lex>
+      <lex comment="good" lid="Id2">Trane is a subsidiary.</lex>
+      <lex comment="good" lid="Id3">The Trane company is a subsidiary.</lex>
+    </entry>
+    <entry category="Company" eid="Id75" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | areaTotal | 9833516.638013326</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_States | areaTotal | 9833520000000.0</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | areaTotal | 9833516.63  (square kilometres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States covers a total area of 9833516.63 (square kilometres).</lex>
+      <lex comment="good" lid="Id2">The total area of the United States is 9833516.63 (square kilometres).</lex>
+      <lex comment="good" lid="Id3">The total area of the United States is 9,833,516.63 square kilometers.</lex>
+      <lex comment="good" lid="Id4">The total area of the United States is 9833516.63 in square kilometres.</lex>
+    </entry>
+    <entry category="Company" eid="Id79" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | foundingDate | 1776-07-04</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | foundingDate | 1776-07-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States was founded on July 4, 1776.</lex>
+      <lex comment="good" lid="Id2">The United States was founded on 07-04-1776.</lex>
+      <lex comment="good" lid="Id3">The founding date of the United States was 1776-07-04.</lex>
+    </entry>
+    <entry category="Company" eid="Id80" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | governmentType | Federalism</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | governmentType | Federalism</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The type of government in the United States is federalism.</lex>
+      <lex comment="good" lid="Id2">Federalism is the type of government in the United States.</lex>
+      <lex comment="good" lid="Id3">The United States has a Federalism government type.</lex>
+      <lex comment="good" lid="Id4">The United States operates a federal government system.</lex>
+    </entry>
+    <entry category="Company" eid="Id81" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paul Ryan is the leader of the United States.</lex>
+      <lex comment="good" lid="Id2">One of the leaders of the United States is named Paul Ryan.</lex>
+      <lex comment="good" lid="Id3">Paul Ryan is the name of one of the government leaders in the United States.</lex>
+    </entry>
+    <entry category="Company" eid="Id83" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | percentageOfAreaWater | 6.97</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | percentageOfAreaWater | 6.97</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The total area of the United States covered by water is 6.97 percent.</lex>
+      <lex comment="good" lid="Id2">6.97 percent of the area of the United States is water.</lex>
+      <lex comment="good" lid="Id3">The percentage of the United States covered by water is 6.97%.</lex>
+    </entry>
+  </entries>
+</benchmark>

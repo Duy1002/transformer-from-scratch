@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Company" eid="Id3" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Chinabank | service | Banking</otriple>
+        <otriple>Chinabank | netIncome | 1.51E10</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | service | Banking</mtriple>
+        <mtriple>Chinabank | netIncome | 15100000000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank currently pulls in 15100000000 in net income for its banking services.</lex>
+      <lex comment="good" lid="Id2">Chinabank provides banking services to customers, earning a net income of 15,100,000,000.</lex>
+      <lex comment="good" lid="Id3">Chinabank offers banking services to make a net income of 15,100,000,000.</lex>
+    </entry>
+    <entry category="Company" eid="Id8" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Hypermarcas | location | Brazil</otriple>
+        <otriple>Hypermarcas | product | Drugs</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | location | Brazil</mtriple>
+        <mtriple>Hypermarcas | product | Drugs</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas, which is located in Brazil, is a company that makes drugs.</lex>
+      <lex comment="good" lid="Id2">Hypermarcas, which is located in Brazil, produces pharmaceutical drugs.</lex>
+      <lex comment="good" lid="Id3">Located in Brazil, Hypermarcas's main product is drugs.</lex>
+    </entry>
+    <entry category="Company" eid="Id10" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Trane | foundingYear | 1913-01-01</otriple>
+        <otriple>Trane | foundationPlace | La_Crosse,_Wisconsin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | foundingDate | 1913-01-01</mtriple>
+        <mtriple>Trane | foundationPlace | La_Crosse,_Wisconsin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane was founded in La Crosse, Wisconsin, on January 1, 1913.</lex>
+      <lex comment="good" lid="Id2">Trane was founded in La Crosse, Wisconsin, on 01-01-1913.</lex>
+      <lex comment="good" lid="Id3">Trane was founded in La Crosse, Wisconsin on January 1st, 1913.</lex>
+    </entry>
+    </entries>
+</benchmark>

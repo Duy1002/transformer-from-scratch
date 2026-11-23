@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Monument" eid="Id4" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Baku_Turkish_Martyrs'_Memorial | location | Azerbaijan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baku_Turkish_Martyrs'_Memorial | location | Azerbaijan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Baku Turkish Martyrs' Memorial is located in Azerbaijan.</lex>
+      <lex comment="good" lid="Id2">The Baku Turkish Martyrs' Memorial is in Azerbaijan.</lex>
+      <lex comment="good" lid="Id3">The Turkish Martyrs' memorial is located in Baku, Azerbaijan.</lex>
+      <lex comment="good" lid="Id4">Baku Turkish Martyrs' Memorial is located in Azerbaijan.</lex>
+      <lex comment="good" lid="Id5">The Baku Turkish Martyrs' Memorial can be found in Azerbaijan.</lex>
+      <lex comment="good" lid="Id6">The Baku Turkish Martyrs' Memorial is situated in Azerbaijan.</lex>
+      <lex comment="good" lid="Id7">The Baku Turkish Martyrs' Memorial is found in Azerbaijan.</lex>
+    </entry>
+    <entry category="Monument" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Baku_Turkish_Martyrs'_Memorial | material | "Red granite and white marble"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baku_Turkish_Martyrs'_Memorial | material | "Red granite and white marble"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The materials used for the Baku Turkish Martyrs' Memorial is red granite and white marble.</lex>
+      <lex comment="good" lid="Id2">The Baku Turkish Martyrs' Memorial is created in red granite and white marble.</lex>
+      <lex comment="good" lid="Id3">The material of the Baku Turkish Martyrs' Memorial is Red granite and white marble.</lex>
+      <lex comment="good" lid="Id4">The Baku Turkish Martyrs' Memorial is made from red granite and white marble.</lex>
+      <lex comment="good" lid="Id5">Baku Turkish Martyrs' Memorial is made of red granite and white marble.</lex>
+      <lex comment="good" lid="Id6">Baku Turkish Martyrs' Memorial is made from red granite and white marble.</lex>
+      <lex comment="good" lid="Id7">The Baku Turkish Martyrs' Memorial is made with red granite and white marble.</lex>
+    </entry>
+  </entries>
+</benchmark>

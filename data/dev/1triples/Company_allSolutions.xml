@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Company" eid="Id1" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Brazil | leader | Cármen_Lúcia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Brazil | leader | Cármen_Lúcia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cármen Lúcia is the leader of Brazil.</lex>
+      <lex comment="good" lid="Id2">The leader of Brazil is Cármen Lúcia.</lex>
+      <lex comment="good" lid="Id3">The name of the leader of Brazil is Cármen Lúcia.</lex>
+    </entry>
+    <entry category="Company" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>GMA_New_Media | keyPerson | Felipe_Gozon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | keyPerson | Felipe_Gozon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Felipe Gozon is the key person of GMA New Media.</lex>
+      <lex comment="good" lid="Id2">Felipe Gozon is a key person in GMA New Media.</lex>
+      <lex comment="good" lid="Id3">The key person on GMA New Media is Felipe Gozon.</lex>
+    </entry>
+    <entry category="Company" eid="Id10" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Swords,_Dublin | isPartOf | Dublin_(European_Parliament_constituency)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Swords,_Dublin | isPartOf | Dublin_(European_Parliament_constituency)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Swords, Dublin is part of the Dublin European Parliament constituency.</lex>
+      <lex comment="good" lid="Id2">Swords belongs to the Dublin constituency of the European Parliament.</lex>
+      <lex comment="good" lid="Id3">Swords is a part of the Dublin European Parliamentary constituency.</lex>
+    </entry>
+    </entries>
+</benchmark>

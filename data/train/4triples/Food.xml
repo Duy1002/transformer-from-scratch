@@ -1,0 +1,1723 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Food" eid="Id2" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Ajoblanco | mainIngredient | "Bread, almonds, garlic, water, olive oil"@en</otriple>
+        <otriple>Ajoblanco | region | Andalusia</otriple>
+        <otriple>Ajoblanco | ingredient | Olive_oil</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Ajoblanco | mainIngredient | "Bread, almonds, garlic, water, olive oil"</mtriple>
+        <mtriple>Ajoblanco | region | Andalusia</mtriple>
+        <mtriple>Ajoblanco | ingredient | Olive_oil</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ajoblanco originates from the Andalusia region of Spain. Its main ingredients are:bread, almonds, garlic, water, and olive oil.</lex>
+      <lex comment="good" lid="Id2">Ajoblanco is a Spanish dish found in Andalusia and bread, almonds, garlic, water and olive oil are among its ingredients.</lex>
+      <lex comment="good" lid="Id3">Bread, almonds, garlic, water, and olive oil are the main ingredients in Ajoblanco which is a food from Andalusia in Spain.</lex>
+    </entry>
+    <entry category="Food" eid="Id8" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Ajoblanco | ingredient | Almond</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Ajoblanco | region | Andalusia</otriple>
+        <otriple>Ajoblanco | alias | "Ajo blanco"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ajoblanco | ingredient | Almond</mtriple>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Ajoblanco | region | Andalusia</mtriple>
+        <mtriple>Ajoblanco | alternativeName | "Ajo blanco"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ajoblanco, from the Andalusia region in Spain, has almond as one of its ingredients. Ajo blanco is an alternative name of Ajoblanco.</lex>
+      <lex comment="good" lid="Id2">Ajoblanco is a food found in Andalusia, Spain. Ajo blanco is an alternative name and it includes Almonds.</lex>
+      <lex comment="good" lid="Id3">Ajoblanco originates from Andalusia, Spain. It contains almond as one of its ingredients and an alternative name of it is Ajo blanco.</lex>
+    </entry>
+    <entry category="Food" eid="Id14" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ajoblanco | region | Andalusia</otriple>
+        <otriple>Andalusia | leaderName | Susana_Díaz</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Spain | ethnicGroup | Spaniards</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ajoblanco | region | Andalusia</mtriple>
+        <mtriple>Andalusia | leader | Susana_Díaz</mtriple>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Spain | ethnicGroup | Spaniards</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ajoblanco is a food found in Andalusia, Spain. Its leader is Susana Diaz and its ethnic group are Spaniards.</lex>
+      <lex comment="good" lid="Id2">Ajoblanco originates from the Andalusian region of Spain where Susana Diaz is the leader. The country's main ethnic group are the Spaniards.</lex>
+      <lex comment="good" lid="Id3">Ajoblanco is from Andalusia in Spain where Susana Diaz is the leader. The Spaniards are an ethnic group in the country.</lex>
+    </entry>
+    <entry category="Food" eid="Id17" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | region | Lazio</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Amatriciana_sauce | ingredient | Olive_oil</otriple>
+        <otriple>Amatriciana_sauce | ingredientName | "Tomatoes,guanciale, cheese (Pecorino Romano),olive oil"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Amatriciana_sauce | region | Lazio</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Amatriciana_sauce | ingredient | Olive_oil</otriple>
+        <otriple>Amatriciana_sauce | mainIngredient | "Tomatoes, guanciale, cheese , olive oil"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amatriciana_sauce | region | Lazio</mtriple>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+        <mtriple>Amatriciana_sauce | ingredient | Olive_oil</mtriple>
+        <mtriple>Amatriciana_sauce | mainIngredient | "Tomatoes, guanciale, cheese, olive oil"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Amatriciana sauce is a traditional Italian sauce from the Lazio region. Its ingredients include tomatoes, guanciale, cheese and olive oil.</lex>
+      <lex comment="good" lid="Id2">Tomatoes, guanciale, cheese and olive oil are the main ingredients of Amatriciana sauce. It comes from Lazio in Italy.</lex>
+    </entry>
+    <entry category="Food" eid="Id24" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Joko_Widodo</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"@en</otriple>
+        <otriple>Indonesia | leaderName | Joko_Widodo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | country | Indonesia</mtriple>
+        <mtriple>Indonesia | leader | Joko_Widodo</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Joko Widodo and Jusuf Kalla are the leaders of Indonesia. There Arem-arem is a traditional dish, but more specific to Java.</lex>
+      <lex comment="good" lid="Id2">A common dish in Indonesia, is Arem-arem, its origins are from Java. Indonesia's leader is Joko Widodo as well as Jusuf Kalla.</lex>
+      <lex comment="good" lid="Id3">Arem-arem is found nationwide in Indonesia, and is more specific to Java. Joko Widodo and Jusuf Kalla are leaders of Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id26" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"@en</otriple>
+        <otriple>Indonesia | language | Indonesian_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arem-arem | country | Indonesia</otriple>
+        <otriple>Indonesia | leader | Jusuf_Kalla</otriple>
+        <otriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"@en</otriple>
+        <otriple>Indonesia | language | Indonesian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | country | Indonesia</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"</mtriple>
+        <mtriple>Indonesia | language | Indonesian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arem-arem is a dish predominately from Java, but available nationwide in Indonesia. Indonesian is the language spoken in this country and the leader is Jusuf Kalla.</lex>
+    </entry>
+    <entry category="Food" eid="Id28" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Arem-arem | hasVariant | Lemper</otriple>
+        <otriple>Arem-arem | ingredient | Banana_leaf</otriple>
+        <otriple>Arem-arem | ingredientName | "compressed rice cooked inbanana leafwith vegetables or minced meat fillings"</otriple>
+        <otriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | dishVariation | Lemper</mtriple>
+        <mtriple>Arem-arem | ingredient | Banana_leaf</mtriple>
+        <mtriple>Arem-arem | mainIngredient | "compressed rice cooked in banana leaf with vegetables or minced meat fillings"</mtriple>
+        <mtriple>Arem-arem | region | "Nationwide in Indonesia, but more specific to Java"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Lemper is a variation of Arem arem, which if found nationwide in Indonesia but is more specific to Java. Its main ingredients are compressed rice, which is cooked in banana leaf with vegetables or minced meat fillings.</lex>
+      <lex comment="good" lid="Id2">Arem-arem is made with compressed rice cooked in banana leaf with vegetables or minced meat fillings. It is found all over Indonesia and more specific to Java. Lemper is a variation of that dish.</lex>
+      <lex comment="good" lid="Id3">Lemper is a variation of the dish Arem-arem which is found nationwide in Indonesia, but is more specific to Java. The main ingredients are compressed rice cooked in banana leaf with vegetables or minced meat fillings.</lex>
+    </entry>
+    <entry category="Food" eid="Id29" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Arem-arem | ingredient | Banana_leaf</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Arem-arem | course | "Main course"@en</otriple>
+        <otriple>Arem-arem | mainIngredient | "compressed rice cooked in banana leaf with vegetables or minced meat fillings"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arem-arem | ingredient | Banana_leaf</otriple>
+        <otriple>Arem-arem | ingredientName | "compressed rice cooked inbanana leafwith vegetables or minced meat fillings"</otriple>
+        <otriple>Arem-arem | region | Javanese_cuisine</otriple>
+        <otriple>Arem-arem | course | "Main course"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arem-arem | ingredient | Banana_leaf</mtriple>
+        <mtriple>Arem-arem | region | Javanese_cuisine</mtriple>
+        <mtriple>Arem-arem | course | "Main course"</mtriple>
+        <mtriple>Arem-arem | mainIngredient | "compressed rice cooked in banana leaf with vegetables or minced meat fillings"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arem-arem is a main course in the Javanese cuisine. Its main ingredients are: compressed rice cooked in banana leaf with vegetables or minced meat fillings.</lex>
+      <lex comment="good" lid="Id2">Arem-arem is Javanese main course dish that comprises compressed rice cooked in banana leaf with vegetables or minced meat fillings.</lex>
+    </entry>
+    <entry category="Food" eid="Id33" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | country | Italy</otriple>
+        <otriple>Italy | demonym | Italians</otriple>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Italy | leader | Sergio_Mattarella</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | country | Italy</mtriple>
+        <mtriple>Italy | demonym | Italians</mtriple>
+        <mtriple>Italy | capital | Rome</mtriple>
+        <mtriple>Italy | leader | Sergio_Mattarella</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Like Italians, Arrabbiata sauce can be found in Italy. Where the capital is Rome and Sergio Mattarella is one of the country's leaders.</lex>
+      <lex comment="good" lid="Id2">Sergio Mattarella is a leader in Italy, where Italians come from, Rome is the capital and arrabbiata sauce is a traditional dish.</lex>
+      <lex comment="good" lid="Id3">Arrabbiata sauce comes from Italy where Sergio Mattarella is the leader of the Italians and the capital city is Rome.</lex>
+    </entry>
+    <entry category="Food" eid="Id37" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | ingredient | Tomato</otriple>
+        <otriple>Tomato | unrankedDivisio | Flowering_plant</otriple>
+        <otriple>Tomato | order | Solanales</otriple>
+        <otriple>Tomato | family | Solanaceae</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | ingredient | Tomato</otriple>
+        <otriple>Tomato | division | Flowering_plant</otriple>
+        <otriple>Tomato | order | Solanales</otriple>
+        <otriple>Tomato | family | Solanaceae</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | ingredient | Tomato</mtriple>
+        <mtriple>Tomato | division | Flowering_plant</mtriple>
+        <mtriple>Tomato | order | Solanales</mtriple>
+        <mtriple>Tomato | family | Solanaceae</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arrabbiata sauce includes tomatoes, part of the flowering plant division, and belonging to the order of Solanales, in the family of Solanaceae.</lex>
+      <lex comment="good" lid="Id2">Arrabbiata sauce includes tomatoes which are part of the flowering plant division and solanaceae family, order of Solanales.</lex>
+      <lex comment="good" lid="Id3">Tomatoes are one of the ingredients of Arrabbiata sauce. It is part of the flowering plant division and member of the Solanales (Solanaceae) order.</lex>
+    </entry>
+    <entry category="Food" eid="Id41" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Arròs_negre | country | Spain</otriple>
+        <otriple>Spain | ethnicGroup | Spaniards</otriple>
+        <otriple>Spain | leaderName | Felipe_VI_of_Spain</otriple>
+        <otriple>Arròs_negre | region | Catalonia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arròs_negre | country | Spain</mtriple>
+        <mtriple>Spain | ethnicGroup | Spaniards</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Arròs_negre | region | Catalonia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arros negre is a traditional dish from the Catalonia region of Spain. The country's main ethnic group are the Spaniards and its leader is Felipe VI.</lex>
+    </entry>
+    <entry category="Food" eid="Id46" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Arròs_negre | region | Valencian_Community</otriple>
+        <otriple>Arròs_negre | country | Spain</otriple>
+        <otriple>Arròs_negre | mainIngredient | "White rice, cuttlefish or squid, cephalopod ink, cubanelle peppers"@en</otriple>
+        <otriple>Arròs_negre | ingredient | White_rice</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arròs_negre | region | Valencian_Community</mtriple>
+        <mtriple>Arròs_negre | country | Spain</mtriple>
+        <mtriple>Arròs_negre | mainIngredient | "White rice, cuttlefish or squid, cephalopod ink, cubanelle peppers"</mtriple>
+        <mtriple>Arròs_negre | ingredient | White_rice</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arros negre comes from Spain and the Valencian community. The main ingredients are white rice, cuttlefish or squid, cephalopod ink and cubanelle peppers.</lex>
+      <lex comment="good" lid="Id2">Arròs negre is a traditional dish from Spain, from the region of the Valencian Community. The main ingredients in it are white rice, cuttlefish or squid, cephalopod ink and cubanelle peppers.</lex>
+      <lex comment="good" lid="Id3">Arròs negre originates from the Valencian Community in Spain and includes the ingredients white rice, cuttlefish or squid, cephalopod ink and cubanelle peppers.</lex>
+    </entry>
+    <entry category="Food" eid="Id50" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Asam_pedas | country | Indonesia</otriple>
+        <otriple>Sumatra | ethnicGroups | Batak</otriple>
+        <otriple>Sumatra | ethnicGroup | Acehnese_people</otriple>
+        <otriple>Asam_pedas | region | Sumatra</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | country | Indonesia</mtriple>
+        <mtriple>Sumatra | ethnicGroup | Batak</mtriple>
+        <mtriple>Sumatra | ethnicGroup | Acehnese_people</mtriple>
+        <mtriple>Asam_pedas | region | Sumatra</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Indonesia is the country Asam pedas comes from in the Sumatra region. Ethnic groups in Sumatra include the Batak and the Acehnese.</lex>
+      <lex comment="good" lid="Id2">Asam Pedas is a popular dish from Indonesia. The Batak and Acehnese people are separate ethnic groups in the country's Sumatra region.</lex>
+      <lex comment="good" lid="Id3">Asam pedas is a dish from Sumatra, Indonesia. The Batak and Acehnese people are both ethnic groups on the island.</lex>
+    </entry>
+    <entry category="Food" eid="Id54" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Asam_pedas | country | Malaysia</otriple>
+        <otriple>Malaysia | ethnicGroup | Malaysian_Chinese</otriple>
+        <otriple>Malaysia | ethnicGroups | Malaysian_Malay</otriple>
+        <otriple>Asam_pedas | region | Sumatra</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | country | Malaysia</mtriple>
+        <mtriple>Malaysia | ethnicGroup | Malaysian_Chinese</mtriple>
+        <mtriple>Malaysia | ethnicGroup | Malaysian_Malay</mtriple>
+        <mtriple>Asam_pedas | region | Sumatra</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asam pedas is a food found in Malaysia which has Malaysian Chinese and Malay ethnic groups . Asam pedas is a dish also from Sumatra.</lex>
+      <lex comment="good" lid="Id2">Asam pedas, found in Malaysia, originates from Sumatra. Two ethnic groups found in Malaysia are the Malay and the Malaysian Chinese.</lex>
+      <lex comment="good" lid="Id3">Asam pedas is a food found in Malaysia and Sumatra. The Malaysian Malay and chinese are ethnic groups from Malaysia.</lex>
+    </entry>
+    <entry category="Food" eid="Id58" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Asam_pedas | country | Malaysia</otriple>
+        <otriple>Sumatra | ethnicGroup | Batak</otriple>
+        <otriple>Asam_pedas | region | Sumatra</otriple>
+        <otriple>Sumatra | ethnicGroups | Malays_(ethnic_group)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asam_pedas | country | Malaysia</mtriple>
+        <mtriple>Sumatra | ethnicGroup | Batak</mtriple>
+        <mtriple>Asam_pedas | region | Sumatra</mtriple>
+        <mtriple>Sumatra | ethnicGroup | Malays_(ethnic_group)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asam pedas is a food found in Malaysia and Sumatra. Malays and Bataks are ethnic groups of Sumatra.</lex>
+    </entry>
+    <entry category="Food" eid="Id60" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Java | ethnicGroup | Baduy</otriple>
+        <otriple>Ayam_penyet | region | Singapore</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Java | ethnicGroup | Baduy</mtriple>
+        <mtriple>Ayam_penyet | region | Singapore</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The fried chicken dish Ayam penyet is found in Singapore and Java. Baduy is an ethnic group of Java.</lex>
+      <lex comment="good" lid="Id2">Ayam penyet contains fried chicken. It originates from the Singapore region of Java (home of the Baduy people).</lex>
+    </entry>
+    <entry category="Food" eid="Id65" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | Malaysia</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Ayam_penyet | ingredientName | "\"Squeezed\" or \"smashed\"fried chickenserved withsambal"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | Malaysia</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Ayam_penyet | mainIngredient | "\"Squeezed\" or \"smashed\" fried chicken served with sambal"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | region | Malaysia</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Ayam_penyet | mainIngredient | "Squeezed" or "smashed" fried chicken served with sambal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam Penyet is a dish from Malaysia, originally made the country Java. With fried chicken as its main ingredient, it is prepared by squeezing or smashing the fried chicken and served with sambal.</lex>
+      <lex comment="good" lid="Id2">Ayam Penyet is a dish from Malaysia and found in Java. The main ingredients of Ayam penyet are "squeezed" or "smashed" chicken served with sambal and also fried chicken.</lex>
+      <lex comment="good" lid="Id3">"Squeezed" or "smashed" fried chicken served with sambal is a main ingredient in ayam penyet which is a dish from Malaysia and Java.</lex>
+    </entry>
+    <entry category="Food" eid="Id67" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ayam_penyet | region | Malaysia</otriple>
+        <otriple>Ayam_penyet | ingredient | Fried_chicken</otriple>
+        <otriple>Java | ethnicGroup | Baduy</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ayam_penyet | region | Malaysia</mtriple>
+        <mtriple>Ayam_penyet | ingredient | Fried_chicken</mtriple>
+        <mtriple>Java | ethnicGroup | Baduy</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Fried chicken is an ingredient in Ayam penyet, a dish from Malaysia. It is also from Java, where one of the ethnic groups is Baduy.</lex>
+      <lex comment="good" lid="Id2">The fried chicken dish Ayam Penyet is from Malaysia and Java (Baduy are an ethnic group there).</lex>
+      <lex comment="good" lid="Id3">Fried chicken is one of the ingredients of ayam penyet, which can be found in Java, where the Baduy are an ethnic group. The dish comes from the region of Malaysia.</lex>
+    </entry>
+    <entry category="Food" eid="Id74" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>BLT | variations | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | hasVariant | BLT</otriple>
+        <otriple>BLT | ingredient | Tomato</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>BLT | hasVariant | Club_sandwich</otriple>
+        <otriple>BLT | ingredient | Tomato</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>BLT | dishVariation | Club_sandwich</mtriple>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>BLT | ingredient | Tomato</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">BLT is a variation of both the club and bacon sandwich (popular in the UK), and contains tomato.</lex>
+      <lex comment="good" lid="Id2">Tomato is an ingredient of the BLT, which is a variation of the bacon sandwiches which are popular in the UK. The BLT is a variation of the club sandwich.</lex>
+      <lex comment="good" lid="Id3">The bacon sandwich, also known as a BLT is a variant of the Club sandwich and contains tomato. It originates from the United Kingdom.</lex>
+    </entry>
+    <entry category="Food" eid="Id77" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>BLT | ingredient | Lettuce</otriple>
+        <otriple>BLT | hasVariant | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>BLT | ingredient | Lettuce</otriple>
+        <otriple>BLT | variations | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | hasVariant | BLT</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>BLT | ingredient | Lettuce</mtriple>
+        <mtriple>BLT | dishVariation | Club_sandwich</mtriple>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon sandwich is a dish from the United Kingdom. A variation of a bacon sandwich or a club sandwich is the BLT and contains lettuce.</lex>
+      <lex comment="good" lid="Id2">The country that bacon sandwich comes from is the United Kingdom. Variations include the BLT (which includes lettuce) and the club sandwich.</lex>
+      <lex comment="good" lid="Id3">Bacon sandwiches are popular in the UK.BLT is a variation of club sandwich and contains lettuce.</lex>
+    </entry>
+    <entry category="Food" eid="Id80" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>Bacon_Explosion | ingredient | Sausage</otriple>
+        <otriple>Bacon_Explosion | course | "Main course"@en</otriple>
+        <otriple>Bacon_Explosion | mainIngredient | Bacon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>Bacon_Explosion | ingredient | Sausage</mtriple>
+        <mtriple>Bacon_Explosion | course | "Main course"</mtriple>
+        <mtriple>Bacon_Explosion | mainIngredient | Bacon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The country Bacon Explosion comes from is the United States. Bacon Explosion is a main course and it includes bacon as its main ingredient and sausage as another ingredient.</lex>
+      <lex comment="good" lid="Id2">The United States is home to the main course dish Bacon Explosion which contains bacon and sausage.</lex>
+    </entry>
+    <entry category="Food" eid="Id82" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>Bacon_Explosion | ingredientName | "Bacon,sausage"</otriple>
+        <otriple>Bacon_Explosion | ingredient | Bacon</otriple>
+        <otriple>Bacon_Explosion | region | Kansas_City_metropolitan_area</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>Bacon_Explosion | mainIngredient | "Bacon,sausage"</mtriple>
+        <mtriple>Bacon_Explosion | ingredient | Bacon</mtriple>
+        <mtriple>Bacon_Explosion | region | Kansas_City_metropolitan_area</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bacon Explosion is from the Kansas City metropolitan area, in the United States. The main ingredients in a bacon explosion are bacon and sausage.</lex>
+      <lex comment="good" lid="Id2">The main ingredients in the Bacon Explosion are bacon and sausage, and it comes from the Kansas City metropolitan area in the United States.</lex>
+    </entry>
+    <entry category="Food" eid="Id85" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | White_Americans</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | White_Americans</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paul Ryan is a leader in the US, and the capital of the US is Washington D.C. White Americans are one of the ethnic groups in the US. The US is also the country of the Bacon Explosion.</lex>
+      <lex comment="good" lid="Id2">The country Bacon Explosion comes from is the United States. A political leader there is Paul Ryan, the capital is Washington D.C. and White Americans are one of the ethnic groups.</lex>
+    </entry>
+    <entry category="Food" eid="Id87" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States is the country of the Bacon Explosion. Barack Obama was once the leader there, the capital is Washington D.C. and Native Americans are one of the ethnic groups of the country.</lex>
+      <lex comment="good" lid="Id2">The United States is the country of the Bacon Explosion. Other facts about the USA: Barack Obama was once the leader, one ethnic group are Native Americans and Washington D.C. is the capital.</lex>
+      <lex comment="good" lid="Id3">The country Bacon Explosion comes from is the United States where Barack Obama was once the leader. Native Americans are one of the ethnic groups of the country and the capital is Washington D.C.</lex>
+    </entry>
+    <entry category="Food" eid="Id89" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Joe_Biden</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Joe_Biden</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States is the country of the Bacon Explosion. Joe Biden is one of the leaders there, Washington D.C. is the capital and Asian Americans are one ethnic group of the country.</lex>
+      <lex comment="good" lid="Id2">Washington DC is the capital of the US where Joe Biden is a political leader. The Asian americans are an ethnic group within the country which is where the bacon explosion comes from.</lex>
+    </entry>
+    <entry category="Food" eid="Id94" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | country | United_States</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | country | United_States</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Paul Ryan is a leader in the US, where Washington DC is the capital. Native Americans are one of the ethnic groups. Bacon Explosion also comes from the US.</lex>
+      <lex comment="good" lid="Id2">One leader in the U.S. is Paul Ryan where its capital is Washington, D.C. An ethnic group there are Native Americans. The Bacon Explosion sandwich comes from the U.S.</lex>
+      <lex comment="good" lid="Id3">The Bacon Explosion comes from is the United States where Paul Ryan is a politician and Native Americans are one ethnic group. The capital of the country is Washington D.C.</lex>
+    </entry>
+    <entry category="Food" eid="Id95" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bacon_Explosion | ingredientName | "Bacon,sausage"</otriple>
+        <otriple>Bacon_Explosion | ingredient | Bacon</otriple>
+        <otriple>Bacon_Explosion | region | Kansas_City_metropolitan_area</otriple>
+        <otriple>Bacon_Explosion | mainIngredient | Sausage</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_Explosion | mainIngredient | "Bacon,sausage"</mtriple>
+        <mtriple>Bacon_Explosion | ingredient | Bacon</mtriple>
+        <mtriple>Bacon_Explosion | region | Kansas_City_metropolitan_area</mtriple>
+        <mtriple>Bacon_Explosion | mainIngredient | Sausage</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The dish "Bacon Explosion" is from the Kansas City metropolitan area. Its main ingredients are sausage and bacon.</lex>
+      <lex comment="good" lid="Id2">Bacon Explosion, a dish from the Kansas City metropolitan area, includes the main ingredients of bacon and sausage.</lex>
+      <lex comment="good" lid="Id3">Bacon Explosion is from the Kansas City metropolitan area. The main ingredients are bacon and sausage.</lex>
+    </entry>
+    <entry category="Food" eid="Id97" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>BLT | variations | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | hasVariant | BLT</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+        <otriple>United_Kingdom | capital | London</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>BLT | hasVariant | Club_sandwich</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+        <otriple>United_Kingdom | capital | London</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>BLT | dishVariation | Club_sandwich</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">London is the capital of the United Kingdom which is the country that the bacon sandwich comes. A variation of a bacon sandwich is the BLT which itself is a variation of a Club Sandwich.</lex>
+      <lex comment="good" lid="Id2">The Bacon Sandwich hails from the UK (capital London). Variations include the BLT and club sandwich.</lex>
+      <lex comment="good" lid="Id3">London is the capital of the UK and the bacon sandwiches are popular nationwide. BLT is a variation of club sandwiches.</lex>
+    </entry>
+    <entry category="Food" eid="Id103" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bacon_sandwich | variations | BLT</otriple>
+        <otriple>Bacon_sandwich | country | United_Kingdom</otriple>
+        <otriple>Bacon_sandwich | alias | "Bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, bacon muffin"@en</otriple>
+        <otriple>Bacon_sandwich | ingredient | Condiment</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bacon_sandwich | dishVariation | BLT</mtriple>
+        <mtriple>Bacon_sandwich | country | United_Kingdom</mtriple>
+        <mtriple>Bacon_sandwich | alternativeName | "Bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, bacon muffin"</mtriple>
+        <mtriple>Bacon_sandwich | ingredient | Condiment</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A variation of the BLT is a bacon sandwich (which has condiments as one of the ingredients) from the United Kingdom. Other names for a bacon sandwich are bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, or bacon muffin.</lex>
+      <lex comment="good" lid="Id2">Bacon sandwiches are popular in the UK and one of the variations is BLT and condiments are one of the ingredients. The sandwich can also be known as a bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm, or bacon muffin.</lex>
+      <lex comment="good" lid="Id3">Bacon sandwiches, which have the variation known as BLT, are popular in the UK. Condiments are used in their preparation and they have many different names including bacon butty, bacon sarnie, rasher sandwich, bacon sanger, piece 'n bacon, bacon cob, bacon barm and bacon muffin.</lex>
+    </entry>
+    <entry category="Food" eid="Id109" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>France | leader | Manuel_Valls</otriple>
+        <otriple>Baked_Alaska | region | New_York</otriple>
+        <otriple>France | leaderName | Gérard_Larcher</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>France | leaderName | Manuel_Valls</otriple>
+        <otriple>Baked_Alaska | region | New_York</otriple>
+        <otriple>France | leader | Gérard_Larcher</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | country | France</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+        <mtriple>Baked_Alaska | region | New_York</mtriple>
+        <mtriple>France | leader | Gérard_Larcher</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska is from France, where Gerard Larcher and Manuel Valls are leaders. It can also be found in New York.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska, famous in New York, is originally from France. The leader of France is either Gérard Larcher and/or Manuel Valls.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska comes from New York and also from France where the leaders are Manuel Valls and Gerard Larcher.</lex>
+    </entry>
+    <entry category="Food" eid="Id113" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | course | Dessert</otriple>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>Dessert | hasVariant | Sandesh_(confectionery)</otriple>
+        <otriple>France | language | French_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | course | Dessert</mtriple>
+        <mtriple>Baked_Alaska | country | France</mtriple>
+        <mtriple>Dessert | dishVariation | Sandesh_(confectionery)</mtriple>
+        <mtriple>France | language | French_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The dessert Baked Alaska comes from France where they speak French. Sandesh is also a dessert, fun fact!</lex>
+      <lex comment="good" lid="Id2">Sandesh (confectionery) and Baked Alaska can both be served as a dessert. The latter dish comes from France where the French language is spoken.</lex>
+    </entry>
+    <entry category="Food" eid="Id115" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | course | Dessert</otriple>
+        <otriple>Baked_Alaska | country | France</otriple>
+        <otriple>France | leader | Manuel_Valls</otriple>
+        <otriple>Dessert | hasVariant | Sandesh_(confectionery)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | course | Dessert</mtriple>
+        <mtriple>Baked_Alaska | country | France</mtriple>
+        <mtriple>France | leader | Manuel_Valls</mtriple>
+        <mtriple>Dessert | dishVariation | Sandesh_(confectionery)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska is a dessert originates from France and the country's leader is Manuel Valls. Sandesh is a nice confectionery dessert.</lex>
+      <lex comment="good" lid="Id2">Sandesh (confectionery) and Baked Alaska can be served as a dessert. The latter dish comes from France where Manuel Valls is the leader.</lex>
+      <lex comment="good" lid="Id3">Sandesh (confectionery) and Baked Alaska are both served as desserts. The latter dish comes from France where Manuel Valls is the leader.</lex>
+    </entry>
+    <entry category="Food" eid="Id121" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | course | Dessert</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Dessert | hasVariant | Sandesh_(confectionery)</otriple>
+        <otriple>Baked_Alaska | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | course | Dessert</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Dessert | dishVariation | Sandesh_(confectionery)</mtriple>
+        <mtriple>Baked_Alaska | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska is a dessert as is sandesh. It is found in the U.S., one of whose native groups are the Native Americans.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska (from the U.S.) is a dessert. Native Americans are an ethnic group in the U.S. Sandesh (confectionery) is a dish that can be served as a dessert.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska is a dish from the United States and sandesh is a dessert. Native Americans in the U.S. are one of the ethnic groups of the country.</lex>
+    </entry>
+    <entry category="Food" eid="Id123" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | ingredientName | "Meringue, ice cream,sponge cakeorChristmas pudding"</otriple>
+        <otriple>Baked_Alaska | country | "France, United States or China"@en</otriple>
+        <otriple>Baked_Alaska | region | "Paris, New York or Hong Kong"@en</otriple>
+        <otriple>Baked_Alaska | ingredient | Sponge_cake</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | mainIngredient | "Meringue, ice cream, sponge cake or Christmas pudding"</mtriple>
+        <mtriple>Baked_Alaska | country | "France, United States or China"</mtriple>
+        <mtriple>Baked_Alaska | region | "Paris, New York or Hong Kong"</mtriple>
+        <mtriple>Baked_Alaska | ingredient | Sponge_cake</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Meringue, ice cream, sponge cake or Christmas pudding are main ingredients in Baked Alaska, which can be found in Hong Kong, New York and Paris and is said to have originated in France, the United States or China.</lex>
+    </entry>
+    <entry category="Food" eid="Id128" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | region | Hong_Kong</otriple>
+        <otriple>Baked_Alaska | ingredientName | "Meringue, ice cream,sponge cakeorChristmas pudding"</otriple>
+        <otriple>Baked_Alaska | country | "France, United States or China"@en</otriple>
+        <otriple>Baked_Alaska | ingredient | Ice_cream</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | region | Hong_Kong</mtriple>
+        <mtriple>Baked_Alaska | mainIngredient | "Meringue, ice cream, sponge cake or Christmas pudding"</mtriple>
+        <mtriple>Baked_Alaska | country | "France, United States or China"</mtriple>
+        <mtriple>Baked_Alaska | ingredient | Ice_cream</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska is served in the region of Hong Kong. This is thought to have originated in the United States, France or China. The main ingredients of Baked Alaska are meringue, ice cream, sponge cake or Christmas pudding.</lex>
+      <lex comment="good" lid="Id2">Baked Alaska is served in the region of Hong Kong and is from France, the U.S. or China. Its main ingredients are meringue, ice cream, sponge cake or Christmas pudding.</lex>
+      <lex comment="good" lid="Id3">Baked Alaska is from France, the United States or China and hails from Hong Kong. Its main ingredients are: meringue, ice cream, sponge cake or Christmas pudding.</lex>
+    </entry>
+    <entry category="Food" eid="Id129" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Baked_Alaska | region | Hong_Kong</otriple>
+        <otriple>Baked_Alaska | ingredientName | "Meringue, ice cream,sponge cakeorChristmas pudding"</otriple>
+        <otriple>Baked_Alaska | country | "France, United States or China"@en</otriple>
+        <otriple>Baked_Alaska | ingredient | Sponge_cake</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Baked_Alaska | region | Hong_Kong</mtriple>
+        <mtriple>Baked_Alaska | mainIngredient | "Meringue, ice cream, sponge cake or Christmas pudding"</mtriple>
+        <mtriple>Baked_Alaska | country | "France, United States or China"</mtriple>
+        <mtriple>Baked_Alaska | ingredient | Sponge_cake</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baked Alaska, whose main ingredients include Meringue, ice-cream, sponge cake or Christmas pudding, hails from Hong Kong and is thought to originate from the United States, France or China.</lex>
+      <lex comment="good" lid="Id2">Meringue, ice cream, sponge cake or Christmas pudding are the main ingredients of Baked Alaska which hails from Hong Kong but the countries of France, United States and China all claim to have invented the dish.</lex>
+    </entry>
+    <entry category="Food" eid="Id133" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | course | "Dessert"@en</otriple>
+        <otriple>Bakewell_pudding | creator | "Rutland Arms, Bakewell, in 1820"@en</otriple>
+        <otriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | ingredientName | "Ground almond, jam, butter, eggs"</otriple>
+        <otriple>Bakewell_pudding | course | "Dessert"@en</otriple>
+        <otriple>Bakewell_pudding | creator | "Rutland Arms, Bakewell, in 1820"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Bakewell_pudding | course | "Dessert"</mtriple>
+        <mtriple>Bakewell_pudding | creator | "Rutland Arms, Bakewell, in 1820"</mtriple>
+        <mtriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The dessert, Bakewell Pudding, was created in 1820 at the Rutland Arms, Bakewell, in the Derbyshire Dales. A few of its main ingredients are ground almonds, jam, butter, and eggs.</lex>
+      <lex comment="good" lid="Id2">Bakewell pudding is a dessert that originates from the Derbyshire Dales. It was created in Rutland Arms, Bakewell, in 1820 and the main ingredients of Bakewell pudding are ground almond, jam, butter, eggs.</lex>
+      <lex comment="good" lid="Id3">Bakewell pudding, a dessert, was created in 1820 at the Rutland Arms, Bakewell, in the Derbyshire Dales. The main ingredients are ground almond, jam, butter and eggs.</lex>
+    </entry>
+    <entry category="Food" eid="Id135" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Derbyshire_Dales | isPartOf | Derbyshire</otriple>
+        <otriple>Bakewell_tart | ingredient | Frangipane</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Bakewell_pudding | dishVariation | Bakewell_tart</mtriple>
+        <mtriple>Derbyshire_Dales | isPartOf | Derbyshire</mtriple>
+        <mtriple>Bakewell_tart | ingredient | Frangipane</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakewell pudding is from the Derbyshire Dales region, which is part of Derbyshire. Bakewell tart is its variant, but has Frangipane as an ingredient.</lex>
+      <lex comment="good" lid="Id2">Bakewell pudding (or tart) originates from the Derbyshire Dales, Derbyshire. It includes frangipane.</lex>
+      <lex comment="good" lid="Id3">Bakewell tart contains Frangipane and is a variation of Bakewell pudding that originates from the Derbyshire Dales in Derbyshire.</lex>
+    </entry>
+    <entry category="Food" eid="Id139" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | ingredientName | "Ground almond, jam, butter, eggs"</otriple>
+        <otriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</otriple>
+        <otriple>Bakewell_pudding | course | "Dessert"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakewell_pudding | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</otriple>
+        <otriple>Bakewell_pudding | course | "Dessert"@en</otriple>
+        <otriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakewell_pudding | region | Derbyshire_Dales</mtriple>
+        <mtriple>Bakewell_pudding | servingTemperature | "Warm (freshly baked) or cold"</mtriple>
+        <mtriple>Bakewell_pudding | course | "Dessert"</mtriple>
+        <mtriple>Bakewell_pudding | mainIngredient | "Ground almond, jam, butter, eggs"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A dessert, Bakewell pudding has ground almond, jam, butter and eggs as main ingredients. Originating from the Derbyshire Dales, it can be served warm (freshly baked) or cold.</lex>
+      <lex comment="good" lid="Id2">Served hot or cold, the dessert Bakewell pudding is from the Derbyshire Dales region. Some main ingredients are ground almonds, jam, butter and eggs.</lex>
+      <lex comment="good" lid="Id3">Bakewell pudding is a dessert served fresh and warm, or cold. It contains: ground almonds, jam, butter and eggs and originates from Derbyshire Dales.</lex>
+    </entry>
+    <entry category="Food" eid="Id145" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bakso | ingredient | Noodle</otriple>
+        <otriple>Bakso | country | "Indonesia, derived from Chinese meat ball"@en</otriple>
+        <otriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"@en</otriple>
+        <otriple>Bakso | region | "Nationwide in Indonesia, also popular in neighboring Southeast Asian countries"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakso | ingredient | Noodle</otriple>
+        <otriple>Bakso | ingredientName | "Ground beef,tapioca,noodle, ricevermicelli, beefbroth, kailan,celery, salted vegetables, fried shallots"</otriple>
+        <otriple>Bakso | country | "Indonesia, derived from Chinese meat ball"@en</otriple>
+        <otriple>Bakso | region | "Nationwide in Indonesia, also popular in neighboring Southeast Asian countries"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bakso | ingredient | Noodle</otriple>
+        <otriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"@en</otriple>
+        <otriple>Bakso | region | "Nationwide in Indonesia, also popular in neighboring Southeast Asian countries"@en</otriple>
+        <otriple>Bakso | country | Indonesia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | ingredient | Noodle</mtriple>
+        <mtriple>Bakso | country | Indonesia</mtriple>
+        <mtriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"</mtriple>
+        <mtriple>Bakso | region | "Nationwide in Indonesia, also popular in neighboring Southeast Asian countries"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is a traditional dish throughout the whole of Indonesia, its country of origin, and is popular in neighbouring Southeast Asian countries too, its ingredients are ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, and fried shallots. It also contains noodles.</lex>
+      <lex comment="good" lid="Id2">Bakso, a dish that originates from Indonesia, contains noodles. It contains ground beef, tapioca, rice vermicelli, beef broth, kailan, celery, salted vegetables, and fried shallots. It is a popular dish in Indonesia, and also neighbouring Southeast Asian countries.</lex>
+      <lex comment="good" lid="Id3">Bakso comes from Indonesia and is popular in neighbouring Southeast Asian countries. The main ingredients of Bakso are ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables and fried shallots.</lex>
+    </entry>
+    <entry category="Food" eid="Id147" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bakso | region | Indonesia</otriple>
+        <otriple>Bakso | ingredient | Noodle</otriple>
+        <otriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"@en</otriple>
+        <otriple>Bakso | country | Chinese_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | region | Indonesia</mtriple>
+        <mtriple>Bakso | ingredient | Noodle</mtriple>
+        <mtriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"</mtriple>
+        <mtriple>Bakso | country | Chinese_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is dish from the Chinese cuisine which is found in Indonesia. The main ingredients of bakso are ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables and fried shallots.</lex>
+      <lex comment="good" lid="Id2">Bakso is a dish of Chinese cuisine found in Indonesia and is made from ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, and fried shallots.</lex>
+    </entry>
+    <entry category="Food" eid="Id151" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bakso | region | Indonesia</otriple>
+        <otriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"@en</otriple>
+        <otriple>Bakso | country | Chinese_cuisine</otriple>
+        <otriple>Bakso | ingredient | Vermicelli</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | region | Indonesia</mtriple>
+        <mtriple>Bakso | mainIngredient | "Ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, fried shallots"</mtriple>
+        <mtriple>Bakso | country | Chinese_cuisine</mtriple>
+        <mtriple>Bakso | ingredient | Vermicelli</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is made in China and is found in Indonesia. The main ingredients are ground beef, tapioca, noodle, rice vermicelli, beef broth, kailan, celery, salted vegetables, and fried shallots.</lex>
+    </entry>
+    <entry category="Food" eid="Id156" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Avocado</otriple>
+        <otriple>Bandeja_paisa | ingredientName | "red beans,pork belly, whiterice,ground meat,chicharon,fried egg,plantain(patacones),chorizo, arepa, hogao sauce,black pudding(morcilla),avocadoandlemon"</otriple>
+        <otriple>Bandeja_paisa | region | Paisa_Region</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Avocado</mtriple>
+        <mtriple>Bandeja_paisa | mainIngredient | "red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon"</mtriple>
+        <mtriple>Bandeja_paisa | region | Paisa_Region</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa is from the Paisa region and part of the Colombian cuisine. The main ingredients of Bandeja paisa are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon".</lex>
+      <lex comment="good" lid="Id2">Bandeja paisa is a typical Colombian dish from the Paisa region. The main ingredients are avocado, red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), and lemon.</lex>
+    </entry>
+    <entry category="Food" eid="Id158" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Fried_egg</otriple>
+        <otriple>Bandeja_paisa | ingredientName | "red beans,pork belly, whiterice,ground meat,chicharon,fried egg,plantain(patacones),chorizo, arepa, hogao sauce,black pudding(morcilla),avocadoandlemon"</otriple>
+        <otriple>Bandeja_paisa | region | Antioquia_Department</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Fried_egg</mtriple>
+        <mtriple>Bandeja_paisa | mainIngredient | "red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon"</mtriple>
+        <mtriple>Bandeja_paisa | region | Antioquia_Department</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa is a typical colombian cuisine from the Antioquia department region. The main ingredients are red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+    </entry>
+    <entry category="Food" eid="Id161" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Lemon</otriple>
+        <otriple>Antioquia_Department | country | Colombia</otriple>
+        <otriple>Lemon | genus | Citrus</otriple>
+        <otriple>Bandeja_paisa | region | Antioquia_Department</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Lemon</mtriple>
+        <mtriple>Antioquia_Department | country | Colombia</mtriple>
+        <mtriple>Lemon | genus | Citrus</mtriple>
+        <mtriple>Bandeja_paisa | region | Antioquia_Department</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa comes from the Antioquia Department region in Colombia. The dish dish contains lemon, which is a fruit from the Citrus family.</lex>
+      <lex comment="good" lid="Id2">Antioquia Department, Colombia, is the regions where Bandeja paisa comes from. It includes lemon (from the Citrus genus).</lex>
+      <lex comment="good" lid="Id3">Lemon (of the Citrus genus) is an ingredient in Bandeja paisa which hails from Antioquia Department in Colombia.</lex>
+    </entry>
+    <entry category="Food" eid="Id163" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Lemon</otriple>
+        <otriple>Bandeja_paisa | ingredientName | "red beans,pork belly, whiterice,ground meat,chicharon,fried egg,plantain(patacones),chorizo, arepa, hogao sauce,black pudding(morcilla),avocadoandlemon"</otriple>
+        <otriple>Bandeja_paisa | region | Paisa_Region</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Lemon</mtriple>
+        <mtriple>Bandeja_paisa | mainIngredient | "red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon"</mtriple>
+        <mtriple>Bandeja_paisa | region | Paisa_Region</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa comes from the Paisa region and part of the Colombian cuisine. The main ingredients of the food are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of Colombian dish Bandeja paisa are red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon. The dish originates from the Paisa region.</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Colombian dish Bandeja paisa are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon. The dish hails from the Paisa region.</lex>
+    </entry>
+    <entry category="Food" eid="Id164" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredient | Lemon</otriple>
+        <otriple>Lemon | family | Rutaceae</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+        <otriple>Bandeja_paisa | region | Antioquia_Department</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | ingredient | Lemon</mtriple>
+        <mtriple>Lemon | family | Rutaceae</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+        <mtriple>Bandeja_paisa | region | Antioquia_Department</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Lemons (part of the rutaceae family.) are an ingredient in Bandeja paisa, a dish from the Antioquia Department in Colombia.</lex>
+      <lex comment="good" lid="Id2">Bandeja paisa originates from the Antioquia region of Colombia. One of its ingredients is lemon which belongs to the rutaceae family.</lex>
+      <lex comment="good" lid="Id3">Lemon (part of the rutaceae family), is an ingredient of Bandeja paisa, a typical Colombian dish from the Antioquia Department.</lex>
+    </entry>
+    <entry category="Food" eid="Id168" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredientName | "red beans,pork belly, whiterice,ground meat,chicharon,fried egg,plantain(patacones),chorizo, arepa, hogao sauce,black pudding(morcilla),avocadoandlemon"</otriple>
+        <otriple>Bandeja_paisa | region | Paisa_Region</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+        <otriple>Bandeja_paisa | ingredient | Pork_belly</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | mainIngredient | "red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon"</mtriple>
+        <mtriple>Bandeja_paisa | region | Paisa_Region</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+        <mtriple>Bandeja_paisa | ingredient | Pork_belly</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja Paisa is from the Paisa region. It is a typical Colombian cuisine. The main ingredients of Bandeja paisa are red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+      <lex comment="good" lid="Id2">Bandeja paisa originates from the Paisa region of Colombia. The main ingredients are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+      <lex comment="good" lid="Id3">Bandeja paisa originates from the Paisa region, Colombia. The main ingredients are red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+    </entry>
+    <entry category="Food" eid="Id170" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bandeja_paisa | ingredientName | "red beans,pork belly, whiterice,ground meat,chicharon,fried egg,plantain(patacones),chorizo, arepa, hogao sauce,black pudding(morcilla),avocadoandlemon"</otriple>
+        <otriple>Bandeja_paisa | region | Paisa_Region</otriple>
+        <otriple>Bandeja_paisa | ingredient | Chorizo</otriple>
+        <otriple>Bandeja_paisa | country | Colombian_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bandeja_paisa | mainIngredient | "red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon"</mtriple>
+        <mtriple>Bandeja_paisa | region | Paisa_Region</mtriple>
+        <mtriple>Bandeja_paisa | ingredient | Chorizo</mtriple>
+        <mtriple>Bandeja_paisa | country | Colombian_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bandeja paisa is from the Paisa region, Colombia. The main ingredients are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+      <lex comment="good" lid="Id2">Bandeja paisa is from the Paisa region of Colombia. It includes red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon.</lex>
+      <lex comment="good" lid="Id3">The main ingredients of Bandeja paisa are: red beans, pork belly, white rice, ground meat, chicharon, fried egg, plantain (patacones), chorizo, arepa, hogao sauce, black pudding (morcilla), avocado and lemon. The dish originates from the Paisa region of Colombia.</lex>
+    </entry>
+    <entry category="Food" eid="Id174" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>France | language | French_language</otriple>
+        <otriple>France | leaderName | Gérard_Larcher</otriple>
+        <otriple>France | leader | Claude_Bartolone</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Barny_Cakes | country | France</otriple>
+        <otriple>France | leader | Gérard_Larcher</otriple>
+        <otriple>France | language | French_language</otriple>
+        <otriple>France | leaderName | Claude_Bartolone</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | country | France</mtriple>
+        <mtriple>France | language | French_language</mtriple>
+        <mtriple>France | leader | Gérard_Larcher</mtriple>
+        <mtriple>France | leader | Claude_Bartolone</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The French language is spoken in France where Barny cakes are found and the leaders are Gerard Larcher and Claude Bartolone.</lex>
+      <lex comment="good" lid="Id2">Barny cakes can be found in France where the leaders are Gerard Larcher and Claude Bartolone and the French language is spoken.</lex>
+      <lex comment="good" lid="Id3">Barny cakes are found in France where the French speaking people are led by Gerard Larcher and Claude Bartolone.</lex>
+    </entry>
+    <entry category="Food" eid="Id176" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Apple</otriple>
+        <otriple>Barny_Cakes | protein | "1.8"^^xsd:double</otriple>
+        <otriple>Barny_Cakes | carbohydrate | "18.0"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | fat | "4.8"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Apple</otriple>
+        <otriple>Barny_Cakes | protein | "1.8"^^xsd:double</otriple>
+        <otriple>Barny_Cakes | fat | "4.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | carbohydrate | "18.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Apple</otriple>
+        <otriple>Barny_Cakes | fat | "4.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | protein | "1.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | carbohydrate | "18.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Apple</otriple>
+        <otriple>Barny_Cakes | protein | "1.8"^^xsd:double</otriple>
+        <otriple>Barny_Cakes | carbohydrate | "18.0"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | fat | "4.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Apple</otriple>
+        <otriple>Barny_Cakes | carbohydrate | "18.0"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | fat | "4.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | protein | "1.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | dishVariation | Apple</mtriple>
+        <mtriple>Barny_Cakes | protein | 1.8 g</mtriple>
+        <mtriple>Barny_Cakes | carbohydrate | 18.0 g</mtriple>
+        <mtriple>Barny_Cakes | fat | 4.8 g</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Barny cakes can be made with apple. They contain 1.8g of protein, 4.8 g of fat and 18 grams of carbohydrate.</lex>
+      <lex comment="good" lid="Id2">Barny cakes, made with apple, contain 1.8g of protein, 18.0g of carbohydrates and 4.8 g of fat.</lex>
+    </entry>
+    <entry category="Food" eid="Id177" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Barny_Cakes | hasVariant | Chocolate</otriple>
+        <otriple>Barny_Cakes | protein | "1.8"^^xsd:double</otriple>
+        <otriple>Barny_Cakes | carbohydrate | "18.0"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+        <otriple>Barny_Cakes | fat | "4.8"^^&lt;http://dbpedia.org/datatype/gram&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | dishVariation | Chocolate</mtriple>
+        <mtriple>Barny_Cakes | protein | 1.8 g</mtriple>
+        <mtriple>Barny_Cakes | carbohydrate | 18.0 g</mtriple>
+        <mtriple>Barny_Cakes | fat | 4.8 g</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Barny Cakes can be chocolate flavoured. It contains 1.8 g of protein, 18 grams of carbs and 4.8 g of fat.</lex>
+      <lex comment="good" lid="Id2">Barny cakes, which can be chocolate flavoured, contain 1.8g of protein, 4.8g of fat and 18g of carbohydrates.</lex>
+    </entry>
+    <entry category="Food" eid="Id180" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | hasVariant | Siomay</otriple>
+        <otriple>Shumai | ingredient | Shiitake</otriple>
+        <otriple>Batagor | variations | Shumai</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Shumai | ingredient | Shiitake</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+        <mtriple>Batagor | dishVariation | Siomay</mtriple>
+        <mtriple>Shumai | ingredient | Shiitake</mtriple>
+        <mtriple>Batagor | dishVariation | Shumai</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor comes from the country of Indonesia. It is a variation of Siomay and Shumai (which include Shiitake mushrooms).</lex>
+      <lex comment="good" lid="Id2">Batagor and Siomay can be found in Indonesia. They are the variations of Shumai which contains Shiitake.</lex>
+    </entry>
+    <entry category="Food" eid="Id182" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Siomay | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | hasVariant | Siomay</otriple>
+        <otriple>Siomay | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | variations | Shumai</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+        <mtriple>Batagor | dishVariation | Siomay</mtriple>
+        <mtriple>Siomay | ingredient | Peanut_sauce</mtriple>
+        <mtriple>Batagor | dishVariation | Shumai</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor (from Indonesia) Shumai and Siomay are variations of the same dish. An ingredient of Siomay is peanut sauce.</lex>
+      <lex comment="good" lid="Id2">Batagor (Indonesia), a variant on Shumai and Siomay, contains peanut sauce.</lex>
+    </entry>
+    <entry category="Food" eid="Id184" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | mainIngredient | "fried fish dumpling with tofu and vegetables in peanut sauce"@en</otriple>
+        <otriple>Batagor | servingTemperature | "hot"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | mainIngredient | "fried fish dumpling with tofu and vegetables in peanut sauce"@en</otriple>
+        <otriple>Batagor | servingTemperature | "hot"</otriple>
+        <otriple>Batagor | country | "Indonesia"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | ingredientName | "fried fish dumpling with tofu and vegetables inpeanut sauce"</otriple>
+        <otriple>Batagor | servingTemperature | "hot"</otriple>
+        <otriple>Batagor | country | "Indonesia"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | ingredientName | "fried fish dumpling with tofu and vegetables inpeanut sauce"</otriple>
+        <otriple>Batagor | servingTemperature | "hot"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+        <mtriple>Batagor | ingredient | Peanut_sauce</mtriple>
+        <mtriple>Batagor | mainIngredient | "fried fish dumpling with tofu and vegetables in peanut sauce"</mtriple>
+        <mtriple>Batagor | servingTemperature | "hot"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor comes from the country of Indonesia. It is made using fried fish dumpling with tofu and vegetables in peanut sauce and should be served "hot".</lex>
+      <lex comment="good" lid="Id2">Batagor contains: fried fish dumpling, tofu, vegetables and peanut sauce. Its is served hot and originates from Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id186" shape="(X (X) (X (X (X))))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Siomay | ingredient | Peanut_sauce</otriple>
+        <otriple>Shumai | hasVariant | Siomay</otriple>
+        <otriple>Batagor | variations | Shumai</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+        <mtriple>Siomay | ingredient | Peanut_sauce</mtriple>
+        <mtriple>Shumai | dishVariation | Siomay</mtriple>
+        <mtriple>Batagor | dishVariation | Shumai</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batagor is a food originates from Indonesia. Its variations are Shumai and Siomay, which contains peanut sauce among its ingredients.</lex>
+    </entry>
+    <entry category="Food" eid="Id188" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+        <otriple>Batagor | country | "Indonesia"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | hasVariant | Shumai</otriple>
+        <otriple>Batagor | variations | Siomay</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Batagor | country | Indonesia</otriple>
+        <otriple>Batagor | hasVariant | Siomay</otriple>
+        <otriple>Batagor | ingredient | Peanut_sauce</otriple>
+        <otriple>Batagor | variations | Shumai</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batagor | ingredient | Peanut_sauce</mtriple>
+        <mtriple>Batagor | dishVariation | Shumai</mtriple>
+        <mtriple>Batagor | dishVariation | Siomay</mtriple>
+        <mtriple>Batagor | country | Indonesia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Peanut sauce is an ingredient of batagor. Batagor(found in Indonesia), Shumai, and Siomay, are variations of the same dish.</lex>
+      <lex comment="good" lid="Id2">Peanut sauce is an ingredient of batagor which is a variation of Shumai or Siomay and hails from Indonesia.</lex>
+    </entry>
+    <entry category="Food" eid="Id190" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Batchoy | course | Soup</otriple>
+        <otriple>Batchoy | mainIngredient | "noodles, pork organs, vegetables, chicken, shrimp, beef"@en</otriple>
+        <otriple>Batchoy | ingredient | Noodle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Batchoy | course | Soup</mtriple>
+        <mtriple>Batchoy | mainIngredient | "noodles, pork organs, vegetables, chicken, shrimp, beef"</mtriple>
+        <mtriple>Batchoy | ingredient | Noodle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batchoy is originates from the Philippines and served as a soup. Its main ingredients are noodles, pork organs, vegetables, chicken, shrimp and beef.</lex>
+      <lex comment="good" lid="Id2">Batchoy, a soup course, contains the ingredients noodles, pork organs, vegetables, chicken, shrimp and beef and originates in the Philippines.</lex>
+      <lex comment="good" lid="Id3">Batchoy is a soup dish from the Philippines and is made of noodles, pork organs, vegetables, chicken, shrimp and beef.</lex>
+    </entry>
+    <entry category="Food" eid="Id195" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Batchoy | mainIngredient | "noodles, pork organs, vegetables, chicken, shrimp, beef"@en</otriple>
+        <otriple>Batchoy | ingredient | Shrimp</otriple>
+        <otriple>Batchoy | region | La_Paz,_Iloilo_City</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Batchoy | mainIngredient | "noodles, pork organs, vegetables, chicken, shrimp, beef"</mtriple>
+        <mtriple>Batchoy | ingredient | Shrimp</mtriple>
+        <mtriple>Batchoy | region | La_Paz,_Iloilo_City</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batchoy, from La Paz, Iloilo City, is eaten in the Philippines and the ingredients are noodles, pork organs, vegetables, chicken, shrimp and beef.</lex>
+      <lex comment="good" lid="Id2">Batchoy originated from the region of La Paz, Iloilo City, Philippines. The main ingredients are noodles, pork organs, vegetables, chicken, shrimp, and beef.</lex>
+      <lex comment="good" lid="Id3">Batchoy, a Philippine dish, includes: noodles, pork organs, vegetables, chicken, shrimp and beef. It is also found in La Paz, Iloilo City.</lex>
+    </entry>
+    <entry category="Food" eid="Id199" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | country | Singapore</otriple>
+        <otriple>Beef_kway_teow | mainIngredient | "Kway teow , beef tenderloin, gula Melaka ,sliced, dried black beans, garlic, dark soy sauce, lengkuas , oyster sauce, soya sauce, chilli and sesame oil"@en</otriple>
+        <otriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"@en</otriple>
+        <otriple>Beef_kway_teow | ingredient | Sesame_oil</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | country | Singapore</mtriple>
+        <mtriple>Beef_kway_teow | mainIngredient | "Kway teow, beef tender loin, gula Melaka, sliced, dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil"</mtriple>
+        <mtriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"</mtriple>
+        <mtriple>Beef_kway_teow | ingredient | Sesame_oil</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef kway teow is available nationwide in Singapore (where its from) and Indonesia. The main ingredients in it are; Kway teow, beef tender loin, gula Melaka, sliced, dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow is a popular dish in Singapore and Indonesia. The main ingredients for Beef Kway Teow are: Kway teow, beef tender loin, gula Melaka, sliced, dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil.</lex>
+      <lex comment="good" lid="Id3">Beef kway teow is a dish popular in Singapore and Indonesia. Kway teow, beef tender loin, gula Melaka, sliced, dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil are the main ingredients.</lex>
+    </entry>
+    <entry category="Food" eid="Id206" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | Singapore</otriple>
+        <otriple>Beef_kway_teow | country | "Singapore and Indonesia"@en</otriple>
+        <otriple>Singapore | language | Standard_Chinese</otriple>
+        <otriple>Singapore | leaderName | Halimah_Yacob</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | region | Singapore</mtriple>
+        <mtriple>Beef_kway_teow | country | "Singapore and Indonesia"</mtriple>
+        <mtriple>Singapore | language | Standard_Chinese</mtriple>
+        <mtriple>Singapore | leader | Halimah_Yacob</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef kway teow is a dish commonly found in Indonesia. The same dish is found in Singapore, where Halimah Yacob is a leader and Standard Chinese is the language spoken.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow is found in Indonesia and Singapore. Halimah Yacob is a leader of Standard Chinese speaking Singapore.</lex>
+    </entry>
+    <entry category="Food" eid="Id209" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | Singapore</otriple>
+        <otriple>Beef_kway_teow | mainIngredient | "Kway teow , beef tenderloin, gula Melaka ,sliced, dried black beans, garlic, dark soy sauce, lengkuas , oyster sauce, soya sauce, chilli and sesame oil"@en</otriple>
+        <otriple>Beef_kway_teow | ingredient | Oyster_sauce</otriple>
+        <otriple>Beef_kway_teow | country | "Singapore and Indonesia"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | region | Singapore</mtriple>
+        <mtriple>Beef_kway_teow | mainIngredient | "Kway teow, beef tender loin, gula Melaka, sliced, dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil"</mtriple>
+        <mtriple>Beef_kway_teow | ingredient | Oyster_sauce</mtriple>
+        <mtriple>Beef_kway_teow | country | "Singapore and Indonesia"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef Kway Teow originates from Singapore and is also made in Indonesia. Its main ingredients include kway teow, beef tender loin, gula Melaka, sliced dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow is a dish commonly found in Singapore and Indonesia and is made from kway teow, beef tender loin, gula Melaka, sliced, dried black beans, garlic, dark soy sauce, lengkuas, oyster sauce, soya sauce, chilli and sesame oil.</lex>
+    </entry>
+    <entry category="Food" eid="Id213" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Beef_kway_teow | region | Singapore</otriple>
+        <otriple>Singapore | language | English_language</otriple>
+        <otriple>Beef_kway_teow | country | Indonesia</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Beef_kway_teow | region | Singapore</mtriple>
+        <mtriple>Singapore | language | English_language</mtriple>
+        <mtriple>Beef_kway_teow | country | Indonesia</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The English language is spoken in Singapore, which is where Tony Tan is the leader. It is also where the dish Beef kway teow (which is also popular in Indonesia) comes from.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow is a popular food of Indonesia and Singapore, the latter where Tony Tan is the leader and English is spoken.</lex>
+      <lex comment="good" lid="Id3">Beef kway teow is found in Indonesia and English speaking Singapore (led by Tony Tan).</lex>
+    </entry>
+    <entry category="Food" eid="Id215" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+        <otriple>Bhajji | alias | "Bhaji, bajji"@en</otriple>
+        <otriple>Bhajji | ingredient | Gram_flour</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+        <mtriple>Bhajji | alternativeName | "Bhaji, bajji"</mtriple>
+        <mtriple>Bhajji | ingredient | Gram_flour</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gram flour is an ingredient of Bhajji, sometimes known as Bhaji or bajji. Bhajji are found in the Karnataka region of India.</lex>
+      <lex comment="good" lid="Id2">Bhajji come from India and are found in the region of Karnataka. They have the alternative names of bhaji or bajji and contain gram flour.</lex>
+    </entry>
+    <entry category="Food" eid="Id217" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+        <otriple>Bhajji | mainIngredient | "Gram flour, vegetables"@en</otriple>
+        <otriple>Bhajji | ingredient | Gram_flour</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+        <otriple>Bhajji | ingredient | Gram_flour</otriple>
+        <otriple>Bhajji | ingredientName | "Gram flour,vegetables"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+        <mtriple>Bhajji | mainIngredient | "Gram flour, vegetables"</mtriple>
+        <mtriple>Bhajji | ingredient | Gram_flour</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bhajji originates from the region of Karnataka in India. Bhajji is made from Gram flour and vegetables.</lex>
+      <lex comment="good" lid="Id2">Bhajji originates from the Karnataka region of India. The main ingredients are gram flour and vegetables.</lex>
+      <lex comment="good" lid="Id3">Bhajji originates from the Karnataka region in India. Its main ingredients are gram flour and vegetables.</lex>
+    </entry>
+    <entry category="Food" eid="Id219" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | currency | Indian_rupee</otriple>
+        <otriple>India | leaderName | T._S._Thakur</otriple>
+        <otriple>India | leader | Narendra_Modi</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | currency | Indian_rupee</otriple>
+        <otriple>India | leader | T._S._Thakur</otriple>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>India | currency | Indian_rupee</mtriple>
+        <mtriple>India | leader | T._S._Thakur</mtriple>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bhajji comes from the country India, where two of the leaders are T.S. Thakur and Narendra Modi. It is also where the Indian rupee is the currency.</lex>
+      <lex comment="good" lid="Id2">Bhajji comes from the country India, where the currency is the rupee. The leader of India is either T. S. Thakur and/or Narendra Modi.</lex>
+      <lex comment="good" lid="Id3">Bhajji comes from the country India, where the currency is the rupee and the leader is either T. S. Thakur and/or Narendra Modi.</lex>
+    </entry>
+    <entry category="Food" eid="Id222" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | leader | Narendra_Modi</otriple>
+        <otriple>India | leaderName | Sumitra_Mahajan</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Bhajji | country | India</otriple>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+        <otriple>India | leader | Sumitra_Mahajan</otriple>
+        <otriple>Bhajji | region | Karnataka</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bhajji | country | India</mtriple>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+        <mtriple>India | leader | Sumitra_Mahajan</mtriple>
+        <mtriple>Bhajji | region | Karnataka</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bhajji come from the Karnataka region of India. Narendra Modi is the name of the leader of India, another leader is Sumitra Mahajan.</lex>
+      <lex comment="good" lid="Id2">Bhajji originates from the Karnataka region of India. The country's leaders are Narendra Modi and Sumitra Mahajan.</lex>
+      <lex comment="good" lid="Id3">Bhajji originate from the Karnataka region in India. The country's leaders are Narendra Modi and Sumitra Mahajan.</lex>
+    </entry>
+    <entry category="Food" eid="Id226" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Binignit | course | Dessert</otriple>
+        <otriple>Dessert | hasVariant | Cookie</otriple>
+        <otriple>Binignit | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Igorot_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | course | Dessert</mtriple>
+        <mtriple>Dessert | dishVariation | Cookie</mtriple>
+        <mtriple>Binignit | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Igorot_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A cookie is a dessert and so is binignit, a dish from the Philippines, where Igorot people are part of one of the ethnic groups.</lex>
+      <lex comment="good" lid="Id2">The Igorot people are an ethnic group in the Philippines where binignit can be found. The dish is a dessert, as is cookies.</lex>
+    </entry>
+    <entry category="Food" eid="Id228" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Binignit | ingredient | Sweet_potato</otriple>
+        <otriple>Binignit | course | Dessert</otriple>
+        <otriple>Dessert | hasVariant | Cookie</otriple>
+        <otriple>Sweet_potato | order | Solanales</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | ingredient | Sweet_potato</mtriple>
+        <mtriple>Binignit | course | Dessert</mtriple>
+        <mtriple>Dessert | dishVariation | Cookie</mtriple>
+        <mtriple>Sweet_potato | order | Solanales</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cookies and binignit are types of dessert. One of the ingredients in binignit is sweet potato which belongs to the order Solanales.</lex>
+    </entry>
+    <entry category="Food" eid="Id231" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Binignit | ingredient | Sweet_potato</otriple>
+        <otriple>Binignit | region | Visayas</otriple>
+        <otriple>Binignit | mainIngredient | Sago</otriple>
+        <otriple>Binignit | country | Philippines</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | ingredient | Sweet_potato</mtriple>
+        <mtriple>Binignit | region | Visayas</mtriple>
+        <mtriple>Binignit | mainIngredient | Sago</mtriple>
+        <mtriple>Binignit | country | Philippines</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Binignit is a dish from the region of Visayas, Philippines. It includes sago and sweet potatoes.</lex>
+      <lex comment="good" lid="Id2">Binignit includes the ingredients sweet potato and sago. The dish originates from the Visayas region of the Philippines.</lex>
+    </entry>
+    <entry category="Food" eid="Id236" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Binignit | ingredient | Sweet_potato</otriple>
+        <otriple>Sweet_potato | division | Flowering_plant</otriple>
+        <otriple>Binignit | mainIngredient | Taro</otriple>
+        <otriple>Sweet_potato | order | Solanales</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | ingredient | Sweet_potato</mtriple>
+        <mtriple>Sweet_potato | division | Flowering_plant</mtriple>
+        <mtriple>Binignit | mainIngredient | Taro</mtriple>
+        <mtriple>Sweet_potato | order | Solanales</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sweet potato (belonging to flowering plants and of the Solanales order) and Taro are ingredients in Binignit.</lex>
+      <lex comment="good" lid="Id2">One of the main ingredients of Binignit is Taro. Another ingredient is sweet potato, a flowering plant which belongs to the Solanales order of plants.</lex>
+      <lex comment="good" lid="Id3">Sweet potatoes are flowering plants of the order Solanales. They are an found in binignit which also includes taro among its ingredients.</lex>
+    </entry>
+    <entry category="Food" eid="Id239" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Binignit | mainIngredient | Sweet_potato</otriple>
+        <otriple>Sweet_potato | unrankedDivisio | Flowering_plant</otriple>
+        <otriple>Binignit | ingredient | Banana</otriple>
+        <otriple>Sweet_potato | order | Solanales</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Binignit | mainIngredient | Sweet_potato</otriple>
+        <otriple>Sweet_potato | division | Flowering_plant</otriple>
+        <otriple>Binignit | ingredient | Banana</otriple>
+        <otriple>Sweet_potato | order | Solanales</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | mainIngredient | Sweet_potato</mtriple>
+        <mtriple>Sweet_potato | division | Flowering_plant</mtriple>
+        <mtriple>Binignit | ingredient | Banana</mtriple>
+        <mtriple>Sweet_potato | order | Solanales</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sweet potato are part of the order of Solanales and is a flowering plant. Binignit's ingredients are sweet potato and banana.</lex>
+      <lex comment="good" lid="Id2">The main ingredients of binignit are sweet potatoes and bananas. Sweet potato belongs to the Solanales order of flowering plants.</lex>
+      <lex comment="good" lid="Id3">One of the main ingredients of Binignit, along with Banana, is the sweet potato which belongs to the group of flowering plants (Solanales).</lex>
+    </entry>
+    <entry category="Food" eid="Id246" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Binignit | region | Visayas</otriple>
+        <otriple>Binignit | mainIngredient | Taro</otriple>
+        <otriple>Binignit | country | Philippines</otriple>
+        <otriple>Binignit | ingredient | Sago</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Binignit | region | Visayas</mtriple>
+        <mtriple>Binignit | mainIngredient | Taro</mtriple>
+        <mtriple>Binignit | country | Philippines</mtriple>
+        <mtriple>Binignit | ingredient | Sago</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Binignit is a dish from the region of Visayas, the Philippines. Taro and Sago are main ingredients.</lex>
+      <lex comment="good" lid="Id2">Binignit is a dish from Visayas, the Philippines. One of the main ingredients is Taro, it also contains sago.</lex>
+      <lex comment="good" lid="Id3">Binignit contains sago but has taro as the main ingredient. It comes from the Visayas region of the Philippines.</lex>
+    </entry>
+    <entry category="Food" eid="Id247" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+        <otriple>Bionico | region | Jalisco</otriple>
+        <otriple>Bionico | ingredient | Granola</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+        <mtriple>Bionico | region | Jalisco</mtriple>
+        <mtriple>Bionico | ingredient | Granola</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Using one of the required ingredients, granola, Bionico is a dish served for dessert and is found in the region of Jalisco, in Mexico.</lex>
+      <lex comment="good" lid="Id2">Bionico, a dessert found in the Jalisco region of Mexico, has granola in it.</lex>
+      <lex comment="good" lid="Id3">The granola-based dessert Bionico is a food found in Jalisco, Mexico.</lex>
+    </entry>
+    <entry category="Food" eid="Id249" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"@en</otriple>
+        <otriple>Bionico | region | Guadalajara</otriple>
+        <otriple>Bionico | ingredient | Granola</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"</mtriple>
+        <mtriple>Bionico | region | Guadalajara</mtriple>
+        <mtriple>Bionico | ingredient | Granola</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico is from the Guadalajara region and is found in Mexico, it has chopped fruits, sour cream, condensed milk, granola, shredded coconut and raisins as ingredients.</lex>
+      <lex comment="good" lid="Id2">Bionico is a food originates from Guadalajara, Mexico. The dish contains chopped fruits, sour cream, condensed milk, granola, shredded coconut and raisins.</lex>
+    </entry>
+    <entry category="Food" eid="Id252" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"@en</otriple>
+        <otriple>Bionico | region | Jalisco</otriple>
+        <otriple>Bionico | ingredient | Sour_cream</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Bionico | mainIngredient | "Chopped Fruits, Sour Cream, Condensed Milk, Granola, Shredded Coconut, Raisins"</mtriple>
+        <mtriple>Bionico | region | Jalisco</mtriple>
+        <mtriple>Bionico | ingredient | Sour_cream</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico is a food found in the Jalisco region of Mexico;its ingredients contain the following: sour cream, chopped fruits, condensed milk, granola, raisins and shredded coconut.</lex>
+      <lex comment="good" lid="Id2">Bionico comes from the Jalisco region of Mexico. The main ingredients of the food are: chopped Fruits, sour cream, condensed milk, granola, shredded coconut and raisins.</lex>
+      <lex comment="good" lid="Id3">Bionico is found in the region of Jalisco, Mexico and consists of sour cream, chopped fruits, condensed milk, granola, raisins and shredded coconut.</lex>
+    </entry>
+    <entry category="Food" eid="Id258" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | leader | Silvano_Aureoles_Conejo</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+        <otriple>Dessert | hasVariant | Cookie</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | leader | Silvano_Aureoles_Conejo</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+        <mtriple>Dessert | dishVariation | Cookie</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bionico and cookies are desserts. Bionico originates from Mexico, where the leader is Silvano Aureoles Conejo.</lex>
+      <lex comment="good" lid="Id2">Bionico is a dessert found in Mexico, the leader is Silvano Aureoles Conejo and cookies are also a dessert.</lex>
+      <lex comment="good" lid="Id3">Cookies and bionico are both types of dessert. The latter dish is found in Mexico where Silvano Aureoles Conejo is the leader.</lex>
+    </entry>
+    <entry category="Food" eid="Id262" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Bionico | country | Mexico</otriple>
+        <otriple>Mexico | leader | Silvano_Aureoles_Conejo</otriple>
+        <otriple>Dessert | hasVariant | Ice_cream</otriple>
+        <otriple>Bionico | course | Dessert</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bionico | country | Mexico</mtriple>
+        <mtriple>Mexico | leader | Silvano_Aureoles_Conejo</mtriple>
+        <mtriple>Dessert | dishVariation | Ice_cream</mtriple>
+        <mtriple>Bionico | course | Dessert</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Silvano Aureoles Conejo is the leader in Mexico where the food Bionico is found. It is a dish which, like ice cream, is served as a dessert.</lex>
+      <lex comment="good" lid="Id2">Bionico, an ice cream dessert, is a food found in Mexico whose leader is Silvano Aureoles Conejo.</lex>
+      <lex comment="good" lid="Id3">Bionico is a dessert, as is ice cream. It comes from Mexico and the leader is Silvano Aureoles Conejo.</lex>
+    </entry>
+    <entry category="Food" eid="Id267" shape="(X (X (X) (X (X))))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Derbyshire_Dales | leaderName | Patrick_McLoughlin</otriple>
+        <otriple>Bakewell_pudding | hasVariant | Bakewell_tart</otriple>
+        <otriple>Bakewell_tart | region | Derbyshire_Dales</otriple>
+        <otriple>Bakewell_tart | ingredient | Shortcrust_pastry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Derbyshire_Dales | leader | Patrick_McLoughlin</mtriple>
+        <mtriple>Bakewell_pudding | dishVariation | Bakewell_tart</mtriple>
+        <mtriple>Bakewell_tart | region | Derbyshire_Dales</mtriple>
+        <mtriple>Bakewell_tart | ingredient | Shortcrust_pastry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakewell Tart (or Bakewell Pudding) is a dish that comes from the Derbyshire Dales region. It includes shortcrust pastry. Patrick McLoughlin is the leader of Derbyshire Dales.</lex>
+      <lex comment="good" lid="Id2">Bakewell tart is a dish that comes from the Derbyshire Dales region, it includes shortcrust pastry and is a variant of the Bakewell pudding. Patrick McLoughlin is the leader of Derbyshire Dales.</lex>
+      <lex comment="good" lid="Id3">Bakewell Tart (or pudding) is a dish that comes from the Derbyshire Dales region where Patrick McLoughlin is a leader. Shortcrust pastry is a key ingredient of the dish.</lex>
+    </entry>
+    <entry category="Food" eid="Id271" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Indonesia | capital | Jakarta</otriple>
+        <otriple>Indonesia | leaderName | Jusuf_Kalla</otriple>
+        <otriple>Bakso | region | Indonesia</otriple>
+        <otriple>Bakso | country | Chinese_cuisine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Indonesia | capital | Jakarta</mtriple>
+        <mtriple>Indonesia | leader | Jusuf_Kalla</mtriple>
+        <mtriple>Bakso | region | Indonesia</mtriple>
+        <mtriple>Bakso | country | Chinese_cuisine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bakso is a Chinese dish found in Indonesia, the leader of which is Jusuf Kalla. Jakarta is the capital of Indonesia.</lex>
+      <lex comment="good" lid="Id2">Bakso is from the Chinese cuisine and is found in Indonesia where the capital city is Jakarta and Jusuf Kalla is a leader.</lex>
+    </entry>
+    <entry category="Food" eid="Id276" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Italy | capital | Rome</otriple>
+        <otriple>Italy | leader | Matteo_Renzi</otriple>
+        <otriple>Amatriciana_sauce | country | Italy</otriple>
+        <otriple>Italy | language | Italian_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | capital | Rome</mtriple>
+        <mtriple>Italy | leader | Matteo_Renzi</mtriple>
+        <mtriple>Amatriciana_sauce | country | Italy</mtriple>
+        <mtriple>Italy | language | Italian_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rome is the capital of Italy, whose leader is Matteo Renzi. Italian is spoken in Italy. Amatriciana sauce is a traditional Italian sauce.</lex>
+      <lex comment="good" lid="Id2">Italy's capital is Rome and the spoken language is Italian. Amatriciana sauce comes from Italy and one of its leaders is Matteo Renzi.</lex>
+      <lex comment="good" lid="Id3">Amatriciana sauce hails from Italian speaking Italy; where the capital is Rome and is led by Matteo Renzi.</lex>
+    </entry>
+    <entry category="Food" eid="Id280" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Java | ethnicGroup | Baduy</otriple>
+        <otriple>Ayam_penyet | region | Singapore</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Java | ethnicGroup | Baduy</mtriple>
+        <mtriple>Ayam_penyet | region | Singapore</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet is originates from Singapore and Tony Tan is the country's leader. It can also be found in Java where Baduy people are one of the ethnic groups.</lex>
+      <lex comment="good" lid="Id2">Baduy is an ethnic group of Java, where the dish ayam penyet can be found. This dish is from the Singapore region, where Tony Tan is a leader.</lex>
+      <lex comment="good" lid="Id3">Ayam penyet is a dish from Java, where the Baduy are an ethnic group. The dish comes from Singapore where Tony Tan is the leader.</lex>
+    </entry>
+    <entry category="Food" eid="Id283" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Java | ethnicGroup | Banyumasan_people</otriple>
+        <otriple>Ayam_penyet | region | Singapore</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+        <otriple>Ayam_penyet | country | Java</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Java | ethnicGroup | Banyumasan_people</mtriple>
+        <mtriple>Ayam_penyet | region | Singapore</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+        <mtriple>Ayam_penyet | country | Java</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ayam penyet is a dish from Java and Singapore. The leader of the latter is Tony Tan and the Banyumasan people are an ethnic group from Java.</lex>
+      <lex comment="good" lid="Id2">Ayam penyet is a dish from Singapore and Java. Banyumasan people is one of the ethnic groups in Java and Tony Tan is a leader in Singapore.</lex>
+      <lex comment="good" lid="Id3">The Banyumasan people are an ethnic group in Java, where the dish ayam penyet is found. The dish originates in Singapore, where Tony Tan is the leader.</lex>
+    </entry>
+    <entry category="Food" eid="Id290" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroups | Ilocano_people</otriple>
+        <otriple>Philippines | language | Arabic</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Chinese_Filipino</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | ethnicGroup | Ilocano_people</mtriple>
+        <mtriple>Philippines | language | Arabic</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Chinese_Filipino</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Batchoy is eaten in the Philippines where some people speak Arabic and ethnic groups include the Ilocano and Chinese Filipino people.</lex>
+      <lex comment="good" lid="Id2">Batchoy is eaten in the Philippines. The country include the Ilocano people, Chinese Filipino and Arabic is spoken there.</lex>
+      <lex comment="good" lid="Id3">Batchoy is found in Arabic speaking Philippines, home to the Ilocano and Chinese Filipino people.</lex>
+    </entry>
+    <entry category="Food" eid="Id295" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroups | Ilocano_people</otriple>
+        <otriple>Philippines | language | Philippine_Spanish</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Igorot_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | ethnicGroup | Ilocano_people</mtriple>
+        <mtriple>Philippines | language | Philippine_Spanish</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Igorot_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ilocano people and the Igorot people are ethnic groups from the Philippines, where the language spoken is Philippine Spanish and batchoy is a traditional dish.</lex>
+      <lex comment="good" lid="Id2">Batchoy comes from the Philippines where the Igorot and Ilocano peoples are ethnic groups and the spoken language is Philippine Spanish.</lex>
+    </entry>
+    <entry category="Food" eid="Id296" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Philippines | ethnicGroups | Ilocano_people</otriple>
+        <otriple>Philippines | language | Philippine_Spanish</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroup | Moro_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | ethnicGroup | Ilocano_people</mtriple>
+        <mtriple>Philippines | language | Philippine_Spanish</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Moro_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The language spoken in the Philippines is Philippine Spanish and batchoy is eaten there. Ethnic groups include the Ilocano people and the Moro people.</lex>
+      <lex comment="good" lid="Id2">Batchoy is eaten in the Philippines where Phillippine Spanish is spoken and ethnic groups include the Ilocano and Moro.</lex>
+      <lex comment="good" lid="Id3">The Moro and the Ilocano people are ethnic groups within the Philippines where batchoy is eaten and the language used is Philippine Spanish.</lex>
+    </entry>
+    <entry category="Food" eid="Id299" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Philippines | language | Arabic</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroups | Igorot_people</otriple>
+        <otriple>Philippines | ethnicGroup | Ilocano_people</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | language | Arabic</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Igorot_people</mtriple>
+        <mtriple>Philippines | ethnicGroup | Ilocano_people</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Igorot and Ilocano people are both ethnic groups in the Philippines. Batchoy is eaten there. In addition Arabic is one of the languages spoken in the country.</lex>
+      <lex comment="good" lid="Id2">The Ilocano and Igorot people are ethnic groups in the Philippines where Arabic is one of the languages spoken. The country is the origin of the dish Batchoy.</lex>
+      <lex comment="good" lid="Id3">The Ilocano and Igorot people are ethnic groups in the Philippines. The country uses the Arabic language and is where batchoy is eaten.</lex>
+    </entry>
+    <entry category="Food" eid="Id303" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Philippines | language | Philippine_English</otriple>
+        <otriple>Binignit | course | Dessert</otriple>
+        <otriple>Dessert | hasVariant | Cookie</otriple>
+        <otriple>Binignit | country | Philippines</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | language | Philippine_English</mtriple>
+        <mtriple>Binignit | course | Dessert</mtriple>
+        <mtriple>Dessert | dishVariation | Cookie</mtriple>
+        <mtriple>Binignit | country | Philippines</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cookie is a type of dessert, as too is Binignit which comes from the Philippines. Philippine English is the language of the Philippines.</lex>
+      <lex comment="good" lid="Id2">Philippine English is the language spoken in the Philippines, where the dish binignit can be found. It should be served as the dessert course. Other type of dessert is a cookie.</lex>
+      <lex comment="good" lid="Id3">Cookies and binignit are types of dessert. The latter dish can be found in the Philippines where the spoken language is known as Philippine English.</lex>
+    </entry>
+    <entry category="Food" eid="Id304" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Philippines | language | Philippine_Spanish</otriple>
+        <otriple>Batchoy | country | Philippines</otriple>
+        <otriple>Philippines | ethnicGroups | Igorot_people</otriple>
+        <otriple>Philippines | ethnicGroup | Chinese_Filipino</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Philippines | language | Philippine_Spanish</mtriple>
+        <mtriple>Batchoy | country | Philippines</mtriple>
+        <mtriple>Philippines | ethnicGroup | Igorot_people</mtriple>
+        <mtriple>Philippines | ethnicGroup | Chinese_Filipino</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In the Philippines they speak Philippine Spanish, eat Batchoy and are home to the ethnic groups of Igorot people and the Chinese Filipino.</lex>
+      <lex comment="good" lid="Id2">The Igorot people and the Chinese Filipinos are both ethnic groups in the Philippines where the spoken language is Spanish. The country is the origin of the dish known as Batchoy.</lex>
+    </entry>
+    <entry category="Food" eid="Id306" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Singapore | language | English_language</otriple>
+        <otriple>Beef_kway_teow | country | Singapore</otriple>
+        <otriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"@en</otriple>
+        <otriple>Singapore | leaderName | Tony_Tan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Singapore | language | English_language</mtriple>
+        <mtriple>Beef_kway_teow | country | Singapore</mtriple>
+        <mtriple>Beef_kway_teow | region | "Nationwide in Singapore and Indonesia"</mtriple>
+        <mtriple>Singapore | leader | Tony_Tan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Beef kway teow is a popular dish in Singapore where Tony Tan is the leader and English the country's spoken language. The food is available nationwide in Indonesia as well.</lex>
+      <lex comment="good" lid="Id2">Beef kway teow originates from Singapore and popular in Indonesia too. The country's leader is Tony Tan and the spoken language is English there.</lex>
+      <lex comment="good" lid="Id3">Beef kway teow is a dish that is popular nationwide in both Indonesia and Singapore. The leader of Singapore is Tony Tan and the country uses the English language.</lex>
+    </entry>
+    <entry category="Food" eid="Id308" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Spain | language | Spanish_language</otriple>
+        <otriple>Arròs_negre | country | Spain</otriple>
+        <otriple>Spain | demonym | Spaniards</otriple>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | language | Spanish_language</mtriple>
+        <mtriple>Arròs_negre | country | Spain</mtriple>
+        <mtriple>Spain | demonym | Spaniards</mtriple>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arròs negre is from Spain, where Spanish is spoken. The leader of the Spaniards is Felipe VI.</lex>
+      <lex comment="good" lid="Id2">Arròs negre is a traditional dish from Spain, country of Spaniards and the Spanish language. The leader is Felipe VI.</lex>
+    </entry>
+    <entry category="Food" eid="Id311" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+        <otriple>Spain | currency | Euro</otriple>
+        <otriple>Ajoblanco | country | Spain</otriple>
+        <otriple>Spain | ethnicGroup | Spaniards</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+        <mtriple>Spain | currency | Euro</mtriple>
+        <mtriple>Ajoblanco | country | Spain</mtriple>
+        <mtriple>Spain | ethnicGroup | Spaniards</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Felipe VI is the leader of Spain, home of Ajoblanco. Spaniards are an ethnic group from Spain. Spain uses the Euro as its currency.</lex>
+      <lex comment="good" lid="Id2">Ajoblanco originates from the country of Spain (country of Spaniards). It used the Euro as currency and the leader is Felipe VI.</lex>
+      <lex comment="good" lid="Id3">Felipe VI is the leader of Spain, where the euro is the currency and Spaniards are an ethnic group. Spain is also the home of the dish ajoblanco.</lex>
+    </entry>
+    <entry category="Food" eid="Id315" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Tomato | family | Solanaceae</otriple>
+        <otriple>Tomato | genus | Solanum</otriple>
+        <otriple>Amatriciana_sauce | ingredient | Tomato</otriple>
+        <otriple>Tomato | order | Solanales</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Tomato | family | Solanaceae</mtriple>
+        <mtriple>Tomato | genus | Solanum</mtriple>
+        <mtriple>Amatriciana_sauce | ingredient | Tomato</mtriple>
+        <mtriple>Tomato | order | Solanales</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Tomato belongs to the order of Solanales, the genus Solanum and the family of solanaceae. It's an ingredient in Amatriciana sauce.</lex>
+      <lex comment="good" lid="Id2">Tomato is an ingredient in Amatriciana sauce, it comes from the Solanaceae family of plants and belongs to the genus Solanum and the order Solanales.</lex>
+      <lex comment="good" lid="Id3">The tomato belongs to the genus Solanum, is part of the family of Solanaceae and is a member of the order Solanales. It is one of the ingredients of amatriciana sauce.</lex>
+    </entry>
+  </entries>
+</benchmark>

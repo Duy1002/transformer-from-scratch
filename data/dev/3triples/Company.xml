@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Company" eid="Id1" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>AmeriGas | operatingIncome | 3.807E8</otriple>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+        <otriple>AmeriGas | locationCountry | United_States</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AmeriGas | operatingIncome | 3.807E8</otriple>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+        <otriple>AmeriGas | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | operatingIncome | 380700000</mtriple>
+        <mtriple>AmeriGas | industry | Energy_industry</mtriple>
+        <mtriple>AmeriGas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas, a United States company in the energy industry, has an operating income of $380,700,000.</lex>
+      <lex comment="good" lid="Id2">AmeriGas is an energy company working in the United States with an operating income of 380700000.</lex>
+      <lex comment="good" lid="Id3">AmeriGas, a United States company in the energy industry, has earned 380,700,000 in operating income.</lex>
+    </entry>
+    <entry category="Company" eid="Id5" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | parentCompany | GMA_Network_(company)</otriple>
+        <otriple>GMA_Network_(company) | type | Public_company</otriple>
+        <otriple>GMA_New_Media | keyPerson | Felipe_Gozon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | parentCompany | GMA_Network_(company)</mtriple>
+        <mtriple>GMA_Network_(company) | type | Public_company</mtriple>
+        <mtriple>GMA_New_Media | keyPerson | Felipe_Gozon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Felipe Gozon is the key person of GMA New Media which is a subsidiary of GMA Network, a public company.</lex>
+      <lex comment="good" lid="Id2">Felipe Gozon is a key person in GMA New Media whose parent company is GMA Network, a public company.</lex>
+      <lex comment="good" lid="Id3">GMA Network is a public company and also the parent company of GMA New Media where Felipe Gozon is the key person.</lex>
+    </entry>
+    <entry category="Company" eid="Id10" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Trane | location | Ireland</otriple>
+        <otriple>Trane | foundationPlace | La_Crosse,_Wisconsin</otriple>
+        <otriple>Ireland | location | Europe</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | location | Ireland</mtriple>
+        <mtriple>Trane | foundationPlace | La_Crosse,_Wisconsin</mtriple>
+        <mtriple>Ireland | location | Europe</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The company Trane was founded in La Crosse, Wisconsin and is in Ireland in Europe.</lex>
+      <lex comment="good" lid="Id2">Trane was founded in La Crosse, Wisconsin, but is now located in the European nation of Ireland.</lex>
+      <lex comment="good" lid="Id3">Trane, founded in La Crosse, Wisconsin, is located in Europe in the country Ireland.</lex>
+    </entry>
+    </entries>
+</benchmark>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="University" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alba_Iulia | country | Romania</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alba_Iulia | country | Romania</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alba Iulia is located in Romania.</lex>
+      <lex comment="good" lid="Id2">Alba Iulia is in the country of Romania.</lex>
+      <lex comment="good" lid="Id3">Alba Iulia is in Romania.</lex>
+    </entry>
+    <entry category="University" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Romania | patronSaint | Andrew_the_Apostle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Romania | patronSaint | Andrew_the_Apostle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The patron saint of Romania is Andrew the Apostle.</lex>
+      <lex comment="good" lid="Id2">Andrew the Apostle is the patron saint of Romania.</lex>
+    </entry>
+    </entries>
+</benchmark>

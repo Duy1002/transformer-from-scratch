@@ -1,0 +1,1264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Airport" eid="Id2" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Aarhus_Airport | cityServed | "Aarhus, Denmark"@en</otriple>
+        <otriple>Aarhus_Airport | operator | "Aarhus Lufthavn A/S"@en</otriple>
+        <otriple>Aarhus_Airport | elevation | "24.9936"^^xsd:double</otriple>
+        <otriple>Aarhus_Airport | runwayDesignation | "10R/28L"</otriple>
+        <otriple>Aarhus_Airport | runwayLength | "2702.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aarhus_Airport | cityServed | "Aarhus, Denmark"</mtriple>
+        <mtriple>Aarhus_Airport | operatingOrganisation | "Aarhus Lufthavn A/S"</mtriple>
+        <mtriple>Aarhus_Airport | elevationAboveTheSeaLevel | 25.0</mtriple>
+        <mtriple>Aarhus_Airport | runwayName | "10R/28L"</mtriple>
+        <mtriple>Aarhus_Airport | runwayLength | 2702.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aarhus Lufthavn A/S is the operating organisation of Aarhus Airport located at 25 metres above sea level in Aarhus, Denmark. The airport runway, named 10R/28L has a length of 2702.0.</lex>
+      <lex comment="good" lid="Id2">Aarhus Airport is operated by Aarhus Lufthavn A/S and serves the city of Aarhus, Denmark. The airport is situated 25 meters above sea level and its 2702.0 long runway is called 10R/28L.</lex>
+    </entry>
+    <entry category="Airport" eid="Id7" shape="(X (X (X) (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Aarhus_Airport | location | Tirstrup</otriple>
+        <otriple>Tirstrup | country | Denmark</otriple>
+        <otriple>Denmark | leaderName | Lars_Løkke_Rasmussen</otriple>
+        <otriple>Tirstrup | subdivisionName | Central_Denmark_Region</otriple>
+        <otriple>Denmark | language | Danish_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aarhus_Airport | location | Tirstrup</otriple>
+        <otriple>Tirstrup | country | Denmark</otriple>
+        <otriple>Denmark | leader | Lars_Løkke_Rasmussen</otriple>
+        <otriple>Tirstrup | subdivisionName | Central_Denmark_Region</otriple>
+        <otriple>Denmark | language | Danish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aarhus_Airport | location | Tirstrup</mtriple>
+        <mtriple>Tirstrup | country | Denmark</mtriple>
+        <mtriple>Denmark | leader | Lars_Løkke_Rasmussen</mtriple>
+        <mtriple>Tirstrup | isPartOf | Central_Denmark_Region</mtriple>
+        <mtriple>Denmark | language | Danish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aarhus Airport is located in Tirstrup in the Central Region of Denmark. Lars Løkke Rasmussen is the leader of Denmark and Danish is the local language.</lex>
+    </entry>
+    <entry category="Airport" eid="Id14" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Aarhus_Airport | runwayLength | "2777.0"^^xsd:double</otriple>
+        <otriple>Aarhus_Airport | cityServed | "Aarhus, Denmark"@en</otriple>
+        <otriple>Aarhus_Airport | operator | "Aarhus Lufthavn A/S"@en</otriple>
+        <otriple>Aarhus_Airport | elevation | "25.0"^^xsd:double</otriple>
+        <otriple>Aarhus_Airport | runwayDesignation | "10L/28R"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aarhus_Airport | runwayLength | "2777.0"^^xsd:double</otriple>
+        <otriple>Aarhus_Airport | cityServed | "Aarhus, Denmark"@en</otriple>
+        <otriple>Aarhus_Airport | operator | "Aarhus Lufthavn A/S"@en</otriple>
+        <otriple>Aarhus_Airport | elevation | "24.9936"^^xsd:double</otriple>
+        <otriple>Aarhus_Airport | runwayDesignation | "10L/28R"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aarhus_Airport | runwayLength | 2777.0</mtriple>
+        <mtriple>Aarhus_Airport | cityServed | "Aarhus, Denmark"</mtriple>
+        <mtriple>Aarhus_Airport | operatingOrganisation | "Aarhus Lufthavn A/S"</mtriple>
+        <mtriple>Aarhus_Airport | elevationAboveTheSeaLevel | 25.0</mtriple>
+        <mtriple>Aarhus_Airport | runwayName | "10L/28R"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aarhus Airport in Denmark has a runway named 10L/28R which is 2777.0 metres long. The airport, which lies 25 metres above sea level, is operated by Aarhus Lufthavn A/S.</lex>
+      <lex comment="good" lid="Id2">Aarhus Airport is located in Aarhus, Denmark and is operated by Aarhus Lufthavn A/S. The airport lies 25 metres above sea level and has a runway named 10L/28R which is 2777 metres long.</lex>
+      <lex comment="good" lid="Id3">Aarhus airport services the city of Aarhus, Denmark and operated by Aarhus Lufthavn A/S. The airport is 25 meters above sea level and the 10L/28R runway is 2777.0 in length.</lex>
+    </entry>
+    <entry category="Airport" eid="Id16" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</otriple>
+        <otriple>Abilene,_Texas | isPartOf | Texas</otriple>
+        <otriple>Abilene_Regional_Airport | runwayLength | "1121.0"^^xsd:double</otriple>
+        <otriple>Abilene,_Texas | country | United_States</otriple>
+        <otriple>Abilene,_Texas | subdivisionName | Jones_County,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</mtriple>
+        <mtriple>Abilene,_Texas | isPartOf | Texas</mtriple>
+        <mtriple>Abilene_Regional_Airport | runwayLength | 1121.0</mtriple>
+        <mtriple>Abilene,_Texas | country | United_States</mtriple>
+        <mtriple>Abilene,_Texas | isPartOf | Jones_County,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">With a runway length of 1121.0 Abilene Regional Airport serves the city of Abilene in Texas. Abilene, Texas is part of Jones County, Texas in the United States.</lex>
+      <lex comment="good" lid="Id2">Abilene, Jones county, Texas in the U.S. is served by the Abilene regional airport. The runway is 1121m long.</lex>
+      <lex comment="good" lid="Id3">Abilene Regional airport has a runway length of 1121.0 and serves the city of Abilene, Jones County, Texas, United States.</lex>
+    </entry>
+    <entry category="Airport" eid="Id19" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</otriple>
+        <otriple>Abilene,_Texas | isPartOf | Texas</otriple>
+        <otriple>Abilene_Regional_Airport | runwayLength | "2195.17"^^xsd:double</otriple>
+        <otriple>Abilene,_Texas | subdivisionName | Taylor_County,_Texas</otriple>
+        <otriple>Abilene,_Texas | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</mtriple>
+        <mtriple>Abilene,_Texas | isPartOf | Texas</mtriple>
+        <mtriple>Abilene_Regional_Airport | runwayLength | 2195.0</mtriple>
+        <mtriple>Abilene,_Texas | isPartOf | Taylor_County,_Texas</mtriple>
+        <mtriple>Abilene,_Texas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abilene regional airport serves Abilene, Taylor County, Texas in the United States and has a runway length of 2195.0.</lex>
+      <lex comment="good" lid="Id2">The U.S.A.'s Abilene Regional Airport, which is part of Taylor County in Texas, serves the city of Abilene. The runway at the airport is 2,195 long.</lex>
+      <lex comment="good" lid="Id3">Abilene Regional Airport serves the city of Abilene in Texas which is part of the U.S.A. and is included in Taylor County. The airport's runway length is 2,195.</lex>
+    </entry>
+    <entry category="Airport" eid="Id23" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</otriple>
+        <otriple>Abilene_Regional_Airport | runwayLength | "2195.0"^^xsd:double</otriple>
+        <otriple>Abilene_Regional_Airport | elevation | "545.897"^^xsd:double</otriple>
+        <otriple>Abilene_Regional_Airport | icaoLocationIdentifier | "KABI"</otriple>
+        <otriple>Abilene_Regional_Airport | runwayDesignation | "17L/35R"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</otriple>
+        <otriple>Abilene_Regional_Airport | runwayLength | "2195.17"^^xsd:double</otriple>
+        <otriple>Abilene_Regional_Airport | elevation | "545.897"^^xsd:double</otriple>
+        <otriple>Abilene_Regional_Airport | icaoLocationIdentifier | "KABI"</otriple>
+        <otriple>Abilene_Regional_Airport | runwayDesignation | "17L/35R"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abilene_Regional_Airport | cityServed | Abilene,_Texas</mtriple>
+        <mtriple>Abilene_Regional_Airport | runwayLength | 2195.0</mtriple>
+        <mtriple>Abilene_Regional_Airport | elevationAboveTheSeaLevel | 546</mtriple>
+        <mtriple>Abilene_Regional_Airport | icaoLocationIdentifier | "KABI"</mtriple>
+        <mtriple>Abilene_Regional_Airport | runwayName | "17L/35R"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The city of Abilene, in Texas, is served by Abilene Regional Airport. The airport is 546 metres above sea level and has the runway length of 2,195. It also has the runway name 17L/35R and the ICAO Location Identifier is KABI.</lex>
+      <lex comment="good" lid="Id2">Abilene Regional airport is located 546 metres above sea level and serves Abilene in Texas. It has the ICAO location identifier of KABI. the runway length is 2195 and has the name 17L/35R.</lex>
+      <lex comment="good" lid="Id3">Abilene, Texas is served by the Abilene regional airport, which is located 546 meters above sea level. The airport's ICAO Location Identifier is KABI. Abilene airport's runway - 17L/35R - measures a length of 2195.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id26" shape="(X (X) (X (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Paracuellos_de_Jarama</otriple>
+        <otriple>Madrid | isPartOf | Community_of_Madrid</otriple>
+        <otriple>ENAIRE | locationCity | Madrid</otriple>
+        <otriple>Madrid | country | Spain</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | operator | ENAIRE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Paracuellos_de_Jarama</mtriple>
+        <mtriple>Madrid | isPartOf | Community_of_Madrid</mtriple>
+        <mtriple>ENAIRE | city | Madrid</mtriple>
+        <mtriple>Madrid | country | Spain</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | operatingOrganisation | ENAIRE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">ENAIRE, in the city of Madrid, part of the community of Madrid in Spain, is the operator of Adolfo Suarez Madrid-Barajas airport in Paracuellos de Jarama.</lex>
+      <lex comment="good" lid="Id2">The Adolfo Suárez Madrid–Barajas Airport in Paracuellos de Jarama is operated by ENAIRE and is found in Madrid, Spain.</lex>
+      <lex comment="good" lid="Id3">Adolfo Suárez Madrid–Barajas Airport can be found in Paracuellos de Jarama. The airport is operated by ENAIRE, who are located in Madrid, Spain. Madrid is part of the Community of Madrid.</lex>
+    </entry>
+    <entry category="Airport" eid="Id28" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Paracuellos_de_Jarama</otriple>
+        <otriple>Paracuellos_de_Jarama | country | Spain</otriple>
+        <otriple>Paracuellos_de_Jarama | isPartOf | Community_of_Madrid</otriple>
+        <otriple>ENAIRE | locationCity | Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | operator | ENAIRE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Paracuellos_de_Jarama</mtriple>
+        <mtriple>Paracuellos_de_Jarama | country | Spain</mtriple>
+        <mtriple>Paracuellos_de_Jarama | isPartOf | Community_of_Madrid</mtriple>
+        <mtriple>ENAIRE | city | Madrid</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | operatingOrganisation | ENAIRE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suarez Madrid-Barajas Airport is operated by ENAIRE from the city of Madrid and is located in Paracuellos de Jarama, part of the community of Madrid in Spain.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suárez Madrid–Barajas Airport can be found in Paracuellos de Jarama which is part of the Madrid Community in Spain. The airport is operated by ENAIRE which is located in Madrid.</lex>
+    </entry>
+    <entry category="Airport" eid="Id34" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayDesignation | "18L/36R"</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | "3499.71"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | elevation | "610.0"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | operator | ENAIRE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayName | "18L/36R"</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | 3500.0</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Madrid</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | elevationAboveTheSeaLevel | 610.0</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | operatingOrganisation | ENAIRE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suárez Madrid–Barajas Airport is elevated 610 metres above sea level in Madrid and is operated by ENAIRE. The runway, which is 3500 in length, is named 18L/36R.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suarez Madrid-Barajas Airport is located in Madrid, and is 610 metres above sea level. It has a runway named 18L/36R, stretching to 3500 in length. ENAIRE is the airport's operation organisation.</lex>
+    </entry>
+    <entry category="Airport" eid="Id36" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | cityServed | Curitiba</otriple>
+        <otriple>Curitiba | country | Brazil</otriple>
+        <otriple>Curitiba | subdivisionName | Paraná_(state)</otriple>
+        <otriple>Curitiba | leaderName | Democratic_Labour_Party_(Brazil)</otriple>
+        <otriple>Curitiba | isPartOf | South_Region,_Brazil</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | cityServed | Curitiba</otriple>
+        <otriple>Curitiba | country | Brazil</otriple>
+        <otriple>Curitiba | isPartOf | Paraná_(state)</otriple>
+        <otriple>Curitiba | leaderName | Democratic_Labour_Party_(Brazil)</otriple>
+        <otriple>Curitiba | subdivisionName | South_Region,_Brazil</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Afonso_Pena_International_Airport | cityServed | Curitiba</mtriple>
+        <mtriple>Curitiba | country | Brazil</mtriple>
+        <mtriple>Curitiba | isPartOf | Paraná_(state)</mtriple>
+        <mtriple>Curitiba | leader | Democratic_Labour_Party_(Brazil)</mtriple>
+        <mtriple>Curitiba | isPartOf | South_Region,_Brazil</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Afonso Pena International Airport serves the city of Curitiba in the state of Paraná, Brazil. Curitiba is part of the South Region and is led by the Democratic Labour party.</lex>
+      <lex comment="good" lid="Id2">Afonso Pena International Airport serves the city of Curitiba in Brazil. Curitiba is led by the Democratic Labour Party, is found in the south region and is part of the state of Parana.</lex>
+      <lex comment="good" lid="Id3">Afonso Pena International Airport serves Curitiba in the Parana State which is the South Region of Brazil. Curitiba is led by the Brazilian Democratic Labour Party.</lex>
+    </entry>
+    <entry category="Airport" eid="Id40" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | cityServed | Curitiba</otriple>
+        <otriple>São_José_dos_Pinhais | subdivisionName | Paraná_(state)</otriple>
+        <otriple>Afonso_Pena_International_Airport | operator | Infraero</otriple>
+        <otriple>Curitiba | isPartOf | South_Region,_Brazil</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | cityServed | Curitiba</otriple>
+        <otriple>São_José_dos_Pinhais | isPartOf | Paraná_(state)</otriple>
+        <otriple>Afonso_Pena_International_Airport | operator | Infraero</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</otriple>
+        <otriple>Curitiba | subdivisionName | South_Region,_Brazil</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Afonso_Pena_International_Airport | cityServed | Curitiba</mtriple>
+        <mtriple>São_José_dos_Pinhais | isPartOf | Paraná_(state)</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | operatingOrganisation | Infraero</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</mtriple>
+        <mtriple>Curitiba | isPartOf | South_Region,_Brazil</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Afonso Pena International Airport, located in São José dos Pinhais (part of Parana), is operated by Infraero. the airport serves Curitiba, which is part of the South Region, Brazil.</lex>
+      <lex comment="good" lid="Id2">Afonso Pena International Airport serves the city of Curitiba which is part of the South Region, Brazil. This airport is operated by Infraero and is located in São José dos Pinhais which is part of the state Paraná.</lex>
+      <lex comment="good" lid="Id3">Afonso Pena International Airport, which is operated by Infraero is located in Sao Jose dos Pinhais and serves Curitiba in Parana state. Curitiba is part of the South Region of Brazil.</lex>
+    </entry>
+    <entry category="Airport" eid="Id43" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | elevation | "910.742"^^xsd:double</otriple>
+        <otriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</otriple>
+        <otriple>Afonso_Pena_International_Airport | icaoLocationIdentifier | "SBCT"</otriple>
+        <otriple>Afonso_Pena_International_Airport | runwayDesignation | "15/33"</otriple>
+        <otriple>Afonso_Pena_International_Airport | runwayLength | "1800.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Afonso_Pena_International_Airport | location | "São José dos Pinhais, Brazil"@en</otriple>
+        <otriple>Afonso_Pena_International_Airport | elevation | "910.742"^^xsd:double</otriple>
+        <otriple>Afonso_Pena_International_Airport | icaoLocationIdentifier | "SBCT"</otriple>
+        <otriple>Afonso_Pena_International_Airport | runwayDesignation | "15/33"</otriple>
+        <otriple>Afonso_Pena_International_Airport | runwayLength | "1800.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Afonso_Pena_International_Airport | location | São_José_dos_Pinhais</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | elevationAboveTheSeaLevel | 911.0</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | icaoLocationIdentifier | "SBCT"</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | runwayName | "15/33"</mtriple>
+        <mtriple>Afonso_Pena_International_Airport | runwayLength | 1800.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Afonso Pena International Airport in Sao Jose dos Pinhais is 911 metres above sea level. Its runway is 1,800 metres long, is named 15/33 and SBCT is the name of the airport's ICAO location identifier.</lex>
+      <lex comment="good" lid="Id2">Afonso Pena International Airport is located 911 meters above sea level in Sao Jose dos Pinhais, and has the ICAO location identifier SBCT. The runway, which is 1800.0 in length, is named 15/33.</lex>
+      <lex comment="good" lid="Id3">Afonso Pena International Airport is located in Sao Jose dos Pinhais. Its ICAO ID location is SBCT and the runway name is 15/33. The airport is 911 m above sea level and the runway is 1800 m long.</lex>
+    </entry>
+    <entry category="Airport" eid="Id47" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agra_Airport | elevation | "167.94"^^xsd:double</otriple>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Uttar_Pradesh | subdivisionName | Awadh</otriple>
+        <otriple>Uttar_Pradesh | leaderName | Ram_Naik</otriple>
+        <otriple>Uttar_Pradesh | isPartOf | Bundelkhand</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Uttar_Pradesh | subdivisionName | Awadh</otriple>
+        <otriple>Uttar_Pradesh | leaderName | Ram_Naik</otriple>
+        <otriple>Uttar_Pradesh | isPartOf | Bundelkhand</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | elevationAboveTheSeaLevel | 167.94</mtriple>
+        <mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Awadh</mtriple>
+        <mtriple>Uttar_Pradesh | leader | Ram_Naik</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Bundelkhand</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ram Naik is the leader of Uttar Pradesh, part of Awadh and Bundelkhand, which is the location of Agra airport at 167.94 metres above sea level.</lex>
+      <lex comment="good" lid="Id2">Ram Naik is the leader of Uttar Pradesh which is part of Awadh and Bundelkhand. It is the location of Agra Airport at 167.94 metres above sea level.</lex>
+      <lex comment="good" lid="Id3">Agra Airport is located in Uttar Pradesh, part of Bundelkhand and Awadh. The airport is 167.94 m above sea level. The leader of Uttar Pardesh is Ram Naik.</lex>
+    </entry>
+    <entry category="Airport" eid="Id49" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agra_Airport | location | India</otriple>
+        <otriple>India | leader | Narendra_Modi</otriple>
+        <otriple>India | leaderName | T._S._Thakur</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Indian_Air_Force | aircraftTransport | Boeing_C-17_Globemaster_III</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agra_Airport | location | India</otriple>
+        <otriple>India | leader | T._S._Thakur</otriple>
+        <otriple>India | leaderName | Narendra_Modi</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Indian_Air_Force | aircraftTransport | Boeing_C-17_Globemaster_III</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | location | India</mtriple>
+        <mtriple>India | leader | Narendra_Modi</mtriple>
+        <mtriple>India | leader | T._S._Thakur</mtriple>
+        <mtriple>Agra_Airport | operatingOrganisation | Indian_Air_Force</mtriple>
+        <mtriple>Indian_Air_Force | transportAircraft | Boeing_C-17_Globemaster_III</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agra Airport, operated by the Indian Air Force, is in India. Two of the leaders of which are T. S. Thakur and Narendra Modi. The Indain Air Force uses the Boeing C-17 Globemaster III as their transport aircraft.</lex>
+      <lex comment="good" lid="Id2">In India, there are two prominent leaders, Narendra Modi and T S Thakur. Agra airport is one of India's Airport operated by the Indian Air Force. the Indian Air Force official carrier is the Boeing C-17 Globemaster III.</lex>
+      <lex comment="good" lid="Id3">Agra Airport is in India and operated by the Indian Air Force. One transport aircraft there is the Boeing C-17 Globemaster III. Two leaders in india are Narendra Modi and T.S. Thakur.</lex>
+    </entry>
+    <entry category="Airport" eid="Id51" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Agra_Airport | runwayLength | "1817.83"^^xsd:double</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "(Location of airport in India)"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Agra_Airport | runwayLength | "1818.0"^^xsd:double</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+        <mtriple>Agra_Airport | runwayLength | 1818.0</mtriple>
+        <mtriple>Agra_Airport | operatingOrganisation | Indian_Air_Force</mtriple>
+        <mtriple>Agra_Airport | elevationAboveTheSeaLevel | 167.94</mtriple>
+        <mtriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agra Airport in Uttar Pradesh is operated by the Indian Air Force and has the ICAO location identifier of VIAG. The airport is 167.94 metres above sea level and has a runway 1818 in length.</lex>
+      <lex comment="good" lid="Id2">Agra Airport, in Uttar Pradesh, is operated by the Indian Air Force and lies 167.94 metres above sea level. The runway has a length of 1818.0 and the airport's ICAO location identifier is VIAG.</lex>
+    </entry>
+    <entry category="Airport" eid="Id53" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Uttar_Pradesh | subdivisionName | Awadh</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Indian_Air_Force | aircraftTransport | Boeing_C-17_Globemaster_III</otriple>
+        <otriple>Uttar_Pradesh | isPartOf | Bundelkhand</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Awadh</mtriple>
+        <mtriple>Agra_Airport | operatingOrganisation | Indian_Air_Force</mtriple>
+        <mtriple>Indian_Air_Force | transportAircraft | Boeing_C-17_Globemaster_III</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Bundelkhand</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agra Airport is located in Uttar Pradesh (part of Bundelkhand and Awadh) and operated by the Indian Air Force. The Boeing C-17 Globemaster III is a transport plane found there.</lex>
+      <lex comment="good" lid="Id2">Agra Airport is located in Uttar Pradesh and is run by the Indian Air Force. Uttar Pradesh is part of Awadh and Bundelkhand. The Boeing C-17 Globemaster III is a transport aircraft in that Air Force.</lex>
+      <lex comment="good" lid="Id3">Agra Airport is in Uttar Pradesh, which is part of Awadh and part of Bundelkhand. The airport is operated by the Indian Air Force whose transport aircraft is the Boeing C-17 Globemaster III.</lex>
+    </entry>
+    <entry category="Airport" eid="Id55" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Uttar_Pradesh | subdivisionName | Awadh</otriple>
+        <otriple>Uttar_Pradesh | leaderName | Ram_Naik</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Uttar_Pradesh | isPartOf | Bundelkhand</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Awadh</mtriple>
+        <mtriple>Uttar_Pradesh | leader | Ram_Naik</mtriple>
+        <mtriple>Agra_Airport | operatingOrganisation | Indian_Air_Force</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Bundelkhand</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agra Airport is located in Uttar Pradesh, Awadh, Bundelkhand. The leader of Uttar Pradesh is Ram Naik and the airport is operated by the Indian Air Force.</lex>
+    </entry>
+    <entry category="Airport" eid="Id57" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Agra_Airport | runwayLength | "1817.83"^^xsd:double</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "(Location of airport in India)"</otriple>
+        <otriple>Agra_Airport | location | Agra</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agra_Airport | runwayLength | "1818.0"^^xsd:double</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Agra_Airport | elevation | "167.945"^^xsd:double</otriple>
+        <otriple>Agra_Airport | icaoLocationIdentifier | "(Location of airport in India)"</otriple>
+        <otriple>Agra_Airport | location | Agra</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agra_Airport | runwayLength | 1818.0</mtriple>
+        <mtriple>Agra_Airport | operatingOrganisation | Indian_Air_Force</mtriple>
+        <mtriple>Agra_Airport | elevationAboveTheSeaLevel | 167.94</mtriple>
+        <mtriple>Agra_Airport | icaoLocationIdentifier | "VIAG"</mtriple>
+        <mtriple>Agra_Airport | location | Agra</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Located in Agra, at 167.94 metres above sea level and operated by the Indian Air Force, is Agra Airport. It has a runway with the length of 1818, and has the location identifier, VIAG.</lex>
+      <lex comment="good" lid="Id2">Agra airport is located in Agra and operated by the Indian Air Force. Its ICAO location id is VIAG and is 167.94 m above sea level and its runway is 1818 long.</lex>
+      <lex comment="good" lid="Id3">Agra airport is located in Agra and is operated by the Indian Air Force. It is elevated 167.94 meters above sea level and its runway has a length of 1818. The ICAO Location Identifier of the airport is VIAG.</lex>
+    </entry>
+    <entry category="Airport" eid="Id58" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | operator | United_States_Air_Force</otriple>
+        <otriple>Al_Asad_Airbase | location | Iraq</otriple>
+        <otriple>Al_Asad_Airbase | runwayLength | "3990.0"^^xsd:double</otriple>
+        <otriple>Al_Asad_Airbase | icaoLocationIdentifier | "ORAA"</otriple>
+        <otriple>Al_Asad_Airbase | runwayDesignation | "09L/27R"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | operatingOrganisation | United_States_Air_Force</mtriple>
+        <mtriple>Al_Asad_Airbase | location | Iraq</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayLength | 3990.0</mtriple>
+        <mtriple>Al_Asad_Airbase | icaoLocationIdentifier | "ORAA"</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayName | "09L/27R"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Al Asad Airbase in Iraq is operated by the USAF. The runway name is 09L/27R, is 3,990 long and ORAA is the airbase's ICAO location identifier.</lex>
+      <lex comment="good" lid="Id2">Al Asad Airbase in Iraq is operated by the United States Air Force. The airbase has the ICAO location identifier of ORAA, a runway name of 09L/27R and a runway length of 3990.0.</lex>
+      <lex comment="good" lid="Id3">Al Asad Airbase in Iraq is operated by the United States Air Force and has the ICAO location identifier of ORAA. The airport's runway is named 09L/27R and it has a length of 3,990.</lex>
+    </entry>
+    <entry category="Airport" eid="Id61" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | operator | United_States_Air_Force</otriple>
+        <otriple>Al_Asad_Airbase | location | Iraq</otriple>
+        <otriple>Al_Asad_Airbase | runwayLength | "3992.88"^^xsd:double</otriple>
+        <otriple>Al_Asad_Airbase | icaoLocationIdentifier | "ORAA"</otriple>
+        <otriple>Al_Asad_Airbase | runwayDesignation | "09R/27L"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | operatingOrganisation | United_States_Air_Force</mtriple>
+        <mtriple>Al_Asad_Airbase | location | Iraq</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayLength | 3992.88</mtriple>
+        <mtriple>Al_Asad_Airbase | icaoLocationIdentifier | "ORAA"</mtriple>
+        <mtriple>Al_Asad_Airbase | runwayName | "09R/27L"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States Air Force is the operating organisation for Al Asad airbase which is in Iraq. The airbase has the ICAO Location Identifier, ORAA and has a runway length of 3992.88. The name of the runway at al Asad Airbase is 09R/27L.</lex>
+      <lex comment="good" lid="Id2">The United States Air Force is the operating organisation for Al Asad airbase in Iraq. The ICAO Location Identifier of Al Asad Airbase is ORAA and has a 3,992.88 meters long airway called 09R/27L.</lex>
+      <lex comment="good" lid="Id3">Al Asad Airbase, In Iraq, is operated by the United States Air Force. The airbase's ICAO location identifier is ORAA, the runway name is 09R/27L and the runway length is 3992.88.</lex>
+    </entry>
+    <entry category="Airport" eid="Id66" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | operator | United_States_Air_Force</otriple>
+        <otriple>United_States_Air_Force | aircraftAttack | Lockheed_AC-130</otriple>
+        <otriple>United_States_Air_Force | battle | Korean_War</otriple>
+        <otriple>United_States_Air_Force | aircraftTransport | Lockheed_C-130_Hercules</otriple>
+        <otriple>United_States_Air_Force | battles | Operation_Enduring_Freedom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | operatingOrganisation | United_States_Air_Force</mtriple>
+        <mtriple>United_States_Air_Force | attackAircraft | Lockheed_AC-130</mtriple>
+        <mtriple>United_States_Air_Force | battle | Korean_War</mtriple>
+        <mtriple>United_States_Air_Force | transportAircraft | Lockheed_C-130_Hercules</mtriple>
+        <mtriple>United_States_Air_Force | battle | Operation_Enduring_Freedom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Asad airbase is operated by the United States Air Force which fought in both the Korean War and Operation Enduring Freedom. Two of the plane the U.S.A.F. has are the Lockheed AC-130 (an attack aircraft) and the Lockheed C-130 Hercules (a transport aircraft).</lex>
+      <lex comment="good" lid="Id2">A transport aircraft for the U.S.A.F. is the Lockheed C-130 which is found on aircraft carriers. They also have an attack aircraft Lockheed AC-130. Al Asad airbase is operated by the U.S.A.F. and they were involved in the Korean war and the battle known as Operation Enduring Freedom.</lex>
+      <lex comment="good" lid="Id3">Al Asad Airbase is operated by the United States Air Force. The transport plane the Lockheed C-130 Hercules and the attack aircraft Lockheed AC-130 can be found on USAF aircraft aircraft carriers. The United States Air Force fought battles in the Korean War and took part in Operation Enduring Freedom.</lex>
+    </entry>
+    <entry category="Airport" eid="Id69" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | operator | United_States_Air_Force</otriple>
+        <otriple>United_States_Air_Force | aircraftAttack | Lockheed_AC-130</otriple>
+        <otriple>United_States_Air_Force | aircraftTransport | Boeing_C-17_Globemaster_III</otriple>
+        <otriple>United_States_Air_Force | aircraftFighter | McDonnell_Douglas_F-15_Eagle</otriple>
+        <otriple>United_States_Air_Force | battle | United_States_invasion_of_Panama</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | operatingOrganisation | United_States_Air_Force</mtriple>
+        <mtriple>United_States_Air_Force | attackAircraft | Lockheed_AC-130</mtriple>
+        <mtriple>United_States_Air_Force | transportAircraft | Boeing_C-17_Globemaster_III</mtriple>
+        <mtriple>United_States_Air_Force | aircraftFighter | McDonnell_Douglas_F-15_Eagle</mtriple>
+        <mtriple>United_States_Air_Force | battle | United_States_invasion_of_Panama</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Asad airbase is operated by the United States Air Force who were involved in the invasion of Panama. They deploy the Lockheed AC-130 on their aircraft carriers, use the Boeing C-17 Globemaster III as transport aircraft, and the McDonnell Douglas F-15 Eagle aircraft fighter.</lex>
+    </entry>
+    <entry category="Airport" eid="Id72" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Al_Asad_Airbase | operator | United_States_Air_Force</otriple>
+        <otriple>United_States_Air_Force | battle | Invasion_of_Grenada</otriple>
+        <otriple>United_States_Air_Force | aircraftAttack | Lockheed_AC-130</otriple>
+        <otriple>United_States_Air_Force | aircraftTransport | Boeing_C-17_Globemaster_III</otriple>
+        <otriple>United_States_Air_Force | aircraftFighter | General_Dynamics_F-16_Fighting_Falcon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Asad_Airbase | operatingOrganisation | United_States_Air_Force</mtriple>
+        <mtriple>United_States_Air_Force | battle | Invasion_of_Grenada</mtriple>
+        <mtriple>United_States_Air_Force | attackAircraft | Lockheed_AC-130</mtriple>
+        <mtriple>United_States_Air_Force | transportAircraft | Boeing_C-17_Globemaster_III</mtriple>
+        <mtriple>United_States_Air_Force | aircraftFighter | General_Dynamics_F-16_Fighting_Falcon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States Air Force is the operating organisation for "Al Asad airbase" and it has some transport aircraft like the "Boeing C-17 Globemaster III" and aircraft fighters like "The General Dynamics F-16 Fighting Falcon" &amp; "The Lockheed AC-130" which is an attack aircraft. the Invasion of Grenada is One of the noted United States Air Force battles.</lex>
+      <lex comment="good" lid="Id2">Al Asad Airbase is operated by the United States Air Force which uses Lockheed AC-130 attack aircraft. The USAF uses Boeing C-17 Globemaster III transport aircraft and General Dynamics F-16 Fighting Falcons. The United States Air Force battled in the Invasion of Grenada.</lex>
+      <lex comment="good" lid="Id3">Al Asad Airbase is operated by the United States Air Force, who battled in the Invasion of Grenada. Some of their planes include: The Lockheed AC-130 which is an attack aircraft, the Boeing C-17 Globemaster III, a transport aircraft and the General Dynamics F-16 Falcon, which is a fighter plane.</lex>
+    </entry>
+    <entry category="Airport" eid="Id77" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alcobendas | isPartOf | Community_of_Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Alcobendas</otriple>
+        <otriple>ENAIRE | locationCity | Madrid</otriple>
+        <otriple>Alcobendas | country | Spain</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | operator | ENAIRE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcobendas | isPartOf | Community_of_Madrid</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | Alcobendas</mtriple>
+        <mtriple>ENAIRE | city | Madrid</mtriple>
+        <mtriple>Alcobendas | country | Spain</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | operatingOrganisation | ENAIRE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Adolfo Suárez Madrid–Barajas Airport is operated by ENAIRE in Alcobendas, Madrid Spain.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suarez Madrid Barajas Airport is located in Alcobendas, part of the Community of Madrid in Spain. The airport is operated by ENAIRE which is located in Madrid.</lex>
+      <lex comment="good" lid="Id3">Adolfo Suárez Madrid–Barajas Airport in Alcobenda, is operated by ENAIRE. Alcobendas is part of Madrid in Spain.</lex>
+    </entry>
+    <entry category="Airport" eid="Id82" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Alderney_Airport | runwayLength | "497.0"^^xsd:double</otriple>
+        <otriple>Alderney_Airport | r1Surface | Asphalt</otriple>
+        <otriple>Alderney_Airport | city | Alderney</otriple>
+        <otriple>Alderney_Airport | elevation | "88.0"^^xsd:double</otriple>
+        <otriple>Alderney_Airport | runwayDesignation | "03/21"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alderney_Airport | runwayLength | 497.0</mtriple>
+        <mtriple>Alderney_Airport | 1stRunwaySurfaceType | Asphalt</mtriple>
+        <mtriple>Alderney_Airport | cityServed | Alderney</mtriple>
+        <mtriple>Alderney_Airport | elevationAboveTheSeaLevel | 88.0</mtriple>
+        <mtriple>Alderney_Airport | runwayName | "03/21"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alderney is served by Alderney airport which is located 88 metres above sea level. The 1st runway is made from asphalt, is 497.0 in length and has the name 03/21.</lex>
+      <lex comment="good" lid="Id2">Alderney Airport serves the city of Alderney and situated 88 meters above sea level and its first runway is surfaced with asphalt.03/21 is the name of the airport's runway and it is 497.0 meters long.</lex>
+      <lex comment="good" lid="Id3">Alderney Airport serves the city of Alderney. It is situated 88 meters above sea level. The 1st runway has an asphalt surface. It measures a length of 497.0 and is known as 03/21.</lex>
+    </entry>
+    <entry category="Airport" eid="Id88" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayLength | "2900.0"^^xsd:double</otriple>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Allama_Iqbal_International_Airport | city | Lahore</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayDesignation | "18L/36R"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | runwayLength | "2900.0"^^xsd:double</otriple>
+        <otriple>Allama_Iqbal_International_Airport | location | "Punjab, Pakistan"@en</otriple>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Allama_Iqbal_International_Airport | city | Lahore</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayDesignation | "18L/36R"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | location | "Punjab, Pakistan"@en</otriple>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Allama_Iqbal_International_Airport | city | Lahore</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayDesignation | "18L/36R"</otriple>
+        <otriple>Allama_Iqbal_International_Airport | runwayLength | "2899.87"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | operatingOrganisation | Pakistan_Civil_Aviation_Authority</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | cityServed | Lahore</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | runwayName | "18L/36R"</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | runwayLength | 2900.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Allama Iqbal International Airport's runway 18L/36R is 2900.0 long. It is located in Punjab, the capitalod Lahore city in Pakistan and managed by The Pakistan Civil Aviation Authority.</lex>
+      <lex comment="good" lid="Id2">The Pakistan Civil Aviation Authority operate Allama Iqbal International Airport in Punjab, Pakistan. It serves the city of Lahore and has the runway name 18L/36R which is 2900.0 in length.</lex>
+    </entry>
+    <entry category="Airport" eid="Id93" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Lahore | country | Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | cityServed | Lahore</otriple>
+        <otriple>Punjab,_Pakistan | leaderName | Malik_Muhammad_Rafique_Rajwana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | operatingOrganisation | Pakistan_Civil_Aviation_Authority</mtriple>
+        <mtriple>Lahore | country | Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | cityServed | Lahore</mtriple>
+        <mtriple>Punjab,_Pakistan | leader | Malik_Muhammad_Rafique_Rajwana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Pakistan Civil Aviation Authority is the operating organisation of the Allama Iqbal International Airport which is located in Punjab Pakistan. The airport serves the city of Lahore in Pakistan, where Malik Muhammad Rafique Rajwana is the leader.</lex>
+      <lex comment="good" lid="Id2">The Pakistan Civil Aviation Authority is the operating organisation of the Allama Iqbal International Airport which serves the city of Lahore. It is located in Punjab, Pakistan which is led by Malik Muhammad Rafique Rajwana.</lex>
+      <lex comment="good" lid="Id3">The Pakistan Civil Aviation Authority is the operating organisation of the Allama Iqbal International Airport in Punjab, Pakistan where Malik Muhammad Rafique Rajwana is the leader. The airport serves the city of Lahore in Pakistan.</lex>
+    </entry>
+    <entry category="Airport" eid="Id95" shape="(X (X) (X) (X (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Pakistan | leaderName | Mamnoon_Hussain</otriple>
+        <otriple>Allama_Iqbal_International_Airport | city | Lahore</otriple>
+        <otriple>Lahore | country | Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Pakistan | leaderName | Mamnoon_Hussain</otriple>
+        <otriple>Lahore | country | Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | cityServed | Lahore</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | operatingOrganisation | Pakistan_Civil_Aviation_Authority</mtriple>
+        <mtriple>Pakistan | leader | Mamnoon_Hussain</mtriple>
+        <mtriple>Lahore | country | Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | cityServed | Lahore</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Under the control of the Pakistan Civil Aviation Authority is the Allama Iqbal International Airport in Punjab, the capital province of Lahore city in Pakistan. The president of Pakistan is Mamnoon Hussain.</lex>
+      <lex comment="good" lid="Id2">Mamnoon Hussain is a leader of Pakistan where Allama Iqbal International Airport is located and serves the city of Lahore. The airport, located in Punjab, is operated by the Pakistan Civil Aviation Authority.</lex>
+      <lex comment="good" lid="Id3">Mamnoon Hussain is the leader of Pakistan where Allama Iqbal International Airport serves the city of Lahore. The airport is located in Punjab and is governed by the Pakistan Civil Aviation Authority.</lex>
+    </entry>
+    <entry category="Airport" eid="Id97" shape="(X (X) (X) (X (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Pakistan | leaderName | Sardar_Ayaz_Sadiq</otriple>
+        <otriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</otriple>
+        <otriple>Allama_Iqbal_International_Airport | cityServed | Lahore</otriple>
+        <otriple>Punjab,_Pakistan | country | Pakistan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | operatingOrganisation | Pakistan_Civil_Aviation_Authority</mtriple>
+        <mtriple>Pakistan | leader | Sardar_Ayaz_Sadiq</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | location | Punjab,_Pakistan</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | cityServed | Lahore</mtriple>
+        <mtriple>Punjab,_Pakistan | country | Pakistan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Sardar Ayaz Sadiq is the leader of Pakistan where the Allama Iqbal international Airport is located in Punjab. The airport serves the city of Lahore and is governed by the Pakistan Civil Aviation authority.</lex>
+      <lex comment="good" lid="Id2">Sardar Ayaz Sadiq is the leader of Pakistan where Allama Iqbal International airport is located in Punjab. The airport serves the city of Lahore and is operated by the Pakistan Civil Aviation Authority.</lex>
+      <lex comment="good" lid="Id3">The Pakistan Civil Aviation Authority governs the Allama Iqbal International Airport, which serves the city of Lahore and is located in Punjab, Pakistan. Sardar Ayaz Sadiq is the leader of Pakistan.</lex>
+    </entry>
+    <entry category="Airport" eid="Id99" shape="(X (X (X)) (X (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Allama_Iqbal_International_Airport | operator | Pakistan_Civil_Aviation_Authority</otriple>
+        <otriple>Pakistan_Civil_Aviation_Authority | location | Jinnah_International_Airport</otriple>
+        <otriple>Allama_Iqbal_International_Airport | city | Lahore</otriple>
+        <otriple>Lahore | country | Pakistan</otriple>
+        <otriple>Pakistan | leaderName | Anwar_Zaheer_Jamali</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allama_Iqbal_International_Airport | operatingOrganisation | Pakistan_Civil_Aviation_Authority</mtriple>
+        <mtriple>Pakistan_Civil_Aviation_Authority | location | Jinnah_International_Airport</mtriple>
+        <mtriple>Allama_Iqbal_International_Airport | cityServed | Lahore</mtriple>
+        <mtriple>Lahore | country | Pakistan</mtriple>
+        <mtriple>Pakistan | leader | Anwar_Zaheer_Jamali</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Pakistan Civil Aviation Authority, located in the Jinnah International Airport, governs the Allama Iqbal International Airport. This airport serves the city of Lahore, in Pakistan, the leader of which is Anwar Zaheer Jamali.</lex>
+      <lex comment="good" lid="Id2">The Pakistan Civil Aviation Authority is in the Jinnah International Airport, and operate Allama Iqbal International Airport which serves the city of Lahore in Pakistan. The Pakistan leader is named Anwar Zaheer Jamali.</lex>
+      <lex comment="good" lid="Id3">Allama Iqbal International Airport serves the city of Lahore in Pakistan. It is governed by the Pakistan Civil Aviation Authority which is in the Jinnah International Airport. Anwar Zaheer Jamali is one of the leaders of Pakistan.</lex>
+    </entry>
+    <entry category="Airport" eid="Id100" shape="(X (X) (X) (X) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alpena_County_Regional_Airport | elevation | "210.0"^^xsd:double</otriple>
+        <otriple>Alpena_County_Regional_Airport | runwayLength | "1532.53"^^xsd:double</otriple>
+        <otriple>Alpena_County_Regional_Airport | location | Maple_Ridge_Township,_Alpena_County,_Michigan</otriple>
+        <otriple>Alpena_County_Regional_Airport | city | Alpena,_Michigan</otriple>
+        <otriple>Alpena,_Michigan | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alpena_County_Regional_Airport | elevationAboveTheSeaLevel | 210</mtriple>
+        <mtriple>Alpena_County_Regional_Airport | runwayLength | 1533.0</mtriple>
+        <mtriple>Alpena_County_Regional_Airport | location | Maple_Ridge_Township,_Alpena_County,_Michigan</mtriple>
+        <mtriple>Alpena_County_Regional_Airport | cityServed | Alpena,_Michigan</mtriple>
+        <mtriple>Alpena,_Michigan | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Maple Ridge Township, Alpena County, Michigan, in the United States, is the location of Alpena County Regional Airport. The airport serves Alpena, Michigan, is 210 metres above sea level, and has a runway length of 1,533.</lex>
+      <lex comment="good" lid="Id2">Alpena County Regional Airport which serves the city of Alpena has a runway length of 1533.0 and is located at 210 metres above sea level in Maple Ridge Township, Alpena County, Michigan, United States.</lex>
+      <lex comment="good" lid="Id3">Alpena County Regional Airport is located in Maple Ridge Township, Alpena County, Michigan, United States. The airport serves Alpena, Michigan and is situated 210 meters above sea level and has a 1.533 kilometer long runway.</lex>
+    </entry>
+    <entry category="Airport" eid="Id106" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Andrews_County_Airport | runwayLength | "1773.0"^^xsd:double</otriple>
+        <otriple>Andrews_County_Airport | city | Andrews,_Texas</otriple>
+        <otriple>Andrews_County_Airport | elevation | "973.0"^^xsd:double</otriple>
+        <otriple>Andrews_County_Airport | runwayDesignation | "16/34"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | location | Texas</mtriple>
+        <mtriple>Andrews_County_Airport | runwayLength | 1773.0</mtriple>
+        <mtriple>Andrews_County_Airport | cityServed | Andrews,_Texas</mtriple>
+        <mtriple>Andrews_County_Airport | elevationAboveTheSeaLevel | 973.0</mtriple>
+        <mtriple>Andrews_County_Airport | runwayName | "16/34"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">16/34 is the runway name of Andrews County Airport which is is 973 metres above sea level. It also has runway length of 1773.0 and is served by Andrews which is in Texas.</lex>
+      <lex comment="good" lid="Id2">Andrews County Airport is located in Texas and is 973.0 above sea level. It serves Andrews in Texas and has a runway length of 1773.0 and the runway is named 16/34.</lex>
+      <lex comment="good" lid="Id3">The Andrews County Airport in Andrews, Texas has a runway named 16/34 that is the length of 1773 meters. The airport is 973 meters above sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id109" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Andrews_County_Airport | runwayLength | "8.0"^^xsd:double</otriple>
+        <otriple>Andrews_County_Airport | city | Andrews,_Texas</otriple>
+        <otriple>Andrews_County_Airport | elevation | "967.435"^^xsd:double</otriple>
+        <otriple>Andrews_County_Airport | runwayDesignation | "2/20"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Andrews_County_Airport | runwayLength | "8.0"^^xsd:double</otriple>
+        <otriple>Andrews_County_Airport | city | Andrews,_Texas</otriple>
+        <otriple>Andrews_County_Airport | elevation | "973.0"^^xsd:double</otriple>
+        <otriple>Andrews_County_Airport | runwayDesignation | "2/20"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | location | Texas</mtriple>
+        <mtriple>Andrews_County_Airport | runwayLength | 8.0</mtriple>
+        <mtriple>Andrews_County_Airport | cityServed | Andrews,_Texas</mtriple>
+        <mtriple>Andrews_County_Airport | elevationAboveTheSeaLevel | 973.0</mtriple>
+        <mtriple>Andrews_County_Airport | runwayName | "2/20"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Serving Andrews and located in Texas, Andrews County Airport is 973.0 above sea level. It has a runway length of 8.0 and 2/20 is the name of the runway.</lex>
+      <lex comment="good" lid="Id2">Andrews County Airport, Texas, serves Andrews in Texas and is located 973 metres above sea level. The runway name is 2/20 and has a length of 8.0.</lex>
+      <lex comment="good" lid="Id3">Andrews County Airport is located in the city of Andrews, Texas. The runway is 8m long and is 973m above sea level. The airport is known as 2/20.</lex>
+    </entry>
+    <entry category="Airport" eid="Id112" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Texas | capital | Austin,_Texas</otriple>
+        <otriple>Texas | language | English_language</otriple>
+        <otriple>Texas | demonym | Texan</otriple>
+        <otriple>Texas | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | location | Texas</mtriple>
+        <mtriple>Texas | capital | Austin,_Texas</mtriple>
+        <mtriple>Texas | language | English_language</mtriple>
+        <mtriple>Texas | demonym | Texan</mtriple>
+        <mtriple>Texas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrews County Airport is located in Texas, United States, where the people are known as Texans. The language spoken in Texas is English and the capital city is Austin.</lex>
+      <lex comment="good" lid="Id2">The Andrews County Airport is located in Texas in the United States. The state's capital is Austin and its inhabitants are called Texans. English is one of the spoken languages of Texas.</lex>
+    </entry>
+    <entry category="Airport" eid="Id115" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Texas | language | Spanish_language</otriple>
+        <otriple>Texas | largestCity | Houston</otriple>
+        <otriple>Texas | capital | Austin,_Texas</otriple>
+        <otriple>Texas | demonym | Tejano</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | location | Texas</mtriple>
+        <mtriple>Texas | language | Spanish_language</mtriple>
+        <mtriple>Texas | largestCity | Houston</mtriple>
+        <mtriple>Texas | capital | Austin,_Texas</mtriple>
+        <mtriple>Texas | demonym | Tejano</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrews County Airport is located in Texas. Although Houston is the largest city, Austin, is the capital. Inhabitants of Texas have the demonym Tejano and Spanish is spoken.</lex>
+      <lex comment="good" lid="Id2">Andrews County Airport is located in Texas, where Spanish is a language spoken and where the largest city is Houston. Tejano is the name given to citizens of Texas, where the state capital is Austin.</lex>
+    </entry>
+    <entry category="Airport" eid="Id117" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Andrews_County_Airport | location | Texas</otriple>
+        <otriple>Texas | largestCity | Houston</otriple>
+        <otriple>Texas | capital | Austin,_Texas</otriple>
+        <otriple>Texas | demonym | Texan</otriple>
+        <otriple>Texas | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrews_County_Airport | location | Texas</mtriple>
+        <mtriple>Texas | largestCity | Houston</mtriple>
+        <mtriple>Texas | capital | Austin,_Texas</mtriple>
+        <mtriple>Texas | demonym | Texan</mtriple>
+        <mtriple>Texas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In Texas (United States), the are called Texans and Austin is the capital. The largest city is Houston and Andrews County Airport is located in Texas.</lex>
+      <lex comment="good" lid="Id2">Andrews County Airport can be found in Texas, where the largest city is Houston and the state capital is Austin. The citizens of Texas, United States are called Texans.</lex>
+      <lex comment="good" lid="Id3">Andrews County Airport can be found in Texas, where the largest city is Houston and the capital is Austin. The citizens of Texas, United States, are called Texans.</lex>
+    </entry>
+    <entry category="Airport" eid="Id121" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Angola_International_Airport | city | Luanda</otriple>
+        <otriple>Angola_International_Airport | elevation | "159.0"^^xsd:double</otriple>
+        <otriple>Angola_International_Airport | runwayDesignation | "South Runway"</otriple>
+        <otriple>Angola_International_Airport | runwayLength | "3800.86"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Angola_International_Airport | city | Luanda</otriple>
+        <otriple>Angola_International_Airport | elevation | "159.106"^^xsd:double</otriple>
+        <otriple>Angola_International_Airport | runwayDesignation | "South Runway"</otriple>
+        <otriple>Angola_International_Airport | runwayLength | "3800.86"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Angola_International_Airport | location | Ícolo_e_Bengo</mtriple>
+        <mtriple>Angola_International_Airport | cityServed | Luanda</mtriple>
+        <mtriple>Angola_International_Airport | elevationAboveTheSeaLevelInMetres | 159</mtriple>
+        <mtriple>Angola_International_Airport | runwayName | "South Runway"</mtriple>
+        <mtriple>Angola_International_Airport | runwayLength | 3800.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Luanda is served by Angola International Airport which is located at 159 meters above sea level in Icolo e Bengo. The runway, known as "south runway" is 3800.0 in length.</lex>
+      <lex comment="good" lid="Id2">Angola International Airport, which serves Luanda, lies 159 metres above sea level in Icolo e Bengo. The runway is named the South Runway and it is 3800 metres long.</lex>
+    </entry>
+    <entry category="Airport" eid="Id125" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Ícolo_e_Bengo | country | Angola</otriple>
+        <otriple>Angola_International_Airport | runwayLength | "3800.86"^^xsd:double</otriple>
+        <otriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</otriple>
+        <otriple>Angola_International_Airport | elevation | "159.106"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Ícolo_e_Bengo | country | Angola</otriple>
+        <otriple>Angola_International_Airport | runwayLength | "3800.0"^^xsd:double</otriple>
+        <otriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</otriple>
+        <otriple>Angola_International_Airport | elevation | "159.106"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Ícolo_e_Bengo | country | Angola</otriple>
+        <otriple>Angola_International_Airport | runwayLength | "3800.0"^^xsd:double</otriple>
+        <otriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</otriple>
+        <otriple>Angola_International_Airport | elevation | "159.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Angola_International_Airport | location | Ícolo_e_Bengo</otriple>
+        <otriple>Ícolo_e_Bengo | country | Angola</otriple>
+        <otriple>Angola_International_Airport | runwayLength | "3800.86"^^xsd:double</otriple>
+        <otriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</otriple>
+        <otriple>Angola_International_Airport | elevation | "159.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Angola_International_Airport | location | Ícolo_e_Bengo</mtriple>
+        <mtriple>Ícolo_e_Bengo | country | Angola</mtriple>
+        <mtriple>Angola_International_Airport | runwayLength | 3800.0</mtriple>
+        <mtriple>Ícolo_e_Bengo | isPartOf | Luanda_Province</mtriple>
+        <mtriple>Angola_International_Airport | elevationAboveTheSeaLevelInMetres | 159</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Angola International Airport is located in Ícolo e Bengo which is of Luanda Province, in Angola. Angola International Airport is 159 metres above the sea level and has a runway length of 3,800.</lex>
+      <lex comment="good" lid="Id2">Angola International Airport is located at Ícolo e Bengo in Angola in the Luanda Province. Its runway is 3800 m long and 159 m above sea level.</lex>
+    </entry>
+    <entry category="Airport" eid="Id126" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.151"^^xsd:double</otriple>
+        <otriple>Antwerp_International_Airport | owner | Flemish_Region</otriple>
+        <otriple>Antwerp_International_Airport | city | Antwerp</otriple>
+        <otriple>Antwerp_International_Airport | elevation | "12.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.151"^^xsd:double</otriple>
+        <otriple>Antwerp_International_Airport | owner | Flemish_Region</otriple>
+        <otriple>Antwerp_International_Airport | city | Antwerp</otriple>
+        <otriple>Antwerp_International_Airport | elevation | "11.8872"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | owner | Flemish_Region</otriple>
+        <otriple>Antwerp_International_Airport | city | Antwerp</otriple>
+        <otriple>Antwerp_International_Airport | elevation | "12.0"^^xsd:double</otriple>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Antwerp_International_Airport | operator | Flemish_Government</otriple>
+        <otriple>Antwerp_International_Airport | owner | Flemish_Region</otriple>
+        <otriple>Antwerp_International_Airport | city | Antwerp</otriple>
+        <otriple>Antwerp_International_Airport | elevation | "11.8872"^^xsd:double</otriple>
+        <otriple>Antwerp_International_Airport | runwayLength | "600.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antwerp_International_Airport | operatingOrganisation | Flemish_Government</mtriple>
+        <mtriple>Antwerp_International_Airport | owner | Flemish_Region</mtriple>
+        <mtriple>Antwerp_International_Airport | cityServed | Antwerp</mtriple>
+        <mtriple>Antwerp_International_Airport | elevationAboveTheSeaLevel | 12.0</mtriple>
+        <mtriple>Antwerp_International_Airport | runwayLength | 600.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Operated by the Flemish government an downed by the Flemish region, is Antwerp International Airport. It serves the city of Antwerp, is 12 metres above sea level, and has a runway length of 600.0.</lex>
+      <lex comment="good" lid="Id2">Antwerp International airport, which is owned by the Flemish region and operated by the Flemish Government, has a runway length of 600.0. It serves the city of Antwerp and is 12 metres above sea level.</lex>
+      <lex comment="good" lid="Id3">Antwerp International Airport, which serves the city of Antwerp is owned by the Flemish Region. Its operating organisation is the Flemish government. It is situated 12 meters above sea level and the length of the airport's runway is 600.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id131" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Appleton_International_Airport | location | Greenville,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | country | United_States</otriple>
+        <otriple>Appleton_International_Airport | cityServed | Appleton,_Wisconsin</otriple>
+        <otriple>Appleton,_Wisconsin | isPartOf | Grand_Chute,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | subdivisionName | Clayton,_Winnebago_County,_Wisconsin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Appleton_International_Airport | location | Greenville,_Wisconsin</mtriple>
+        <mtriple>Greenville,_Wisconsin | country | United_States</mtriple>
+        <mtriple>Appleton_International_Airport | cityServed | Appleton,_Wisconsin</mtriple>
+        <mtriple>Appleton,_Wisconsin | isPartOf | Grand_Chute,_Wisconsin</mtriple>
+        <mtriple>Greenville,_Wisconsin | isPartOf | Clayton,_Winnebago_County,_Wisconsin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Appleton International Airport is in Greenville, Wisconsin, U.S.A and serves Appleton, Wisconsin. Appleton is part of Grand Chute, Wisconsin and Greenville is part of Clayton Winnebago County, Wisconsin.</lex>
+      <lex comment="good" lid="Id2">Appleton International airport is located in Greenville, Wisconsin, United States and serves the city of Appleton. Greenville, Wisconsin, is part of Clayton Winnebago County, Wisconsin and Appleton is part of Grand Chute, Wisconsin.</lex>
+      <lex comment="good" lid="Id3">Appleton International Airport is located in Greenville, Wisconsin which is part of Clayton, Winnebago County in the United States. The airport serves Appleton which is part of Grand Chute, Wisconsin.</lex>
+    </entry>
+    <entry category="Airport" eid="Id139" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Appleton_International_Airport | location | Greenville,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | isPartOf | Grand_Chute,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | subdivisionName | Dale,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | country | United_States</otriple>
+        <otriple>Appleton_International_Airport | cityServed | Appleton,_Wisconsin</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Appleton_International_Airport | location | Greenville,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | isPartOf | Dale,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | country | United_States</otriple>
+        <otriple>Appleton_International_Airport | cityServed | Appleton,_Wisconsin</otriple>
+        <otriple>Greenville,_Wisconsin | subdivisionName | Grand_Chute,_Wisconsin</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Appleton_International_Airport | location | Greenville,_Wisconsin</mtriple>
+        <mtriple>Greenville,_Wisconsin | isPartOf | Grand_Chute,_Wisconsin</mtriple>
+        <mtriple>Greenville,_Wisconsin | isPartOf | Dale,_Wisconsin</mtriple>
+        <mtriple>Greenville,_Wisconsin | country | United_States</mtriple>
+        <mtriple>Appleton_International_Airport | cityServed | Appleton,_Wisconsin</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Appleton International Airport is located in and serves the city of Appleton, Greenville, Grand Chute which is is part of Dale in the American state of Wisconsin.</lex>
+      <lex comment="good" lid="Id2">Appleton International Airport serves Appleton and is located in Greenville, Grand Chute, Dale in the American State of Wisconsin.</lex>
+      <lex comment="good" lid="Id3">Appleton International Airport, which serves the city of Appleton, can be found in Greenville, Wisconsin. Greenville is part of Grand Chute, WI and Dale, Wisconsin, USA.</lex>
+    </entry>
+    <entry category="Airport" eid="Id142" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ardmore_Airport_(New_Zealand) | r3Surface | Poaceae</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | operator | Civil_Aviation_Authority_of_New_Zealand</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | elevation | "33.8328"^^xsd:double</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | runwayDesignation | "03L/21R"</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | runwayLength | "518.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ardmore_Airport_(New_Zealand) | 3rdRunwaySurfaceType | Poaceae</mtriple>
+        <mtriple>Ardmore_Airport_(New_Zealand) | operatingOrganisation | Civil_Aviation_Authority_of_New_Zealand</mtriple>
+        <mtriple>Ardmore_Airport_(New_Zealand) | elevationAboveTheSeaLevel | 34.0</mtriple>
+        <mtriple>Ardmore_Airport_(New_Zealand) | runwayName | "03L/21R"</mtriple>
+        <mtriple>Ardmore_Airport_(New_Zealand) | runwayLength | 518.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Operated by the Civil Aviation Authority of New Zealand, Ardmore Airport (New Zealand)'s 3rd runway surface type is Poaceae. It is elevated 34.0 metres above sea level, 03L/21R is the runway name and the runway length is 518.0.</lex>
+      <lex comment="good" lid="Id2">Ardmore airport (New Zealand) is located at 34 meters above sea level and operated by the Civil Aviation Authority of New Zealand. The 3rd runway is made of poaceae and the runway name, which has a length of 518.0, is 03L/21R.</lex>
+      <lex comment="good" lid="Id3">Ardmore Airport (New Zealand) is operated by the Civil Aviation Authority of New Zealand is located 34 metres above sea level. The 3rd runway is made of poaceae, and the runway name is 03L/21R with a length of 518.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id148" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | operator | Turkmenistan_Airlines</otriple>
+        <otriple>Ashgabat_International_Airport | location | Ashgabat</otriple>
+        <otriple>Ashgabat_International_Airport | elevation | "211.0"^^xsd:double</otriple>
+        <otriple>Ashgabat_International_Airport | runwayDesignation | "12L/30R"</otriple>
+        <otriple>Ashgabat_International_Airport | runwayLength | "900.0"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ashgabat_International_Airport | operatingOrganisation | Turkmenistan_Airlines</mtriple>
+        <mtriple>Ashgabat_International_Airport | location | Ashgabat</mtriple>
+        <mtriple>Ashgabat_International_Airport | elevationAboveTheSeaLevelInMetres | 211</mtriple>
+        <mtriple>Ashgabat_International_Airport | runwayName | "12L/30R"</mtriple>
+        <mtriple>Ashgabat_International_Airport | runwayLength | 900.0</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Turkmenistan airlines operate Ashgabat International Airport which is located at 211 metres above sea level in Ashgabat. The runway, which is named 12L/30R has a length of 900.0.</lex>
+      <lex comment="good" lid="Id2">Ashgabat International Airport, located in Ashgabat, is operated by Turkmenistan Airlines. It is 211m above sea level and the length is 900m. The runway us known as 12L/30R.</lex>
+    </entry>
+    <entry category="Airport" eid="Id151" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | operator | Turkmenistan_Airlines</otriple>
+        <otriple>Ashgabat_International_Airport | location | Ashgabat</otriple>
+        <otriple>Ashgabat_International_Airport | runwayLength | "3799.94"^^xsd:double</otriple>
+        <otriple>Ashgabat_International_Airport | elevation | "211.0"^^xsd:double</otriple>
+        <otriple>Ashgabat_International_Airport | runwayDesignation | "11/29"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ashgabat_International_Airport | operatingOrganisation | Turkmenistan_Airlines</mtriple>
+        <mtriple>Ashgabat_International_Airport | location | Ashgabat</mtriple>
+        <mtriple>Ashgabat_International_Airport | runwayLength | 3800.0</mtriple>
+        <mtriple>Ashgabat_International_Airport | elevationAboveTheSeaLevelInMetres | 211</mtriple>
+        <mtriple>Ashgabat_International_Airport | runwayName | "11/29"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ashgabat International airport in Ashgabat is operated by Turkmenistan airlines. It is located 211 metres above sea level and has a runway name of 11/29 which is 3800.0 in length.</lex>
+      <lex comment="good" lid="Id2">The operating organization for Ashgabat International Airport in Ashgabat is called Turkmenistan Airlines. Its runway length is 3800.0 and is 211 metres above sea level. The runway is called 11/29.</lex>
+      <lex comment="good" lid="Id3">Ashgabat International Airport in Ashgabat is operated by Turkmenistan Airlines. Its runway length is 3800.0 and is 211 metres above sea level, the name of the runway is 11/29.</lex>
+    </entry>
+    <entry category="Airport" eid="Id154" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Ashgabat_International_Airport | operator | Turkmenistan_Airlines</otriple>
+        <otriple>Turkmenistan_Airlines | headquarter | Turkmenistan</otriple>
+        <otriple>Turkmenistan_Airlines | targetAirport | Turkmenbashi_International_Airport</otriple>
+        <otriple>Ashgabat_International_Airport | runwayLength | "900.0"^^xsd:double</otriple>
+        <otriple>Turkmenistan_Airlines | headquarters | Ashgabat</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ashgabat_International_Airport | operatingOrganisation | Turkmenistan_Airlines</mtriple>
+        <mtriple>Turkmenistan_Airlines | headquarter | Turkmenistan</mtriple>
+        <mtriple>Turkmenistan_Airlines | hubAirport | Turkmenbashi_International_Airport</mtriple>
+        <mtriple>Ashgabat_International_Airport | runwayLength | 900.0</mtriple>
+        <mtriple>Turkmenistan_Airlines | headquarter | Ashgabat</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The headquarters of Turkmenistan Airlines are in Ashgabat, Turkmenistan. Turkmenbashi International Airport serves as a hub airport for the airlines. Turkmenistan Airlines operates Ashgabat International Airport which has a runway that is 900 meters long.</lex>
+      <lex comment="good" lid="Id2">Ashgabat International Airport is operated by Turkmenistan Airlines and has a 900 meters long runway. The headquarters of Turkmenistan Airlines are located in Ashgabat, Turkmenistan and the hub airport of the airlines is the Turkmenbashi International Airport.</lex>
+      <lex comment="good" lid="Id3">Ashgabat International Airport, (runway length: 900 metres), is operated by Turkmenistan Airlines who have their headquarters in Turkmenistan. The hub airport of Turkmenistan Airlines is Turkmenbashi International Airport and their HQ is at Ashgabat.</lex>
+    </entry>
+    <entry category="Airport" eid="Id160" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | city | Atlantic_City,_New_Jersey</otriple>
+        <otriple>Atlantic_City,_New_Jersey | country | United_States</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Atlantic_City,_New_Jersey | leaderName | Don_Guardian</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlantic_City_International_Airport | cityServed | Atlantic_City,_New_Jersey</mtriple>
+        <mtriple>Atlantic_City,_New_Jersey | country | United_States</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</mtriple>
+        <mtriple>Atlantic_City,_New_Jersey | leader | Don_Guardian</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlantic City International Airport serves Atlantic City, USA which is led by Don Guardian. It is located at Egg Harbor Township, New Jersey.</lex>
+      <lex comment="good" lid="Id2">Atlantic City International Airport serves the city of Atlantic City, New Jersey in the U.S.A. The airport is in Egg Harbor Township, New Jersey. The Atlantic City, New Jersey leader is Don Guardian.</lex>
+    </entry>
+    <entry category="Airport" eid="Id163" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | operator | Port_Authority_of_New_York_and_New_Jersey</otriple>
+        <otriple>Port_Authority_of_New_York_and_New_Jersey | headquarter | New_York</otriple>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | country | United_States</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | isPartOf | Atlantic_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | operator | Port_Authority_of_New_York_and_New_Jersey</otriple>
+        <otriple>Port_Authority_of_New_York_and_New_Jersey | headquarter | New_York</otriple>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | country | United_States</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | subdivisionName | Atlantic_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlantic_City_International_Airport | operatingOrganisation | Port_Authority_of_New_York_and_New_Jersey</mtriple>
+        <mtriple>Port_Authority_of_New_York_and_New_Jersey | headquarter | New_York</mtriple>
+        <mtriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | country | United_States</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | Atlantic_County,_New_Jersey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">With headquarters in New York, the Port Authority of New York and New Jersey operates Atlantic City International airport. The airport is located in Egg Harbor Township. in Atlantic County, New Jersey, in the United States.</lex>
+      <lex comment="good" lid="Id2">The Port Authority of New York and New Jersey is based in New York and is the operator of Atlantic City International airport, Egg Harbor Township, Atlantic County, New Jersey, United States.</lex>
+      <lex comment="good" lid="Id3">The Port Authority of New York and New Jersey has its headquarters in New York and operates Atlantic City International Airport. The airport is located at Egg Harbor Township, Atlantic County, New Jersey, United States.</lex>
+    </entry>
+    <entry category="Airport" eid="Id165" shape="(X (X) (X) (X) (X) (X))" shape_type="sibling" size="5">
+      <originaltripleset>
+        <otriple>Atlantic_City_International_Airport | runwayLength | "3048.0"^^xsd:double</otriple>
+        <otriple>Atlantic_City_International_Airport | elevation | "23.0"^^xsd:double</otriple>
+        <otriple>Atlantic_City_International_Airport | operator | Port_Authority_of_New_York_and_New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | icaoLocationIdentifier | "KACY"</otriple>
+        <otriple>Atlantic_City_International_Airport | runwayDesignation | "13/31"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlantic_City_International_Airport | runwayLength | 3048.0</mtriple>
+        <mtriple>Atlantic_City_International_Airport | elevationAboveTheSeaLevel | 23.0</mtriple>
+        <mtriple>Atlantic_City_International_Airport | operatingOrganisation | Port_Authority_of_New_York_and_New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | icaoLocationIdentifier | "KACY"</mtriple>
+        <mtriple>Atlantic_City_International_Airport | runwayName | "13/31"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlantic City International Airport is operated by the Port Authority of New York and New Jersey. KACY is the ICAO location Identifier of the airport which has a runway length of 3048m and elevated 23m above sea level. The name of the runway is 13/31.</lex>
+      <lex comment="good" lid="Id2">The Port Authority of New York and New Jersey is the operating organisation of Atlantic City International airport which is situated 23.0 meters above sea level. Atlantic City International Airport's ICAO Location Identifier is KACY. "13/31" is the name of the airport's runway and is 3048.0 meters long.</lex>
+      <lex comment="good" lid="Id3">Atlantic City International Airport, ICAO Location Identifier KACY, is operated by the Port Authority of New York and New Jersey. It is 23.0 metres above sea level. The runway, named 13/31, is 3048.0 metres long.</lex>
+    </entry>
+    <entry category="Airport" eid="Id171" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | elevationF | 75</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | country | United_States</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | subdivisionName | Atlantic_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | elevationAboveTheSeaLevelInFeet | 75</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | country | United_States</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | Atlantic_County,_New_Jersey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlantic City International Airport has an elevation of 75 feet above sea level and is located in Egg Harbor Township, New Jersey, part of Atlantic County, New Jersey, in the United States.</lex>
+      <lex comment="good" lid="Id2">At 75 metres above sea level, the Atlantic City International Airport is located in Egg Harbor Township, New Jersey, part of Atlantic County, in the United States.</lex>
+      <lex comment="good" lid="Id3">Atlantic City International Airport is located 75 feet above sea level in Egg Harbor Township, Atlantic County, New Jersey, United States.</lex>
+    </entry>
+    <entry category="Airport" eid="Id173" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | operator | Port_Authority_of_New_York_and_New_Jersey</otriple>
+        <otriple>Port_Authority_of_New_York_and_New_Jersey | headquarter | New_York</otriple>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | operatingOrganisation | Port_Authority_of_New_York_and_New_Jersey</mtriple>
+        <mtriple>Port_Authority_of_New_York_and_New_Jersey | headquarter | New_York</mtriple>
+        <mtriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Based in New York, the Port Authority of New York and New Jersey is the operating organisation of Atlantic City International airport. This airport is located in Egg Harbor Township, New Jersey, in the United States.</lex>
+      <lex comment="good" lid="Id2">The Port Authority of New York and New Jersey is the operating organisation of Atlantic City International airport with their HQ in New York. The airport is located located at Egg Harbor Township, New Jersey U.S.</lex>
+      <lex comment="good" lid="Id3">The Port Authority of New York and New Jersey's headquartered in New York operate the Atlantic City International Airport. The airport is located in Egg Harbor Township in New Jersey which is part of the U.S.A.</lex>
+    </entry>
+    <entry category="Airport" eid="Id177" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</otriple>
+        <otriple>Atlantic_City_International_Airport | runwayDesignation | "4/22"</otriple>
+        <otriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | country | United_States</otriple>
+        <otriple>Egg_Harbor_Township,_New_Jersey | subdivisionName | Atlantic_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | New_Jersey</mtriple>
+        <mtriple>Atlantic_City_International_Airport | runwayName | "4/22"</mtriple>
+        <mtriple>Atlantic_City_International_Airport | location | Egg_Harbor_Township,_New_Jersey</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | country | United_States</mtriple>
+        <mtriple>Egg_Harbor_Township,_New_Jersey | isPartOf | Atlantic_County,_New_Jersey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">4/22 is the runway name of Atlantic City International Airport which is located in Egg Harbor Township, New Jersey, (part of Atlantic County), in the United States.</lex>
+      <lex comment="good" lid="Id2">Atlantic City International Airport has the runway name 4/22 and is located at Egg Harbor Township, New Jersey (part of Atlantic County), in the United States.</lex>
+      <lex comment="good" lid="Id3">Egg Harbor Township, New Jersey (part of Atlantic county), in the United States, is where Atlantic City International Airport is located. It has the runway name 4/22.</lex>
+    </entry>
+    <entry category="Airport" eid="Id182" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Indian_Air_Force | aircraftHelicopter | HAL_Light_Combat_Helicopter</otriple>
+        <otriple>Agra_Airport | location | Uttar_Pradesh</otriple>
+        <otriple>Uttar_Pradesh | subdivisionName | Awadh</otriple>
+        <otriple>Agra_Airport | operator | Indian_Air_Force</otriple>
+        <otriple>Uttar_Pradesh | isPartOf | Bundelkhand</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Indian_Air_Force | aircraftHelicopter | HAL_Light_Combat_Helicopter</mtriple>
+        <mtriple>Agra_Airport | location | Uttar_Pradesh</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Awadh</mtriple>
+        <mtriple>Agra_Airport | operatingOrganisation | Indian_Air_Force</mtriple>
+        <mtriple>Uttar_Pradesh | isPartOf | Bundelkhand</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Uttar Pradesh is part of both Awadh and Bundelkhand. It is the location of Agra airport which is operated by the Indian Air Force who use the HAL Light Combat helicopter.</lex>
+      <lex comment="good" lid="Id2">Uttar Pradesh is part of Awadh and Bundelkhand. It is the location of Agra Airport which is operated by the Indian Air Force who deploy the aircraft capable helicopter known as the HAL Light Combat Helicopter.</lex>
+    </entry>
+    <entry category="Airport" eid="Id186" shape="(X (X (X (X) (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Iraq | leader | Haider_al-Abadi</otriple>
+        <otriple>Iraq | officialLanguage | Arabic</otriple>
+        <otriple>Iraq | leaderName | Fuad_Masum</otriple>
+        <otriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</otriple>
+        <otriple>Fallujah | country | Iraq</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Iraq | officialLanguage | Arabic</otriple>
+        <otriple>Iraq | leaderName | Haider_al-Abadi</otriple>
+        <otriple>Iraq | leader | Fuad_Masum</otriple>
+        <otriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</otriple>
+        <otriple>Fallujah | country | Iraq</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Iraq | leader | Haider_al-Abadi</mtriple>
+        <mtriple>Iraq | officialLanguage | Arabic</mtriple>
+        <mtriple>Iraq | leader | Fuad_Masum</mtriple>
+        <mtriple>Al-Taqaddum_Air_Base | cityServed | Fallujah</mtriple>
+        <mtriple>Fallujah | country | Iraq</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al-Taqaddum Air Base serves the city of Fallujah in Iraq. Haider Al-Abadi and Fuad Masum are two leaders in Iraq where the official language is Arabic.</lex>
+      <lex comment="good" lid="Id2">Al-Taqaddum Air Base serves the city of Fallujah which is in Iraq and is led by Fuad Masum. Arabic is spoken in the country which has Haider Al-Abadi as its leader.</lex>
+      <lex comment="good" lid="Id3">Fallujah, Iraq is served by an airbase called Al-Taqaddum. Iraq is led by Haider al-Abadi and Fuad Masum and the official language of the country is Arabic.</lex>
+    </entry>
+    <entry category="Airport" eid="Id190" shape="(X (X) (X (X (X) (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Madrid | isPartOf | Community_of_Madrid</otriple>
+        <otriple>ENAIRE | locationCity | Madrid</otriple>
+        <otriple>Madrid | country | Spain</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | operator | ENAIRE</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Madrid | isPartOf | Community_of_Madrid</mtriple>
+        <mtriple>ENAIRE | city | Madrid</mtriple>
+        <mtriple>Madrid | country | Spain</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | operatingOrganisation | ENAIRE</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Adolfo Suárez Madrid–Barajas Airport in San Sebastian de los Reyes, is operated by ENAIRE which is in Madrid, Spain.</lex>
+      <lex comment="good" lid="Id2">Madrid is part of the Community of Madrid in Spain and is the location of the company ENAIRE who are the operators of Adolfo Suárez Madrid–Barajas Airport in San Sebastián de los Reyes.</lex>
+    </entry>
+    <entry category="Airport" eid="Id192" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Poaceae | ordo | Poales</otriple>
+        <otriple>Poaceae | class | Monocotyledon</otriple>
+        <otriple>Poaceae | division | Flowering_plant</otriple>
+        <otriple>Poaceae | order | Commelinids</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | r2Surface | Poaceae</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Poaceae | class | Monocotyledon</otriple>
+        <otriple>Poaceae | division | Flowering_plant</otriple>
+        <otriple>Poaceae | unrankedOrdo | Commelinids</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | r2Surface | Poaceae</otriple>
+        <otriple>Poaceae | order | Poales</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Poaceae | ordo | Poales</otriple>
+        <otriple>Poaceae | class | Monocotyledon</otriple>
+        <otriple>Poaceae | unrankedDivisio | Flowering_plant</otriple>
+        <otriple>Poaceae | order | Commelinids</otriple>
+        <otriple>Ardmore_Airport_(New_Zealand) | r2Surface | Poaceae</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Poaceae | order | Poales</mtriple>
+        <mtriple>Poaceae | class | Monocotyledon</mtriple>
+        <mtriple>Poaceae | division | Flowering_plant</mtriple>
+        <mtriple>Poaceae | order | Commelinids</mtriple>
+        <mtriple>Ardmore_Airport_(New_Zealand) | 2ndRunwaySurfaceType | Poaceae</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Poaceae is the surface type of the second runway of Ardmore Airport, New Zealand. Poaceae is a flowering plant belonging to the class Monocotyledon and to the order of Poales and Commelinids.</lex>
+      <lex comment="good" lid="Id2">The 2nd runway at Ardmore Airport, New Zealand is made of Poaceae. Poaceae is a member of the order of Poales, in the class of Monocotyledon, the division of flowering plants and in the order of Commelinids.</lex>
+      <lex comment="good" lid="Id3">Poaceae, which belongs to the division of flowering plants, is the surface type of the second runway of Ardmore Airport, New Zealand. Poaceae is in the class Monocotyledon and belongs to the order Poales and Commelinids.</lex>
+    </entry>
+    <entry category="Airport" eid="Id193" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>San_Sebastián_de_los_Reyes | isPartOf | Community_of_Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | elevation | "610.0"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | "3499.71"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</otriple>
+        <otriple>San_Sebastián_de_los_Reyes | country | Spain</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>San_Sebastián_de_los_Reyes | isPartOf | Community_of_Madrid</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | elevation | "609.6"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | "3500.0"^^xsd:double</otriple>
+        <otriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</otriple>
+        <otriple>San_Sebastián_de_los_Reyes | country | Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>San_Sebastián_de_los_Reyes | isPartOf | Community_of_Madrid</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | elevationAboveTheSeaLevel | 610.0</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | runwayLength | 3500.0</mtriple>
+        <mtriple>Adolfo_Suárez_Madrid–Barajas_Airport | location | San_Sebastián_de_los_Reyes</mtriple>
+        <mtriple>San_Sebastián_de_los_Reyes | country | Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adolfo Suárez Madrid–Barajas Airport is elevated 610 metres above sea level in San Sebastian de los Reyes, part of the Community of Madrid in Spain. It has a runway length of 3500.0.</lex>
+      <lex comment="good" lid="Id2">Adolfo Suarez Madrid-Barajas airport is located at San Sebastian de los Reyes in the community of Madrid in Spain. Its airport is 610 m above sea level and the runway is 3500 m long.</lex>
+      <lex comment="good" lid="Id3">Adolfo Suarez Madrid-Barajas airport is located at San Sebastian de los Reyes, Spain. San Sebastian de los Reyes is part of the Community of Madrid and it is elevated 610 meters above sea level. It has a runway which measures a length of 3500.0.</lex>
+    </entry>
+    <entry category="Airport" eid="Id197" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Saranac_Lake,_New_York | subdivisionName | Harrietstown,_New_York</otriple>
+        <otriple>Lake_Placid,_New_York | isPartOf | New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | cityServed | Lake_Placid,_New_York</otriple>
+        <otriple>Saranac_Lake,_New_York | country | United_States</otriple>
+        <otriple>Adirondack_Regional_Airport | city | Saranac_Lake,_New_York</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Saranac_Lake,_New_York | subdivisionName | Harrietstown,_New_York</otriple>
+        <otriple>Lake_Placid,_New_York | isPartOf | New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | city | Lake_Placid,_New_York</otriple>
+        <otriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</otriple>
+        <otriple>Saranac_Lake,_New_York | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Saranac_Lake,_New_York | isPartOf | Harrietstown,_New_York</mtriple>
+        <mtriple>Lake_Placid,_New_York | isPartOf | New_York</mtriple>
+        <mtriple>Adirondack_Regional_Airport | cityServed | Lake_Placid,_New_York</mtriple>
+        <mtriple>Adirondack_Regional_Airport | cityServed | Saranac_Lake,_New_York</mtriple>
+        <mtriple>Saranac_Lake,_New_York | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adirondack Regional Airport serves the cities of Lake Placid, and Saranac Lake, Harrietstown, New York in the U.S.</lex>
+      <lex comment="good" lid="Id2">Adirondack Regional Airport serves Lake Placid, New York and also Saranac Lake, part of Harrietstown in New York, United States.</lex>
+    </entry>
+    </entries>
+</benchmark>

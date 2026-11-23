@@ -1,0 +1,281 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Company" eid="Id4" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>AmeriGas | locationCountry | United_States</otriple>
+        <otriple>United_States | leader | Paul_Ryan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | country | United_States</mtriple>
+        <mtriple>United_States | leader | Paul_Ryan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas works in the United States where Paul Ryan is the leader.</lex>
+      <lex comment="good" lid="Id2">AmeriGas works in the United States, one of whose leaders is Paul Ryan.</lex>
+      <lex comment="good" lid="Id3">AmeriGas's home country is the United States, which has Paul Ryan as one of its leaders.</lex>
+      <lex comment="good" lid="Id4">AmeriGas is working in the United States where Paul Ryan is the name of one of the government leaders.</lex>
+      <lex comment="good" lid="Id5">AmeriGas works in the US, where Paul Ryan is the leader.</lex>
+      <lex comment="good" lid="Id6">AmeriGas is located in the United States, one of whose leaders is named Paul Ryan.</lex>
+    </entry>
+    <entry category="Company" eid="Id7" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+        <otriple>AmeriGas | foundingYear | 1959-01-01</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | industry | Energy_industry</mtriple>
+        <mtriple>AmeriGas | foundingDate | 1959-01-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Classified as energy industry, AmeriGas was founded on January 1st, 1959.</lex>
+      <lex comment="good" lid="Id2">AmeriGas is a company in the energy industry that was founded on January 1, 1959.</lex>
+      <lex comment="good" lid="Id3">AmeriGas is a company in the energy industry that was founded on 01-01-1959.</lex>
+    </entry>
+    <entry category="Company" eid="Id9" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AmeriGas | locationCity | King_of_Prussia,_Pennsylvania</otriple>
+        <otriple>AmeriGas | operatingIncome | 3.807E8</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | city | King_of_Prussia,_Pennsylvania</mtriple>
+        <mtriple>AmeriGas | operatingIncome | 380700000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas, which is located in King of Prussia, Pennsylvania, earns an operating income of 380700000.</lex>
+      <lex comment="good" lid="Id2">The Pennsylvania company, AmeriGas has an operating income of 380700000 and is located in King of Prussia.</lex>
+      <lex comment="good" lid="Id3">Located in King of Prussia, Pennsylvania, AmeriGas has an operating income of $380,700,000.</lex>
+    </entry>
+    <entry category="Company" eid="Id11" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AmeriGas | numberOfEmployees | 8500</otriple>
+        <otriple>AmeriGas | netIncome | 2.112E8</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | numberOfEmployees | 8500</mtriple>
+        <mtriple>AmeriGas | netIncome | 211200000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas earns a net income of 211200000 thanks to the efforts of its 8500 employees.</lex>
+      <lex comment="good" lid="Id2">AmeriGas employs 8,500 people with their net income being 211200000.</lex>
+      <lex comment="good" lid="Id3">AmeriGas has 8,500 employees and a net income of $211,200,000.</lex>
+    </entry>
+    <entry category="Company" eid="Id13" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>AmeriGas | operatingIncome | 3.807E8</otriple>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | operatingIncome | 380700000</mtriple>
+        <mtriple>AmeriGas | industry | Energy_industry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas is a company in the energy industry whose operating income is 380700000.</lex>
+      <lex comment="good" lid="Id2">AmeriGas is a company in the energy industry that has an operating income of $380,700,000.</lex>
+      <lex comment="good" lid="Id3">With an operating income of 380700000, AmeriGas's industry is classified as energy.</lex>
+    </entry>
+    <entry category="Company" eid="Id18" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>AmeriGas | regionServed | United_States</otriple>
+        <otriple>United_States | leaderTitle | "Vice President"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | regionServed | United_States</mtriple>
+        <mtriple>United_States | leaderTitle | "Vice President"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Vice President is a United States leadership title, and AmeriGas provides its services in the United States.</lex>
+      <lex comment="good" lid="Id2">AmeriGas serves all regions of the United States, with one leadership title for the United States being Vice President.</lex>
+      <lex comment="good" lid="Id3">AmeriGas serves the US, where Vice President is one of the titles of the government's leaders.</lex>
+    </entry>
+    <entry category="Company" eid="Id22" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Chinabank | foundationPlace | Manila</otriple>
+        <otriple>Chinabank | type | Public_company</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | foundationPlace | Manila</mtriple>
+        <mtriple>Chinabank | type | Public_company</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank is a public company that was founded in Manila.</lex>
+      <lex comment="good" lid="Id2">Chinabank is a publicly traded company which was founded in Manila.</lex>
+      <lex comment="good" lid="Id3">Chinabank was founded in Manila, but is now a publicly traded company.</lex>
+    </entry>
+    <entry category="Company" eid="Id27" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Chinabank | location | Philippines</otriple>
+        <otriple>Philippines | leader | Pantaleon_Alvarez</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | location | Philippines</mtriple>
+        <mtriple>Philippines | leader | Pantaleon_Alvarez</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank is located in the Philippines, which is led by Pantaleon Alvarez.</lex>
+      <lex comment="good" lid="Id2">Chinabank's location is the Philippines where Pantaleon Alvarez is the leader.</lex>
+      <lex comment="good" lid="Id3">Chinabank is located in the Philippines, where Pantaleon Alvarez is a political leader.</lex>
+    </entry>
+    <entry category="Company" eid="Id31" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Chinabank | service | Banking</otriple>
+        <otriple>Chinabank | numberOfLocations | 295</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | service | Banking</mtriple>
+        <mtriple>Chinabank | numberOfLocations | 295</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank provides banking services to customers and has 295 banking centers.</lex>
+      <lex comment="good" lid="Id2">Chinabank has 295 branches in the banking service industry.</lex>
+      <lex comment="good" lid="Id3">Chinabank offers banking service across its 295 locations.</lex>
+    </entry>
+    <entry category="Company" eid="Id37" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>GMA_New_Media | keyPerson | Felipe_Gozon</otriple>
+        <otriple>GMA_New_Media | industry | Entertainment</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | keyPerson | Felipe_Gozon</mtriple>
+        <mtriple>GMA_New_Media | industry | Entertainment</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The key person on GMA New Media, an entertainment industry company, is Felipe Gozon.</lex>
+      <lex comment="good" lid="Id2">GMA New Media is an entertainment industry with Felipe Gozon as a key person.</lex>
+      <lex comment="good" lid="Id3">Felipe Gozon, is a key person of GMA New Media, which offers applications in the entertainment industry.</lex>
+    </entry>
+    <entry category="Company" eid="Id40" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>GMA_New_Media | location | Philippines</otriple>
+        <otriple>GMA_New_Media | product | World_Wide_Web</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | location | Philippines</mtriple>
+        <mtriple>GMA_New_Media | product | World_Wide_Web</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media, which is located in the Philippines, produces web services.</lex>
+      <lex comment="good" lid="Id2">The Philippines houses GMA New Media, a company which offers services involving the World Wide Web.</lex>
+      <lex comment="good" lid="Id3">GMA New Media, located in the Philippines, makes web sites.</lex>
+    </entry>
+    <entry category="Company" eid="Id42" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>GMA_New_Media | location | Philippines</otriple>
+        <otriple>Philippines | leaderTitle | President</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | location | Philippines</mtriple>
+        <mtriple>Philippines | leaderTitle | President</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media is located in the Philippines, where the President is the title of the leader.</lex>
+      <lex comment="good" lid="Id2">GMA New Media is located in the Philippines, which is led by the President.</lex>
+      <lex comment="good" lid="Id3">GMA New Media is located in the Philippines where the title of the leader is president.</lex>
+    </entry>
+    <entry category="Company" eid="Id44" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>GMA_New_Media | parentCompany | GMA_Network_(company)</otriple>
+        <otriple>GMA_Network_(company) | keyPerson | Felipe_Gozon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | parentCompany | GMA_Network_(company)</mtriple>
+        <mtriple>GMA_Network_(company) | keyPerson | Felipe_Gozon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA Network, the parent company of GMA New Media, is headed by Felipe Gozon.</lex>
+      <lex comment="good" lid="Id2">Felipe Gozon is a key person within the GMA Network company, the parent company to GMA New Media.</lex>
+      <lex comment="good" lid="Id3">With GMA New Media, Inc as a subsidiary, GMA Network features Felipe Gozon as a key person.</lex>
+    </entry>
+    <entry category="Company" eid="Id49" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Hypermarcas | keyPerson | CEO</otriple>
+        <otriple>Hypermarcas | numberOfEmployees | 10252</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | keyPerson | CEO</mtriple>
+        <mtriple>Hypermarcas | numberOfEmployees | 10252</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas has 10252 employees, but the key employee is the CEO.</lex>
+      <lex comment="good" lid="Id2">While the key person at Hypermarcas is the CEO, they also employ 10252 people as well.</lex>
+      <lex comment="good" lid="Id3">Hypermarcas is managed by their CEO and has 10252.</lex>
+    </entry>
+    <entry category="Company" eid="Id54" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Hypermarcas | numberOfEmployees | 10252</otriple>
+        <otriple>Hypermarcas | product | Healthcare</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | numberOfEmployees | 10252</mtriple>
+        <mtriple>Hypermarcas | product | Healthcare</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas, which has 10252 employees, produces healthcare products.</lex>
+      <lex comment="good" lid="Id2">Hypermarcas, a company selling healthcare products, has 10252 employees.</lex>
+      <lex comment="good" lid="Id3">Hypermarcas employs 10,252 people for making healthcare products.</lex>
+    </entry>
+    <entry category="Company" eid="Id56" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Hypermarcas | product | Drugs</otriple>
+        <otriple>Hypermarcas | foundingYear | 2001-01-01</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | product | Drugs</mtriple>
+        <mtriple>Hypermarcas | foundingDate | 2001-01-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Hypermarcas is the company founded on January 1, 2001, their main product is drugs.</lex>
+      <lex comment="good" lid="Id2">Hypermarcas, founded on January 1, 2001, produces pharmaceutical drugs.</lex>
+      <lex comment="good" lid="Id3">Hypermarcas, which was founded on 2001-01-01, makes drugs.</lex>
+    </entry>
+    <entry category="Company" eid="Id63" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Trane | foundationPlace | La_Crosse,_Wisconsin</otriple>
+        <otriple>La_Crosse,_Wisconsin | leaderTitle | Mayor</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | foundationPlace | La_Crosse,_Wisconsin</mtriple>
+        <mtriple>La_Crosse,_Wisconsin | leaderTitle | Mayor</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane was founded in La Crosse WI, which is led by a mayor.</lex>
+      <lex comment="good" lid="Id2">La Crosse, Wisconsin, led by a Mayor, is where Trane was founded.</lex>
+      <lex comment="good" lid="Id3">Trane was founded in La Crosse, Wisconsin, which is governed by a mayor.</lex>
+    </entry>
+    <entry category="Company" eid="Id66" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Trane | foundingYear | 1913-01-01</otriple>
+        <otriple>Trane | location | Ireland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | foundingDate | 1913-01-01</mtriple>
+        <mtriple>Trane | location | Ireland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The founding date of Trane, Ireland is 1913-01-01.</lex>
+      <lex comment="good" lid="Id2">Trane, which is a company in Ireland, was founded on 1913-01-01.</lex>
+      <lex comment="good" lid="Id3">Trane, located in Ireland, was founded on 01-01-1913.</lex>
+    </entry>
+    <entry category="Company" eid="Id70" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Trane | numberOfEmployees | 29000</otriple>
+        <otriple>Trane | product | HVAC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | numberOfEmployees | 29000</mtriple>
+        <mtriple>Trane | product | HVAC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane produces HVAC, employing 29,000 people.</lex>
+      <lex comment="good" lid="Id2">There are 29,000 employees at HVAC producer Trane.</lex>
+      <lex comment="good" lid="Id3">Trane employ 29000 people that produce products such as HVAC.</lex>
+    </entry>
+    <entry category="Company" eid="Id72" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Trane | product | Building_Management_System</otriple>
+        <otriple>Trane | product | HVAC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | product | Building_Management_System</mtriple>
+        <mtriple>Trane | product | HVAC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane produces HVAC and building management systems.</lex>
+      <lex comment="good" lid="Id2">Trane is a producer of building management systems including HVAC products.</lex>
+      <lex comment="good" lid="Id3">Trane produces building management systems and HVAC.</lex>
+    </entry>
+    <entry category="Company" eid="Id75" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Trane | product | HVAC</otriple>
+        <otriple>Trane | industry | Building_materials</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | product | HVAC</mtriple>
+        <mtriple>Trane | industry | Building_materials</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane, a building materials supplier, produces HVAC.</lex>
+      <lex comment="good" lid="Id2">The Trane industry is building materials, and they manufacture HVAC.</lex>
+      <lex comment="good" lid="Id3">Trane is in the building materials industry and one of their products is HVAC.</lex>
+    </entry>
+    </entries>
+</benchmark>

@@ -1,0 +1,817 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Athlete" eid="Id4" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aaron_Boogaard | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Aaron_Boogaard | placeOfBirth | Regina,_Saskatchewan</otriple>
+        <otriple>Aaron_Boogaard | team | Wichita_Thunder</otriple>
+        <otriple>Aaron_Boogaard | dateOfBirth | "1986-08-11"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Boogaard | birthYear | 1986</mtriple>
+        <mtriple>Aaron_Boogaard | birthPlace | Regina,_Saskatchewan</mtriple>
+        <mtriple>Aaron_Boogaard | club | Wichita_Thunder</mtriple>
+        <mtriple>Aaron_Boogaard | birthDate | 1986-08-11</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Boogaard, whose club is Wichita Thunder, was born in Regina, Saskatchewan, on 11/08/1986.</lex>
+      <lex comment="good" lid="Id2">Aaron Boogaard, who was born on 11 August 1986 in Regina, Saskatchewan, played for the club Wichita Thunder.</lex>
+      <lex comment="good" lid="Id3">Born on August 11, 1986 in Regina, Saskatchewan, Aaron Boogaard played with the Wichita Thunder club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id5" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aaron_Boogaard | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Aaron_Boogaard | team | Wichita_Thunder</otriple>
+        <otriple>Aaron_Boogaard | placeOfBirth | Canada</otriple>
+        <otriple>Aaron_Boogaard | dateOfBirth | "1986-08-11"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Boogaard | birthYear | 1986</mtriple>
+        <mtriple>Aaron_Boogaard | club | Wichita_Thunder</mtriple>
+        <mtriple>Aaron_Boogaard | birthPlace | Canada</mtriple>
+        <mtriple>Aaron_Boogaard | birthDate | 1986-08-11</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Boogaard was born in Canada on 11th August 1986 and plays for Wichita Thunder.</lex>
+      <lex comment="good" lid="Id2">Aaron Boogaard, whose club is Wichita Thunder, was born in Canada, on August 11th, 1986.</lex>
+      <lex comment="good" lid="Id3">Born on 11th August 1986 in Canada, Aaron Boogaard has played for Wichita Thunder.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id9" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aaron_Boogaard | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Aaron_Boogaard | height | "1.905"^^xsd:double</otriple>
+        <otriple>Aaron_Boogaard | team | Wichita_Thunder</otriple>
+        <otriple>Aaron_Boogaard | placeOfBirth | Saskatchewan</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Boogaard | birthYear | 1986</mtriple>
+        <mtriple>Aaron_Boogaard | height | 1.905</mtriple>
+        <mtriple>Aaron_Boogaard | club | Wichita_Thunder</mtriple>
+        <mtriple>Aaron_Boogaard | birthPlace | Saskatchewan</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Boogaard, who is 1.905 m in height and played for the club Wichita Thunder, was born in Saskatchewan in 1986.</lex>
+      <lex comment="good" lid="Id2">Aaron Boogaard, who is 1.905 tall and born in Saskatchewan in 1986, plays for Wichita Thunder.</lex>
+      <lex comment="good" lid="Id3">Aaron Boogaard was born in Saskatchewan in 1986. He is 1.905 metres in height and belongs to the Wichita Thunder club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id13" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Aaron_Hunt | team | VfL_Wolfsburg</otriple>
+        <otriple>VfL_Wolfsburg | league | Bundesliga</otriple>
+        <otriple>SV_Werder_Bremen_II | manager | Alexander_Nouri</otriple>
+        <otriple>Aaron_Hunt | clubs | SV_Werder_Bremen_II</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Hunt | clubs | VfL_Wolfsburg</otriple>
+        <otriple>VfL_Wolfsburg | league | Bundesliga</otriple>
+        <otriple>Aaron_Hunt | team | SV_Werder_Bremen_II</otriple>
+        <otriple>SV_Werder_Bremen_II | manager | Alexander_Nouri</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Hunt | club | VfL_Wolfsburg</mtriple>
+        <mtriple>VfL_Wolfsburg | league | Bundesliga</mtriple>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen_II</mtriple>
+        <mtriple>SV_Werder_Bremen_II | manager | Alexander_Nouri</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt's club is VfL Wolfsburg of the Bundesliga. He also plays for SV Werder Bremen II, where Alexander Nouri is the manager.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt played for SV Werder Bremen II where Alexander Nouri is the manager, and his current club is VfL Wolfsburg who play in the Bundesliga.</lex>
+      <lex comment="good" lid="Id3">Alexander Nouri is the manager for SV Werder Bremen II, the former club of Aaron Hunt, who plays for Vfl Wolfsburg. The league Vfl Wolfsburg play in is Bundesliga.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id18" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abel_Hernández | clubs | Peñarol</otriple>
+        <otriple>Abel_Hernández | youthclubs | Central_Español</otriple>
+        <otriple>Peñarol | manager | Jorge_Orosmán_da_Silva</otriple>
+        <otriple>Abel_Hernández | team | U.S._Città_di_Palermo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | club | Peñarol</mtriple>
+        <mtriple>Abel_Hernández | youthclub | Central_Español</mtriple>
+        <mtriple>Peñarol | manager | Jorge_Orosmán_da_Silva</mtriple>
+        <mtriple>Abel_Hernández | club | U.S._Città_di_Palermo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Hernández played youth football for Central Español and has also played for Peñarol and U.S. Città di Palermo. Peñarol are managed by Jorge Orosmán da Silva.</lex>
+      <lex comment="good" lid="Id2">Abel Hernandez currently plays for the club US Citta di Palermo, but he has also played for the youth football team Central Espanol and also at Penarol where the manager is Jorge Orosman da silva.</lex>
+      <lex comment="good" lid="Id3">Abel Hernandez, whose club is US Citta di Palermo, played youth football for Central Espanol and also for Penarol under the manager Jorge Orosman da Silva.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id20" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abel_Hernández | clubs | Peñarol</otriple>
+        <otriple>Peñarol | league | Uruguayan_Primera_División</otriple>
+        <otriple>Abel_Hernández | youthclubs | Central_Español</otriple>
+        <otriple>Peñarol | manager | Jorge_Orosmán_da_Silva</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Hernández | club | Peñarol</mtriple>
+        <mtriple>Peñarol | league | Uruguayan_Primera_División</mtriple>
+        <mtriple>Abel_Hernández | youthclub | Central_Español</mtriple>
+        <mtriple>Peñarol | manager | Jorge_Orosmán_da_Silva</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Hernandez, who played youth football for Central Español, is now with the club is Penarol. This club plays in the Uruguayan Primera División and is managed by Jorge Orosmán da Silva.</lex>
+      <lex comment="good" lid="Id2">Abel Hernandez played youth football for Central Espanol and played for Penarol. Penarol is managed by Jorge Orosman da Silva and they play in the Uruguayan Primera Division.</lex>
+      <lex comment="good" lid="Id3">Abel Hernandez played for Penarol (manager: Jorge Orosmán da Silva), who are in the Uruguayan Primera División. He also played youth football for Central Espanol.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id28" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | dateOfBirth | "1986-10-12"^^xsd:date</otriple>
+        <otriple>Adam_McQuaid | placeOfBirth | Canada</otriple>
+        <otriple>Adam_McQuaid | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Adam_McQuaid | height | "1.9558"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | birthDate | 1986-10-12</mtriple>
+        <mtriple>Adam_McQuaid | birthPlace | Canada</mtriple>
+        <mtriple>Adam_McQuaid | birthYear | 1986</mtriple>
+        <mtriple>Adam_McQuaid | height | 1.9558</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid was born in Canada on 12th October 1986 and is 1.9558m tall.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid was born in Canada on October 12th 1986. He is 1.9558m tall.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid's height is 1.9558 and he was born in Canada on 12 October 1986.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id29" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | placeOfBirth | Charlottetown</otriple>
+        <otriple>Adam_McQuaid | dateOfBirth | "1986-10-12"^^xsd:date</otriple>
+        <otriple>Adam_McQuaid | birthYear | "1986"^^xsd:gYear</otriple>
+        <otriple>Adam_McQuaid | height | "1.9558"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | birthPlace | Charlottetown</mtriple>
+        <mtriple>Adam_McQuaid | birthDate | 1986-10-12</mtriple>
+        <mtriple>Adam_McQuaid | birthYear | 1986</mtriple>
+        <mtriple>Adam_McQuaid | height | 1.9558</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid's height is 1.9558 metres and he was born in Charlottetown on 12 October 1986.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid was born in Charlottetown, on the 12th of October 1986. He is 1.9558 meters tall.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid was born in Charlottetown on October 12th 1986. He is 1.9558m tall.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id33" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Adam_McQuaid | draftTeam | Columbus_Blue_Jackets</otriple>
+        <otriple>Columbus_Blue_Jackets | city | Columbus,_Ohio</otriple>
+        <otriple>Adam_McQuaid | team | Boston_Bruins</otriple>
+        <otriple>Boston_Bruins | locationCity | Boston</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_McQuaid | draftTeam | Columbus_Blue_Jackets</otriple>
+        <otriple>Columbus_Blue_Jackets | locationCity | Columbus,_Ohio</otriple>
+        <otriple>Adam_McQuaid | team | Boston_Bruins</otriple>
+        <otriple>Boston_Bruins | city | Boston</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_McQuaid | draftTeam | Columbus_Blue_Jackets</mtriple>
+        <mtriple>Columbus_Blue_Jackets | city | Columbus,_Ohio</mtriple>
+        <mtriple>Adam_McQuaid | club | Boston_Bruins</mtriple>
+        <mtriple>Boston_Bruins | city | Boston</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid, who played for the Boston club known as the Boston Bruins, was drafted to the Columbus Blue Jackets in Columbus, Ohio.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid's draft team is the Columbus Blue Jackets, based in the city of Columbus, Ohio. Adam McQuaid plays for Boston Bruins, which are from Boston.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid's draft team was the Columbus Blue Jackets, which are based in the city of Columbus, Ohio. He plays for the Boston Bruins which are based in the city of Boston.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id40" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Akeem_Adams | clubs | Ferencvárosi_TC</otriple>
+        <otriple>Ferencvárosi_TC | manager | Thomas_Doll</otriple>
+        <otriple>Ferencvárosi_TC | chairman | Gábor_Kubatov</otriple>
+        <otriple>Akeem_Adams | team | W_Connection_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Adams | club | Ferencvárosi_TC</mtriple>
+        <mtriple>Ferencvárosi_TC | manager | Thomas_Doll</mtriple>
+        <mtriple>Ferencvárosi_TC | chairman | Gábor_Kubatov</mtriple>
+        <mtriple>Akeem_Adams | club | W_Connection_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Adams plays for W Connection FC, but his own club is Ferencvarosi TC where Thomas Doll is the manager and Gabor Kubatov is chairman.</lex>
+      <lex comment="good" lid="Id2">Akeem Adams, who played for W Connection F.C., plays for Ferencvarosi TC. Gábor Kubatov is the chairman of Ferencvárosi TC. which is managed by, Thomas Doll.</lex>
+      <lex comment="good" lid="Id3">Akeem Adams, who plays for W Connection F.C., also plays for Ferencvarosi TC. Thomas Doll is the manager for and Gabor Kubatov is the chairman of Ferencvárosi TC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id42" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Akeem_Adams | clubs | Ferencvárosi_TC</otriple>
+        <otriple>United_Petrotrin_F.C. | ground | Palo_Seco_Velodrome</otriple>
+        <otriple>Akeem_Adams | team | United_Petrotrin_F.C.</otriple>
+        <otriple>Ferencvárosi_TC | chairman | Gábor_Kubatov</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_Petrotrin_F.C. | ground | Palo_Seco_Velodrome</otriple>
+        <otriple>Akeem_Adams | team | Ferencvárosi_TC</otriple>
+        <otriple>Ferencvárosi_TC | chairman | Gábor_Kubatov</otriple>
+        <otriple>Akeem_Adams | clubs | United_Petrotrin_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Adams | club | Ferencvárosi_TC</mtriple>
+        <mtriple>United_Petrotrin_F.C. | ground | Palo_Seco_Velodrome</mtriple>
+        <mtriple>Akeem_Adams | club | United_Petrotrin_F.C.</mtriple>
+        <mtriple>Ferencvárosi_TC | chairman | Gábor_Kubatov</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Adams plaus for Palo Seco Velodrome based United Petrotrin FC and also Ferencvarosi TC, of which Gabor Kubatov is the manager.</lex>
+      <lex comment="good" lid="Id2">Akeem Adams played for United Petrotrin F.C. which plays in Palo Seco Velodrome. He plays for Ferencvarosi TC, the chairman of which is, Gabor Kubatov.</lex>
+      <lex comment="good" lid="Id3">Akeem Adams has played for Ferencvarosi TC and for United Petrotrin F.C. whose ground is the Palo Seco Velodrome. Gabor Kubatov is the chairman of Ferencvarosi TC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id45" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | position | Linebacker</otriple>
+        <otriple>Akeem_Ayers | dateOfBirth | "1989-07-10"^^xsd:date</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</mtriple>
+        <mtriple>Akeem_Ayers | position | Linebacker</mtriple>
+        <mtriple>Akeem_Ayers | birthDate | 1989-07-10</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers was born on July 10th 1989 and has played linebacker for the Tennessee Titans and the Los Angeles Rams.</lex>
+      <lex comment="good" lid="Id2">Born on 10th July, 1989, linebacker, Akeem Ayers made his debut for the Tennessee Titans and used to play for Los Angeles Rams.</lex>
+      <lex comment="good" lid="Id3">Linebacker, Akeem Ayers, was born on 10th July 1989. His debut team was the Tennessee Titans. Akeem Ayers former team is the Los Angeles Rams.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id50" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | History_of_the_St._Louis_Rams</otriple>
+        <otriple>Akeem_Ayers | position | Linebacker</otriple>
+        <otriple>Akeem_Ayers | dateOfBirth | "1989-07-10"^^xsd:date</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | St._Louis_Rams</mtriple>
+        <mtriple>Akeem_Ayers | position | Linebacker</mtriple>
+        <mtriple>Akeem_Ayers | birthDate | 1989-07-10</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers was born on 10th July 1989. He plays in the position of linebacker and made his debut for the Tennessee Titans before going on to play for the St. Louis Rams.</lex>
+      <lex comment="good" lid="Id2">Linebacker, Akeem Ayers, was born on 10th July 1989. His debut team was the Tennessee Titans and he used to play for the St. Louis Rams.</lex>
+      <lex comment="good" lid="Id3">Akeem Ayers was born July 10th, 1989 and made his debut for the Tennessee Titans. A linebacker, his former team is the St Louis Rams.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id54" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Akeem_Ayers | formerTeam | History_of_the_St._Louis_Rams</otriple>
+        <otriple>History_of_the_St._Louis_Rams | coach | Steve_Spagnuolo</otriple>
+        <otriple>History_of_the_St._Louis_Rams | locationCity | St._Louis</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Ayers | formerTeam | St._Louis_Rams</mtriple>
+        <mtriple>St._Louis_Rams | coach | Steve_Spagnuolo</mtriple>
+        <mtriple>St._Louis_Rams | city | St._Louis</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers debuted for Tennessee Titans and played for St Louis based team St Louis Rams whose coach is Steve Spagnuolo.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers debuted with the Tennessee Titans and is a former player of the St. Louis based, St. Louis Rams. The Rams are coached by Steve Spagnuolo.</lex>
+      <lex comment="good" lid="Id3">Akeem Ayers, who made his debut for the Tennessee Titans, used play for the St. Louis Rams. Steve Spagnuolo is the coach of the St. Louis Rams, an American football team, based in the city of St. Louis.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id58" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Akeem_Dent | debutTeam | Atlanta_Falcons</otriple>
+        <otriple>Akeem_Dent | formerTeam | Houston_Texans</otriple>
+        <otriple>Houston_Texans | locationCity | Houston</otriple>
+        <otriple>Atlanta_Falcons | city | Atlanta</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Akeem_Dent | debutTeam | Atlanta_Falcons</otriple>
+        <otriple>Akeem_Dent | formerTeam | Houston_Texans</otriple>
+        <otriple>Houston_Texans | city | Houston</otriple>
+        <otriple>Atlanta_Falcons | locationCity | Atlanta</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Akeem_Dent | debutTeam | Atlanta_Falcons</mtriple>
+        <mtriple>Akeem_Dent | formerTeam | Houston_Texans</mtriple>
+        <mtriple>Houston_Texans | city | Houston</mtriple>
+        <mtriple>Atlanta_Falcons | city | Atlanta</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent first played with the Atlanta Falcons of Atlanta city. He also played for the Houston Texans out of Houston.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent debuted with the Atlanta Falcons which play in Atlanta. He used to play for Houston Texans which are based in the city of Houston.</lex>
+      <lex comment="good" lid="Id3">Akeem Dent debuted with the Atlanta Falcons which play in the city of Atlanta. Houston is the home city of the Houston Texans, the team Akeem Dent used to play for.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id61" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Merrikh_SC</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Kharaitiyat_SC</otriple>
+        <otriple>Al_Kharaitiyat_SC | manager | Amar_Osim</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Kharaitiyat_SC | ground | Al_Khor</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Merrikh_SC</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+        <mtriple>Al_Kharaitiyat_SC | manager | Amar_Osim</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul Zahra plays for both Al-Merrikh SC and Al Kharaitiyat SC. Amar Osim is the manager of Al Kharaitiyat SC the ground of which, is Al Khor.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul-Zahra plays for Al Kharaitiyat SC. found in Al Khor and also plays for Al-Merrikh SC. The Kharaitiyat SC is managed by Amar Osim.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul Zahra has played for Al Merrikh SC and Al Kharaitiyat. The latter's home ground is Al Khor and the manager is Amar Osim.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id62" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Wakrah_Sport_Club</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Kharaitiyat_SC</otriple>
+        <otriple>Al_Kharaitiyat_SC | manager | Amar_Osim</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al_Kharaitiyat_SC</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al-Wakrah_Sport_Club</otriple>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Al_Kharaitiyat_SC | manager | Amar_Osim</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Kharaitiyat_SC | ground | Al_Khor</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Wakrah_Sport_Club</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+        <mtriple>Al_Kharaitiyat_SC | manager | Amar_Osim</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul-Zahra plays for Al-Wakrah Sport Club and also for Al Kharaitiyat SC who are managed by Amar Osim and located in Al Khor.</lex>
+      <lex comment="good" lid="Id2">Al Khor is the home ground of Al Kharaitiyat SC which is managed by, Amar Osim. It is also the club of Alaa Abdul-Zahra, who also plays for the Al-Wakrah Sport Club.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul-Zahra, who plays for the Al-Wakrah Sport Club, plays for Al Kharaitiyat SC. This club is located in Al Khor and is managed by, Amar Osim.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id64" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al-Khor_Sports_Club</otriple>
+        <otriple>Al-Khor_Sports_Club | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al_Kharaitiyat_SC</otriple>
+        <otriple>Al_Kharaitiyat_SC | manager | Amar_Osim</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al_Kharaitiyat_SC</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Al-Khor_Sports_Club</otriple>
+        <otriple>Al-Khor_Sports_Club | ground | Al_Khor</otriple>
+        <otriple>Al_Kharaitiyat_SC | manager | Amar_Osim</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | club | Al-Khor_Sports_Club</mtriple>
+        <mtriple>Al-Khor_Sports_Club | ground | Al_Khor</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+        <mtriple>Al_Kharaitiyat_SC | manager | Amar_Osim</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul-Zahra is in the Al-Khor Sports Club which is located in Al-Khor. He also plays for Al Kharaitiyat SC which is managed by, Amar Osim.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul-Zahra is in the Al-Khor Sports Club which has its ground in Al Khor. He plays for Al Kharaitiyat SC, the manager of which, is Amar Osim.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul-Zahra is in the Al-Khor Sports Club which is located in Al-Khor. Alaa Abdul Zahra also plays for Al Kharaitiyat SC, the manager of which, is Amar Osim.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id66" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alaa_Abdul-Zahra | clubs | Al_Kharaitiyat_SC</otriple>
+        <otriple>Al_Kharaitiyat_SC | ground | Al_Khor</otriple>
+        <otriple>Alaa_Abdul-Zahra | team | Iraq_national_under-20_football_team</otriple>
+        <otriple>Al_Kharaitiyat_SC | manager | Amar_Osim</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alaa_Abdul-Zahra | club | Al_Kharaitiyat_SC</mtriple>
+        <mtriple>Al_Kharaitiyat_SC | ground | Al_Khor</mtriple>
+        <mtriple>Alaa_Abdul-Zahra | club | Iraq_national_under-20_football_team</mtriple>
+        <mtriple>Al_Kharaitiyat_SC | manager | Amar_Osim</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alaa Abdul Zahra plays for Al Kharaitiyat SC which is in Al Khor and is managed by Amar Osim. He also plays for the raq national under 20 football team.</lex>
+      <lex comment="good" lid="Id2">Alaa Abdul Zahra, who plays for the Iraq national under 20 football team, is part of the club, AL Kharaitiyat SC. Amar Osim is the manager of Al Kharaitiyat SC which has its ground at Al Khor.</lex>
+      <lex comment="good" lid="Id3">Alaa Abdul Zahra's club is AL Kharaitiyat SC whose home place is Al Khor and whose manager is Amar Osim. Mr. Zahra plays for the Iraq national under 20 football team.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id72" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Hamilton_Academical_F.C.</otriple>
+        <otriple>Hamilton_Academical_F.C. | ground | Hamilton,_South_Lanarkshire</otriple>
+        <otriple>Clyde_F.C. | manager | Barry_Ferguson</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Clyde_F.C.</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Hamilton_Academical_F.C. | ground | Hamilton,_South_Lanarkshire</otriple>
+        <otriple>Clyde_F.C. | manager | Barry_Ferguson</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Hamilton_Academical_F.C.</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Clyde_F.C.</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Hamilton_Academical_F.C.</mtriple>
+        <mtriple>Hamilton_Academical_F.C. | ground | Hamilton,_South_Lanarkshire</mtriple>
+        <mtriple>Clyde_F.C. | manager | Barry_Ferguson</mtriple>
+        <mtriple>Alan_Martin_(footballer) | club | Clyde_F.C.</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin is a footballer for the Hamilton Academical FC., the ground of which, is located in Hamilton, South Lanarkshire. Alan Martin is also a footballer for the Clyde FC club which is managed by, Barry Ferguson.</lex>
+      <lex comment="good" lid="Id2">Alan Martin is a footballer for the Hamilton Academical FC whose home is in Hamilton, South Lanarkshire. Mr. Martin played for the Clyde FC that is managed by Mr. Barry Ferguson.</lex>
+      <lex comment="good" lid="Id3">Alan Martin played football for Clyde F.C. and manager, Barry Ferguson. Mr. Martin also played for the Hamilton Academical FC whose home is in Hamilton, South Lanarkshire.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id75" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alan_Martin_(footballer,_born_1989) | clubs | Motherwell_F.C.</otriple>
+        <otriple>Clyde_F.C. | manager | Barry_Ferguson</otriple>
+        <otriple>Alan_Martin_(footballer,_born_1989) | team | Clyde_F.C.</otriple>
+        <otriple>Clyde_F.C. | ground | Broadwood_Stadium</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Martin_(footballer) | club | Motherwell_F.C.</mtriple>
+        <mtriple>Clyde_F.C. | manager | Barry_Ferguson</mtriple>
+        <mtriple>Alan_Martin_(footballer) | club | Clyde_F.C.</mtriple>
+        <mtriple>Clyde_F.C. | ground | Broadwood_Stadium</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Martin's football club is Motherwell FC but he also played for Clyde FC where Barry Ferguson is the manager and whose home ground is the Broadwood Stadium.</lex>
+      <lex comment="good" lid="Id2">Alan Marti, who played football for Motherwell F.C., played football for Clyde F.C. Barry Ferguson is the manager for Clyde F.C. which call there football ground, Broadwood Stadium.</lex>
+      <lex comment="good" lid="Id3">The Broadwood Stadium is the home ground of Clyde F.C. which is managed by Barry Ferguson. Former Clyde F.C. footballer, Alan Martin, now is a member of the Motherwell FC.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id76" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aleksander_Barkov,_Jr. | birthYear | "1995"^^xsd:gYear</otriple>
+        <otriple>Aleksander_Barkov,_Jr. | team | Florida_Panthers</otriple>
+        <otriple>Aleksander_Barkov,_Jr. | dateOfBirth | "1995-09-02"^^xsd:date</otriple>
+        <otriple>Aleksander_Barkov,_Jr. | placeOfBirth | "Tampere, Finland"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksander_Barkov,_Jr. | birthYear | 1995</mtriple>
+        <mtriple>Aleksander_Barkov,_Jr. | club | Florida_Panthers</mtriple>
+        <mtriple>Aleksander_Barkov,_Jr. | birthDate | 1995-09-02</mtriple>
+        <mtriple>Aleksander_Barkov,_Jr. | birthPlace | "Tampere, Finland"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksander Barkov, Jr was born in Tampere, Finland on September 2,1995. He is affiliated with the Florida Panthers.</lex>
+      <lex comment="good" lid="Id2">Aleksander Barkov Jr, who plays for the Florida Panthers, was born in Tampere, Finland on 2 September 1995.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id79" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aleksander_Barkov,_Jr. | height | "1.905"^^xsd:double</otriple>
+        <otriple>Aleksander_Barkov,_Jr. | team | Florida_Panthers</otriple>
+        <otriple>Aleksander_Barkov,_Jr. | dateOfBirth | "1995-09-02"^^xsd:date</otriple>
+        <otriple>Aleksander_Barkov,_Jr. | placeOfBirth | "Tampere, Finland"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksander_Barkov,_Jr. | height | 1.905</mtriple>
+        <mtriple>Aleksander_Barkov,_Jr. | club | Florida_Panthers</mtriple>
+        <mtriple>Aleksander_Barkov,_Jr. | birthDate | 1995-09-02</mtriple>
+        <mtriple>Aleksander_Barkov,_Jr. | birthPlace | "Tampere, Finland"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1.905m tall, Aleksander Barkov Jr, has played for the Florida Panthers. He was born in Tampere, Finland, on 1995-09-02.</lex>
+      <lex comment="good" lid="Id2">Aleksander Barkov Jr. was born in Tampere, Finland on the 2nd September 1995. He is 1.905 tall and has played for the Florida Panthers.</lex>
+      <lex comment="good" lid="Id3">Aleksander Barkov Jr . was born in Tampere, Finland, on the 2nd September 1995. His height is 1.905m and his club is the Florida Panthers.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id82" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aleksandr_Prudnikov | dateOfBirth | "1989-02-24"^^xsd:date</otriple>
+        <otriple>Aleksandr_Prudnikov | Person/height | "185.0"^^&lt;http://dbpedia.org/datatype/centimetre&gt;</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Kuban_Krasnodar</otriple>
+        <otriple>Aleksandr_Prudnikov | team | FC_Tom_Tomsk</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandr_Prudnikov | birthDate | 1989-02-24</mtriple>
+        <mtriple>Aleksandr_Prudnikov | height | 185.0 (centimetres)</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Kuban_Krasnodar</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Tom_Tomsk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov was born on 24th February 1989 and is 185 cm tall. He has played for FC Kuban Krasnodar and FC Tom Tomsk.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov, who is 185cm in height and was born on 24 February 1989, plays for both FC Tom Tomsk and FC Kuban Krasnodar.</lex>
+      <lex comment="good" lid="Id3">185 cm tall, Aleksandr Prudnikov, was born 1989-02-24. His club is FC Tom Tomsk and he plays for FC Kuban Krasnodar.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id89" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | FC_Karpaty_Lviv</otriple>
+        <otriple>Aleksandre_Guruli | placeOfBirth | Georgian_Soviet_Socialist_Republic</otriple>
+        <otriple>Aleksandre_Guruli | Person/height | "0.0"^^&lt;http://dbpedia.org/datatype/centimetre&gt;</otriple>
+        <otriple>Aleksandre_Guruli | clubs | AS_Lyon-Duchère</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | FC_Karpaty_Lviv</mtriple>
+        <mtriple>Aleksandre_Guruli | birthPlace | Georgian_Soviet_Socialist_Republic</mtriple>
+        <mtriple>Aleksandre_Guruli | height | 178.0 (centimetres)</mtriple>
+        <mtriple>Aleksandre_Guruli | club | AS_Lyon-Duchère</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli, formally of FC Karpaty Lviv, now plays with AS Lyon-Duchère. He was born in the Soviet Socialist Republic of Georgia and is 178.0 centimetres.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli was born in the Georgian Soviet Socialist Republic and is 178 cm in height. He previously played for FC Karpaty Lviv and currently for AS Lyon-Duchere.</lex>
+      <lex comment="good" lid="Id3">Aleksandre Guruli was born in the Georgian Soviet Socialist Republic. He is 178.0 cm tall. He has played for FC Karpaty Lviv and AS Lyon-Duchère.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id93" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | team | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+        <otriple>FC_Dinamo_Batumi | manager | Levan_Khomeriki</otriple>
+        <otriple>Aleksandre_Guruli | clubs | FC_Dinamo_Batumi</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aleksandre_Guruli | clubs | Olympique_Lyonnais</otriple>
+        <otriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</otriple>
+        <otriple>Aleksandre_Guruli | team | FC_Dinamo_Batumi</otriple>
+        <otriple>FC_Dinamo_Batumi | manager | Levan_Khomeriki</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandre_Guruli | club | Olympique_Lyonnais</mtriple>
+        <mtriple>Olympique_Lyonnais | ground | Parc_Olympique_Lyonnais</mtriple>
+        <mtriple>Aleksandre_Guruli | club | FC_Dinamo_Batumi</mtriple>
+        <mtriple>FC_Dinamo_Batumi | manager | Levan_Khomeriki</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandre Guruli has played for FC Dinamo Batumi (managed by Levan Khomeriki) and is a member of Olympique Lyonnais. Olympique Lyonnais' home ground is the Parc Olympique Lyonnais.</lex>
+      <lex comment="good" lid="Id2">Aleksandre Guruli used to play for the Olympique Lyonnais club, which plays their home games at the Parc Olympique Lyonnais. Now, Aleksandre Guruli plays for FC Dinamo Batumi, the manager of which, is Levan Khomeriki.</lex>
+      <lex comment="good" lid="Id3">Aleksandre Guruli played for Parc Olympique based club Olympique Lyonnais. He has also played for FC Dinamo Batumi, managed by Levan Khomeriki.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id96" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | clubs | A.C._Milan</otriple>
+        <otriple>A.C._Milan | manager | Siniša_Mihajlović</otriple>
+        <otriple>A.S._Roma | league | Serie_A</otriple>
+        <otriple>Alessio_Romagnoli | team | A.S._Roma</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | team | A.C._Milan</otriple>
+        <otriple>A.C._Milan | manager | Siniša_Mihajlović</otriple>
+        <otriple>A.S._Roma | league | Serie_A</otriple>
+        <otriple>Alessio_Romagnoli | clubs | A.S._Roma</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | A.C._Milan</mtriple>
+        <mtriple>A.C._Milan | manager | Siniša_Mihajlović</mtriple>
+        <mtriple>A.S._Roma | league | Serie_A</mtriple>
+        <mtriple>Alessio_Romagnoli | club | A.S._Roma</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli plays for A.S. Roma who play in the Serie A League. He is also a member of the A.C. Milan club who are managed by Sinisa Mihajlovic.</lex>
+      <lex comment="good" lid="Id2">Alessio Romagnoli plays for the club A.C. Milan (manager: Siniša Mihajlović). He also plays for A.S. Roma, who is in Serie A.</lex>
+      <lex comment="good" lid="Id3">Alessio Romagnoli is a member of the A.C. Milan club and the A.S. Roma which is part of Serie A. The A.C. Milan is managed by Siniša Mihajlović.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id97" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alessio_Romagnoli | clubs | A.C._Milan</otriple>
+        <otriple>A.C._Milan | manager | Siniša_Mihajlović</otriple>
+        <otriple>Alessio_Romagnoli | team | U.C._Sampdoria</otriple>
+        <otriple>U.C._Sampdoria | league | Serie_A</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alessio_Romagnoli | club | A.C._Milan</mtriple>
+        <mtriple>A.C._Milan | manager | Siniša_Mihajlović</mtriple>
+        <mtriple>Alessio_Romagnoli | club | U.C._Sampdoria</mtriple>
+        <mtriple>U.C._Sampdoria | league | Serie_A</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alessio Romagnoli plays for AC Milan, managed by Sinisa Mihajlovic, and UC Sampdoria in the Serie A League.</lex>
+      <lex comment="good" lid="Id2">Alessio Romagnoli plays for AC Milan where the manager is Sinisa Mihajlovic, and he is also connected to UC Sampdoria who play in the Serie A league.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id100" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alex_Plante | birthYear | "1989"^^xsd:gYear</otriple>
+        <otriple>Alex_Plante | team | Anyang_Halla</otriple>
+        <otriple>Alex_Plante | placeOfBirth | Manitoba</otriple>
+        <otriple>Alex_Plante | dateOfBirth | "1989-05-09"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Plante | birthYear | 1989</mtriple>
+        <mtriple>Alex_Plante | club | Anyang_Halla</mtriple>
+        <mtriple>Alex_Plante | birthPlace | Manitoba</mtriple>
+        <mtriple>Alex_Plante | birthDate | 1989-05-09</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Plante played for Anyang Halla and was born in Manitoba on May 9, 1989.</lex>
+      <lex comment="good" lid="Id2">Alex Plante was born in Manitoba on May 9, 1989. He played for Anyang Halla.</lex>
+      <lex comment="good" lid="Id3">Alex Plante, who has played for the club Anyang Halla, was born in Manitoba, on 09/05/1989.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id101" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alex_Plante | birthYear | "1989"^^xsd:gYear</otriple>
+        <otriple>Alex_Plante | height | "1.9304"^^xsd:double</otriple>
+        <otriple>Alex_Plante | team | Anyang_Halla</otriple>
+        <otriple>Alex_Plante | placeOfBirth | Manitoba</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Plante | birthYear | 1989</mtriple>
+        <mtriple>Alex_Plante | height | 1.9304</mtriple>
+        <mtriple>Alex_Plante | club | Anyang_Halla</mtriple>
+        <mtriple>Alex_Plante | birthPlace | Manitoba</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in 1989, in Manitoba, Alex Plante has played for the club Anyang Hallam and is 1.9304 metres tall.</lex>
+      <lex comment="good" lid="Id2">Former Anyang Halla club player, Alex Plante, is 1.9304m tall. He was born in Manitoba, in 1989.</lex>
+      <lex comment="good" lid="Id3">Alex Plante was born 1989, in Manitoba and is 1.9304 m. tall. He played for club, Anyang Halla.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id104" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Canada | anthem | O_Canada</otriple>
+        <otriple>Canada | ethnicGroup | Black_Canadians</otriple>
+        <otriple>Canada | leaderName | Elizabeth_II</otriple>
+        <otriple>Adam_McQuaid | placeOfBirth | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Canada | anthem | O_Canada</mtriple>
+        <mtriple>Canada | ethnicGroup | Black_Canadians</mtriple>
+        <mtriple>Canada | leader | Elizabeth_II</mtriple>
+        <mtriple>Adam_McQuaid | birthPlace | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Canada is led by Elizabeth II and the anthem is "O Canada", with the ethnic, Black Canadians. It is also the home of Adam McQuaid.</lex>
+      <lex comment="good" lid="Id2">Elizabeth II is the leader of Canada whose anthem is O Canada and one ethnic group there are Black Canadians. Adam McQuaid originated from this country.</lex>
+      <lex comment="good" lid="Id3">Adam McQuaid was born in Canada where Black Canadians are an ethnic group. Canada's leader is Elizabeth II and its national anthem is O Canada.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id109" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Canada | language | French_language</otriple>
+        <otriple>Canada | anthem | O_Canada</otriple>
+        <otriple>Canada | leaderName | Elizabeth_II</otriple>
+        <otriple>Aaron_Boogaard | placeOfBirth | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Canada | language | French_language</mtriple>
+        <mtriple>Canada | anthem | O_Canada</mtriple>
+        <mtriple>Canada | leader | Elizabeth_II</mtriple>
+        <mtriple>Aaron_Boogaard | birthPlace | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Boogaard was born in Canada, where French is one of the spoken languages. Canada's, leader is Elizabeth II and national anthem is, O Canada.</lex>
+      <lex comment="good" lid="Id2">Canada has; Elizabeth II for a leader, O Canada as a national anthem, French as one of the languages spoken and is the birth country of, Aaron Boogaard.</lex>
+      <lex comment="good" lid="Id3">Canada is Aaron Boogaards place of birth. That country is led by Elizabeth II and has its anthem named O Canada. French is spoken there.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id110" shape="(X (X (X) (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Canada | language | Inuktitut</otriple>
+        <otriple>Canada | leaderName | Elizabeth_II</otriple>
+        <otriple>Canada | ethnicGroup | Asian_Canadians</otriple>
+        <otriple>Adam_McQuaid | placeOfBirth | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Canada | language | Inuktitut</mtriple>
+        <mtriple>Canada | leader | Elizabeth_II</mtriple>
+        <mtriple>Canada | ethnicGroup | Asian_Canadians</mtriple>
+        <mtriple>Adam_McQuaid | birthPlace | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam McQuaid was born in Canada, where Elizabeth II is the leader, Inuktitut is a spoken language, and Asian Canadians are an ethnic group.</lex>
+      <lex comment="good" lid="Id2">Adam McQuaid was born in Canada where Asian Canadians are an ethnic group. Elizabeth II is a leader there and the Inuktitut language is spoken.</lex>
+      <lex comment="good" lid="Id3">Born in Elizabeth II run Canada, was Adam McQuaid. Inuktitut is spoken in that country and Asian Canadians are one ethnic group there.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id112" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Central_Español | league | Uruguayan_Segunda_División</otriple>
+        <otriple>Abel_Hernández | youthclubs | Central_Español</otriple>
+        <otriple>U.S._Città_di_Palermo | manager | Giuseppe_Iachini</otriple>
+        <otriple>Abel_Hernández | clubs | U.S._Città_di_Palermo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Central_Español | league | Uruguayan_Segunda_División</mtriple>
+        <mtriple>Abel_Hernández | youthclub | Central_Español</mtriple>
+        <mtriple>U.S._Città_di_Palermo | manager | Giuseppe_Iachini</mtriple>
+        <mtriple>Abel_Hernández | club | U.S._Città_di_Palermo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Hernández played youth football for Central Español in the Uruguayan Segunda División. He now plays for U.S. Città di Palermo where Giuseppe Iachini is the manager.</lex>
+      <lex comment="good" lid="Id2">Giuseppe Iachini is the manager of and Abel Hernández plays for the club, U.S. Città di Palermo. Abel Hernandez used to be a member of the Central Espanol youth team which plays in the Uruguayan Segunda División.</lex>
+      <lex comment="good" lid="Id3">Abel Hernandez is a member of the Central Espanol youth team who play in the Uruguayan segunda Division league. He also plays for US Citta di Palermo managed by Giuseppe Iachini.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id116" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>FC_Terek_Grozny | ground | Grozny</otriple>
+        <otriple>Aleksandr_Prudnikov | team | FC_Terek_Grozny</otriple>
+        <otriple>FC_Terek_Grozny | manager | Rashid_Rakhimov</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | FC_Alania_Vladikavkaz</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Terek_Grozny | ground | Grozny</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Terek_Grozny</mtriple>
+        <mtriple>FC_Terek_Grozny | manager | Rashid_Rakhimov</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Alania_Vladikavkaz</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov, who plays for FC Alania Vladikavkaz, plays for FC Terek Grozny. Rashid Rakhimov is the manager of FC Terek Grozny, the ground of which, is based at Grozny.</lex>
+      <lex comment="good" lid="Id2">FC Terek Grozny is managed by Rashid Rakhimov and his ground is located in Grozny. Aleksandr Prudnikov plays for both FC Alania Vladikavkaz and FC Terek Grozny.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov plays for FC Terek Grozny whose base is in Grozny and is managed by Rashid Rakhimov. He also plays for the Alania Vladikavkaz club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id120" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>FC_Terek_Grozny | ground | Grozny</otriple>
+        <otriple>Aleksandr_Prudnikov | team | FC_Terek_Grozny</otriple>
+        <otriple>FC_Terek_Grozny | manager | Rashid_Rakhimov</otriple>
+        <otriple>Aleksandr_Prudnikov | clubs | "→ Tom Tomsk"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>FC_Terek_Grozny | ground | Grozny</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Terek_Grozny</mtriple>
+        <mtriple>FC_Terek_Grozny | manager | Rashid_Rakhimov</mtriple>
+        <mtriple>Aleksandr_Prudnikov | club | FC_Tom_Tomsk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandr Prudnikov is in the FC Terek Grozny club which is located in Grozny and managed by Rashid Rakhimov. Mr. Prudnikov also plays for FC Tom Tomsk.</lex>
+      <lex comment="good" lid="Id2">Aleksandr Prudnikov has played for FC Tom Tomsk and FC Terek Grozny. Rashid Rakhimov is the manager of FC Terek Grozny, whose ground is located in Grozny.</lex>
+      <lex comment="good" lid="Id3">Aleksandr Prudnikov's club is FC Tom Tomsk. He is also part of the club, FC Terek Grozny. Rashid Rakhimov is the manager of FC Terek Grozny, the ground of which, is based at Grozny.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id125" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Houston_Texans | locationCity | Texas</otriple>
+        <otriple>Akeem_Dent | debutTeam | Atlanta_Falcons</otriple>
+        <otriple>Akeem_Dent | formerTeam | Houston_Texans</otriple>
+        <otriple>Atlanta_Falcons | owner | Arthur_Blank</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Houston_Texans | city | Texas</mtriple>
+        <mtriple>Akeem_Dent | debutTeam | Atlanta_Falcons</mtriple>
+        <mtriple>Akeem_Dent | formerTeam | Houston_Texans</mtriple>
+        <mtriple>Atlanta_Falcons | owner | Arthur_Blank</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent debuted with the Atlanta Falcons who are owned by Arthur Blank. He went on to play for Houston Texans who are based in Texas.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent debuted with the Atlanta Falcons which are owned by, Arthur Blank. Akeem Dent used to play for Texas based, Houston Texans.</lex>
+      <lex comment="good" lid="Id3">Akeem Dent's first played for the Atlanta Falcons who are owned by Arthur Blank. He went on to play for Houston Texans whose home is in Texas.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id127" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Houston_Texans | owner | Bob_McNair</otriple>
+        <otriple>Akeem_Dent | debutTeam | Atlanta_Falcons</otriple>
+        <otriple>Akeem_Dent | formerTeam | Houston_Texans</otriple>
+        <otriple>Houston_Texans | locationCity | Houston</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Houston_Texans | owner | Bob_McNair</mtriple>
+        <mtriple>Akeem_Dent | debutTeam | Atlanta_Falcons</mtriple>
+        <mtriple>Akeem_Dent | formerTeam | Houston_Texans</mtriple>
+        <mtriple>Houston_Texans | city | Houston</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Dent, whose debut team was the Atlanta Falcons, used to play for Houston Texans. The team is owned by Bob McNair and are based in the city of Houston.</lex>
+      <lex comment="good" lid="Id2">Akeem Dent, who made his debut with the Atlanta Falcons, previously played with the Houston Texans who are based in the city of Houston and owned by Bob McNair.</lex>
+      <lex comment="good" lid="Id3">Akeem Dent, who made his debut with the Atlanta Falcons, used to play for the Houston Texans who are based in the city of Houston and owned by Bob McNair.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id129" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Los_Angeles_Rams | city | Los_Angeles_Memorial_Coliseum</otriple>
+        <otriple>Los_Angeles_Rams | locationCity | Los_Angeles</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Los_Angeles_Rams | city | Los_Angeles</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+        <otriple>Los_Angeles_Rams | locationCity | Los_Angeles_Memorial_Coliseum</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Los_Angeles_Rams | city | Los_Angeles_Memorial_Coliseum</mtriple>
+        <mtriple>Los_Angeles_Rams | city | Los_Angeles</mtriple>
+        <mtriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Akeem Ayers, who debuted with the Tennessee Titans, used to play for the Los Angeles Rams. The Los Angeles Rams play in Los Angeles, at the Los Angeles Memorial Coliseum.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers, made his debut for the Tennessee Titans and used to play for Los Angeles Rams. The club is based in Los Angeles, and play home games at the Los Angeles Memorial Coliseum.</lex>
+      <lex comment="good" lid="Id3">Akeem Ayers started with the Tennessee Titans. He then played for the Los Angeles Rams who play at Los Angeles Memorial Coliseum in L.A.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id135" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Peñarol | league | Uruguayan_Primera_División</otriple>
+        <otriple>Abel_Hernández | youthclubs | Peñarol</otriple>
+        <otriple>Abel_Hernández | clubs | Central_Español</otriple>
+        <otriple>Peñarol | manager | Jorge_Orosmán_da_Silva</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Peñarol | league | Uruguayan_Primera_División</mtriple>
+        <mtriple>Abel_Hernández | youthclub | Peñarol</mtriple>
+        <mtriple>Abel_Hernández | club | Central_Español</mtriple>
+        <mtriple>Peñarol | manager | Jorge_Orosmán_da_Silva</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Hernandez, who played for the Central Espanol club, in his youth, played for Peñarol. Jorge Orosmán da Silva is the manager of Peñarol which play in the Uruguayan Primera División league.</lex>
+      <lex comment="good" lid="Id2">Abel Hernández has played for Central Español. In his youth, he played for Peñarol. Jorge Orosmán da Silva is the manager of Penarol, which plays in the Uruguayan Primera División.</lex>
+      <lex comment="good" lid="Id3">Abel Hernandez is a member of Penarol's youth club, part of the Uruguayan Primera Division, and whose manager is Jorge Orosmán da Silva. Mr. Hernandez also played for the Central Espanol Club.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id137" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Peñarol | league | Uruguayan_Primera_División</otriple>
+        <otriple>Abel_Hernández | youthclubs | Peñarol</otriple>
+        <otriple>U.S._Città_di_Palermo | manager | Giuseppe_Iachini</otriple>
+        <otriple>Abel_Hernández | clubs | U.S._Città_di_Palermo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Peñarol | league | Uruguayan_Primera_División</mtriple>
+        <mtriple>Abel_Hernández | youthclub | Peñarol</mtriple>
+        <mtriple>U.S._Città_di_Palermo | manager | Giuseppe_Iachini</mtriple>
+        <mtriple>Abel_Hernández | club | U.S._Città_di_Palermo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In his youth, Abel Hernández played for Peñarol, which plays in the Uruguayan Primera División. Abel Hernández plays for the club, U.S. Città di Palermo, the manager of which, is Giuseppe Iachini.</lex>
+      <lex comment="good" lid="Id2">The Uruguayan Primera División is the league that Peñarol play in. That is the club Abel Hernandez played in his youth. He now plays for the club, U.S. Città di Palermo which is managed by, Giuseppe Iachini.</lex>
+      <lex comment="good" lid="Id3">Abel Hernandez is a member of Penarol's youth club that is part of the Uruguayan Primera División. Abel Hernández plays for the U.S. Città di Palermo that is managed by Giuseppe Iachini.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id140" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>SV_Werder_Bremen | league | Bundesliga</otriple>
+        <otriple>Aaron_Hunt | clubs | SV_Werder_Bremen</otriple>
+        <otriple>Aaron_Hunt | team | SV_Werder_Bremen_II</otriple>
+        <otriple>SV_Werder_Bremen_II | manager | Alexander_Nouri</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>SV_Werder_Bremen | league | Bundesliga</mtriple>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen</mtriple>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen_II</mtriple>
+        <mtriple>SV_Werder_Bremen_II | manager | Alexander_Nouri</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt plays for SV Werder Bremen which plays in the Bundesliga. He also plays for SV Werder Bremen II which is manged by Alexander Nouri.</lex>
+      <lex comment="good" lid="Id2">Alexander Nouri manages SV Werder Bremen II, the team Aaron Hunt plays for. Hunt used to play for SV Werder Bremen, which play in the Bundesliga.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt, who played for SV Werder Bremen II, plays for SV Werder Bremen which play in the Bundesliga. Alexander Nouri is the manager of SV Werder Bremen.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id142" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>SV_Werder_Bremen | league | Bundesliga</otriple>
+        <otriple>Aaron_Hunt | clubs | SV_Werder_Bremen</otriple>
+        <otriple>SV_Werder_Bremen | manager | Viktor_Skrypnyk</otriple>
+        <otriple>Aaron_Hunt | team | Goslarer_SC_08</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>SV_Werder_Bremen | league | Bundesliga</mtriple>
+        <mtriple>Aaron_Hunt | club | SV_Werder_Bremen</mtriple>
+        <mtriple>SV_Werder_Bremen | manager | Viktor_Skrypnyk</mtriple>
+        <mtriple>Aaron_Hunt | club | Goslarer_SC_08</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Hunt has played for SV Werder Bremen, managed by Viktor Skrypnyk, with its home in Bundesliga. Hunt plays for Goslarer SC 08.</lex>
+      <lex comment="good" lid="Id2">Aaron Hunt, who plays for Goslarer SC 08, previously played in the Bundesliga league for the club SV Werder Bremen which is managed by Viktor Skrypnyk.</lex>
+      <lex comment="good" lid="Id3">Aaron Hunt belongs to Goslarer SC 08 and played for SV Werder Bremen, in the Bundesliga league. Viktor Skrypnyk manages SV Werder Breman.</lex>
+    </entry>
+    <entry category="Athlete" eid="Id145" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Tennessee_Titans | locationCity | Nashville,_Tennessee</otriple>
+        <otriple>Los_Angeles_Rams | city | Los_Angeles</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Tennessee_Titans | city | Nashville,_Tennessee</otriple>
+        <otriple>Los_Angeles_Rams | locationCity | Los_Angeles</otriple>
+        <otriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</otriple>
+        <otriple>Akeem_Ayers | debutTeam | Tennessee_Titans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Tennessee_Titans | city | Nashville,_Tennessee</mtriple>
+        <mtriple>Los_Angeles_Rams | city | Los_Angeles</mtriple>
+        <mtriple>Akeem_Ayers | formerTeam | Los_Angeles_Rams</mtriple>
+        <mtriple>Akeem_Ayers | debutTeam | Tennessee_Titans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The debut team of Akeem Ayers was the Tennessee Titans which are based in Nashville, Tennessee. Akeem Ayers used to play for Los Angeles Rams, that play in Los Angeles.</lex>
+      <lex comment="good" lid="Id2">Akeem Ayers debuted with Nachville's Tennessee Titans and played with the Los Angeles Rams in L.A.</lex>
+      <lex comment="good" lid="Id3">The Tennessee Titans are based in the city of Nashville, Tennessee and are the team with which Akeem Ayers made his debut. Another former team of his is the Los Angeles Rams which is based in LA.</lex>
+    </entry>
+    </entries>
+</benchmark>

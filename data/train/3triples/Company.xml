@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Company" eid="Id4" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>AmeriGas | locationCity | King_of_Prussia,_Pennsylvania</otriple>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+        <otriple>AmeriGas | country | United_States</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AmeriGas | locationCity | King_of_Prussia,_Pennsylvania</otriple>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+        <otriple>AmeriGas | locationCountry | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | city | King_of_Prussia,_Pennsylvania</mtriple>
+        <mtriple>AmeriGas | industry | Energy_industry</mtriple>
+        <mtriple>AmeriGas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas is an energy industry in the United States that is located in King of Prussia, Pennsylvania.</lex>
+      <lex comment="good" lid="Id2">AmeriGas is a United States energy company located in King of Prussia, Pennsylvania.</lex>
+      <lex comment="good" lid="Id3">AmeriGas, in the energy industry, is located in King of Prussia, Pennsylvania, United States.</lex>
+    </entry>
+    <entry category="Company" eid="Id10" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>AmeriGas | regionServed | United_States</otriple>
+        <otriple>AmeriGas | locationCity | King_of_Prussia,_Pennsylvania</otriple>
+        <otriple>AmeriGas | locationCountry | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | regionServed | United_States</mtriple>
+        <mtriple>AmeriGas | city | King_of_Prussia,_Pennsylvania</mtriple>
+        <mtriple>AmeriGas | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas serves all the United States with its headquarters in King of Prussia, Pennsylvania, USA.</lex>
+      <lex comment="good" lid="Id2">AmeriGas, located in King of Prussia, Pennsylvania, provides services in the United States.</lex>
+      <lex comment="good" lid="Id3">AmeriGas is a United States based company that is located in King of Prussia, Pennsylvania.</lex>
+    </entry>
+    <entry category="Company" eid="Id13" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>AmeriGas | regionServed | United_States</otriple>
+        <otriple>United_States | areaTotal | 9833520000000.0</otriple>
+        <otriple>AmeriGas | industry | Energy_industry</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AmeriGas | regionServed | United_States</mtriple>
+        <mtriple>United_States | areaTotal | 9833516.63  (square kilometres)</mtriple>
+        <mtriple>AmeriGas | industry | Energy_industry</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AmeriGas is an energy provider covering the 9833516.63 (square kilometres) of the United States.</lex>
+      <lex comment="good" lid="Id2">AmeriGas, an energy industry, serves the United States area of 9,833,516.63 square kilometers.</lex>
+      <lex comment="good" lid="Id3">Energy company AmeriGas, serves all regions of the United States, a country with an area of 9833516.63 (square kilometres).</lex>
+    </entry>
+    <entry category="Company" eid="Id18" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Chinabank | foundationPlace | Manila</otriple>
+        <otriple>Manila | isPartOf | Metro_Manila</otriple>
+        <otriple>Chinabank | foundationPlace | Insular_Government_of_the_Philippine_Islands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | foundationPlace | Manila</mtriple>
+        <mtriple>Manila | isPartOf | Metro_Manila</mtriple>
+        <mtriple>Chinabank | foundationPlace | Insular_Government_of_the_Philippine_Islands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank was founded in Manila which is the insular government of the Philippine Islands located in Metro Manila.</lex>
+      <lex comment="good" lid="Id2">Chinabank's foundation place is the Insular Government of the Philippine Islands and was founded in Manila, a city that is part of the Metro Manila.</lex>
+      <lex comment="good" lid="Id3">Chinabank was founded in the Insular Government of the Philippine Islands, in Manila which is a part of Metro Manila.</lex>
+      <lex comment="good" lid="Id4">Chinabank founding place is Manila in the Insular Government of the Philippine Islands where the city is included in Metro Manila.</lex>
+      <lex comment="good" lid="Id5">Chinabank was founded in the Insular Government of the Philippine Islands in Manila; which is part of Metro Manila.</lex>
+      <lex comment="good" lid="Id6">Chinabank was actually founded in Manila (part of Metro Manila) at the time of the Insular Government of the Philippine Islands.</lex>
+    </entry>
+    <entry category="Company" eid="Id20" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Chinabank | foundingYear | 1920-01-01</otriple>
+        <otriple>Chinabank | service | Banking</otriple>
+        <otriple>Chinabank | netIncome | 1.51E10</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Chinabank | foundingDate | 1920-08-16</otriple>
+        <otriple>Chinabank | service | Banking</otriple>
+        <otriple>Chinabank | netIncome | 1.51E10</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | foundingDate | 1920-08-16</mtriple>
+        <mtriple>Chinabank | service | Banking</mtriple>
+        <mtriple>Chinabank | netIncome | 15100000000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank, founded on 08-16-1920, offers banking services as well as having a net income of 15,100,000,000.</lex>
+      <lex comment="good" lid="Id2">Founded on August 16, 1920, Chinabank earned a net income of 15,100,000,000 as a provider of banking services.</lex>
+      <lex comment="good" lid="Id3">Chinabank has a current net income of 15100000000 and founded its banking service on 1920-08-16.</lex>
+    </entry>
+    <entry category="Company" eid="Id22" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Chinabank | foundingYear | 1920-01-01</otriple>
+        <otriple>Chinabank | service | Banking</otriple>
+        <otriple>Chinabank | numberOfLocations | 295</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Chinabank | foundingDate | 1920-08-16</otriple>
+        <otriple>Chinabank | service | Banking</otriple>
+        <otriple>Chinabank | numberOfLocations | 295</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | foundingDate | 1920-08-16</mtriple>
+        <mtriple>Chinabank | service | Banking</mtriple>
+        <mtriple>Chinabank | numberOfLocations | 295</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank, a banking service with 295 branches, was founded 1920-08-16.</lex>
+      <lex comment="good" lid="Id2">Chinabank, which was founded on the 16th of August, 1920, provides banking services to customers across 295 banking centers.</lex>
+      <lex comment="good" lid="Id3">The banking service company Chinabank was established on August 26, 1920 and currently has 295 locations.</lex>
+    </entry>
+    <entry category="Company" eid="Id24" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Chinabank | netIncome | 1.51E10</otriple>
+        <otriple>Chinabank | numberOfLocations | 295</otriple>
+        <otriple>Chinabank | type | Public_company</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | netIncome | 15100000000</mtriple>
+        <mtriple>Chinabank | numberOfLocations | 295</mtriple>
+        <mtriple>Chinabank | type | Public_company</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank is a public company which has 295 branches, and whose current net income is 15100000000.</lex>
+      <lex comment="good" lid="Id2">Chinabank, a publicly traded company with a net income of 15,100,000,000, has 295 banking centers.</lex>
+      <lex comment="good" lid="Id3">Chinabank is a publicly traded company with 295 locations and a net income of 15,100,000,000.</lex>
+    </entry>
+    <entry category="Company" eid="Id26" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Chinabank | numberOfLocations | 295</otriple>
+        <otriple>Chinabank | foundationPlace | Manila</otriple>
+        <otriple>Chinabank | type | Public_company</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Chinabank | numberOfLocations | 295</mtriple>
+        <mtriple>Chinabank | foundationPlace | Manila</mtriple>
+        <mtriple>Chinabank | type | Public_company</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Chinabank is a public company that was founded in Manila with 295 branches.</lex>
+      <lex comment="good" lid="Id2">Chinabank, founded in Manila, is a publicly traded company with 295 locations.</lex>
+      <lex comment="good" lid="Id3">Chinabank, a publicly traded company founded in Manila, has 295 banking centers.</lex>
+    </entry>
+    <entry category="Company" eid="Id30" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | industry | Entertainment</otriple>
+        <otriple>GMA_New_Media | type | Media_company</otriple>
+        <otriple>GMA_New_Media | subsidiary | Philippine_Entertainment_Portal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | industry | Entertainment</mtriple>
+        <mtriple>GMA_New_Media | type | Media_company</mtriple>
+        <mtriple>GMA_New_Media | subsidiary | Philippine_Entertainment_Portal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Philippine Entertainment Portal, Inc. is a subsidiary of GMA New Media, which is a media company offering applications in the entertainment industry.</lex>
+      <lex comment="good" lid="Id2">GMA New Media is a media company that belongs to the entertainment industry and whose subsidiary company is Philippine Entertainment Portal.</lex>
+      <lex comment="good" lid="Id3">Philippine Entertainment Portal is a subsidiary of GMA New Media, Inc., a media company in the entertainment industry.</lex>
+    </entry>
+    <entry category="Company" eid="Id31" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | industry | Mass_Media</otriple>
+        <otriple>GMA_New_Media | keyPerson | Felipe_Gozon</otriple>
+        <otriple>GMA_New_Media | location | GMA_Network_Center</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | industry | Mass_Media</mtriple>
+        <mtriple>GMA_New_Media | keyPerson | Felipe_Gozon</mtriple>
+        <mtriple>GMA_New_Media | location | GMA_Network_Center</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The key person in GMA New Media, a company in the mass media industry, located inside GMA Network Centre, is Felipe Gozon.</lex>
+      <lex comment="good" lid="Id2">Felipe Gozon is a key employee of mass media industry company GMA New Media, which is headquartered in the GMA Network Center.</lex>
+      <lex comment="good" lid="Id3">Felipe Gozon is the key person of GMA New Media, which is in the mass media industry and is located in the GMA Network Center.</lex>
+    </entry>
+    <entry category="Company" eid="Id35" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | location | GMA_Network_Center</otriple>
+        <otriple>Philippines | ethnicGroup | Pangasinense_people</otriple>
+        <otriple>GMA_New_Media | location | Philippines</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | location | GMA_Network_Center</mtriple>
+        <mtriple>Philippines | ethnicGroup | Pangasinense_people</mtriple>
+        <mtriple>GMA_New_Media | location | Philippines</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media's headquarters are located in the GMA Network Center in the Philippines where the major ethnic group is called the Pangasinense.</lex>
+      <lex comment="good" lid="Id2">GMA New Media is located in the GMA Network Center in the Philippines where Pangasinense people are the ethnic group.</lex>
+      <lex comment="good" lid="Id3">GMA New Media is a company located inside GMA Network Center in the Philippines. One of the ethnicities in the Philippines is the Pangasinense.</lex>
+    </entry>
+    <entry category="Company" eid="Id36" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | location | Philippines</otriple>
+        <otriple>GMA_New_Media | product | World_Wide_Web</otriple>
+        <otriple>GMA_New_Media | location | Quezon_City</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | location | Philippines</mtriple>
+        <mtriple>GMA_New_Media | product | World_Wide_Web</mtriple>
+        <mtriple>GMA_New_Media | location | Quezon_City</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media produces web services and is located in Quezon, Philippines.</lex>
+      <lex comment="good" lid="Id2">GMA New Media, headquarted in Quezon City, Philippines, makes web sites.</lex>
+      <lex comment="good" lid="Id3">GMA New Media offers webs services in Quezon City, Philippines.</lex>
+    </entry>
+    <entry category="Company" eid="Id38" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | location | Quezon_City</otriple>
+        <otriple>GMA_New_Media | product | World_Wide_Web</otriple>
+        <otriple>GMA_New_Media | product | Online_Game</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | location | Quezon_City</mtriple>
+        <mtriple>GMA_New_Media | product | World_Wide_Web</mtriple>
+        <mtriple>GMA_New_Media | product | Online_Game</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">GMA New Media, which is located in Quezon City, makes web sites and online games.</lex>
+      <lex comment="good" lid="Id2">GMA New Media, located in Quezon City, offers Web services and makes online games.</lex>
+      <lex comment="good" lid="Id3">GMA New Media located in the city of Quezon produces web services with the main product being online games.</lex>
+    </entry>
+    <entry category="Company" eid="Id40" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | product | Mobile_Applications</otriple>
+        <otriple>GMA_New_Media | industry | Mass_Media</otriple>
+        <otriple>GMA_New_Media | keyPerson | Felipe_Gozon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | product | Mobile_Applications</mtriple>
+        <mtriple>GMA_New_Media | industry | Mass_Media</mtriple>
+        <mtriple>GMA_New_Media | keyPerson | Felipe_Gozon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Felipe Gozon is the key person of GMA New Media, a mass media industry, that makes mobile apps.</lex>
+      <lex comment="good" lid="Id2">Felipe Gozon is a key person at GMA New Media, a mass media company that makes mobile applications.</lex>
+      <lex comment="good" lid="Id3">The key person of GMA New Media, in the industry of mass media, is a company that offers products such as mobile applications, is Felipe Gozon.</lex>
+    </entry>
+    <entry category="Company" eid="Id43" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>GMA_New_Media | subsidiary | Philippine_Entertainment_Portal</otriple>
+        <otriple>Philippine_Entertainment_Portal | parentCompany | Summit_Media</otriple>
+        <otriple>GMA_New_Media | parentCompany | GMA_Network_(company)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>GMA_New_Media | subsidiary | Philippine_Entertainment_Portal</mtriple>
+        <mtriple>Philippine_Entertainment_Portal | parentCompany | Summit_Media</mtriple>
+        <mtriple>GMA_New_Media | parentCompany | GMA_Network_(company)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Summit Media is the parent company of Philippine Entertainment Portal, also known as a subsidiary of GMA New Media, whose parent company is the GMA Network.</lex>
+      <lex comment="good" lid="Id2">Philippine Entertainment Portal, whose parent company is Summit Media, is also a subsidiary of GMA New Media who, in turn is a subsidiary of GMA Network.</lex>
+      <lex comment="good" lid="Id3">Philippine Entertainment Portal is a subsidiary of the Summit Media company as well as GMA New Media; whose parent organization is GMA Network.</lex>
+    </entry>
+    <entry category="Company" eid="Id49" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Hypermarcas | numberOfEmployees | 10252</otriple>
+        <otriple>Hypermarcas | product | Healthcare</otriple>
+        <otriple>Hypermarcas | location | São_Paulo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | numberOfEmployees | 10252</mtriple>
+        <mtriple>Hypermarcas | product | Healthcare</mtriple>
+        <mtriple>Hypermarcas | location | São_Paulo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Located in São Paulo, Hypermarcas, which produces healthcare products, employs 10252 people.</lex>
+      <lex comment="good" lid="Id2">Hypermarcas, located in Sao Paulo, sells healthcare products and has employs 10252.</lex>
+      <lex comment="good" lid="Id3">Hypermarcas, which is located in Sao Paulo, makes healthcare products and has 10,252 employees.</lex>
+    </entry>
+    <entry category="Company" eid="Id55" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Hypermarcas | type | S.A._(corporation)</otriple>
+        <otriple>Hypermarcas | subsidiary | Mantecorp</otriple>
+        <otriple>Hypermarcas | netIncome | 1.086E8</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hypermarcas | type | S.A._(corporation)</mtriple>
+        <mtriple>Hypermarcas | subsidiary | Mantecorp</mtriple>
+        <mtriple>Hypermarcas | netIncome | 108600000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The S.A. corporation Hypermarcas, which has a subsidiary called Mantecorp, had a net income of $108,600,000.</lex>
+      <lex comment="good" lid="Id2">Mantecorp is a subsidiary of Hypermarcas, a type of S.A. corporation with a net income of 108,600,000.</lex>
+      <lex comment="good" lid="Id3">S.A. corporation Hypermarcas, which has a net income of 108,600,000, has a subsidiary called Mantecorp.</lex>
+    </entry>
+    <entry category="Company" eid="Id59" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Trane | foundingYear | 2007-01-01</otriple>
+        <otriple>Trane | foundationPlace | La_Crosse,_Wisconsin</otriple>
+        <otriple>Trane | product | HVAC</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | foundingDate | 1913-01-01</mtriple>
+        <mtriple>Trane | foundationPlace | La_Crosse,_Wisconsin</mtriple>
+        <mtriple>Trane | product | HVAC</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane, whose products include HVAC, was founded in La Crosse, Wisconsin on 1913-01-01.</lex>
+      <lex comment="good" lid="Id2">Trane, a manufacturer of HVAC, was founded on 01-01-1913 in La Crosse, Wisconsin.</lex>
+      <lex comment="good" lid="Id3">Trane, producers of HVAC, was founded on 1913-01-01 in La Crosse, Wisconsin.</lex>
+    </entry>
+    <entry category="Company" eid="Id65" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Trane | netIncome | 5.563E8</otriple>
+        <otriple>Trane | location | Swords,_Dublin</otriple>
+        <otriple>Trane | type | Subsidiary</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | netIncome | 556300000</mtriple>
+        <mtriple>Trane | location | Swords,_Dublin</mtriple>
+        <mtriple>Trane | type | Subsidiary</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane, a subsidiary company located in Swords, Dublin, has a net income of $556,300,000.</lex>
+      <lex comment="good" lid="Id2">Trane, a subsidiary, is located in Swords, Dublin, while having a net income of $556 million.</lex>
+      <lex comment="good" lid="Id3">Trane, a subsidiary company, has a net income of $556,300,000 and is located in Swords, Dublin.</lex>
+    </entry>
+    <entry category="Company" eid="Id70" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Trane | product | Building_Management_System</otriple>
+        <otriple>Trane | location | Swords,_Dublin</otriple>
+        <otriple>Trane | location | Ireland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | product | Building_Management_System</mtriple>
+        <mtriple>Trane | location | Swords,_Dublin</mtriple>
+        <mtriple>Trane | location | Ireland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane located in Swords, Dublin produces building management systems also located in Ireland.</lex>
+      <lex comment="good" lid="Id2">Trane is an Irish company located in Swords, Dublin that manufactures building management systems.</lex>
+      <lex comment="good" lid="Id3">Trane located in Ireland makes building management systems with a location also in Swords, Dublin.</lex>
+    </entry>
+    <entry category="Company" eid="Id74" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Trane | product | Building_Management_System</otriple>
+        <otriple>Trane | revenue | 1.0264E10</otriple>
+        <otriple>Trane | type | Subsidiary</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Trane | product | Building_Management_System</mtriple>
+        <mtriple>Trane | revenue | 10264000000</mtriple>
+        <mtriple>Trane | type | Subsidiary</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Trane, which is a subsidiary that produces building management systems, has a revenue of $10,264,000,000.</lex>
+      <lex comment="good" lid="Id2">The Trane company is a subsidiary manufacture building management systems with a revenue of $10,264,000,000 .</lex>
+      <lex comment="good" lid="Id3">Trane is a subsidiary that makes building management systems with a revenue of 10264000000.</lex>
+    </entry>
+    </entries>
+</benchmark>

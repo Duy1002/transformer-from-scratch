@@ -1,0 +1,560 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="WrittenWork" eid="Id1" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | author | Eric_Flint</otriple>
+        <otriple>Eric_Flint | influencedBy | Robert_A._Heinlein</otriple>
+        <otriple>1634:_The_Bavarian_Crisis | previousWork | 1634:_The_Baltic_War</otriple>
+        <otriple>Eric_Flint | birthPlace | Burbank,_California</otriple>
+        <otriple>1634:_The_Bavarian_Crisis | precededBy | "DeMarce short stories in the"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | author | Eric_Flint</otriple>
+        <otriple>Eric_Flint | influencedBy | Robert_A._Heinlein</otriple>
+        <otriple>1634:_The_Bavarian_Crisis | previousWork | 1634:_The_Baltic_War</otriple>
+        <otriple>Eric_Flint | birthPlace | Burbank,_California</otriple>
+        <otriple>1634:_The_Bavarian_Crisis | precededBy | "issues II, III, IV, V and VI"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>1634:_The_Bavarian_Crisis | author | Eric_Flint</otriple>
+        <otriple>Eric_Flint | influencedBy | Robert_A._Heinlein</otriple>
+        <otriple>1634:_The_Bavarian_Crisis | previousWork | 1634:_The_Baltic_War</otriple>
+        <otriple>Eric_Flint | birthPlace | Burbank,_California</otriple>
+        <otriple>1634:_The_Bavarian_Crisis | precededBy | "and"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Bavarian_Crisis | author | Eric_Flint</mtriple>
+        <mtriple>Eric_Flint | influencedBy | Robert_A._Heinlein</mtriple>
+        <mtriple>1634:_The_Bavarian_Crisis | precededBy | 1634:_The_Baltic_War</mtriple>
+        <mtriple>Eric_Flint | birthPlace | Burbank,_California</mtriple>
+        <mtriple>1634:_The_Bavarian_Crisis | precededBy | "DeMarce short stories in the The Grantville Gazettes"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Eric Flint was born in Burbank, California and came under the influence of Robert A Heinlein. He is the author of 1634: The Bavarian Crisis which is preceded by 1634: The Baltic War. Also preceding the book are the DeMarce short stories in the Grantville Gazettes.</lex>
+      <lex comment="good" lid="Id2">Eric Flint, born in Burbank California, is the author of 1634: The Bavarian Crisis, which was preceded by 1634: The Baltic War. These books were preceded by DeMarce short stories in the Grantville Gazettes. He was influenced by Robert A. Heinlein.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id6" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>1634:_The_Ram_Rebellion | author | Eric_Flint</otriple>
+        <otriple>Eric_Flint | influencedBy | Robert_A._Heinlein</otriple>
+        <otriple>Eric_Flint | birthPlace | Burbank,_California</otriple>
+        <otriple>1634:_The_Ram_Rebellion | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>1634:_The_Ram_Rebellion | author | Eric_Flint</mtriple>
+        <mtriple>Eric_Flint | influencedBy | Robert_A._Heinlein</mtriple>
+        <mtriple>Eric_Flint | birthPlace | Burbank,_California</mtriple>
+        <mtriple>1634:_The_Ram_Rebellion | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Burbank California is the birth place of Eric Flint who was influenced by Robert A Heinlein. He is the author of 1634: The Ram Rebellion. The book is written in English, the language spoken in Great Britain.</lex>
+      <lex comment="good" lid="Id2">1634: The Ram Rebellion was written by Eric Flint, who was born in Burbank, California and was influenced by Robert A Heinlein. 1634: The Ram Rebellion was written in English, the language also spoken in Great Britain.</lex>
+      <lex comment="good" lid="Id3">Eric Flint, who was born in Burbank, California and was influenced by Robert A. Heinlein, was the author of "1634: The Ram Rebellion". The book was written in English which is the language spoken in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id8" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>A_Fortress_of_Grey_Ice | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>A_Fortress_of_Grey_Ice | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Fortress_of_Grey_Ice | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>A_Fortress_of_Grey_Ice | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Fortress of Grey Ice originates from the United States, and is written in English, also spoken in Great Britain. The US includes many Native Americans, and its capital city is Washington D.C.</lex>
+      <lex comment="good" lid="Id2">The language of Great Britain is English, and this was used in the original publication of A Fortress of Grey Ice. The book is, however, from the United States where the capital city is Washington DC. The country is also where the Native Americans are known as an ethnic group.</lex>
+      <lex comment="good" lid="Id3">A Fortress of Grey Ice is a novel from the United States where English is spoken (as in Great Britain). The capital of the US is Washington D.C. and Native Americans are an ethnic group there.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id10" shape="(X (X) (X) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>A_Long_Long_Way | country | Ireland</otriple>
+        <otriple>Ireland | ethnicGroup | White_people</otriple>
+        <otriple>Ireland | largestCity | Dublin</otriple>
+        <otriple>A_Long_Long_Way | publisher | Viking_Press</otriple>
+        <otriple>A_Long_Long_Way | subsequentWork | The_Secret_Scripture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Long_Long_Way | country | Ireland</mtriple>
+        <mtriple>Ireland | ethnicGroup | White_people</mtriple>
+        <mtriple>Ireland | largestCity | Dublin</mtriple>
+        <mtriple>A_Long_Long_Way | publisher | Viking_Press</mtriple>
+        <mtriple>A_Long_Long_Way | followedBy | The_Secret_Scripture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The largest city in Ireland is Dublin where white people are an ethnic group and A Long Long Way was written. It was published by Viking press and followed by The Secret Scripture.</lex>
+      <lex comment="good" lid="Id2">Published by Viking Press in Ireland, the novel A Long Long Way was followed by The Secret Scripture. The main ethnic group of Ireland is white and the capital is Dublin.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id13" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>A_Long_Long_Way | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Long_Long_Way | country | Ireland</otriple>
+        <otriple>The_Secret_Scripture | publisher | Faber_and_Faber</otriple>
+        <otriple>A_Long_Long_Way | subsequentWork | The_Secret_Scripture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Long_Long_Way | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Long_Long_Way | country | Ireland</mtriple>
+        <mtriple>The_Secret_Scripture | publisher | Faber_and_Faber</mtriple>
+        <mtriple>A_Long_Long_Way | followedBy | The_Secret_Scripture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Long Long Way is written in the English language and comes from Ireland although English is also spoken in Great Britain. It was followed by The Secret Scripture which is published by Faber and Faber.</lex>
+      <lex comment="good" lid="Id2">A Long Long Way was written in English and originates from Ireland. The English language is spoken in Great Britain. It precedes The Secret Scripture which was published by Faber and Faber.</lex>
+      <lex comment="good" lid="Id3">The Irish book The Secret Scripture, published by Faber and Faber, followed the book "A Long Long Way," which is written in English (the language of Great Britain).</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id18" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>A_Loyal_Character_Dancer | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Loyal_Character_Dancer | publisher | Soho_Press</otriple>
+        <otriple>A_Loyal_Character_Dancer | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Loyal_Character_Dancer | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Loyal_Character_Dancer | publisher | Soho_Press</mtriple>
+        <mtriple>A_Loyal_Character_Dancer | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Loyal Character Dancer, written in English, was published by Soho Press in the United States, where Native Americans are among the ethnic groups. The English language is also spoken in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id23" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>A_Wizard_of_Mars | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>A_Wizard_of_Mars | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>A_Wizard_of_Mars | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>A_Wizard_of_Mars | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Wizard of Mars originates from the United States and is published in English, which is also spoken in Great Britain. Native Americans are one of the ethnic groups of the United States, where the capital city is Washington D.C.</lex>
+      <lex comment="good" lid="Id2">A Wizard of Mars was Published in the United States and written in English, language of Great Britain. The capital of the US is Washington D.C. and the original population of the country are Native Americans.</lex>
+      <lex comment="good" lid="Id3">A Wizard of Mars was published in English (language of Great Britain) in the United States, where the capital is Washington D.C. and Native Americans are one ethnic group.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id25" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Aenir | country | Australians</otriple>
+        <otriple>Into_Battle_(novel) | subsequentWork | The_Violet_Keystone</otriple>
+        <otriple>Above_the_Veil | followedBy | Into_Battle_(novel)</otriple>
+        <otriple>Above_the_Veil | previousWork | Aenir</otriple>
+        <otriple>Aenir | precededBy | Castle_(novel)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aenir | country | Australians</otriple>
+        <otriple>Into_Battle_(novel) | subsequentWork | The_Violet_Keystone</otriple>
+        <otriple>Above_the_Veil | followedBy | Into_Battle_(novel)</otriple>
+        <otriple>Above_the_Veil | precededBy | Aenir</otriple>
+        <otriple>Aenir | previousWork | Castle_(novel)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Above_the_Veil | subsequentWork | Into_Battle_(novel)</otriple>
+        <otriple>Aenir | country | Australians</otriple>
+        <otriple>Into_Battle_(novel) | followedBy | The_Violet_Keystone</otriple>
+        <otriple>Above_the_Veil | precededBy | Aenir</otriple>
+        <otriple>Aenir | previousWork | Castle_(novel)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Above_the_Veil | followedBy | Into_Battle_(novel)</mtriple>
+        <mtriple>Aenir | country | Australians</mtriple>
+        <mtriple>Into_Battle_(novel) | followedBy | The_Violet_Keystone</mtriple>
+        <mtriple>Above_the_Veil | precededBy | Aenir</mtriple>
+        <mtriple>Aenir | precededBy | Castle_(novel)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aenir is an Australian novel that was preceded by the novel Castle. Above the Veil is the sequel to Aenir and was followed by Into Battle and The Violet Keystone.</lex>
+      <lex comment="good" lid="Id2">The Australian novel Aenir was preceded by the novel Castle and its sequel is Above The Veil which in turn was followed by Into Battle and later The Violet Keystone.</lex>
+      <lex comment="good" lid="Id3">The novel "Into Battle", that was followed by The Violet Keystone, followed "Above the Veil", that was preceded By Aenir, which was written by Australians and after Castle.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id31" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Administrative_Science_Quarterly | publisher | Cornell_University</otriple>
+        <otriple>Cornell_University | affiliation | Association_of_Public_and_Land-grant_Universities</otriple>
+        <otriple>Cornell_University | president | Elizabeth_Garrett</otriple>
+        <otriple>Cornell_University | state | New_York</otriple>
+        <otriple>Cornell_University | city | Ithaca,_New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Administrative_Science_Quarterly | publisher | Cornell_University</mtriple>
+        <mtriple>Cornell_University | affiliation | Association_of_Public_and_Land-grant_Universities</mtriple>
+        <mtriple>Cornell_University | president | Elizabeth_Garrett</mtriple>
+        <mtriple>Cornell_University | state | New_York</mtriple>
+        <mtriple>Cornell_University | city | Ithaca,_New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Cornell University is in Ithaca, New York and Elizabeth Garrett is the president. They are the publisher of Administrative Science Quarterly and are affiliated with the Association of Public and Land-grant Universities.</lex>
+      <lex comment="good" lid="Id2">Affiliated with the Association of Public and Land-grant Universities, Cornell University in Ithaca New York is the publisher of Administrative Science Quarterly. The president of the university is Elizabeth Garrett.</lex>
+      <lex comment="good" lid="Id3">Affiliated with the Association of Public and Land-grant Universities, Cornell University in Ithaca, New York is the publisher of the Administrative Science Quarterly. The university's president is Elizabeth Garrett.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id36" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alcatraz Versus the Evil Librarians originates from the United States, and is written in English, also spoken in Great Britain. The US includes many Asian Americans, and its capital city is Washington D.C.</lex>
+      <lex comment="good" lid="Id2">The language spoken in Great Britain is English and the book Alcatraz Versus the Evil Librarians was written in this language but comes from the United States. In the United States, the capital is Washington D.C and there is an ethnic group called Asian Americans.</lex>
+      <lex comment="good" lid="Id3">Alcatraz Versus the Evil Librarians is from The United States, which capital is Washington, D.C. and Asian Americans is one of the ethnic groups. The book is written in the English language. that is spoken as well in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id38" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | leader | Joe_Biden</otriple>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | leader | Joe_Biden</mtriple>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alcatraz Versus the Evil Librarians originates from the United States, where Joe Biden is a leader. It is written in English, also spoken in Great Britain. The US includes many Asian Americans.</lex>
+      <lex comment="good" lid="Id2">The English language, as spoken in Great Britain, was used by the authors of Alcatraz Versus the Evil Librarians. The book comes from the United States where Joe Biden is a leader and the Asian Americans are an ethnic group.</lex>
+      <lex comment="good" lid="Id3">Joe Biden is a leader in the United States where one of the ethnic groups is that of the Asian Americans. The country is the origin of the book Alcatraz Versus the Evil Librarians which is written in English, as spoken in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id44" shape="(X (X (X (X) (X (X)))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Loyal_Character_Dancer | publisher | Soho_Press</otriple>
+        <otriple>Soho_Press | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>United_States | language | English_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Loyal_Character_Dancer | publisher | Soho_Press</mtriple>
+        <mtriple>Soho_Press | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Native Americans are an ethnic group in the United States where English is the language spoken, as in Great Britain. The book "A Loyal Character Dancer" was published in the US by Soho Press.</lex>
+      <lex comment="good" lid="Id2">A Loyal Character Dancer is published by Soho Press and it is based in the United States, where one of the ethnic groups of the United States are Native Americans, and they speak English, same as in Great Britain.</lex>
+      <lex comment="good" lid="Id3">A Loyal Character Dancer is published by Soho Press, that is based in the United States, where people speak English, same as in Great Britain and there are an ethnic group called Native Americans.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id45" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>United_States | language | English_language</otriple>
+        <otriple>Alcatraz_Versus_the_Evil_Librarians | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+        <mtriple>Alcatraz_Versus_the_Evil_Librarians | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alcatraz Versus the Evil Librarians was written in the United States where like in Great Britain, English is spoken. Washington DC is the capital of the US and African Americans are an ethnic group.</lex>
+      <lex comment="good" lid="Id2">The book Alcatraz Versus the Evil Librarians comes from the U.S, the capital is Washington, D.C. and one of the ethnic groups is African American. They speak English, same as in Great Britain.</lex>
+      <lex comment="good" lid="Id3">The book Alcatraz Versus the Evil Librarians comes from the U.S, the capital of this country is Washington D. C. and one of the ethnic group is The African Americans. They speak English, same as in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id49" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | language | English_language</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>A_Severed_Wasp | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>A_Severed_Wasp | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Severed Wasp is a book that originates from the United States. The country has the capital city of Washington DC and uses the English language, as spoken in Great Britain. One of the ethnic groups within the country are the Asian Americans.</lex>
+      <lex comment="good" lid="Id2">The English language of the US is also spoken in Great Britain. The US has many Asian Americans and the Severed Wasp is found here. The capital of the United States in Washington D.C.</lex>
+      <lex comment="good" lid="Id3">A Severed Wasp is a novel from the United States, where English is spoken (as in Great Britain). The capital of the US is Washington D.C. and Asian Americans are one of the ethnic groups there.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id52" shape="(X (X) (X (X)) (X (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>John_Cowper_Powys | birthPlace | Shirley,_Derbyshire</otriple>
+        <otriple>Weymouth_Sands | followedBy | Maiden_Castle_(novel)</otriple>
+        <otriple>A_Glastonbury_Romance | subsequentWork | Weymouth_Sands</otriple>
+        <otriple>A_Glastonbury_Romance | previousWork | Wolf_Solent</otriple>
+        <otriple>A_Glastonbury_Romance | author | John_Cowper_Powys</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>John_Cowper_Powys | birthPlace | Shirley,_Derbyshire</otriple>
+        <otriple>Weymouth_Sands | subsequentWork | Maiden_Castle_(novel)</otriple>
+        <otriple>A_Glastonbury_Romance | followedBy | Weymouth_Sands</otriple>
+        <otriple>A_Glastonbury_Romance | previousWork | Wolf_Solent</otriple>
+        <otriple>A_Glastonbury_Romance | author | John_Cowper_Powys</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_Cowper_Powys | birthPlace | Shirley,_Derbyshire</mtriple>
+        <mtriple>Weymouth_Sands | followedBy | Maiden_Castle_(novel)</mtriple>
+        <mtriple>A_Glastonbury_Romance | followedBy | Weymouth_Sands</mtriple>
+        <mtriple>A_Glastonbury_Romance | precededBy | Wolf_Solent</mtriple>
+        <mtriple>A_Glastonbury_Romance | author | John_Cowper_Powys</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">After Wolf Solent, John Cowper Powys from Shirley, Derbyshire wrote A Glastonbury Romance. He next wrote the novel Weymouth Sands, followed by the novel Maiden Castle.</lex>
+      <lex comment="good" lid="Id2">The author of A Glastonbury Romance is John Cowper Powys, who was born in Shirley, Derbyshire. The novel is a sequel to Wolf Solent and was followed by Weymouth Sands and Maiden Castle.</lex>
+      <lex comment="good" lid="Id3">A Glastonbury Romance, the sequel to Wolf Solent, was written by John Cowper Powys who was born in Shirley, Derbyshire. The book was followed by Maiden Castle and Weymouth Sands.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id53" shape="(X (X (X)) (X (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>John_Cowper_Powys | birthPlace | Shirley,_Derbyshire</otriple>
+        <otriple>Weymouth_Sands | subsequentWork | Maiden_Castle_(novel)</otriple>
+        <otriple>A_Glastonbury_Romance | followedBy | Weymouth_Sands</otriple>
+        <otriple>A_Glastonbury_Romance | previousWork | Wolf_Solent</otriple>
+        <otriple>Wolf_Solent | author | John_Cowper_Powys</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>John_Cowper_Powys | birthPlace | Shirley,_Derbyshire</mtriple>
+        <mtriple>Weymouth_Sands | followedBy | Maiden_Castle_(novel)</mtriple>
+        <mtriple>A_Glastonbury_Romance | followedBy | Weymouth_Sands</mtriple>
+        <mtriple>A_Glastonbury_Romance | precededBy | Wolf_Solent</mtriple>
+        <mtriple>Wolf_Solent | author | John_Cowper_Powys</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">John Cowper Powys was born in Shirley Derbyshire and wrote "Wolf Solent". The book is followed by A Glastonbury Romance, Weymouth Sands and Maiden Castle.</lex>
+      <lex comment="good" lid="Id2">Shirley, Derbyshire is the birthplace of John Cowper Powys who wrote "Wolf Solent". This book is followed by the novel "A Glastonbury Romance", "Weymouth Sands" and "Maiden Castle".</lex>
+      <lex comment="good" lid="Id3">A Glastonbury Romance was followed by Weymouth Sands, which is sequeled to Maiden Castle, and was preceded By Wolf Solent, which author is John Cowper Powys, who was born in Shirley, Derbyshire.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id55" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_Kingdom | language | English_language</otriple>
+        <otriple>AIDS_(journal) | country | United_Kingdom</otriple>
+        <otriple>AIDS_(journal) | publisher | Lippincott_Williams_&amp;_Wilkins</otriple>
+        <otriple>Lippincott_Williams_&amp;_Wilkins | parentCompany | Wolters_Kluwer</otriple>
+        <otriple>United_Kingdom | leader | Elizabeth_II</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | language | English_language</mtriple>
+        <mtriple>AIDS_(journal) | country | United_Kingdom</mtriple>
+        <mtriple>AIDS_(journal) | publisher | Lippincott_Williams_&amp;_Wilkins</mtriple>
+        <mtriple>Lippincott_Williams_&amp;_Wilkins | parentCompany | Wolters_Kluwer</mtriple>
+        <mtriple>United_Kingdom | leader | Elizabeth_II</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Elizabeth II is the leader in the United Kingdom where English is the spoken language. The company of Lippincott Williams &amp; Wilkins publishes the AIDS (journal) in the country. It is owned by its parent company of Wolters Kluwer.</lex>
+      <lex comment="good" lid="Id2">Elizabeth II is a leader in the United Kingdom where the English language is spoken. The country is where the AIDS (journal) is published by Lippincott Williams &amp; Wilkins who are owned by parent company Wolters Kluwer.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id60" shape="(X (X) (X (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_Kingdom | language | English_language</otriple>
+        <otriple>United_Kingdom | leader | David_Cameron</otriple>
+        <otriple>AIDS_(journal) | country | United_Kingdom</otriple>
+        <otriple>United_Kingdom | demonym | British_people</otriple>
+        <otriple>AIDS_(journal) | publisher | Lippincott_Williams_&amp;_Wilkins</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | language | English_language</mtriple>
+        <mtriple>United_Kingdom | leader | David_Cameron</mtriple>
+        <mtriple>AIDS_(journal) | country | United_Kingdom</mtriple>
+        <mtriple>United_Kingdom | demonym | British_people</mtriple>
+        <mtriple>AIDS_(journal) | publisher | Lippincott_Williams_&amp;_Wilkins</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDS journal is published by Lippincott, Williams &amp; Wilkins in the UK. The language of the country is English and the previous leader of the British people was David Cameron.</lex>
+      <lex comment="good" lid="Id2">The AIDS (journal) is published by Lippincott Williams &amp; Wilkins in the UK. The language of the country is English and David Cameron was the previous Prime Minister of the British people.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id65" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+        <otriple>A_Wizard_of_Mars | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>A_Wizard_of_Mars | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+        <mtriple>A_Wizard_of_Mars | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>A_Wizard_of_Mars | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Wizard of Mars is written in English, a language spoken in Great Britain, and was published in the United States, a country where African Americans are an ethnic group and the capital city is Washington D.C.</lex>
+      <lex comment="good" lid="Id2">A Wizard of Mars is written in English, as spoken in Great Britain. It originates from the United States where the African Americans are one of the ethnic groups and the capital city is Washington DC.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id68" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+        <otriple>United_States | language | English_language</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Fortress_of_Grey_Ice | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Fortress_of_Grey_Ice | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Fortress of Grey Ice is from the United States where Barack Obama is leader, African American's comprise one of the ethnic groups and similar to English speaking Great Britain, English is the language of the United States.</lex>
+      <lex comment="good" lid="Id2">A Fortress of Grey Ice is from the United States where one of the ethnic groups is African American and the leader is Barack Obama. Both the United States and Great Britain have English as their main language.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id75" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>A_Fortress_of_Grey_Ice | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Fortress_of_Grey_Ice | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>A_Fortress_of_Grey_Ice | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Fortress_of_Grey_Ice | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The English language is spoken in Great Britain and A Fortress of Grey Ice was originally published in it despite being from the United States. The United States has an ethnic group called Asian Americans and Barack Obama is the president.</lex>
+      <lex comment="good" lid="Id2">A Fortress of Grey Ice is published in English, the language spoken in Great Britain. It originates from the United States where Barack Obama is the leader and the Asian Americans are one of the ethnic groups.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id78" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>A_Fortress_of_Grey_Ice | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Fortress_of_Grey_Ice | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>A_Fortress_of_Grey_Ice | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Fortress_of_Grey_Ice | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Fortress of Grey Ice is from the United States and published in English, which is also spoken in Great Britain. Barack Obama is the president of the US and Native Americans are an ethnic group.</lex>
+      <lex comment="good" lid="Id2">A Fortress of Grey Ice was originally published in English (the language of Great Britain) . In the United States, Barack Obama is the leader and native Americans are an ethnic Group.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id80" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>A_Wizard_of_Mars | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>A_Wizard_of_Mars | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>A_Wizard_of_Mars | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>A_Wizard_of_Mars | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">A Wizard of Mars was written in English, a language spoken in Great Britain. However it is published in the United States where the leader is Barack Obama and one of the ethnic groups are the Native Americans.</lex>
+      <lex comment="good" lid="Id2">A wizard of Mars written in English, which is spoken in Great Britain, was published in United States whose president is Barack Obama. Native Americans is an ethnos in the U.S.A.</lex>
+      <lex comment="good" lid="Id3">A Wizard of Mars originates from the United States, where Barack Obama is the leader and Native Americans are one of the ethnic groups. A Wizard of Mars is published in English, which is the language spoken in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id83" shape="(X (X (X) (X) (X (X))))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | language | English_language</otriple>
+        <otriple>A_Severed_Wasp | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | language | English_language</mtriple>
+        <mtriple>A_Severed_Wasp | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States is led by Barack Obama and uses the English language, which is also used in Great Britain. One of the ethnic groups in the country are the African Americans and it is where A Severed Wasp was written.</lex>
+      <lex comment="good" lid="Id2">A Severed Wasp is from the United States, the country where Barack Obama is the leader and the African Americans are an ethnic group. English is the language of the United States and also of Great Britain.</lex>
+      <lex comment="good" lid="Id3">A Severed Wasp is from the United States, the leader of this country is Barack Obama and one of the ethnic groups is African American. They speak English, same as in Great Britain.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id89" shape="(X (X (X)) (X (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>A_Wizard_of_Mars | language | English_language</otriple>
+        <otriple>English_language | spokenIn | Great_Britain</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+        <otriple>A_Wizard_of_Mars | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>A_Wizard_of_Mars | language | English_language</mtriple>
+        <mtriple>English_language | spokenIn | Great_Britain</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+        <mtriple>A_Wizard_of_Mars | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">English is spoken in Great Britain and is the language used in A Wizard of Mars. However, the book was published in the United States where the leader is the President and is home to many Asian Americans.</lex>
+      <lex comment="good" lid="Id2">A Wizard of Mars was published in the United States and written in English which is also spoken in Great Britain. The United States has the ethnic group Asian Americans and the leader is known as the President.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id94" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>United_States | capital | Washington,_D.C.</otriple>
+        <otriple>1634:_The_Ram_Rebellion | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>United_States | capital | Washington,_D.C.</mtriple>
+        <mtriple>1634:_The_Ram_Rebellion | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634 The Ram Rebellion comes from the United States, where Barack Obama is the President, and its capital city is Washington D.C. Asian Americans is one of the ethnic groups in the United States.</lex>
+      <lex comment="good" lid="Id2">1634 The Ram Rebellion was written in the United States, where Barack Obama is President, and its capital city is Washington D.C. Asian Americans are one of the ethnic groups there.</lex>
+      <lex comment="good" lid="Id3">Barack Obama (title: President) is the leader of the United States, where the capital is Washington DC. The book 1634 The Ram Rebellion comes from the US, where there is an ethnic group called Asian Americans.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id96" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>United_States | demonym | Americans</otriple>
+        <otriple>1634:_The_Ram_Rebellion | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>United_States | demonym | Americans</mtriple>
+        <mtriple>1634:_The_Ram_Rebellion | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The demonym for people living in the United States is Americans, African Americans are an ethnic group there and is where 1634 The Ram Rebellion was written. The leader of the United States is known as the President and is currently Barack Obama.</lex>
+      <lex comment="good" lid="Id2">The United States are inhabited by Americans and the ethnic group of African Americans. 1634 The Ram Rebellion was written in the country where President Barack Obama is the leader.</lex>
+    </entry>
+    <entry category="WrittenWork" eid="Id97" shape="(X (X (X) (X) (X) (X)))" shape_type="mixed" size="5">
+      <originaltripleset>
+        <otriple>United_States | leaderTitle | President_of_the_United_States</otriple>
+        <otriple>United_States | leader | Barack_Obama</otriple>
+        <otriple>United_States | demonym | Americans</otriple>
+        <otriple>1634:_The_Ram_Rebellion | country | United_States</otriple>
+        <otriple>United_States | ethnicGroup | Asian_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leaderTitle | President_of_the_United_States</mtriple>
+        <mtriple>United_States | leader | Barack_Obama</mtriple>
+        <mtriple>United_States | demonym | Americans</mtriple>
+        <mtriple>1634:_The_Ram_Rebellion | country | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | Asian_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1634 The Ram Rebellion comes from the United States, where Barack Obama is the President. Americans inhabit the U.S., with a sub-group being the Asian Americans.</lex>
+      <lex comment="good" lid="Id2">President Barack Obama is the leader of the United States. The country is inhabited by Americans including many Asian Americans, and is where the book 1634 The Ram Rebellion was written.</lex>
+      <lex comment="good" lid="Id3">1634 The Ram Rebellion comes from the United States where the leader, known as the president is Barack Obama. Americans inhabit the US and Asian Americans are one of the ethnic groups.</lex>
+    </entry>
+    </entries>
+</benchmark>

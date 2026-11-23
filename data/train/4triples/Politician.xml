@@ -1,0 +1,1385 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id3" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Gettysburg</otriple>
+        <otriple>Aaron_S._Daggett | award | Purple_Heart</otriple>
+        <otriple>Aaron_S._Daggett | deathPlace | West_Roxbury</otriple>
+        <otriple>Aaron_S._Daggett | birthPlace | Greene,_Maine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Gettysburg</mtriple>
+        <mtriple>Aaron_S._Daggett | award | Purple_Heart</mtriple>
+        <mtriple>Aaron_S._Daggett | deathPlace | West_Roxbury</mtriple>
+        <mtriple>Aaron_S._Daggett | birthPlace | Greene,_Maine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S. Daggett was born in Greene Maine and he died in West Roxbury. He fought in the Battle of Gettysburg and was awarded the Purple Heart.</lex>
+      <lex comment="good" lid="Id2">Aaron S. Daggett was born in Greene, Maine and he died in West Roxbury. He fought at the Battle of Gettysburg and was awarded the Purple Heart.</lex>
+      <lex comment="good" lid="Id3">Aaron S. Daggett was born in Greene, Maine and died in West Roxbury. Mr. Daggett was given the Purple Heart award and fought in the Battle of Gettysburg.</lex>
+    </entry>
+    <entry category="Politician" eid="Id4" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Gettysburg</otriple>
+        <otriple>Aaron_S._Daggett | award | Purple_Heart</otriple>
+        <otriple>Aaron_S._Daggett | deathPlace | West_Roxbury</otriple>
+        <otriple>Aaron_S._Daggett | birthPlace | Maine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Gettysburg</mtriple>
+        <mtriple>Aaron_S._Daggett | award | Purple_Heart</mtriple>
+        <mtriple>Aaron_S._Daggett | deathPlace | West_Roxbury</mtriple>
+        <mtriple>Aaron_S._Daggett | birthPlace | Maine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S Daggett was born in Maine and died in West Roxbury. He fought in the Battle of Gettysburg and given the Purple Heart award.</lex>
+      <lex comment="good" lid="Id2">Aaron S Daggett (of Maine) fought at the Battle of Gettysburg and was awarded the Purple Heart. He died in West Roxbury.</lex>
+      <lex comment="good" lid="Id3">Maine born Aaron S Daggett, who died in West Roxbury, fought in the Battle of Gettysburg and was awarded the Purple Heart.</lex>
+    </entry>
+    <entry category="Politician" eid="Id9" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Ab_Klink | office | "Member of the Senate"</otriple>
+        <otriple>Ab_Klink | party | Christian_Democratic_Appeal</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Ab_Klink | office | "Member of the Senate"</mtriple>
+        <mtriple>Ab_Klink | party | Christian_Democratic_Appeal</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink was born in the Netherlands where he worked as a member of the senate. He belongs to the Christian Democratic Appeal party. Erasmus University in Rotterdam is his alma mater.</lex>
+      <lex comment="good" lid="Id2">Ab Klink, who was boen in the Netherlands and attended Erasmus University Rotterdam belongs to the Christian Democratic Appeal party and is member of the Senate.</lex>
+      <lex comment="good" lid="Id3">Netherlands born, Ab Klink attended Erasmus University Rotterdam, is a member of Christian Democratic Appeal party and is a member of the Senate.</lex>
+    </entry>
+    <entry category="Politician" eid="Id11" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Ab_Klink | party | Christian_Democratic_Appeal</otriple>
+        <otriple>Ab_Klink | birthPlace | Stellendam</otriple>
+        <otriple>Ab_Klink | office | House_of_Representatives_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Ab_Klink | party | Christian_Democratic_Appeal</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Stellendam</mtriple>
+        <mtriple>Ab_Klink | office | House_of_Representatives_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink was born in Stellendam and he attended Erasmus University Rotterdam. He worked at the House of Representatives in Netherlands and belongs to the Christian Democratic Appeal party.</lex>
+      <lex comment="good" lid="Id2">Ab Klink was born in Stellendam and attended Erasmus University Rotterdam. He worked at the House of Representatives in the Netherlands and belongs to the Christian Democratic Appeal party.</lex>
+      <lex comment="good" lid="Id3">Stellendam born Ab Klink went to Erasmus University Rotterdam, worked at the House of Representatives in Netherlands and is a member of the Christian Democratic Appeal party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id14" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliations | Association_of_MBAs</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</mtriple>
+        <mtriple>Ab_Klink | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mark Rutte is the leader of the Netherlands, the country of nationality of Ab Klink, who, attended Erasmus University Rotterdam which is affiliated to Association of MBAs.</lex>
+      <lex comment="good" lid="Id2">Ab Klink is from the Netherlands, the leader of which is, Mark Rutte. Ab Klink's Alma mater is Erasmus University Rotterdam, which is affiliated to the Association of MBAs.</lex>
+      <lex comment="good" lid="Id3">Ab Klink studied at Erasmus University in Rotterdam, which is affiliated to the Association of MBAs. He is from the Netherlands, where the leader is Marke Rutte.</lex>
+    </entry>
+    <entry category="Politician" eid="Id17" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</otriple>
+        <otriple>Ab_Klink | office | "Member of the Senate"</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</mtriple>
+        <mtriple>Ab_Klink | office | "Member of the Senate"</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in the Netherlands, Ab Klink, worked as a member of the senate. His Alma mater is Erasmus University Rotterdam which, is affiliated with the Association of MBAs.</lex>
+      <lex comment="good" lid="Id2">Ab Klink was born in the Netherlands and went to Erasmus University Rotterdam which is affiliated with the Association of MBAs. He was a member of the senate.</lex>
+      <lex comment="good" lid="Id3">Erasmus University in Rotterdam (affiliation: Assoc. of MBAs) alum Ab Klink, is a senate member born in the Netherlands.</lex>
+    </entry>
+    <entry category="Politician" eid="Id20" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</otriple>
+        <otriple>Ab_Klink | party | Christian_Democratic_Appeal</otriple>
+        <otriple>Ab_Klink | birthPlace | Stellendam</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</mtriple>
+        <mtriple>Ab_Klink | party | Christian_Democratic_Appeal</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Stellendam</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stellendam was the birthplace of Ab Klink, who belongs to the Christian Democratic Appeal party. The alma mater of Ab Klink is Erasmus University in Rotterdam, which is affiliated to Association of MBAs.</lex>
+      <lex comment="good" lid="Id2">Stellendam was the birthplace of Ab Klink, who belongs to the Christian Democratic Appeal party. His Alma mater is Erasmus University Rotterdam, which is affiliated with the Association of MBAs.</lex>
+      <lex comment="good" lid="Id3">Stellendam born Ab Klink is a member of the Christian Democratic Appeal party. His alma mater is the Erasmus University in Rotterdam which is affiliated to the Association of MBAs.</lex>
+    </entry>
+    <entry category="Politician" eid="Id22" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</otriple>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliations | Association_of_MBAs</otriple>
+        <otriple>Ab_Klink | nationality | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</mtriple>
+        <mtriple>Netherlands | currency | Euro</mtriple>
+        <mtriple>Ab_Klink | nationality | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The currency of The Netherlands is the Euro. Ab Klink, a Netherlands national, attended Erasmus University Rotterdam, which is affiliated to the Association of MBAs.</lex>
+      <lex comment="good" lid="Id2">Ab Klink, is from the Netherlands, where the Euro is the currency. Ab Klink attended Erasmus University Rotterdam, which is affiliated with the Association of MBAs.</lex>
+      <lex comment="good" lid="Id3">Erasmus University in Rotterdam (Assoc. MBA's) alum Ab Klink is a Netherlands national, where the euro is currency.</lex>
+    </entry>
+    <entry category="Politician" eid="Id23" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Erasmus_University_Rotterdam | affiliations | Association_of_MBAs</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Erasmus_University_Rotterdam | affiliation | Association_of_MBAs</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink was born in the Netherlands, the leader of which, is Mark Rutte. Ab Klink's Alma mater is Erasmus University Rotterdam, which is affiliated to Association of MBAs.</lex>
+      <lex comment="good" lid="Id2">Erasmus University Rotterdam is affiliated to Association of MBAs and is the alma mater of Ab Klink. Klink was born in the Netherlands where the leader is Mark Rutte.</lex>
+      <lex comment="good" lid="Id3">Erasmus University in Rotterdam is affiliated to the Association of MBAs and is Ab Klink's alma mater. He was born in the Netherlands where the leader is Mark Rutte.</lex>
+    </entry>
+    <entry category="Politician" eid="Id24" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Law</otriple>
+        <otriple>Ab_Klink | office | "Member of the House of Representatives"</otriple>
+        <otriple>Ab_Klink | party | Christian_Democratic_Appeal</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Leiden_University</mtriple>
+        <mtriple>Ab_Klink | office | "Member of the House of Representatives"</mtriple>
+        <mtriple>Ab_Klink | party | Christian_Democratic_Appeal</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink was born in the Netherlands and his alma mater is Leiden University. He worked as a Member of the House of Representatives and belongs to the Christian Democratic Appeal party.</lex>
+      <lex comment="good" lid="Id2">Ab Klink was born in the Netherlands and his alma mater is Leiden University. He belongs to the Christian Democratic Appeal party and worked as a Member of the House of Representatives.</lex>
+      <lex comment="good" lid="Id3">Netherlands born Ab Klink studied at Leiden University, worked as a Member of the House of Representatives and is a member of the Christian Democratic Appeal party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id27" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | region | Asajaya</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Kingdom_of_Sarawak</otriple>
+        <otriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | region | Asajaya</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Kingdom_of_Sarawak</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud was born in the Kingdom of Sarawak and resides in Demak Jaya, Jalan Bako, Kuching, Sarawak. His party is the Parti Pesaka Bumiputera Bersatu and he represented the Asajaya region.</lex>
+      <lex comment="good" lid="Id2">Abdul Taib Mahmud's birthplace was Kingdom of Sarawak and his residence is Demak Jaya, Jalan Bako, Kuching, Sarawak. His party is the Parti Pesaka Bumiputera Bersatu and he represented Asajaya.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud was born in the Kingdom of Sarawak and lives in Demak Jaya, Jalan Bako, Kuching, Sarawak. He was a member of the Parti Pesaka Bumiputera Bersatu and was the representative of the Asajaya region.</lex>
+    </entry>
+    <entry category="Politician" eid="Id30" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | residence | Kuching</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</otriple>
+        <otriple>Abdul_Taib_Mahmud | party | "Parti Pesaka Bumiputera Bersatu"@en</otriple>
+        <otriple>Abdul_Taib_Mahmud | successor | Abdul_Rahman_Ya'kub</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | residence | Kuching</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | successor | Abdul_Rahman_Ya'kub</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud was born in Miri, Malaysia, and lives in Kuching. His party is the Parti Pesaka Bumiputera Bersatu and he was succeeded by Abdul Rahman Ya'kub.</lex>
+      <lex comment="good" lid="Id2">Miri, Malaysia, is the birthplace of Abdul Taib Mahmud, who lives in Kuching. He has a membership in the Parti Pesaka Bumiputera Bersatu party, and he was succeeded by Abdul Rahman Ya'kub.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud was born in Miri, Malaysia and lived in Kuching. He belonged to the Parti Pesaka Bumiputera Bersatu. Abdul Rahman Ya'kub was his successor.</lex>
+    </entry>
+    <entry category="Politician" eid="Id33" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | residence | Sarawak</otriple>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+        <otriple>Abdul_Taib_Mahmud | region | Kota_Samarahan</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | residence | Sarawak</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | region | Kota_Samarahan</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud lives in Sarawak and born in Miri Malaysia, Kota Samarahan for the Parti Pesaka Bumiputera Bersatu.</lex>
+      <lex comment="good" lid="Id2">Abdul Taib Mahmud, who was born in Miri, Malaysia, is a member of the Parti Pesaka Bumiputera Bersatu and represents Kota Samarahan. Mahmud lives in Sarawak.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud lives in Sarawak and was born in Miri, Malaysia. He represented the Kota Samarahan region and belongs to the Parti Pesaka Bumiputera Bersatu party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id40" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | vicePresident | Mike_Akhigbe</otriple>
+        <otriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Army</otriple>
+        <otriple>Mike_Akhigbe | predecessor | Oladipo_Diya</otriple>
+        <otriple>Abdulsalami_Abubakar | successor | Al-Amin_Daggash</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | inOfficeWhileVicePresident | Mike_Akhigbe</mtriple>
+        <mtriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Army</mtriple>
+        <mtriple>Mike_Akhigbe | predecessor | Oladipo_Diya</mtriple>
+        <mtriple>Abdulsalami_Abubakar | successor | Al-Amin_Daggash</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdulsalami Abubakar; served in the Nigerian Army, was in office while Mike Akhigbe (who succeeded Oladipo Diya) was Vice President, and was succeeded by, Al-Amin Daggash.</lex>
+      <lex comment="good" lid="Id2">Oladipo Diya was the predecessor of Mike Akhigbe, who was Vice President when Abdulsalami Abubakar was in office. Abdulsalami Abubakar served in the Nigerian Army and was Al-Amin Daggash's successor.</lex>
+      <lex comment="good" lid="Id3">Abdulsalami Abubakar served in the Nigerian Army and was in office at the same time that Mike Akhigbe was Vice President. Oladipo Diya succeeded Mr. Akhigbe and Al-Amin Daggash was Abdulsalami Abubakar's successor.</lex>
+    </entry>
+    <entry category="Politician" eid="Id41" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | office | "Chief of Defence Staff"</otriple>
+        <otriple>Abdulsalami_Abubakar | successor | Al-Amin_Daggash</otriple>
+        <otriple>Abdulsalami_Abubakar | birthPlace | Minna</otriple>
+        <otriple>Abdulsalami_Abubakar | almaMater | Technical_Institute,_Kaduna</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | office | "Chief of Defence Staff"</otriple>
+        <otriple>Abdulsalami_Abubakar | successor | Al-Amin_Daggash</otriple>
+        <otriple>Abdulsalami_Abubakar | birthPlace | Minna</otriple>
+        <otriple>Abdulsalami_Abubakar | almaMater | "Technical Institute, Kaduna"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | office | Chief_of_the_Defence_Staff_(Nigeria)</mtriple>
+        <mtriple>Abdulsalami_Abubakar | successor | Al-Amin_Daggash</mtriple>
+        <mtriple>Abdulsalami_Abubakar | birthPlace | Minna</mtriple>
+        <mtriple>Abdulsalami_Abubakar | almaMater | Technical_Institute,_Kaduna</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdulsalami Abubakar, who was born in Minna and studied at the Technical Institute, Kaduna, was the Chief of the Defence Staff in Nigeria. He was succeeded by Al-Amin Daggash.</lex>
+      <lex comment="good" lid="Id2">Abdulsalami Abubakar, who was born in Minna and studied at the Technical Institute, Kaduna, served as the Nigerian Chief of the Defence Staff. He was succeeded by Al-Amin Daggash.</lex>
+      <lex comment="good" lid="Id3">Nigerian Chief of Defence Staff worker and Technical Institute, Kaduna alum Abdulsalami Abubakar, was born in Minna. He was succeeded by Al-Amin Daggash.</lex>
+    </entry>
+    <entry category="Politician" eid="Id46" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | successor | Olusegun_Obasanjo</otriple>
+        <otriple>Abdulsalami_Abubakar | vicePresident | Mike_Akhigbe</otriple>
+        <otriple>Mike_Akhigbe | predecessor | Oladipo_Diya</otriple>
+        <otriple>Mike_Akhigbe | militaryBranch | Nigerian_Navy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | successor | Olusegun_Obasanjo</mtriple>
+        <mtriple>Abdulsalami_Abubakar | inOfficeWhileVicePresident | Mike_Akhigbe</mtriple>
+        <mtriple>Mike_Akhigbe | predecessor | Oladipo_Diya</mtriple>
+        <mtriple>Mike_Akhigbe | militaryBranch | Nigerian_Navy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Oladipo Diya, was the predecessor of Mike Akhigbe. Mike Akhigbe was in the Nigerian Navy and was Vice President at the same time, Abdulsalami Abubakar was in office. Abdulsalami Abubakar's successor was Olusegun Obasanjo.</lex>
+      <lex comment="good" lid="Id2">Abdulsalami Abubakar was in office while Mike Akhigbe was the Vice President, who incidentally served in the Nigerian Navy. Akhigbe succeeded Oladipo Diya while Abubakar was succeeded by Olusegun Obasanjo.</lex>
+      <lex comment="good" lid="Id3">Vice President Mike Akhigbe was part of the Nigerian Navy military and was preceded by Oladipo Diya. Abdulsalami Abubakar, succeeded by Olusegun Obasanjo, held office during Vice President Mike Akhigbe's leadership.</lex>
+    </entry>
+    <entry category="Politician" eid="Id50" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abel_Caballero | birthPlace | Galicia_(Spain)</otriple>
+        <otriple>Abel_Caballero | office | Ministry_of_Public_Works_and_Transport_(Spain)</otriple>
+        <otriple>Abel_Caballero | placeOfBirth | Spain</otriple>
+        <otriple>Abel_Caballero | party | Spanish_Socialist_Workers'_Party</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | birthPlace | Galicia_(Spain)</mtriple>
+        <mtriple>Abel_Caballero | office | Ministry_of_Public_Works_and_Transport_(Spain)</mtriple>
+        <mtriple>Abel_Caballero | birthPlace | Spain</mtriple>
+        <mtriple>Abel_Caballero | party | Spanish_Socialist_Workers'_Party</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Caballero, was born in Galicia in Spain, is a member of the Spanish Socialist Workers' Party and worked at the Ministry of Public Works and Transport in Spain.</lex>
+      <lex comment="good" lid="Id2">Abel Caballero, who was born in Galicia Spain, worked at the Ministry of Public Works and Transport in Spain and belongs to the Spanish Socialist Workers' Party.</lex>
+      <lex comment="good" lid="Id3">Abel Caballero was born in Galicia, Spain and became a member of the Spanish Socialist Workers' Party. He worked at the Spanish Ministry of Public Works and Transport.</lex>
+    </entry>
+    <entry category="Politician" eid="Id54" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abel_Caballero | monarch | Juan_Carlos_I_of_Spain</otriple>
+        <otriple>Abel_Caballero | primeminister | Felipe_González</otriple>
+        <otriple>Felipe_González | predecessor | Rodolfo_Llopis</otriple>
+        <otriple>Abel_Caballero | birthPlace | Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | inOfficeWhileMonarch | Juan_Carlos_I_of_Spain</mtriple>
+        <mtriple>Abel_Caballero | inOfficeWhilePrimeMinister | Felipe_González</mtriple>
+        <mtriple>Felipe_González | predecessor | Rodolfo_Llopis</mtriple>
+        <mtriple>Abel_Caballero | birthPlace | Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Caballero was born in Spain and was in office during the reign of Monarch, Juan Carlos I of Spain. He was also in office while Felipe Gonzalez was Prime Minister, who was preceded by Rodolfo Llopis.</lex>
+      <lex comment="good" lid="Id2">Spain is the birthplace of Abel Caballero who was in office during the reign of Monarch, Juan Carlos I of Spain. He was also in office while Felipe Gonzalez was Prime Minister but Rodolfo Llopis preceded him.</lex>
+      <lex comment="good" lid="Id3">Abel Caballero was in office during the reign of Juan Carlos I of Spain while Felipe Gonzalez, whos predecessor was Rodolfo Llopis, was Prime minister and he was born in Spain.</lex>
+    </entry>
+    <entry category="Politician" eid="Id59" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abel_Caballero | monarch | Juan_Carlos_I_of_Spain</otriple>
+        <otriple>Juan_Carlos_I_of_Spain | birthPlace | Rome</otriple>
+        <otriple>Abel_Caballero | primeminister | Felipe_González</otriple>
+        <otriple>Juan_Carlos_I_of_Spain | predecessor | Alfonso_XIII_of_Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | inOfficeWhileMonarch | Juan_Carlos_I_of_Spain</mtriple>
+        <mtriple>Juan_Carlos_I_of_Spain | birthPlace | Rome</mtriple>
+        <mtriple>Abel_Caballero | inOfficeWhilePrimeMinister | Felipe_González</mtriple>
+        <mtriple>Juan_Carlos_I_of_Spain | predecessor | Alfonso_XIII_of_Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rome is the Birthplace of Juan Carlos I of Spain, whose predecessor was Alfonso XIII of Spain. Abel Caballero was in office during the reign of Monarch, Juan Carlos I of Spain which was also when Felipe González was Prime Minister.</lex>
+      <lex comment="good" lid="Id2">Rome was the birthplace of Juan Carlos I of Spain and his predecessor was Alfonso XIII of Spain. Abel Caballero was in office whilst Juan Carlos I of Spain was Monarch and while Felipe Gonzalez was Prime Minister.</lex>
+      <lex comment="good" lid="Id3">Juan Carlos I of Spain was born in Rome. Juan Carlos I of Spain's predecessor was Alfonso XIII. Abel Caballero was in office while Juan Carlos I of Spain was Monarch and Felipe González was Prime Minister.</lex>
+    </entry>
+    <entry category="Politician" eid="Id63" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | militaryBranch | United_States_Army</otriple>
+        <otriple>Abner_W._Sibal | battles | World_War_II</otriple>
+        <otriple>World_War_II | commander | Chiang_Kai-shek</otriple>
+        <otriple>Abner_W._Sibal | activeYearsEndDate | "1965-01-03"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | militaryBranch | United_States_Army</mtriple>
+        <mtriple>Abner_W._Sibal | battle | World_War_II</mtriple>
+        <mtriple>World_War_II | commander | Chiang_Kai-shek</mtriple>
+        <mtriple>Abner_W._Sibal | activeYearsEndDate | 1965-01-03</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">During the Second World War, in which Chiang Kai-Shek was a commander, Abner W Sibal served and fought with the United States Army, eventually ending his military career on 3 January 1965.</lex>
+      <lex comment="good" lid="Id2">Abner W. Sibal served in the United States Army and fought in WWII. He ended his military career January 3, 1965. Chiang Kai-shek was a commander in WWII.</lex>
+      <lex comment="good" lid="Id3">Abner W. Sibal served in the United States Army and fought during WWII, before ending his military career on January 3, 1965. Chiang Kai-shek was a commander in World War II.</lex>
+    </entry>
+    <entry category="Politician" eid="Id67" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | office | "Member of theConnecticut Senatefrom the26th District"</otriple>
+        <otriple>Abner_W._Sibal | region | Connecticut's_4th_congressional_district</otriple>
+        <otriple>Abner_W._Sibal | successor | Marjorie_Farmer</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"</mtriple>
+        <mtriple>Abner_W._Sibal | region | Connecticut's_4th_congressional_district</mtriple>
+        <mtriple>Abner_W._Sibal | successor | Marjorie_Farmer</mtriple>
+        <mtriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Ridgewood, Queens, Abner W Sibal, represented Connecticut's 4th Congressional District. He worked as a member of the Connecticut Senate from the 26th District and was succeeded by Marjorie Farmer.</lex>
+      <lex comment="good" lid="Id2">Abner W. Sibal was born in Ridgewood, Queens and represented Connecticut's 4th Congressional District. A member of the Connecticut Senate from the 26th District, Abner W. Sibal's successor was Marjorie Farmer.</lex>
+      <lex comment="good" lid="Id3">Abner W. Sibal, born in Ridgewood, Queens, was both a member of Connecticut's 26th District Senate and 4th Congressional District. Marjorie Farmer was his successor.</lex>
+    </entry>
+    <entry category="Politician" eid="Id68" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | office | "Member of theConnecticut Senatefrom the26th District"</otriple>
+        <otriple>Abner_W._Sibal | successor | Donald_J._Irwin</otriple>
+        <otriple>Abner_W._Sibal | deathPlace | Alexandria,_Virginia</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | successor | Donald_J._Irwin</otriple>
+        <otriple>Abner_W._Sibal | deathPlace | Alexandria,_Virginia</otriple>
+        <otriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</otriple>
+        <otriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"</mtriple>
+        <mtriple>Abner_W._Sibal | successor | Donald_J._Irwin</mtriple>
+        <mtriple>Abner_W._Sibal | deathPlace | Alexandria,_Virginia</mtriple>
+        <mtriple>Abner_W._Sibal | birthPlace | Ridgewood,_Queens</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abner W Sibal was born in Ridgewood, Queens and died in Alexandria, Virginia. He was a member of the Connecticut Senate from the 26th District before being succeeded by Donald J. Irwin.</lex>
+      <lex comment="good" lid="Id2">Abner W. Sibal was born in Ridgewood, Queens and died in Alexandria, Virginia. He was a member of the Connecticut Senate from the 26th District and was succeeded by Donald J. Irwin.</lex>
+    </entry>
+    <entry category="Politician" eid="Id73" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</otriple>
+        <otriple>Abraham_A._Ribicoff | successor | Anthony_J._Celebrezze</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | ","@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</mtriple>
+        <mtriple>Abraham_A._Ribicoff | successor | Anthony_J._Celebrezze</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | New_Britain,_Connecticut</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">New Britain, Connecticut was the birthplace of Abraham A. Ribicoff, who was Anthony J. Celebrezze's successor. Abraham A. Ribicoff worked as the United States Secretary of Health, Education and Welfare and died in the United States.</lex>
+      <lex comment="good" lid="Id2">New Britain, Connecticut was the birthplace of Abraham A. Ribicoff, who worked as the United States Secretary of Health, Education and Welfare. Anthony J. Celebrezze was the successor to, Abraham A. Ribicoff, who died in the United States.</lex>
+      <lex comment="good" lid="Id3">Abraham A Ribicoff was born in New Britain, Connecticut and died in the United States. He once worked for the United States Secretary of Health, Education, and Welfare office where he was succeeded by Anthony J. Celebrezze .</lex>
+    </entry>
+    <entry category="Politician" eid="Id75" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | Connecticut</otriple>
+        <otriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | Connecticut</otriple>
+        <otriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | Connecticut</mtriple>
+        <mtriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff's place of birth was Connecticut and he died in the U.S. He was Governor of that state and John N. Dempsey was his successor.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was born in Connecticut and died in the U.S. He was Governor of that state and his successor was John N. Dempsey.</lex>
+      <lex comment="good" lid="Id3">Abraham A. Ribicoff was born in Connecticut and was the Governor. His successor was John N. Dempsey and he died in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id76" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"@en</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">African Americans are an ethnic group in the U.S.A. the country where Abraham A Ribicoff was born. American, Abraham A. Ribicoff, is married to Ruth Ribicoff.</lex>
+      <lex comment="good" lid="Id2">The birth place of Abraham A Ribicoff, whose spouse is Ruth Ribicoff, is the United States so his nationality is American. African Americans are an ethnic group from the United States.</lex>
+      <lex comment="good" lid="Id3">American born Abraham A Ribicoff is married to Ruth Ribicoff. A United States ethnic group is African American.</lex>
+    </entry>
+    <entry category="Politician" eid="Id77" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</otriple>
+        <otriple>Abraham_A._Ribicoff | successor | Anthony_J._Celebrezze</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | New_York_City</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | Connecticut</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</mtriple>
+        <mtriple>Abraham_A._Ribicoff | successor | Anthony_J._Celebrezze</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | New_York_City</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | Connecticut</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff was born in Connecticut and died in New York City. He worked as the United States Secretary of Health, Education and Welfare and was succeeded by Anthony J. Celebrezze.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was born in Connecticut and died in New York City. He worked as the United States Secretary of Health, Education, and Welfare and was succeeded by Anthony J. Celebrezze.</lex>
+      <lex comment="good" lid="Id3">Abraham A. Ribicoff's place of birth was Connecticut and later passed in New York City. He worked as the U.S. Secretary of Health, Education and Welfare and was succeeded by Anthony J. Celebrezze.</lex>
+    </entry>
+    <entry category="Politician" eid="Id80" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | Connecticut</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | United_States</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | Connecticut</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">African Americans are an ethnic group of the United States and the nationality of Abraham A. Ribicoff was American. Abraham A. Ribicoff was born in Connecticut and his wife is Casey Ribicoff.</lex>
+      <lex comment="good" lid="Id2">American Abraham A. Ribicoff was born in Connecticut and is married to Casey Ribicoff. The U.S. has many ethnic groups, including African Americans.</lex>
+      <lex comment="good" lid="Id3">Abraham A. Ribicoff was an American, where African Americans are an ethnic group, and was born in Connecticut and was married to Casey Ribicoff.</lex>
+    </entry>
+    <entry category="Politician" eid="Id86" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff was born in the U.S. and was married to Casey Ribicoff. He is American. An ethnic group in the U.S. are Native Americans.</lex>
+      <lex comment="good" lid="Id2">Abraham A Ribicoff, who was married to Casey Ribicoff, was born in the United States, where Native Americans are one of the ethnic groups.</lex>
+    </entry>
+    <entry category="Politician" eid="Id87" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | deathPlace | New_York</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | successor | John_N._Dempsey</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"</mtriple>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | New_York</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The birth place of Abraham A Ribicoff is the United States and he died in New York. He was the Governor of Connecticut and his successor was John N. Dempsey.</lex>
+      <lex comment="good" lid="Id2">John N Dempsey's predecessor Abraham A Ribicoff was born in the U.S, worked as Governor of Connecticut and died in New York.</lex>
+      <lex comment="good" lid="Id3">US born Abraham A Ribicoff was the Governor of Connecticut. He died in New York and was succeeded by John N. Dempsey.</lex>
+    </entry>
+    <entry category="Politician" eid="Id88" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Adam_Holloway | battles | Gulf_War</otriple>
+        <otriple>Adam_Holloway | activeYearsStartDate | "2005-05-05"^^xsd:date</otriple>
+        <otriple>Adam_Holloway | militaryBranch | Grenadier_Guards</otriple>
+        <otriple>Gulf_War | commander | John_Major</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | battle | Gulf_War</mtriple>
+        <mtriple>Adam_Holloway | activeYearsStartDate | 2005-05-05</mtriple>
+        <mtriple>Adam_Holloway | militaryBranch | Grenadier_Guards</mtriple>
+        <mtriple>Gulf_War | commander | John_Major</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway was in the Grenadier Guards, in the military, he began his career on 5th May 2005 and fought in the Gulf War. John Major was a commander in the Gulf War.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway began his career on May 5th 2005, served in the Grenadier Guards, and was involved in Gulf War battles. John Major was a commander during the Gulf War.</lex>
+      <lex comment="good" lid="Id3">Adam Holloway, who served in the Grenadier Guards and was involved in the Gulf War, began his political career on 5th May 2005. John Major was a commander in the Gulf War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id91" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Adam_Holloway | battles | Gulf_War</otriple>
+        <otriple>Adam_Holloway | birthPlace | Faversham</otriple>
+        <otriple>Adam_Holloway | activeYearsStartDate | "2005-05-05"^^xsd:date</otriple>
+        <otriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | battle | Gulf_War</mtriple>
+        <mtriple>Adam_Holloway | birthPlace | Faversham</mtriple>
+        <mtriple>Adam_Holloway | activeYearsStartDate | 2005-05-05</mtriple>
+        <mtriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Faversham, Adam Holloway, began his career on 5th May 2005. He fought in the Gulf War and his alma mater was Magdalene College in Cambridge.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway, born in Faversham, began his career on 5th May 2005. His alma mater was Magdalene College Cambridge. He fought in the Gulf War.</lex>
+      <lex comment="good" lid="Id3">Adam Holloway, who was born in Faversham and studied at Magdalene College, Cambridge, fought in the Gulf War and began his parliamentary career on 5th May 2005.</lex>
+    </entry>
+    <entry category="Politician" eid="Id94" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Adam_Holloway | birthPlace | "Faversham, Kent, England"@en</otriple>
+        <otriple>Adam_Holloway | activeYearsStartDate | "2005-05-05"^^xsd:date</otriple>
+        <otriple>Adam_Holloway | branch | Grenadier_Guards</otriple>
+        <otriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | birthPlace | "Faversham, Kent, England"</mtriple>
+        <mtriple>Adam_Holloway | activeYearsStartDate | 2005-05-05</mtriple>
+        <mtriple>Adam_Holloway | militaryBranch | Grenadier_Guards</mtriple>
+        <mtriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway was born in Faversham, Kent, England and his Alma mater is Magdalene College, Cambridge. Adam Holloway began his career on 5th May 2005 and was in the Grenadier Guards, in the military.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway was born in Faversham, Kent in England and attended the Magdalene College Cambridge. He began his career on the 5th May 2005 and went on to work in Grenadier Guards in the military.</lex>
+      <lex comment="good" lid="Id3">Adam Holloway was born in Faversham Kent, England and attended Magdalene College in Cambridge. Holloway began his career on May 5th, 2005 and was in the Grenadier Guards in the military.</lex>
+    </entry>
+    <entry category="Politician" eid="Id97" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Adam_Holloway | party | Conservative_Party_(UK)</otriple>
+        <otriple>Adam_Holloway | birthPlace | "Faversham, Kent, England"@en</otriple>
+        <otriple>Adam_Holloway | nationality | United_Kingdom</otriple>
+        <otriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | party | Conservative_Party_(UK)</mtriple>
+        <mtriple>Adam_Holloway | birthPlace | "Faversham, Kent, England"</mtriple>
+        <mtriple>Adam_Holloway | nationality | United_Kingdom</mtriple>
+        <mtriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway was born in Faversham Kent, England, and as such, comes from the U.K. He is a member of the Conservative Party in the UK and his alm mater was Magdalene College in Cambridge.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway was born in Faversham, Kent, England which is in the United Kingdom. His alma mater was Magdalene College Cambridge and he is a member of the Tories.</lex>
+      <lex comment="good" lid="Id3">British Adam Holloway was born in Faversham Kent, England and was a Conservative politician, also known as Tories. He attended Magdalene College in Cambridge.</lex>
+    </entry>
+    <entry category="Politician" eid="Id99" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Adam_Holloway | party | Conservative_Party_(UK)</otriple>
+        <otriple>Adam_Holloway | birthPlace | Faversham</otriple>
+        <otriple>Adam_Holloway | nationality | United_Kingdom</otriple>
+        <otriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | party | Conservative_Party_(UK)</mtriple>
+        <mtriple>Adam_Holloway | birthPlace | Faversham</mtriple>
+        <mtriple>Adam_Holloway | nationality | United_Kingdom</mtriple>
+        <mtriple>Adam_Holloway | almaMater | Magdalene_College,_Cambridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway was born in Faversham, U.K. His alma mater is Magdalene College, Cambridge and he was a member of the Conservative Party in that country.</lex>
+      <lex comment="good" lid="Id2">Tory member Adam Holloway, who was born in Faversham in the UK, studied at Magdalene College Cambridge.</lex>
+      <lex comment="good" lid="Id3">Conservative Party member Adam Holloway was born in Faversham in the UK and went to Magdalene College Cambridge.</lex>
+    </entry>
+    <entry category="Politician" eid="Id102" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Adam_Koc | battles | Polish–Soviet_War</otriple>
+        <otriple>Polish–Soviet_War | isPartOfMilitaryConflict | Russian_Civil_War</otriple>
+        <otriple>Adam_Koc | birthPlace | Congress_Poland</otriple>
+        <otriple>Polish–Soviet_War | commander | Leon_Trotsky</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | battle | Polish–Soviet_War</mtriple>
+        <mtriple>Polish–Soviet_War | isPartOfMilitaryConflict | Russian_Civil_War</mtriple>
+        <mtriple>Adam_Koc | birthPlace | Congress_Poland</mtriple>
+        <mtriple>Polish–Soviet_War | commander | Leon_Trotsky</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Koc, born in Congress Poland, fought in the Polish–Soviet War which was part of the Russian Civil War. Leon Trotsky was a commander in this war.</lex>
+      <lex comment="good" lid="Id2">Adam Koc, who was born in Congress, Poland, fought in the Polish-Soviet War, which was part of the Russian Civil War. A commander in the Polish-Soviet War was Leon Trotsky.</lex>
+      <lex comment="good" lid="Id3">Adam Koc was a Russian Civil War/Polish-Soviet War conflict veteran. The Polish-Soviet conflict was commanded by Leon Trotsky. Koc was born in Congress, Poland.</lex>
+    </entry>
+    <entry category="Politician" eid="Id108" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | primeMinister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | deputy | Evangelos_Venizelos</otriple>
+        <otriple>New_Democracy_(Greece) | colour | Blue</otriple>
+        <otriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | primeminister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | deputy | Evangelos_Venizelos</otriple>
+        <otriple>New_Democracy_(Greece) | colour | Blue</otriple>
+        <otriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | inOfficeWhilePrimeMinister | Antonis_Samaras</mtriple>
+        <mtriple>Antonis_Samaras | hasDeputy | Evangelos_Venizelos</mtriple>
+        <mtriple>New_Democracy_(Greece) | colour | Blue</mtriple>
+        <mtriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis is a member of the Greek New Democracy Party, the colour of which is blue. He was in office under Antonis Samaras who was Prime Minister and had the deputy Evangelos Venizelos.</lex>
+      <lex comment="good" lid="Id2">Greece's New Democracy party (color Blue) member Adonis Georgiadis was in office during Prime Minister Antonis Samaras' leadership. The prime minister's deputy is Evangelos Venizelos.</lex>
+    </entry>
+    <entry category="Politician" eid="Id115" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Agnes_Kant | almaMater | Radboud_University_Nijmegen</otriple>
+        <otriple>Agnes_Kant | office | "Member of the House of Representatives"</otriple>
+        <otriple>Agnes_Kant | birthPlace | Hessisch_Oldendorf</otriple>
+        <otriple>Agnes_Kant | residence | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | almaMater | Radboud_University_Nijmegen</mtriple>
+        <mtriple>Agnes_Kant | office | "Member of the House of Representatives"</mtriple>
+        <mtriple>Agnes_Kant | birthPlace | Hessisch_Oldendorf</mtriple>
+        <mtriple>Agnes_Kant | residence | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant was born in Hessisch Oldendorf and lives in the Netherlands. Agnes Kant's Alma mater is Radboud University Nijmegen and she worked as a member of the House of Representatives.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant was born in Hessisch Oldendorf and lived in the Netherlands. His alma mater was the Radboud University Nijmegen and he worked as a member of the House of Representatives.</lex>
+      <lex comment="good" lid="Id3">Netherlands based Agnes Kant worked as a member of the House of Representatives. She was born in Hessisch Oldendorf and studied at Radboud University Nijmegen.</lex>
+    </entry>
+    <entry category="Politician" eid="Id120" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Agnes_Kant | office | House_of_Representatives_(Netherlands)</otriple>
+        <otriple>House_of_Representatives_(Netherlands) | leader | Khadija_Arib</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Agnes_Kant | office | House_of_Representatives_(Netherlands)</mtriple>
+        <mtriple>House_of_Representatives_(Netherlands) | leader | Khadija_Arib</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant, a Netherlands national, is a member of the Socialist Party in the country. She worked at the House of Representatives which is led by Khadija Arib.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant is a national of the Netherlands and is a member of the Socialist Party. Agnes Kant worked at the House of Representatives in the Netherlands where the leader is Khadija Arib.</lex>
+      <lex comment="good" lid="Id3">Socialist Party member Agnes Kant, from the Netherlands, worked at the House of Representatives in Netherlands, where the leader is Khadija Arib.</lex>
+    </entry>
+    <entry category="Politician" eid="Id122" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Netherlands | currency | Euro</otriple>
+        <otriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | currency | Euro</mtriple>
+        <mtriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant is a Netherlands national and is a member of the Socialist Party here which has Emile Roemer as a leader. The currency here is the euro.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant is a member of the Socialist Party in Netherlands which is led by Emile Roemer. The currency of the country is the Euro.</lex>
+    </entry>
+    <entry category="Politician" eid="Id124" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leader | Mark_Rutte</otriple>
+        <otriple>Agnes_Kant | office | "House of Representatives (Netherlands)"@en</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+        <mtriple>Agnes_Kant | office | House_of_Representatives_(Netherlands)</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant, a Netherlands National, worked at the House of Representatives in Netherlands. She is a member of the Socialist Party in the Netherlands, the leader of which is, Mark Rutte.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant is a national of the Netherlands where Mark Rutte is a leader. Kant is also a member of the Socialist Party and worked at the House of Representatives in the Netherlands.</lex>
+      <lex comment="good" lid="Id3">Socialist Party member Agnes Kant, who is a Netherlands national, worked at the House of the Representatives in the Netherlands. The leader there is Mark Rutte.</lex>
+    </entry>
+    <entry category="Politician" eid="Id127" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Agnes_Kant | nationality | Netherlands</otriple>
+        <otriple>Netherlands | leaderName | Mark_Rutte</otriple>
+        <otriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</otriple>
+        <otriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | nationality | Netherlands</mtriple>
+        <mtriple>Netherlands | leader | Mark_Rutte</mtriple>
+        <mtriple>Socialist_Party_(Netherlands) | leader | Emile_Roemer</mtriple>
+        <mtriple>Agnes_Kant | party | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of the Netherlands is Mark Rutte which is where Agnes Kant is from. Agnes Kant is a member of the Socialist Party in the Netherlands but the leader is Emile Roemer.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant is a member of the socialist party of Netherlands that has Emile Roemer as a leader and is a national where the leader is Mark Rutte.</lex>
+      <lex comment="good" lid="Id3">Agnes Kant is a Netherlands Socialist Party (led by Emile Roemer) member and national. The Netherlands is also led by Mark Rutte.</lex>
+    </entry>
+    <entry category="Politician" eid="Id129" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Agnes_Kant | almaMater | Radboud_University_Nijmegen</otriple>
+        <otriple>Agnes_Kant | residence | Doesburg</otriple>
+        <otriple>Agnes_Kant | birthPlace | West_Germany</otriple>
+        <otriple>Agnes_Kant | office | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agnes_Kant | residence | Doesburg</otriple>
+        <otriple>Agnes_Kant | birthPlace | West_Germany</otriple>
+        <otriple>Agnes_Kant | almaMater | "Radboud University Nijmegen"@en</otriple>
+        <otriple>Agnes_Kant | office | Socialist_Party_(Netherlands)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | residence | Doesburg</mtriple>
+        <mtriple>Agnes_Kant | birthPlace | West_Germany</mtriple>
+        <mtriple>Agnes_Kant | almaMater | Radboud_University_Nijmegen</mtriple>
+        <mtriple>Agnes_Kant | office | Socialist_Party_(Netherlands)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in West Germany, Agnes Kant, was a resident of Doesburg. Her Alma mater is Radboud University Nijmegen and, she held office in the Socialist Party of the Netherlands.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant was born in West Germany and his alma mater is Radboud University Nijmegen. He lived in Doesburg. Agnes Kant held office in the Socialist Party of the Netherlands.</lex>
+      <lex comment="good" lid="Id3">Radboud University Nijmegen alum and Netherlands Socialist Party member Agnes Kant was born in West Germany and resided in Doesburg.</lex>
+    </entry>
+    <entry category="Politician" eid="Id134" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Airey_Neave | battles | World_War_II</otriple>
+        <otriple>Airey_Neave | birthPlace | "Knightsbridge, London"@en</otriple>
+        <otriple>Airey_Neave | activeYearsStartDate | "1953-06-30"^^xsd:date</otriple>
+        <otriple>Airey_Neave | activeYearsEndDate | "1979-03-30"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | battle | World_War_II</mtriple>
+        <mtriple>Airey_Neave | birthPlace | "Knightsbridge, London"</mtriple>
+        <mtriple>Airey_Neave | activeYearsStartDate | 1953-06-30</mtriple>
+        <mtriple>Airey_Neave | activeYearsEndDate | 1979-03-30</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave was born in Knightsbridge, London and fought in World War II. He started his career on 30th June 1953 and ended it on 30th March 1979.</lex>
+      <lex comment="good" lid="Id2">Airey Neave was born in Knightsbridge, London. His career began on 30th June 1953 and ended on 30th March 1979. He was involved in World War II.</lex>
+      <lex comment="good" lid="Id3">Airey Neave was born in Knightsbridge, London, he began his career on June 30, 1953 and fought in World War II, ending his career on Marth 30, 1979.</lex>
+    </entry>
+    <entry category="Politician" eid="Id137" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Airey_Neave | unit | Royal_Artillery</otriple>
+        <otriple>Royal_Artillery | garrison | Hohne</otriple>
+        <otriple>Airey_Neave | battles | Battle_of_France</otriple>
+        <otriple>Battle_of_France | commander | Hugo_Sperrle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | unit | Royal_Artillery</mtriple>
+        <mtriple>Royal_Artillery | garrison | Hohne</mtriple>
+        <mtriple>Airey_Neave | battle | Battle_of_France</mtriple>
+        <mtriple>Battle_of_France | commander | Hugo_Sperrle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave served in the Royal Artillery Unit which had a garrison in Hohne. He fought in the Battle of France for which Hugo Sperrle was a commander.</lex>
+      <lex comment="good" lid="Id2">Airey Neave fought in the Battle of France with the Royal Artillery who have a garrison at Hohne. He fought in the Battle of France where Hugo Sperrle was a commander.</lex>
+      <lex comment="good" lid="Id3">Airey Neave was in the Battle of France where his unit was known as the Royal Artillery. Their garrison was at Hohne. A commander in the Battle of France was Hugo Sperrle.</lex>
+    </entry>
+    <entry category="Politician" eid="Id140" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Airey_Neave | unit | Royal_Artillery</otriple>
+        <otriple>Royal_Artillery | garrison | Hohne</otriple>
+        <otriple>Airey_Neave | battles | World_War_II</otriple>
+        <otriple>World_War_II | commander | Franklin_D._Roosevelt</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | unit | Royal_Artillery</mtriple>
+        <mtriple>Royal_Artillery | garrison | Hohne</mtriple>
+        <mtriple>Airey_Neave | battle | World_War_II</mtriple>
+        <mtriple>World_War_II | commander | Franklin_D._Roosevelt</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave fought in World War II where Franklin D. Roosevelt was as a commander. Neave's unit was the Royal Artillery which has one of its garrisons in Hohne.</lex>
+      <lex comment="good" lid="Id2">Airey Neave was a soldier in the Royal Artillery, which had a garrison at Hohne. He fought in World War II, in which Franklin D Roosevelt was a commander.</lex>
+      <lex comment="good" lid="Id3">One of the commanders in World War II was Franklin D Roosevelt. Airey Neave fought in this war and was part of the Royal Artillery Unit, which has a garrison at Hohne.</lex>
+    </entry>
+    <entry category="Politician" eid="Id143" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Albert_B._White | birthYear | "1856"^^xsd:gYear</otriple>
+        <otriple>Albert_B._White | dateOfBirth | "1856-09-22"^^xsd:date</otriple>
+        <otriple>Albert_B._White | placeOfBirth | Cleveland</otriple>
+        <otriple>Albert_B._White | placeOfDeath | Parkersburg,_West_Virginia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | birthYear | 1856</mtriple>
+        <mtriple>Albert_B._White | birthDate | 1856-09-22</mtriple>
+        <mtriple>Albert_B._White | birthPlace | Cleveland</mtriple>
+        <mtriple>Albert_B._White | deathPlace | Parkersburg,_West_Virginia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B. White was born on the 22nd of September, in 1856, in Cleveland. He died at Parkersburg, West Virginia.</lex>
+      <lex comment="good" lid="Id2">Albert B White was born in Cleveland on 22 September 1856 and died at Parkersburg, West Virginia.</lex>
+      <lex comment="good" lid="Id3">Albert B. White was born 09/22/1856 in Cleveland and died in Parkersburg, West Virginia.</lex>
+    </entry>
+    <entry category="Politician" eid="Id144" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Albert_B._White | birthYear | "1856"^^xsd:gYear</otriple>
+        <otriple>Albert_B._White | deathYear | "1941"^^xsd:gYear</otriple>
+        <otriple>Albert_B._White | dateOfBirth | "1856-09-22"^^xsd:date</otriple>
+        <otriple>Albert_B._White | placeOfDeath | Parkersburg,_West_Virginia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | birthYear | 1856</mtriple>
+        <mtriple>Albert_B._White | deathYear | 1941</mtriple>
+        <mtriple>Albert_B._White | birthDate | 1856-09-22</mtriple>
+        <mtriple>Albert_B._White | deathPlace | Parkersburg,_West_Virginia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B. White, was born on 22nd September, 1856, and died at Parkersburg, West Virginia, in 1941.</lex>
+      <lex comment="good" lid="Id2">Albert B White was born 1856-09-22 and died in Parkersburg, West Virginia in 1941.</lex>
+      <lex comment="good" lid="Id3">Albert B. White (1856-1941), born on September, 22, died in Parkersburg, W. Virginia.</lex>
+    </entry>
+    <entry category="Politician" eid="Id149" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Albert_B._White | spouse | Agnes_Ward_White</otriple>
+        <otriple>Albert_B._White | party | Republican_Party_(United_States)</otriple>
+        <otriple>Albert_B._White | birthPlace | Cleveland</otriple>
+        <otriple>Albert_B._White | activeYearsEndDate | "1905-03-04"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | spouse | Agnes_Ward_White</mtriple>
+        <mtriple>Albert_B._White | party | Republican_Party_(United_States)</mtriple>
+        <mtriple>Albert_B._White | birthPlace | Cleveland</mtriple>
+        <mtriple>Albert_B._White | activeYearsEndDate | 1905-03-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B. White was born in Cleveland and was married to Agnes Ward White. Albert B.White was a member of the Republican Party of the United States and ended his career on March 4, 1905.</lex>
+      <lex comment="good" lid="Id2">Albert B. White, a member of the Republican Party in the U.S., was born in Cleveland. He was married to Agnes Ward White. His career was finished on March 4, 1905.</lex>
+      <lex comment="good" lid="Id3">U.S. Republican Party member Albert B. White was born in Cleveland and married Agnes Ward White. He retired 03/04/1905.</lex>
+    </entry>
+    <entry category="Politician" eid="Id153" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | battles | American_Civil_War</otriple>
+        <otriple>American_Civil_War | commander | Jefferson_Davis</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+        <otriple>Albert_Jennings_Fountain | birthPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | battle | American_Civil_War</mtriple>
+        <mtriple>American_Civil_War | commander | Jefferson_Davis</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain was born in the United states, a place where African Americans are an ethnic group, and fought in the American Civil War. Jefferson Davis was a commander in the same war.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain, who was born in the US, where African Americans are an ethnic group. He fought in the American Civil War and a commander in this war was Jefferson Davis.</lex>
+      <lex comment="good" lid="Id3">Jefferson Davis was a commander in the American Civil War. Albert Jennings Fountain fought in this war - he was born in the United States, where African Americans represent one of the ethnic groups.</lex>
+    </entry>
+    <entry category="Politician" eid="Id155" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York</otriple>
+        <otriple>American_Civil_War | commander | Abraham_Lincoln</otriple>
+        <otriple>Albert_Jennings_Fountain | battles | American_Civil_War</otriple>
+        <otriple>Albert_Jennings_Fountain | deathPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York</mtriple>
+        <mtriple>American_Civil_War | commander | Abraham_Lincoln</mtriple>
+        <mtriple>Albert_Jennings_Fountain | battle | American_Civil_War</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain was born in New York and died in the U.S where he fought in the American Civil War, where Abraham Lincoln was a commander.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was born in New York and died in the U.S. He fought in the American Civil War which was commanded by Abraham Lincoln for the Union.</lex>
+      <lex comment="good" lid="Id3">Abraham Lincoln was a commander in the American Civil War. New York born Albert Jennings Fountain, who died in the US, fought in the same war.</lex>
+    </entry>
+    <entry category="Politician" eid="Id159" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York_City</otriple>
+        <otriple>Albert_Jennings_Fountain | battles | American_Civil_War</otriple>
+        <otriple>American_Civil_War | commander | Jefferson_Davis</otriple>
+        <otriple>Albert_Jennings_Fountain | deathPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York_City</mtriple>
+        <mtriple>Albert_Jennings_Fountain | battle | American_Civil_War</mtriple>
+        <mtriple>American_Civil_War | commander | Jefferson_Davis</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in New York City, Albert Jennings Fountain, battled in the American Civil War (Jefferson Davis was a commander), and died in the United States.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was born in New York City and he died in the U.S. Albert Jennings Fountain battled in the American Civil War where the commander was Jefferson Davis.</lex>
+      <lex comment="good" lid="Id3">Albert Jennings Fountain was born in New York City and died in the United States. He fought in the American Civil War, where one of the commanders was Jefferson Davis.</lex>
+    </entry>
+    <entry category="Politician" eid="Id163" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | deathPlace | Doña_Ana_County,_New_Mexico</otriple>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York_City</otriple>
+        <otriple>American_Civil_War | commander | Abraham_Lincoln</otriple>
+        <otriple>Albert_Jennings_Fountain | battles | American_Civil_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | Doña_Ana_County,_New_Mexico</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York_City</mtriple>
+        <mtriple>American_Civil_War | commander | Abraham_Lincoln</mtriple>
+        <mtriple>Albert_Jennings_Fountain | battle | American_Civil_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain was born in New York City and died in Dona Ana County, New Mexico. He fought in the American Civil War where Abraham Lincoln was one of he commanders.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was born in New York City and died in Dona Ana County, New Mexico. He fought in the American Civil War. Abraham Lincoln was a commander in the same war.</lex>
+      <lex comment="good" lid="Id3">American Civil War Albert Jennings Fountain was born in New York City and died in Dona Ana County, New Mexico. The American Civil War included Commander Abraham Lincoln.</lex>
+    </entry>
+    <entry category="Politician" eid="Id165" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | placeOfDeath | New_Mexico_Territory</otriple>
+        <otriple>Albert_Jennings_Fountain | deathPlace | Doña_Ana_County,_New_Mexico</otriple>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York</otriple>
+        <otriple>Albert_Jennings_Fountain | placeOfBirth | Staten_Island</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | New_Mexico_Territory</mtriple>
+        <mtriple>Albert_Jennings_Fountain | deathPlace | Doña_Ana_County,_New_Mexico</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York</mtriple>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | Staten_Island</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain was born in Staten Island, New York, and Albert Jennings Fountain died in Dona Ana County, New Mexico, in New Mexico Territory.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was born in Staten Island, New York, and died in Dona Ana County, New Mexico.</lex>
+      <lex comment="good" lid="Id3">Albert Jennings Fountain was born in Staten Island, New York. He died in Dona Ana County, New Mexico.</lex>
+    </entry>
+    <entry category="Politician" eid="Id168" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Alberto_Teisaire | nationality | Argentina</otriple>
+        <otriple>Argentina | leaderName | Gabriela_Michetti</otriple>
+        <otriple>Argentina | language | Spanish_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Alberto_Teisaire | nationality | Argentina</mtriple>
+        <mtriple>Argentina | leader | Gabriela_Michetti</mtriple>
+        <mtriple>Argentina | language | Spanish_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire was a Spanish speaking Argentinian who died in Buenos Aires where Gabriela Michetti is a leader.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire was an Argentinian who died in Buenos Aires. Gabriela Michetti is the leader of Argentina, a country in which Spanish is spoken.</lex>
+      <lex comment="good" lid="Id3">Argentinian national Alberto Teisaire passed in Buenos Aires. Spanish speaking Argentina is led by Gabriela Michetti.</lex>
+    </entry>
+    <entry category="Politician" eid="Id172" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Buenos_Aires | leaderName | Diego_Santilli</otriple>
+        <otriple>Alberto_Teisaire | party | Justicialist_Party</otriple>
+        <otriple>Alberto_Teisaire | president | Juan_Perón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Buenos_Aires | leader | Diego_Santilli</mtriple>
+        <mtriple>Alberto_Teisaire | party | Justicialist_Party</mtriple>
+        <mtriple>Alberto_Teisaire | inOfficeWhilePresident | Juan_Perón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire is a member of the Justicialist Party and was in office while Juan Peron was President. He died in Buenos Aires where Diego Santilli is the leader.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire, who belonged to the Justicialist Party, was in office at the time that Juan Peron was President. Teisaire died in Buenos Aires, where the leader is Diego Santilli.</lex>
+      <lex comment="good" lid="Id3">Justicialist Party member Alberto Teisaire, in office during the presidency of Juan Peron, died in Buenos Aires (led by Diego Santilli).</lex>
+    </entry>
+    <entry category="Politician" eid="Id174" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+        <otriple>Juan_Perón | party | Labour_Party_(Argentina)</otriple>
+        <otriple>Buenos_Aires | leaderName | Gabriela_Michetti</otriple>
+        <otriple>Alberto_Teisaire | president | Juan_Perón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+        <mtriple>Juan_Perón | party | Labour_Party_(Argentina)</mtriple>
+        <mtriple>Buenos_Aires | leader | Gabriela_Michetti</mtriple>
+        <mtriple>Alberto_Teisaire | inOfficeWhilePresident | Juan_Perón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire (who died in Buenos Aires), was in office while Juan Peron was President. Juan Peron belonged to the Labour Party in Argentina, the country where Gabriela Michetti is the leader of Buenos Aires.</lex>
+      <lex comment="good" lid="Id2">Gabriela Michetti is a leader in Buenos Aires where Juan Perón was a member of the Labour Party in Argentina. Alberto Teisaire was in office while Juan Peron was President and his place of death was Buenos Aires.</lex>
+      <lex comment="good" lid="Id3">Alberto Teisaire was in office at the same time that Juan Peron, a member of the Labour Party in Argentina, was President. Alberto Teisaire died in Buenos Aires, where the leader is Gabriela Michetti.</lex>
+    </entry>
+    <entry category="Politician" eid="Id177" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | profession | Rear_admiral</otriple>
+        <otriple>Alberto_Teisaire | successor | Isaac_Rojas</otriple>
+        <otriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</otriple>
+        <otriple>Alberto_Teisaire | office | List_of_Provisional_Presidents_of_Argentine_Senate</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | office | "Provisional President of the Argentine Senate"</otriple>
+        <otriple>Alberto_Teisaire | profession | Rear_admiral</otriple>
+        <otriple>Alberto_Teisaire | successor | Isaac_Rojas</otriple>
+        <otriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | office | "Provisional President of the Argentine Senate"</mtriple>
+        <mtriple>Alberto_Teisaire | profession | Rear_admiral</mtriple>
+        <mtriple>Alberto_Teisaire | successor | Isaac_Rojas</mtriple>
+        <mtriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Isaac Rojas was the successor to Alberto Teisaire, who was born in Mendoza, Argentina. Alberto Teisaire was a Rear Admiral by profession and worked as a Provisional President of the Argentine Senate.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire was born in Mendoza in Argentina and he was a Rear Admiral. He worked as a Provisional President of the Argentine Senate and his successor was Isaac Rojas.</lex>
+      <lex comment="good" lid="Id3">Provisional President of the Argentine Senate and Rear Admiral Alberto Teisaire was born in Mendoza, Argentina. He was succeeded by Isaac Rojas.</lex>
+    </entry>
+    <entry category="Politician" eid="Id179" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | party | Justicialist_Party</otriple>
+        <otriple>Alberto_Teisaire | successor | Isaac_Rojas</otriple>
+        <otriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</otriple>
+        <otriple>Alberto_Teisaire | president | Juan_Perón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | party | Justicialist_Party</mtriple>
+        <mtriple>Alberto_Teisaire | successor | Isaac_Rojas</mtriple>
+        <mtriple>Alberto_Teisaire | birthPlace | Mendoza,_Argentina</mtriple>
+        <mtriple>Alberto_Teisaire | inOfficeWhilePresident | Juan_Perón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire was born in Mendoza in Argentina and was a member of the Justicialist Party. He was in office while Juan Peron was president and was later succeeded by Isaac Rojas.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire, who was born in Mendoza, Argentina and who was a member of the Justicialist Party, was in office while Juan Perón was president. Teisaire's successor was Isaac Rojas.</lex>
+      <lex comment="good" lid="Id3">Justicialist Party member Alberto Teisaire was born in Mendoza, Argentina and succeeded by Isaac Rojas. He retained office during President Juan Peron's rule.</lex>
+    </entry>
+    <entry category="Politician" eid="Id183" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | deathPlace | Styria</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Austria</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfDeath | Graz</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | deathPlace | Styria</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Austria</otriple>
+        <otriple>Alfons_Gorbach | placeOfDeath | Graz</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfDeath | Styria</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Austria</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfDeath | Styria</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Austria</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | deathPlace | Styria</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Graz</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Austria</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was born in Imst, in Austria and died in Styria, in Graz.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach was born in Imst, Austria and died in Graz, Styria.</lex>
+      <lex comment="good" lid="Id3">Alfons Gorbach, born in Imst in Austria, died in Styria in Graz.</lex>
+    </entry>
+    <entry category="Politician" eid="Id186" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</otriple>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | successor | James_Madison_Leach</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | successor | James_Madison_Leach</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</mtriple>
+        <mtriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Alfred_Moore_Scales | successor | James_Madison_Leach</mtriple>
+        <mtriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales, born in Reidsville, North Carolina, was a member of the U.S. Democratic Party and Governor of North Carolina. His successor was James Madison Leach.</lex>
+      <lex comment="good" lid="Id2">Alfred Moore Scales was born in Reidsville in North Carolina where later became Governor. Alfred was a member of the Democratic Party in the U.S. and was succeeded by James Madison Leach.</lex>
+      <lex comment="good" lid="Id3">Democrat Alfred Moore Scales was the Governor of North Carolina. He was born in Reidsville, North Carolina and was later succeeded by James Madison Leach.</lex>
+    </entry>
+    <entry category="Politician" eid="Id187" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</otriple>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | successor | James_W._Reid_(politician)</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | successor | James_W._Reid_(politician)</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</mtriple>
+        <mtriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Alfred_Moore_Scales | successor | James_W._Reid_(politician)</mtriple>
+        <mtriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Democrat Alfred Moore Scales was Governor of North Carolina. He was born in Reidsville, North Carolina and was succeeded by James W. Reid.</lex>
+      <lex comment="good" lid="Id2">Alfred Moore Scales, who was born in Reidsville, North Carolina, belongs to the Democratic Party in the United States and served as Governor of North Carolina, where he was succeeded by the politician James W Reid.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales, who was born in Reidsville, North Carolina, is a member of the Democratic Party in the United States. He was Governor of North Carolina and was succeeded by the politician James W Reid.</lex>
+    </entry>
+    <entry category="Politician" eid="Id188" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</otriple>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</otriple>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</otriple>
+        <otriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</otriple>
+        <otriple>Alfred_Moore_Scales | office | "Governor of North Carolina"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</mtriple>
+        <mtriple>Alfred_Moore_Scales | office | "Governor of North Carolina"</mtriple>
+        <mtriple>Alfred_Moore_Scales | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Alfred_Moore_Scales | birthPlace | Reidsville,_North_Carolina</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales, a member of the U.S. Democratic Party, was born in Reidsville, North Carolina. He Governor of North Carolina and was succeeded by Daniel Gould Fowle.</lex>
+      <lex comment="good" lid="Id2">Alfred Moore Scales was born in Reidsville, North Carolina, is a member of the Democratic Party in the United States and served as Governor of North Carolina. He was succeeded by Daniel Gould Fowle.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales, of Reidsville, North Carolina, is a United States Democrat, and was the Governor of North Carolina. He was succeeded by Daniel Gould Fowle.</lex>
+    </entry>
+    <entry category="Politician" eid="Id192" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alfred_N._Phillips | militaryBranch | United_States_Army</otriple>
+        <otriple>United_States_Army | battles | Whiskey_Rebellion</otriple>
+        <otriple>Alfred_N._Phillips | birthPlace | Darien,_Connecticut</otriple>
+        <otriple>Alfred_N._Phillips | office | United_States_House_of_Representatives</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_N._Phillips | militaryBranch | United_States_Army</mtriple>
+        <mtriple>United_States_Army | battle | Whiskey_Rebellion</mtriple>
+        <mtriple>Alfred_N._Phillips | birthPlace | Darien,_Connecticut</mtriple>
+        <mtriple>Alfred_N._Phillips | office | United_States_House_of_Representatives</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred N. Phillips' place of birth was Darien Connecticut. He worked at the United States House of Representatives and served in the United States, Army. The United States Army took part in the battle called Whiskey Rebellion.</lex>
+      <lex comment="good" lid="Id2">Alfred N. Phillips was born in Darien, Connecticut and worked at the United States House of Representatives. He served in the United States Army and one American battle is known as the Whiskey Rebellion.</lex>
+      <lex comment="good" lid="Id3">US Army member Alfred N. Phillips, born in Darien, Connecticut, is a member of the U.S. House of Representatives. The U.S. Army fought in the Whiskey Rebellion.</lex>
+    </entry>
+    <entry category="Politician" eid="Id196" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alfred_N._Phillips | office | "Mayor of Stamford, Connecticut"</otriple>
+        <otriple>Alfred_N._Phillips | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_N._Phillips | successor | Albert_E._Austin</otriple>
+        <otriple>Alfred_N._Phillips | birthPlace | Darien,_Connecticut</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_N._Phillips | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Alfred_N._Phillips | successor | Albert_E._Austin</otriple>
+        <otriple>Alfred_N._Phillips | birthPlace | Darien,_Connecticut</otriple>
+        <otriple>Alfred_N._Phillips | office | Mayor_of_Stamford,_Connecticut</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_N._Phillips | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Alfred_N._Phillips | successor | Albert_E._Austin</mtriple>
+        <mtriple>Alfred_N._Phillips | birthPlace | Darien,_Connecticut</mtriple>
+        <mtriple>Alfred_N._Phillips | office | Mayor_of_Stamford,_Connecticut</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Darien, Connecticut is the birthplace of Alfred N. Phillips, who was Mayor of Stamford, Connecticut. Alfred N. Phillips, was a member of the Democratic Party in the United States and was succeeded by Albert E. Austin.</lex>
+      <lex comment="good" lid="Id2">Darien, Connecticut is the birthplace of Alfred N. Phillips and he was a member of the United States Democratic Party. He was also the Mayor of Stamford Connecticut and his successor was Albert E. Austin.</lex>
+      <lex comment="good" lid="Id3">United States Democratic Party member and Stamford, Connecticut Mayor Alfred N. Phillips was born in Darien, Connecticut. He was succeeded by Albert E. Austin.</lex>
+    </entry>
+    <entry category="Politician" eid="Id200" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Allan_Shivers | office | "Member of theTexas State SenatefromDistrict 4(Port Arthur)"</otriple>
+        <otriple>Allan_Shivers | party | Democratic_Party_(United_States)</otriple>
+        <otriple>Allan_Shivers | successor | Wilfred_R._Cousins,_Jr.</otriple>
+        <otriple>Allan_Shivers | birthPlace | Lufkin,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allan_Shivers | office | "Member of the Texas State Senate from District 4 (Port Arthur)"</mtriple>
+        <mtriple>Allan_Shivers | party | Democratic_Party_(United_States)</mtriple>
+        <mtriple>Allan_Shivers | successor | Wilfred_R._Cousins,_Jr.</mtriple>
+        <mtriple>Allan_Shivers | birthPlace | Lufkin,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Wilfred R. Cousins, Jr. was the successor of Allan Shivers, who, was born in Lufkin, Texas. Allan Shivers served in the Democratic Party in the U.S and was a member of the Texas State Senate District 4 for Port Arthur.</lex>
+      <lex comment="good" lid="Id2">Allan Shivers was born in Lufkin, Texas and served in the Democratic Party in the U.S. He worked as a member of the Texas State Senate from District 4 (Port Arthur) and was succeeded by Wilfred R. Cousins, Jr.</lex>
+      <lex comment="good" lid="Id3">Allan Shivers was born in Lufkin, Texas and was in the Democratic party and worked as a member of the Texas State Senate from District 4 (Port Arthur). His successor was Wilfred R. Cousins, Jr.</lex>
+    </entry>
+    <entry category="Politician" eid="Id205" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | activeYearsStartDate | "1853-03-04"^^xsd:date</otriple>
+        <otriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | activeYearsStartDate | 1853-03-04</mtriple>
+        <mtriple>Alvah_Sabin | region | Vermont's_3rd_congressional_district</mtriple>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin's state is Vermont where the largest city is Burlington. He started active service on 1853-03-04 and represented Vermont's 3rd Congressional District.</lex>
+      <lex comment="good" lid="Id2">Vermont's largest city is Burlington, Vermont which is where Alvah Sabin is from. He started active service on 1853-03-04 and represented Vermont's 3rd Congressional District.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin began his career on March 4th 1853 and represented Vermont's 3rd Congressional District. He was from Vermont, where the largest city is Burlington.</lex>
+    </entry>
+    <entry category="Politician" eid="Id212" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | party | Whig_Party_(United_States)</otriple>
+        <otriple>Whig_Party_(United_States) | leader | Daniel_Webster</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Vermont | largestcity | Burlington,_Vermont</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | party | Whig_Party_(United_States)</otriple>
+        <otriple>Whig_Party_(United_States) | leader | Daniel_Webster</otriple>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | party | Whig_Party_(United_States)</mtriple>
+        <mtriple>Whig_Party_(United_States) | leader | Daniel_Webster</mtriple>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Whig party of the United States was led by Daniel Webster and Alvah Sabin was a member. The state of Vermont, whose largest city is Burlington, was Sabin's state.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin's state is Vermont where the largest city is Burlington. Alvah Sabin was a member of the Whig Party of the United States which is led by Daniel Webster.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin was a member of the United States Whig Party who was led by Daniel Webster in the state of Vermont, which has the biggest city Burlington.</lex>
+    </entry>
+    <entry category="Politician" eid="Id215" shape="(X (X) (X) (X) (X))" shape_type="sibling" size="4">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont</otriple>
+        <otriple>Alvah_Sabin | office | "Secretary of State of Vermont"</otriple>
+        <otriple>Alvah_Sabin | successor | Homer_Elihu_Royce</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | region | Vermont</otriple>
+        <otriple>Alvah_Sabin | successor | Homer_Elihu_Royce</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | region | Vermont</mtriple>
+        <mtriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | successor | Homer_Elihu_Royce</mtriple>
+        <mtriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin was born in Georgia, Vermont and he represented Vermont. He was the secretary of state and was succeeded by Homer Elihu Royce.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin was born in Georgia, Vermont and was the secretary for that state. His successor was Homer Elihu Royce.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin was born in Georgia, Vermont. He represented the state and worked as the secretary of the State of Vermont. He was succeeded by Homer Elihu Royce.</lex>
+    </entry>
+    <entry category="Politician" eid="Id221" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Austria-Hungary</otriple>
+        <otriple>Austria | language | Austrian_German</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austria | leader | Doris_Bures</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Austria-Hungary</mtriple>
+        <mtriple>Austria | language | Austrian_German</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Austria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Austria is Doris Bures. Alfons Gorbach was born and died in Austria-Hungary, where the language is Austrian German.</lex>
+      <lex comment="good" lid="Id2">Doris Bures is a leader of Austria, where the language is Austrian German. Alfons Gorbach was born in Austria-Hungary and died in Austria.</lex>
+      <lex comment="good" lid="Id3">Alfons Gorbach was born in Austria-Hungary and died in Austria, where the leader is Doris Bures and the language spoken is Austrian German.</lex>
+    </entry>
+    <entry category="Politician" eid="Id224" shape="(X (X) (X (X) (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Austria | language | Austrian_German</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+        <otriple>Austria | language | Austrian_German</otriple>
+        <otriple>Alfons_Gorbach | deathPlace | Austria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austria | leader | Doris_Bures</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+        <mtriple>Austria | language | Austrian_German</mtriple>
+        <mtriple>Alfons_Gorbach | deathPlace | Austria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was born in Imst, Austria. The language in Austria is Austrian German. He died in Austria. Doris Bures is a leader in Austria.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach was born in Imst and passed away in Austria. Doris Bures is a leader in that country where Austrian German is one language that is spoken.</lex>
+      <lex comment="good" lid="Id3">Imst born Alfons Gorbach died in Austria, where the language spoken is Austrian German and the leader is Doris Bures.</lex>
+    </entry>
+    <entry category="Politician" eid="Id231" shape="(X (X) (X (X (X))))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Battle_of_Chancellorsville | isPartOfMilitaryConflict | American_Civil_War</otriple>
+        <otriple>Alfred_Moore_Scales | battles | Battle_of_Chancellorsville</otriple>
+        <otriple>American_Civil_War | commander | Jefferson_Davis</otriple>
+        <otriple>Alfred_Moore_Scales | activeYearsStartDate | "1875-03-04"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Battle_of_Chancellorsville | isPartOfMilitaryConflict | American_Civil_War</mtriple>
+        <mtriple>Alfred_Moore_Scales | battle | Battle_of_Chancellorsville</mtriple>
+        <mtriple>American_Civil_War | commander | Jefferson_Davis</mtriple>
+        <mtriple>Alfred_Moore_Scales | activeYearsStartDate | 1875-03-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales, started his career on 1875-03-04, and fought in the Battle of Chancellorsville. Battle of Chancellorsville was part of the American Civil War conflict, during which, Jefferson Davis was a commander.</lex>
+      <lex comment="good" lid="Id2">During the American Civil War Jefferson Davis was one of the commanders. The conflict included the Battle of Chancellorsville in which Alfred Moore Scales, who started his career on 4 March 1875, took part.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales started his career on 1875-03-04 and fought at the Battle of Chancellorsville, which was part of the American Civil War. Jefferson Davis was a commander in the American Civil War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id237" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Makis_Voridis | birthPlace | Athens</otriple>
+        <otriple>Adonis_Georgiadis | primeminister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | primeMinister | Konstantinos_Mitsotakis</otriple>
+        <otriple>Adonis_Georgiadis | successor | Makis_Voridis</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Makis_Voridis | birthPlace | Athens</otriple>
+        <otriple>Adonis_Georgiadis | primeMinister | Antonis_Samaras</otriple>
+        <otriple>Antonis_Samaras | primeminister | Konstantinos_Mitsotakis</otriple>
+        <otriple>Adonis_Georgiadis | successor | Makis_Voridis</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Makis_Voridis | birthPlace | Athens</mtriple>
+        <mtriple>Adonis_Georgiadis | inOfficeWhilePrimeMinister | Antonis_Samaras</mtriple>
+        <mtriple>Antonis_Samaras | inOfficeWhilePrimeMinister | Konstantinos_Mitsotakis</mtriple>
+        <mtriple>Adonis_Georgiadis | successor | Makis_Voridis</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Makis Voridis was born in Athens and he was the successor of Adonis Georgiadis. Adonis Georgiadis served in office while Antonis Samaras was Prime Minister and Antonis Samaras was in office while Konstantinos Mitsotakis was Prime Minister.</lex>
+      <lex comment="good" lid="Id2">Makis Voridis was born in Athens who was the predecessor of Adonis Georgiadis. Adonis Georgiadis was in office while Antonis Samaras was Prime Minister and Mr. Samaras was in office while Konstantinos Mitsotakis was Prime Minister.</lex>
+      <lex comment="good" lid="Id3">Athens born Makis Voridis succeeded Adonis Georgiadis, who was in office while Antonis Samaras was Prime Minister. Samaras himself was in office while Konstantinos Mitsotakis was Prime Minister.</lex>
+    </entry>
+    <entry category="Politician" eid="Id242" shape="(X (X) (X) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | nationality | "American"@en</otriple>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+        <otriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | nationality | American</mtriple>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+        <mtriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff, who is married to Ruth Ribicoff, was born in the United States where the Native Americans are an ethnic group.</lex>
+      <lex comment="good" lid="Id2">American Abraham A. Ribicoff is married to Ruth Ribicoff. Among the ethnic groups in the U.S. are Native Americans.</lex>
+      <lex comment="good" lid="Id3">Abraham A Ribicoff, who was married to Ruth Ribicoff, was born in the United States where Native Americans are one of the ethnic groups.</lex>
+    </entry>
+    <entry category="Politician" eid="Id243" shape="(X (X (X)) (X (X)))" shape_type="mixed" size="4">
+      <originaltripleset>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</otriple>
+        <otriple>Sycamore,_Illinois | region | DeKalb_County,_Illinois</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Vermont | largestCity | Burlington,_Vermont</otriple>
+        <otriple>Alvah_Sabin | state | Vermont</otriple>
+        <otriple>Sycamore,_Illinois | region | DeKalb_County,_Illinois</otriple>
+        <otriple>Alvah_Sabin | placeOfDeath | Sycamore,_Illinois</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Vermont | largestCity | Burlington,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | state | Vermont</mtriple>
+        <mtriple>Alvah_Sabin | deathPlace | Sycamore,_Illinois</mtriple>
+        <mtriple>Sycamore,_Illinois | region | DeKalb_County,_Illinois</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Burlington, is the largest city in Vermont, where Alvah Sabin was from. He died in Sycamore, in the Dekalb County of Illinois region.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin was from Vermont, whose largest city is Burlington. He died in Sycamore, Illinois which is in Dekalb County.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin was from Vermont, where the largest city is Burlington. He died in Sycamore, which is part of DeKalb County in Illinois.</lex>
+    </entry>
+  </entries>
+</benchmark>

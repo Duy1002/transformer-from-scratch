@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Building" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | buildingEndDate | "1983"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>11_Diagonal_Street | completionDate | 1983</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11_Diagonal_Street | completionDate | 1983</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">11 Diagonal Street was completed in 1983.</lex>
+    </entry>
+    <entry category="Building" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | buildingStartDate | "January 2009"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>20_Fenchurch_Street | startDate | "January 2009"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>20_Fenchurch_Street | buildingStartDate | "January 2009"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The building at 20 Fenchurch Street was started in January 2009.</lex>
+      <lex comment="good" lid="Id2">The construction of 20 Fenchurch Street began in January 2009.</lex>
+    </entry>
+    <entry category="Building" eid="Id9" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>3Arena | location | "East Link Bridge"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>3Arena | location | "East Link Bridge"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 3Arena is located at East Link Bridge.</lex>
+      <lex comment="good" lid="Id2">The 3Arena is located on the East Link Bridge.</lex>
+      <lex comment="good" lid="Id3">3Arena is located at East Link Bridge.</lex>
+    </entry>
+    <entry category="Building" eid="Id10" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adare_Manor | buildingStartDate | "(original structure); 1832 (current structure)"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adare_Manor | buildingStartDate | "1700"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adare Manor's building start was in 1700.</lex>
+      <lex comment="good" lid="Id2">The building of the Adare Manor was started in 1700.</lex>
+    </entry>
+    <entry category="Building" eid="Id14" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Amdavad_ni_Gufa | architect | B._V._Doshi</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Amdavad_ni_Gufa | architect | B._V._Doshi</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The architect B V Doshi designed Amdavad Ni Gufa.</lex>
+      <lex comment="good" lid="Id2">B V Doshi is the architect who designed Amdavad ni Gufa.</lex>
+    </entry>
+    <entry category="Building" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asher_and_Mary_Isabelle_Richardson_House | added | "1988-11-22"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asher_and_Mary_Isabelle_Richardson_House | addedToTheNationalRegisterOfHistoricPlaces | "1988-11-22"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asher and Mary Isabelle Richardson House was added to the National Register of Historic Places on "1988-11-22".</lex>
+      <lex comment="good" lid="Id2">The Asher and Mary Isabelle Richardson House was added to the National Register of Historic Places, on 22nd November 1988.</lex>
+    </entry>
+    <entry category="Building" eid="Id20" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Dublin | country | Republic_of_Ireland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dublin | country | Republic_of_Ireland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dublin is in the Republic of Ireland.</lex>
+    </entry>
+    <entry category="Building" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Japan | leader | Tarō_Asō</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Japan | leader | Tarō_Asō</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Japan is Tarō Asō.</lex>
+    </entry>
+    <entry category="Building" eid="Id25" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Marriott_International | keyPeople | Bill_Marriott</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Marriott_International | keyPerson | Bill_Marriott</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Marriott_International | keyPerson | Bill_Marriott</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bill Marriott is the key person at Marriott International.</lex>
+      <lex comment="good" lid="Id2">One of the key people in Marriott International is Bill Marriott.</lex>
+    </entry>
+    <entry category="Building" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_Kingdom | capital | London</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_Kingdom | capital | London</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The capital of the United Kingdom is London.</lex>
+      <lex comment="good" lid="Id2">London is the capital of the United Kingdom.</lex>
+    </entry>
+    </entries>
+</benchmark>

@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Artist" eid="Id1" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedBand | Suburban_Legends</otriple>
+        <otriple>Aaron_Bertram | associatedActs | Kids_Imagine_Nation</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedMusicalArtist | Suburban_Legends</otriple>
+        <otriple>Aaron_Bertram | associatedBand | Kids_Imagine_Nation</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedActs | Suburban_Legends</otriple>
+        <otriple>Aaron_Bertram | associatedMusicalArtist | Kids_Imagine_Nation</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedMusicalArtist | Suburban_Legends</otriple>
+        <otriple>Aaron_Bertram | associatedActs | Kids_Imagine_Nation</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedBand | Suburban_Legends</otriple>
+        <otriple>Aaron_Bertram | associatedMusicalArtist | Kids_Imagine_Nation</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedActs | Suburban_Legends</otriple>
+        <otriple>Aaron_Bertram | associatedBand | Kids_Imagine_Nation</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Bertram | associatedBand/associatedMusicalArtist | Suburban_Legends</mtriple>
+        <mtriple>Aaron_Bertram | associatedBand/associatedMusicalArtist | Kids_Imagine_Nation</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Bertram plays for the Suburban Legends band and Kids Imagine Nation.</lex>
+      <lex comment="good" lid="Id2">Aaron Bertram is an artist with the band Kids Imagine Nation and plays for the Suburban Legends band.</lex>
+      <lex comment="good" lid="Id3">Aaron Bertram plays for both the Suburban Legends band and the Kids Imagine Nation band.</lex>
+    </entry>
+    <entry category="Artist" eid="Id6" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ace_Wilder | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigin | Disco</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ace_Wilder | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigins | Disco</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ace_Wilder | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | stylisticOrigin | Disco</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ace Wilder is an exponent of hip hop music, a style that originated from disco.</lex>
+      <lex comment="good" lid="Id2">The musical genre of Ace Wilder is hip hop music which has its origins in Disco.</lex>
+      <lex comment="good" lid="Id3">Ace Wilder's musical genre is Hip hop music which has its origins in Disco.</lex>
+    </entry>
+    <entry category="Artist" eid="Id9" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Jazz</otriple>
+        <otriple>Jazz | stylisticOrigin | Blues</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Jazz</otriple>
+        <otriple>Jazz | stylisticOrigins | Blues</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albennie_Jones | genre | Jazz</mtriple>
+        <mtriple>Jazz | stylisticOrigin | Blues</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Jazz music originated from blues music. Albennie Jones is a jazz performer.</lex>
+      <lex comment="good" lid="Id2">Albennie Jones plays Jazz, which originated from Blues music.</lex>
+      <lex comment="good" lid="Id3">The origins of Jazz is Blues and a jazz artist is Albennie Jones.</lex>
+    </entry>
+    <entry category="Artist" eid="Id10" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | stylisticOrigins | Blues</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | stylisticOrigin | Blues</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albennie_Jones | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Rhythm_and_blues | stylisticOrigin | Blues</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albennie Jones performs rhythm and blues music, a genre that originated from blues music.</lex>
+      <lex comment="good" lid="Id2">Originating from blues music, rhythm and blues is the music genre of Albennie Jones.</lex>
+      <lex comment="good" lid="Id3">Albennie Jones plays rhythm and blues, derived from the blues.</lex>
+    </entry>
+    <entry category="Artist" eid="Id15" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alfredo_Zitarrosa | background | "solo_singer"</otriple>
+        <otriple>Alfredo_Zitarrosa | genre | Zamba_(artform)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfredo_Zitarrosa | genre | Zamba_(artform)</otriple>
+        <otriple>Alfredo_Zitarrosa | background | "solo_singer"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfredo_Zitarrosa | genre | Zamba_(artform)</mtriple>
+        <mtriple>Alfredo_Zitarrosa | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfredo Zitarrosa's genre is Zamba which is considered an art form and he started out as a solo singer.</lex>
+      <lex comment="good" lid="Id2">Alfredo Zitarrosa has a background as a solo singer and performs Zamba music.</lex>
+      <lex comment="good" lid="Id3">Alfredo Zitarrosa performs Zamba music and started out as a solo singer.</lex>
+    </entry>
+    <entry category="Artist" eid="Id18" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Allen_Forrest | background | "solo_singer"@en</otriple>
+        <otriple>Allen_Forrest | genre | Pop_music</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Allen_Forrest | genre | Pop_music</otriple>
+        <otriple>Allen_Forrest | background | "solo_singer"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allen_Forrest | genre | Pop_music</mtriple>
+        <mtriple>Allen_Forrest | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allen Forrest has a background as a solo singer and was a pop artist.</lex>
+      <lex comment="good" lid="Id2">Allen Forrest is a solo singer and an exponent of pop music.</lex>
+      <lex comment="good" lid="Id3">Allen Forrest, a solo singer, was a pop artist.</lex>
+    </entry>
+    <entry category="Artist" eid="Id21" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | genre | Rhythm_and_blues</otriple>
+        <otriple>Anders_Osborne | recordLabel | Rabadash_Records</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Anders_Osborne | recordLabel | Rabadash_Records</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rhythm and blues artist Anders Osborne is signed with Rabadash Records.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne genre is Rhythm and blues and his record label is Rabadash Records.</lex>
+      <lex comment="good" lid="Id3">Anders Osborne's genre is Rhythm and blues and he is signed to the Rabadash Records label.</lex>
+    </entry>
+    <entry category="Artist" eid="Id22" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andra_(singer) | genre | Pop_music</otriple>
+        <otriple>Andra_(singer) | activeYearsStartYear | "2000"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andra_(singer) | genre | Pop_music</mtriple>
+        <mtriple>Andra_(singer) | activeYearsStartYear | 2000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andra began her Pop music singing career in 2000.</lex>
+      <lex comment="good" lid="Id2">Andra is a pop singer who started in 2000.</lex>
+      <lex comment="good" lid="Id3">Andra began her singing career in 2000 and sings pop music.</lex>
+    </entry>
+    </entries>
+</benchmark>

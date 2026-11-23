@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="ComicsCharacter" eid="Id1" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Asterix_(character) | creator | René_Goscinny</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Asterix_(character) | creators | René_Goscinny</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Asterix_(comicsCharacter) | creator | René_Goscinny</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Asterix was created by Rene Goscinny.</lex>
+      <lex comment="good" lid="Id2">The creator of Asterix (comics character) is René Goscinny.</lex>
+      <lex comment="good" lid="Id3">The comic character Asterix, was created by René Goscinny.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id2" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Auron_(comics) | creators | "Marv Wolfman"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Auron_(comics) | creator | Marv_Wolfman</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Auron_(comicsCharacter) | creator | Marv_Wolfman</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The comic character Auron was created by Marv Wolfman.</lex>
+      <lex comment="good" lid="Id2">Auron was created by Marv Wolfman.</lex>
+      <lex comment="good" lid="Id3">The comic book character Auron was created by Marv Wolfman.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bill_Everett | award | Eisner_Award</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bill_Everett | award | Eisner_Award</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bill Everett has won the Eisner Award.</lex>
+      <lex comment="good" lid="Id2">Bill Everett has been awarded the Eisner award.</lex>
+    </entry>
+    <entry category="ComicsCharacter" eid="Id11" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bozo_the_Iron_Man | fullName | "Hugh Hazzard"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bozo_the_Iron_Man | fullName | "Hugh Hazzard"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Bozo the Iron Man’s full name is Hugh Hazzard.</lex>
+      <lex comment="good" lid="Id2">The full name of Bozo the Iron Man is "Hugh Hazzard".</lex>
+      <lex comment="good" lid="Id3">The comic book character Bozo the Iron Man's alter ego is Hugh Hazzard.</lex>
+    </entry>
+    </entries>
+</benchmark>

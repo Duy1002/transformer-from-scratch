@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Astronaut" eid="Id2" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Bean | birthDate | "1932-03-15"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Bean | birthDate | "1932-03-15"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Bean was born on the 15th of March 1932.</lex>
+      <lex comment="good" lid="Id2">Alan Bean was born on Mar 15, 1932.</lex>
+      <lex comment="good" lid="Id3">Alan Bean was born on March 15, 1932.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Bean | birthName | "Alan LaVern Bean"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Bean | birthName | "Alan LaVern Bean"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Bean's full name was "Alan LaVern Bean".</lex>
+      <lex comment="good" lid="Id2">Alan Bean was born Alan LaVern Bean.</lex>
+      <lex comment="good" lid="Id3">Alan Bean's birth name was Alan LaVern Bean.</lex>
+      <lex comment="good" lid="Id4">Alan Bean's birth name is Alan LaVern Bean.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Bean | status | "Retired"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Bean | status | "Retired"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Bean is retired.</lex>
+      <lex comment="good" lid="Id2">Alan Bean has retired.</lex>
+      <lex comment="good" lid="Id3">Alan Bean is now retired.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Bean | timeInSpace | "100305.0"^^&lt;http://dbpedia.org/datatype/minute&gt;</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Bean | timeInSpace | "100305.0"(minutes)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Bean spent 100305.0 minutes in Space.</lex>
+      <lex comment="good" lid="Id2">Alan Bean spent 100305 minutes in space.</lex>
+      <lex comment="good" lid="Id3">100305.0 minutes is the time Alan Bean spent in Space.</lex>
+      <lex comment="good" lid="Id4">Alan Bean was in space 100305 minutes.</lex>
+      <lex comment="good" lid="Id5">Alan Bean spent over 69 days in space, 100305 minutes to be exact!</lex>
+      <lex comment="good" lid="Id6">Alan Bean's time in space was 100305.0 minutes.</lex>
+      <lex comment="good" lid="Id7">Alan Bean spend a total of 100305 minutes in space.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id11" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Shepard | almaMater | "NWC, M.A. 1957"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Shepard | almaMater | "NWC, M.A. 1957"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Shepard graduated from NWC with an M.A. in 1957.</lex>
+      <lex comment="good" lid="Id2">Alan Shepard graduated from NWC in 1957 with an M.A.</lex>
+      <lex comment="good" lid="Id3">Alan Shepard went to school at NWC and graduated with an MA in 1957.</lex>
+      <lex comment="good" lid="Id4">Alan Shepard graduated from NWC with the master of arts degree in 1957.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Shepard | nationality | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Shepard | nationality | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The nationality of Alan Shepard is United States.</lex>
+      <lex comment="good" lid="Id2">Alan Shepard's nationality is the United States.</lex>
+      <lex comment="good" lid="Id3">Alan Shepard is an American.</lex>
+      <lex comment="good" lid="Id4">Alan Shepard is from the United States.</lex>
+      <lex comment="good" lid="Id5">Alan Shepard was from the United States.</lex>
+      <lex comment="good" lid="Id6">Alan Shepard was American.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id18" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Shepard | years | 1963</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Shepard | servedAsChiefOfTheAstronautOfficeIn | 1963</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Shepard was the Chief of the Astronaut Office in 1963.</lex>
+      <lex comment="good" lid="Id2">Alan Shepard served as Chief of the Astronaut Office in 1963.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id21" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Shepard | title | Chief_of_the_Astronaut_Office</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Shepard | title | Chief_of_the_Astronaut_Office</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Shepard was the Chief of the Astronaut Office.</lex>
+      <lex comment="good" lid="Id2">Alan Shepard served as the Chief of the Astronaut Office.</lex>
+      <lex comment="good" lid="Id3">Alan Shepard performed as the Chief of the Astronaut Office.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id22" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alan_Shepard | mission | Apollo_14</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Shepard | mission | Apollo_14</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Shepard was a crew member of Apollo 14.</lex>
+      <lex comment="good" lid="Id2">Alan Shepard served as a crew member of Apollo 14.</lex>
+      <lex comment="good" lid="Id3">Alan Shepard was a member of the Apollo 14 crew.</lex>
+      <lex comment="good" lid="Id4">Alan Shepard was a crew member aboard Apollo 14.</lex>
+      <lex comment="good" lid="Id5">Alan Shepard was on the crew of Apollo 14.</lex>
+      <lex comment="good" lid="Id6">Alan Shepard was a member of the crew of Apollo 14.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id26" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Apollo_12 | crew2Up | Alfred_Worden</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Apollo_12 | backupPilot | Alfred_Worden</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Worden was a backup pilot of Apollo 12.</lex>
+      <lex comment="good" lid="Id2">Apollo 12's backup pilot was Alfred Worden.</lex>
+      <lex comment="good" lid="Id3">Alfred Worden was the backup pilot of Apollo 12.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id32" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Buzz_Aldrin | alternativeNames | "Edwin E. Aldrin, Jr."@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Buzz_Aldrin | alternativeName | "Edwin E. Aldrin, Jr."</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Edwin E. Aldrin, Jr. was commonly known as Buzz Aldrin.</lex>
+      <lex comment="good" lid="Id2">Buzz Aldrin's real name was Edwin E. Aldrin, Jr.</lex>
+      <lex comment="good" lid="Id3">Buzz Aldrin is also called Edwin E. Aldrin Jr.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id34" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Buzz_Aldrin | birthDate | "1930-01-20"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Buzz_Aldrin | birthDate | "1930-01-20"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Buzz Aldrin's birth date was 1930 01 20.</lex>
+      <lex comment="good" lid="Id2">Buzz Aldrin was born January 20, 1930.</lex>
+      <lex comment="good" lid="Id3">Buzz Aldrin was born on 1930-01-20.</lex>
+      <lex comment="good" lid="Id4">Buzz Aldrin's birth date is January 20, 1930.</lex>
+      <lex comment="good" lid="Id5">Buzz Aldrin was born on January 20th, 1930.</lex>
+      <lex comment="good" lid="Id6">Buzz Aldrin was born on the 20th of January 1930.</lex>
+      <lex comment="good" lid="Id7">Buzz Aldrin was born on January 20,1930.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id39" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Buzz_Aldrin | status | "Retired"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Buzz_Aldrin | status | "Retired"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Buzz Aldrin is retired.</lex>
+      <lex comment="good" lid="Id2">Buzz Aldrin is now retired.</lex>
+      <lex comment="good" lid="Id3">Buzz Aldrin has retired.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id42" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>California | fossil | Smilodon</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>California | fossil | Smilodon</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Smilodon is a fossil from California.</lex>
+      <lex comment="good" lid="Id2">California have fossils of the Smilodon.</lex>
+      <lex comment="good" lid="Id3">A Smilodon is a fossil from California.</lex>
+      <lex comment="good" lid="Id4">The Smilodon fossil was found in California.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id45" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Dallas | partsType | List_of_counties_in_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dallas | partsType | List_of_counties_in_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Dallas is a county in Texas.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id50" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Elliot_See | nationality | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Elliot_See | nationality | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The nationality of Elliot See is United States.</lex>
+      <lex comment="good" lid="Id2">Elliot See had a nationality that was of the United States.</lex>
+      <lex comment="good" lid="Id3">Elliot See is from the United States.</lex>
+      <lex comment="good" lid="Id4">Elliot See is a United States national.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id52" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Glen_Ridge,_New_Jersey | isPartOf | Essex_County,_New_Jersey</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Glen_Ridge,_New_Jersey | isPartOf | Essex_County,_New_Jersey</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Glen Ridge is in the Essex County in New Jersey.</lex>
+      <lex comment="good" lid="Id2">Glen Ridge is located in the Essex County in New Jersey.</lex>
+      <lex comment="good" lid="Id3">Glen Ridge, New Jersey is situated in the Essex County.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id56" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | leader | Joe_Biden</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_States | leaderName | Joe_Biden</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | leader | Joe_Biden</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Joe Biden is the United States leader.</lex>
+      <lex comment="good" lid="Id2">Joe Biden is a United States leader.</lex>
+      <lex comment="good" lid="Id3">Joe Biden was a representative of the United States.</lex>
+      <lex comment="good" lid="Id4">Joe Biden is a leader of the United States.</lex>
+      <lex comment="good" lid="Id5">The United States leader was called Joe Biden.</lex>
+      <lex comment="good" lid="Id6">Joe Biden served as United State's vice president.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id59" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>University_of_Texas_at_Austin | president | Gregory_L._Fenves</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>University_of_Texas_at_Austin | president | Gregory_L._Fenves</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Gregory L. Fenves is the President of University of Texas at Austin.</lex>
+      <lex comment="good" lid="Id2">Gregory L. Fenves is the appointed president of the University of Texas at Austin.</lex>
+      <lex comment="good" lid="Id3">Gregory L. Fenves was appointed as the president of the University of Texas at Austin.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id64" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>William_Anders | nationality | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>William_Anders | nationality | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">William Anders has a nationality that is of the United States.</lex>
+      <lex comment="good" lid="Id2">William Anders is an American.</lex>
+      <lex comment="good" lid="Id3">The nationality of William Anders is United States.</lex>
+      <lex comment="good" lid="Id4">William Anders is from the United States.</lex>
+      <lex comment="good" lid="Id5">William Anders was from the United STates.</lex>
+      <lex comment="good" lid="Id6">William Anders is a US national.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id70" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>William_Anders | mission | Apollo_8</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>William_Anders | mission | Apollo_8</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">William Anders served as a crew member on Apollo 8.</lex>
+      <lex comment="good" lid="Id2">William Anders served as a crew member of Apollo 8.</lex>
+      <lex comment="good" lid="Id3">William Anders crewed Apollo 8.</lex>
+      <lex comment="good" lid="Id4">William Anders was a crew member on Apollo 8.</lex>
+      <lex comment="good" lid="Id5">William Anders was a member of the Apollo 8 crew.</lex>
+      <lex comment="good" lid="Id6">William Anders was a member of Apollo 8's crew.</lex>
+    </entry>
+    <entry category="Astronaut" eid="Id71" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>William_Anders | selection | 1963</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>William_Anders | selectedByNasa | 1963</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">William Anders was selected by NASA in 1963.</lex>
+      <lex comment="good" lid="Id2">William Anders joined NASA in 1963.</lex>
+      <lex comment="good" lid="Id3">William Anders was chosen by NASA in 1963.</lex>
+    </entry>
+  </entries>
+</benchmark>

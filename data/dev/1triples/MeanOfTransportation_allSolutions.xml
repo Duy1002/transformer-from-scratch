@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="MeanOfTransportation" eid="Id4" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIDAluna | activeYearsStartDate | "2009-03-22"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDAluna | activeYearsStartDate | 2009-03-22</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">AIDAluna service was started on the 22nd of March, 2009.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>AIDAstella | shipChristened | "--03-16"^^xsd:gMonthDay</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>AIDAstella | christeningDate | "2013-03-16"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>AIDAstella | christeningDate | 2013-03-16</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The AIDAstella was christened on the 16th of March, 2013.</lex>
+      <lex comment="good" lid="Id2">The AIDAstella was christened in March 16 2013.</lex>
+      <lex comment="good" lid="Id3">The christening date of AIDAstella is 2013-03-16.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abarth_1000_GT_Coupé | productionEndYear | "1958"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abarth_1000_GT_Coupé | productionEndYear | 1958</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Abarth 1000 GT Coupé's final year of production was 1958.</lex>
+      <lex comment="good" lid="Id2">The last Abarth 1000 GT Coupé rolled off the production line in 1958.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acura_TLX | engine | "3.5"^^xsd:double</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | engine | 3.5 (litres)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The engine size of the Acura TLX is 3.5 litres.</lex>
+      <lex comment="good" lid="Id2">The Acura TLX has a 3.5 litre engine.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Acura_TLX | transmission | "9-speedZF9HPautomatic(V6)"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Acura_TLX | transmission | "9-speed ZF 9HP automatic (V6)"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The transmission of the Acura TLX is a 9-speed ZF 9HP automatic (V6).</lex>
+      <lex comment="good" lid="Id2">The Acura TLX has a 9-speed ZF 9HP automatic (V6) transmission.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id19" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alhambra_(1855) | shipBeam | "8.3 m"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alhambra | shipBeam | 8.3 m</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Alhambra ship beam is 8.3m.</lex>
+      <lex comment="good" lid="Id2">The Alhambra has a ship beam of 8.3m.</lex>
+      <lex comment="good" lid="Id3">The Alhambra has an 8.3m ship beam.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id21" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Antares_(rocket) | finalFlight | "2014-10-28"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antares_(rocket) | finalFlight | 2014-10-28</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Antares rocket's final flight was on the 28th October 2014.</lex>
+      <lex comment="good" lid="Id2">The final flight of the Antares rocket was on 2014-10-28.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id25" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Atlas_II | finalFlight | "1998-03-16"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Atlas_II | finalFlight | 1998-03-16</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Atlas II had its final flight on March 16th 1998.</lex>
+      <lex comment="good" lid="Id2">The final flight of Atlas II was on 1998-03-16.</lex>
+      <lex comment="good" lid="Id3">The final flight of the Atlas II was on the 16th March 1998.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id29" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Caterpillar_Inc. | keyPerson | Douglas_R._Oberhelman</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Caterpillar_Inc. | keyPerson | Douglas_R._Oberhelman</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The key person of Caterpillar Inc. is Douglas R. Oberhelman.</lex>
+      <lex comment="good" lid="Id2">Douglas R. Oberhelman is a key person at Caterpillar Inc.</lex>
+      <lex comment="good" lid="Id3">Douglas R Oberhelman is a key person at Caterpillar Inc.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id34" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Guiana_Space_Centre | headquarters | Kourou,_French_Guiana</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Guiana_Space_Centre | headquarter | Kourou,_French_Guiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Guiana_Space_Centre | headquarter | Kourou,_French_Guiana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Guiana Space Centre has its headquarters at Kourou in French Guiana.</lex>
+      <lex comment="good" lid="Id2">The Guiana Space Centre's headquarters are located in Kourou, French Guiana.</lex>
+      <lex comment="good" lid="Id3">The headquarters of the Guiana Space Centre is in Kourou, French Guiana.</lex>
+    </entry>
+    <entry category="MeanOfTransportation" eid="Id36" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Lancia_Thema | related | Alfa_Romeo_164</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Lancia_Thema | relatedMeanOfTransportation | Alfa_Romeo_164</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Lancia_Thema | relatedMeanOfTransportation | Alfa_Romeo_164</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Lancia Thema is related to the Alfa Romeo 164.</lex>
+      <lex comment="good" lid="Id2">Lancia Thema is a mean of transportation compared to Alfa Romeo 164.</lex>
+      <lex comment="good" lid="Id3">The Lancia Thema and the Alfa Romeo 164 are related means of transportation.</lex>
+    </entry>
+    </entries>
+</benchmark>

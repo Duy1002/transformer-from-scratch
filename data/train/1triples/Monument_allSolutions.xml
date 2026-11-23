@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Monument" eid="Id1" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>11th_Mississippi_Infantry_Monument | category | Contributing_property</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11th_Mississippi_Infantry_Monument | category | Contributing_property</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 11th Mississippi Infantry Monument falls under the category of Contributing property.</lex>
+      <lex comment="good" lid="Id2">The 11th Mississippi Infantry Monument is categorized as a Contributing Property.</lex>
+      <lex comment="good" lid="Id3">The 11th Mississippi Infantry Monument is categorised as a contributing property.</lex>
+    </entry>
+    <entry category="Monument" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>11th_Mississippi_Infantry_Monument | municipality | Gettysburg,_Pennsylvania</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>11th_Mississippi_Infantry_Monument | municipality | Gettysburg,_Pennsylvania</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 11th Mississippi Infantry Monument is in the municipality of Gettysburg, Pennsylvania.</lex>
+      <lex comment="good" lid="Id2">The 11th Mississippi Infantry Monument is placed in the municipality of Gettysburg in Pennsylvania.</lex>
+      <lex comment="good" lid="Id3">The 11th Mississippi Infantry Monument is in the municipality of Gettysburg in Pennsylvania.</lex>
+      <lex comment="good" lid="Id4">The 11th Mississippi Infantry Monument is located in Gettysburg, Pennsylvania.</lex>
+      <lex comment="good" lid="Id5">11th Mississippi Infantry Monument is in Gettysburg, Pennsylvania.</lex>
+      <lex comment="good" lid="Id6">The 11th Mississippi Infantry Monument is located in the municipality of Gettysburg, Pennsylvania.</lex>
+      <lex comment="good" lid="Id7">The municipality for the 11th Mississippi Infantry Monument is Gettysburg, Pennsylvania.</lex>
+    </entry>
+    <entry category="Monument" eid="Id8" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>14th_New_Jersey_Volunteer_Infantry_Monument | country | "United States"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>14th_New_Jersey_Volunteer_Infantry_Monument | country | "United States"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 14th New Jersey Volunteer Infantry Monument is located in the United States.</lex>
+      <lex comment="good" lid="Id2">The 14th New Jersey Volunteer Infantry Monument is found in the United States.</lex>
+      <lex comment="good" lid="Id3">14th New Jersey Volunteer Infantry Monument is located in the United States.</lex>
+      <lex comment="good" lid="Id4">14th New Jersey Volunteer Infantry Memorial is in the United States.</lex>
+    </entry>
+    <entry category="Monument" eid="Id12" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>14th_New_Jersey_Volunteer_Infantry_Monument | owner | National_Park_Service</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>14th_New_Jersey_Volunteer_Infantry_Monument | owner | National_Park_Service</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 14th New Jersey Volunteer Infantry Monument is owned by the National Park Service.</lex>
+      <lex comment="good" lid="Id2">The National Park Service looks after the 14th New Jersey Volunteer Infantry Monument.</lex>
+      <lex comment="good" lid="Id3">14th New Jersey Volunteer Infantry Monument is owned by the National Park Service.</lex>
+      <lex comment="good" lid="Id4">The National Park Service is the owner of the 14th New Jersey Volunteer Infantry Monument.</lex>
+    </entry>
+    <entry category="Monument" eid="Id14" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>14th_New_Jersey_Volunteer_Infantry_Monument | state | "Maryland"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>14th_New_Jersey_Volunteer_Infantry_Monument | state | "Maryland"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The 14th New Jersey Volunteer Infantry Monuments is located in the state of Maryland.</lex>
+      <lex comment="good" lid="Id2">The 14th New Jersey Volunteer infantry Monument is in the state of Maryland.</lex>
+      <lex comment="good" lid="Id3">The 14th New Jersey Volunteer Infantry Monument is located in the state of Maryland.</lex>
+    </entry>
+    <entry category="Monument" eid="Id15" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adams_County,_Pennsylvania | north | Cumberland_County,_Pennsylvania</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adams_County,_Pennsylvania | hasToItsNorth | Cumberland_County,_Pennsylvania</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adams County, Pennsylvania has Cumberland County, Pennsylvania to its north.</lex>
+      <lex comment="good" lid="Id2">Cumberland county, Pennsylvania is north of Adams County, Pennsylvania.</lex>
+      <lex comment="good" lid="Id3">Pennsylvania's Cumberland County is to the north of the Adams County.</lex>
+      <lex comment="good" lid="Id4">Cumberland County Pennsylvania is located in the north of Adams County Pennsylvania.</lex>
+      <lex comment="good" lid="Id5">To the north of Adams County, Pennsylvania is Cumberland County, Pennsylvania.</lex>
+    </entry>
+    <entry category="Monument" eid="Id20" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Azerbaijan | capital | Baku</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Azerbaijan | capital | Baku</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Baku is the capital of Azerbaijan.</lex>
+      <lex comment="good" lid="Id2">The capital of Azerbaijan is Baku.</lex>
+    </entry>
+    <entry category="Monument" eid="Id24" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Dead_Man's_Plack | dedicatedTo | Æthelwald,_Ealdorman_of_East_Anglia</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dead_Man's_Plack | dedicatedTo | Æthelwald,_Ealdorman_of_East_Anglia</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Dead Man's Plack is dedicated to Æthelwald, Ealdorman of East Anglia.</lex>
+      <lex comment="good" lid="Id2">Dead Man's Plack is dedicated to Æthelwald, Ealdorman of East Anglia.</lex>
+    </entry>
+    <entry category="Monument" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>England | ethnicGroups | British_Arabs</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>England | ethnicGroup | British_Arabs</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">One of the ethnic groups found in England is the British Arabs.</lex>
+      <lex comment="good" lid="Id2">The British Arabs are an English ethnic group.</lex>
+    </entry>
+    <entry category="Monument" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Turkey | capital | Ankara</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Turkey | capital | Ankara</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ankara is the capital of Turkey.</lex>
+      <lex comment="good" lid="Id2">The capital of Turkey is Ankara.</lex>
+      <lex comment="good" lid="Id3">Turkey's capital is Ankara.</lex>
+      <lex comment="good" lid="Id4">Ankara is the Turkish capital.</lex>
+    </entry>
+    <entry category="Monument" eid="Id34" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Turkey | currency | Turkish_lira</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Turkey | currency | Turkish_lira</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The currency of Turkey is Turkish Lira.</lex>
+      <lex comment="good" lid="Id2">The currency of Turkey is the Turkish lira.</lex>
+      <lex comment="good" lid="Id3">The currency in Turkey is the Turkish Lira.</lex>
+      <lex comment="good" lid="Id4">Turkey's currency is the Turkish lira.</lex>
+      <lex comment="good" lid="Id5">The currency used in Turkey is lira.</lex>
+      <lex comment="good" lid="Id6">The Turkish currency is the Turkish lira.</lex>
+    </entry>
+    <entry category="Monument" eid="Id35" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Turkey | largestCity | Istanbul</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Turkey | largestCity | Istanbul</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The largest city in Turkey is Istanbul.</lex>
+      <lex comment="good" lid="Id2">Istanbul is the largest city in Turkey.</lex>
+      <lex comment="good" lid="Id3">Turkey's largest City is Istanbul.</lex>
+    </entry>
+    </entries>
+</benchmark>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Astronaut" eid="Id3" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Buzz_Aldrin | occupation | Fighter_pilot</otriple>
+        <otriple>Buzz_Aldrin | status | "Retired"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Buzz_Aldrin | occupation | Fighter_pilot</mtriple>
+        <mtriple>Buzz_Aldrin | status | "Retired"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Retiree Buzz Aldrin is a former fighter pilot.</lex>
+      <lex comment="good" lid="Id2">Buzz Aldrin is now retired but he was once a fighter pilot.</lex>
+      <lex comment="good" lid="Id3">Buzz Aldrin has since retired but he once served as a fighter pilot.</lex>
+      <lex comment="good" lid="Id4">Buzz Aldrin served as a fighter pilot and is now retired.</lex>
+    </entry>
+    </entries>
+</benchmark>

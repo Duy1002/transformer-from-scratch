@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Food" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | ingredientName | "Tomatoes,red chili,garlic,olive oil"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Arrabbiata_sauce | mainIngredient | "Tomatoes, red chili, garlic, olive oil"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arrabbiata_sauce | mainIngredient | "Tomatoes, red chili, garlic, olive oil"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Arrabbiata sauce is made with tomatoes, red chili, garlic and olive oil.</lex>
+      <lex comment="good" lid="Id2">The main ingredients in Arrabbiata sauce are Tomatoes, red chili, garlic and olive oil.</lex>
+    </entry>
+    <entry category="Food" eid="Id7" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Arròs_negre | ingredient | Squid</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Arròs_negre | ingredient | Squid</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Squid is an ingredient of Arros negre.</lex>
+    </entry>
+    <entry category="Food" eid="Id9" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Avocado | genus | Persea</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Avocado | genus | Persea</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The genus of the avocado is persea.</lex>
+      <lex comment="good" lid="Id2">The genus of Avocado is Persea.</lex>
+    </entry>
+    <entry category="Food" eid="Id14" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Bakso | ingredient | Vermicelli</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Bakso | ingredient | Vermicelli</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Vermicelli is an ingredient in Bakso.</lex>
+      <lex comment="good" lid="Id2">Vermicelli is an ingredient of the dish Bakso.</lex>
+      <lex comment="good" lid="Id3">Vermicelli is included in bakso.</lex>
+    </entry>
+    <entry category="Food" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Barny_Cakes | creator | Mondelez_International</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Barny_Cakes | creator | Mondelez_International</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mondelez International is the creator of Barny cakes.</lex>
+      <lex comment="good" lid="Id2">Barny cakes were created by Mondelez International.</lex>
+      <lex comment="good" lid="Id3">Barny cakes is created by Mondelez International.</lex>
+    </entry>
+    <entry category="Food" eid="Id21" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Batchoy | ingredient | Vegetable</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Batchoy | ingredient | Vegetable</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Vegetable are used in the preparation of Batchoy.</lex>
+      <lex comment="good" lid="Id2">Vegetables are an ingredient in Batchoy.</lex>
+    </entry>
+    <entry category="Food" eid="Id25" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Dessert | hasVariant | Ice_cream</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Dessert | dishVariation | Ice_cream</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ice cream is a type of dessert.</lex>
+      <lex comment="good" lid="Id2">A type of dessert is an ice cream.</lex>
+      <lex comment="good" lid="Id3">Ice cream is a dessert.</lex>
+    </entry>
+    <entry category="Food" eid="Id27" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Italy | demonym | Italians</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Italy | demonym | Italians</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Italians are from Italy.</lex>
+      <lex comment="good" lid="Id2">Italians is the name given to people from Italy.</lex>
+    </entry>
+    <entry category="Food" eid="Id30" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Mexico | demonym | Mexicans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Mexico | demonym | Mexicans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mexico is inhabited by Mexicans.</lex>
+      <lex comment="good" lid="Id2">Mexicans are people from Mexico.</lex>
+    </entry>
+    </entries>
+</benchmark>

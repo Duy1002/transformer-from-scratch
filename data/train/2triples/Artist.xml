@@ -1,0 +1,1029 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Artist" eid="Id2" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedMusicalArtist | Suburban_Legends</otriple>
+        <otriple>Suburban_Legends | genre | Pop_music</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Bertram | associatedActs | Suburban_Legends</otriple>
+        <otriple>Suburban_Legends | genre | Pop_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Bertram | associatedBand/associatedMusicalArtist | Suburban_Legends</mtriple>
+        <mtriple>Suburban_Legends | genre | Pop_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Pop music band Suburban Legends includes musician Aaron Bertram.</lex>
+      <lex comment="good" lid="Id2">Aaron Bertram plays for the Suburban Legends, which is a pop music band.</lex>
+      <lex comment="good" lid="Id3">Aaron Bertram plays pop music for the Suburban Legends band.</lex>
+    </entry>
+    <entry category="Artist" eid="Id4" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Bertram | genre | Ska_punk</otriple>
+        <otriple>Ska_punk | stylisticOrigin | Punk_rock</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Bertram | genre | Ska_punk</mtriple>
+        <mtriple>Ska_punk | stylisticOrigin | Punk_rock</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ska Punk, the genre of Aaron Bertram, originates from punk rock.</lex>
+      <lex comment="good" lid="Id2">Ska punk, derived from punk rock music, is the genre of Aaron Bertram.</lex>
+      <lex comment="good" lid="Id3">Aaron Bertram's musical genre is Ska punk, music whose origins are punk rock.</lex>
+    </entry>
+    <entry category="Artist" eid="Id6" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Deer | genre | Indie_rock</otriple>
+        <otriple>Aaron_Deer | background | "solo_singer"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Deer | genre | Indie_rock</otriple>
+        <otriple>Aaron_Deer | background | "solo_singer"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Deer | genre | Indie_rock</mtriple>
+        <mtriple>Aaron_Deer | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Deer, an Indie rock musician, also has a background as a solo singer.</lex>
+      <lex comment="good" lid="Id2">Indie rock musician Aaron Deer is a soloist singer.</lex>
+      <lex comment="good" lid="Id3">Indie rock, is the musical genre of Aaron Deer, who has a background as a solo singer.</lex>
+    </entry>
+    <entry category="Artist" eid="Id9" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Deer | genre | Indie_rock</otriple>
+        <otriple>Aaron_Deer | instrument | Keyboard_instrument</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Deer | genre | Indie_rock</mtriple>
+        <mtriple>Aaron_Deer | instrument | Keyboard_instrument</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Deer is an indie rock keyboard player.</lex>
+      <lex comment="good" lid="Id2">Aaron Deer, a keyboardist, is a performer of the Indie rock music genre.</lex>
+      <lex comment="good" lid="Id3">Aaron Deer is a performer of the music genre Indie rock and he played the Keyboard instrument.</lex>
+    </entry>
+    <entry category="Artist" eid="Id12" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Deer | genre | Indie_rock</otriple>
+        <otriple>Indie_rock | instrument | Guitar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Deer | genre | Indie_rock</mtriple>
+        <mtriple>Indie_rock | instrument | Guitar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The guitar is an instrument used in Indie rock, one of the musicians of that genre, is Aaron Deer.</lex>
+      <lex comment="good" lid="Id2">Aaron Deer plays Indie Rock, which features the guitar.</lex>
+      <lex comment="good" lid="Id3">Aaron Deer is an Indie rock musician which is a genre of music which uses guitars.</lex>
+    </entry>
+    <entry category="Artist" eid="Id15" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Deer | genre | Psychedelia</otriple>
+        <otriple>Aaron_Deer | instrument | Piano</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Deer | genre | Psychedelia</mtriple>
+        <mtriple>Aaron_Deer | instrument | Piano</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Deers plays the piano in the Psychedelia genre.</lex>
+      <lex comment="good" lid="Id2">Aaron Deer performs Psychedelia music and plays the piano.</lex>
+      <lex comment="good" lid="Id3">Aaron Deer plays psychedelic piano.</lex>
+    </entry>
+    <entry category="Artist" eid="Id17" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Deer | hometown | Indiana</otriple>
+        <otriple>Aaron_Deer | origin | Indianapolis</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_Deer | hometown | Indianapolis</otriple>
+        <otriple>Aaron_Deer | origin | Indiana</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Deer | origin | Indianapolis</mtriple>
+        <mtriple>Aaron_Deer | origin | Indiana</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Deer comes from Indianapolis, Indiana.</lex>
+      <lex comment="good" lid="Id2">Aaron Deer is from Indianapolis, Indiana.</lex>
+    </entry>
+    <entry category="Artist" eid="Id20" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | associatedMusicalArtist | Lotus_Eaters_(band)</otriple>
+        <otriple>Aaron_Turner | genre | Avant-garde_metal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Lotus_Eaters_(band)</mtriple>
+        <mtriple>Aaron_Turner | genre | Avant-garde_metal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner is a musician in the Lotus Eaters band and uses the musical genre Avant-garde metal.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner, of the Lotus Eaters, is an avant-garde metal musician.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner, a musician in the Lotus Eaters band, performs avant-garde metal music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id23" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | associatedBand | Old_Man_Gloom</otriple>
+        <otriple>Aaron_Turner | associatedMusicalArtist | Isis_(band)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Old_Man_Gloom</mtriple>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Isis_(band)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner is an artist for the band Isis and he played for Old Man Gloom.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner is an artist for the band Isis and formerly played for Old Man Gloom.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner is an artist for the band Isis, having previously played for Old Man Gloom.</lex>
+    </entry>
+    <entry category="Artist" eid="Id26" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | associatedBand | Twilight_(band)</otriple>
+        <otriple>Aaron_Turner | associatedMusicalArtist | House_of_Low_Culture</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Twilight_(band)</mtriple>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | House_of_Low_Culture</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner played with the band Twilight and performed for House of Low Culture.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner played with the band Twilight and performed with House of Low Culture.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner played with Twilight and House of Low Culture.</lex>
+    </entry>
+    <entry category="Artist" eid="Id27" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | associatedBand | Twilight_(band)</otriple>
+        <otriple>Aaron_Turner | associatedMusicalArtist | Isis_(band)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Twilight_(band)</mtriple>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Isis_(band)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner has played with Twilight and Isis.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner is an artist for the band Isis and played with the band Twilight.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner played with both Twilight and Isis.</lex>
+    </entry>
+    <entry category="Artist" eid="Id33" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | associatedMusicalArtist | Twilight_(band)</otriple>
+        <otriple>Aaron_Turner | genre | Post-metal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | associatedBand/associatedMusicalArtist | Twilight_(band)</mtriple>
+        <mtriple>Aaron_Turner | genre | Post-metal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner performs Post-metal music and played with the band Twilight.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner played post- metal with Twilight.</lex>
+      <lex comment="good" lid="Id3">Aaron Turnerplays post metal music with the band Twilight.</lex>
+    </entry>
+    <entry category="Artist" eid="Id35" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | genre | Ambient_music</otriple>
+        <otriple>Aaron_Turner | instrument | Electric_guitar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | genre | Ambient_music</mtriple>
+        <mtriple>Aaron_Turner | instrument | Electric_guitar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner plays ambient music using an electric guitar.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner, who plays electric guitar, performs the genre Ambient music.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner plays ambient electronic guitar.</lex>
+    </entry>
+    <entry category="Artist" eid="Id39" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | genre | Electroacoustic_music</otriple>
+        <otriple>Aaron_Turner | instrument | Electric_guitar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | genre | Electroacoustic_music</mtriple>
+        <mtriple>Aaron_Turner | instrument | Electric_guitar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner plays the electric guitar and performs electroacoustic music.</lex>
+      <lex comment="good" lid="Id2">Aaron Turners plays electracoustic guitar.</lex>
+    </entry>
+    <entry category="Artist" eid="Id41" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aaron_Turner | instrument | Electric_guitar</otriple>
+        <otriple>Aaron_Turner | genre | Avant-garde_metal</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_Turner | instrument | Electric_guitar</mtriple>
+        <mtriple>Aaron_Turner | genre | Avant-garde_metal</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Turner plays the electric guitar in avant-garde metal music.</lex>
+      <lex comment="good" lid="Id2">Aaron Turner falls in the genre of avant-garde metal music and he plays electric guitar.</lex>
+      <lex comment="good" lid="Id3">Aaron Turner plays the electric guitar and also uses the musical genre Avant-garde metal.</lex>
+    </entry>
+    <entry category="Artist" eid="Id46" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abradab | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | derivative | Drum_and_bass</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abradab | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | derivatives | Drum_and_bass</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abradab | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | derivative | Drum_and_bass</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The band Abradab plays Hip Hop music, a derivative of which is Drum and Bass.</lex>
+      <lex comment="good" lid="Id2">Drum and bass derives its sounds from hip hop music which is what Abradab performs.</lex>
+      <lex comment="good" lid="Id3">Drum and bass is a derivative of Hip hop music which is what Abradab performs.</lex>
+    </entry>
+    <entry category="Artist" eid="Id48" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abradab | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigin | Disco</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abradab | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigins | Disco</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abradab | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | stylisticOrigin | Disco</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abradab performs hip hop music, a style that originated from disco.</lex>
+      <lex comment="good" lid="Id2">The musical genre of Abradab is hip hop music, the stylistic origins of which, is disco.</lex>
+      <lex comment="good" lid="Id3">The musical genre of Abradab is hip hop music which has its origins in Disco.</lex>
+    </entry>
+    <entry category="Artist" eid="Id49" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Abradab | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigin | Funk</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abradab | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigins | Funk</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abradab | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | stylisticOrigin | Funk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abradab performs hip hop music, a style that originated from funk.</lex>
+      <lex comment="good" lid="Id2">The musical genre of Abradab is hip hop music which originated from funk music.</lex>
+      <lex comment="good" lid="Id3">Abradab performs hip hop music which originated from Funk.</lex>
+    </entry>
+    <entry category="Artist" eid="Id51" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Abradab | hometown | Katowice</otriple>
+        <otriple>Abradab | origin | Poland</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abradab | origin | Katowice</otriple>
+        <otriple>Abradab | hometown | Poland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abradab | origin | Katowice</mtriple>
+        <mtriple>Abradab | origin | Poland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abradab is from Katowice, in Poland.</lex>
+      <lex comment="good" lid="Id2">Abradab was born in Katowice, in Poland.</lex>
+      <lex comment="good" lid="Id3">Abradab originated in Katowice, in Poland.</lex>
+    </entry>
+    <entry category="Artist" eid="Id56" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ace_Wilder | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | musicSubgenre | Gangsta_rap</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ace_Wilder | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | musicSubgenre | Gangsta_rap</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ace Wilder's musical genre is Hip hop which has the sub genre called Gangsta rap.</lex>
+      <lex comment="good" lid="Id2">Gangsta rap is grouped under Hip hop, the genre of Ace Wilder.</lex>
+      <lex comment="good" lid="Id3">Ace Wilder is an exponent of Hip hop music and one if its sub genre is Gangsta rap.</lex>
+    </entry>
+    <entry category="Artist" eid="Id57" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ace_Wilder | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigin | Funk</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ace_Wilder | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | stylisticOrigins | Funk</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ace_Wilder | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | stylisticOrigin | Funk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ace Wilder's musical genre is hip hop which has its stylistic origins in funk.</lex>
+      <lex comment="good" lid="Id2">Ace Wilder's musical genre is Hip hop, a music which originated from funk music.</lex>
+      <lex comment="good" lid="Id3">Funk is the origin of Hip hop the genre of Ace Wilder.</lex>
+    </entry>
+    <entry category="Artist" eid="Id63" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Agustín_Barboza | birthPlace | Paraguay</otriple>
+        <otriple>Agustín_Barboza | deathPlace | Asunción</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agustín_Barboza | birthPlace | Paraguay</mtriple>
+        <mtriple>Agustín_Barboza | deathPlace | Asunción</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agustin Barboza was born in Paraguay and died in Asuncion.</lex>
+      <lex comment="good" lid="Id2">Paraguay born Agustin Barboza, died in Asuncion.</lex>
+    </entry>
+    <entry category="Artist" eid="Id67" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Agustín_Barboza | recordLabel | Philips_Records</otriple>
+        <otriple>Agustín_Barboza | birthPlace | Asunción</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agustín_Barboza | recordLabel | Philips_Records</mtriple>
+        <mtriple>Agustín_Barboza | birthPlace | Asunción</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Asunción, Agustín Barboza, is signed to Philips Records.</lex>
+      <lex comment="good" lid="Id2">Agustin Barboza (born in Asuncion) is signed to Philips Records.</lex>
+      <lex comment="good" lid="Id3">Agustin Barboza was born in Asuncion and is signed to the record label of Philips Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id70" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | genre | Rhythm_and_blues</otriple>
+        <otriple>Ahmet_Ertegun | background | "non_performing_personnel"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | genre | Rhythm_and_blues</otriple>
+        <otriple>Ahmet_Ertegun | background | "non_performing_personnel"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmet_Ertegun | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Ahmet_Ertegun | background | "non_performing_personnel"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rhythm and blues artist Ahmet Ertegun has a background as a non-performing personnel.</lex>
+      <lex comment="good" lid="Id2">Rhythm and Blues musician Ahmet Ertegun was a non performing artist.</lex>
+      <lex comment="good" lid="Id3">Ahmet Ertegun music genre are Rhythm and Blues and has a background in non performing personnel.</lex>
+    </entry>
+    <entry category="Artist" eid="Id72" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | derivatives | Disco</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | derivative | Disco</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmet_Ertegun | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Rhythm_and_blues | derivative | Disco</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmet Ertegun's genre is rhythm and blues which is where disco is derived from.</lex>
+      <lex comment="good" lid="Id2">Ahmet Ertegun plays rhythm and blues, a derivative of which is Disco.</lex>
+    </entry>
+    <entry category="Artist" eid="Id73" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | stylisticOrigin | Blues</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmet_Ertegun | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Rhythm_and_blues | stylisticOrigin | Blues</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmet Ertegun music genre are Rhythm and Blues which originated from blues music.</lex>
+      <lex comment="good" lid="Id2">Ahmet Ertegun performs rhythm and blues music, a genre that originated from blues.</lex>
+      <lex comment="good" lid="Id3">Ahmet Ertegun plays rhythm and blues, which originated from the blues.</lex>
+    </entry>
+    <entry category="Artist" eid="Id76" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | genre | Rock_and_roll</otriple>
+        <otriple>Rock_and_roll | stylisticOrigin | Blues</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmet_Ertegun | genre | Rock_and_roll</mtriple>
+        <mtriple>Rock_and_roll | stylisticOrigin | Blues</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmet Ertegun's music genre is rock and roll, which came from the blues.</lex>
+      <lex comment="good" lid="Id2">Ahmet Ertegun plays rock and roll music, which originated from blues music.</lex>
+      <lex comment="good" lid="Id3">Ahmet Ertegun plays rock and roll music, the stylistic origins of which come from Blues.</lex>
+    </entry>
+    <entry category="Artist" eid="Id79" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | hometown | United_States</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ahmet_Ertegun | origin | United_States</otriple>
+        <otriple>United_States | ethnicGroup | African_Americans</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ahmet_Ertegun | origin | United_States</mtriple>
+        <mtriple>United_States | ethnicGroup | African_Americans</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ahmet Ertegun is from the United States, where African Americans are an ethnic group.</lex>
+      <lex comment="good" lid="Id2">Ahmet Ertegun is from the United States where African Americans are an ethnic group.</lex>
+      <lex comment="good" lid="Id3">African Americans are an ethnic group in the United States, the country where Ahmet Ertegun is from.</lex>
+    </entry>
+    <entry category="Artist" eid="Id84" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al_Anderson_(NRBQ) | associatedMusicalArtist | The_Wildweeds</otriple>
+        <otriple>Al_Anderson_(NRBQ) | genre | Country_music</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Al_Anderson_(NRBQ) | associatedBand | The_Wildweeds</otriple>
+        <otriple>Al_Anderson_(NRBQ) | genre | Country_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Anderson_(NRBQ band) | associatedBand/associatedMusicalArtist | The_Wildweeds</mtriple>
+        <mtriple>Al_Anderson_(NRBQ band) | genre | Country_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Anderson from the NRBQ band was a member of The Wildweeds and uses the musical genre, country music.</lex>
+      <lex comment="good" lid="Id2">Al Anderson, who performs Country music, was in the band NRBQ and one played with The Wildweeds.</lex>
+      <lex comment="good" lid="Id3">Al Anderson of NRBQ plays country music and was a member of The Wildweeds.</lex>
+    </entry>
+    <entry category="Artist" eid="Id88" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Al_Anderson_(NRBQ) | genre | Country_music</otriple>
+        <otriple>Country_music | stylisticOrigin | Blues</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Anderson_(NRBQ band) | genre | Country_music</mtriple>
+        <mtriple>Country_music | stylisticOrigin | Blues</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Anderson of NRBQ plays country music which originated from blues music.</lex>
+      <lex comment="good" lid="Id2">Country music has its origins in the blues and one of its performers is Al Anderson of NRBQ.</lex>
+      <lex comment="good" lid="Id3">Country music, originating from blues music, is performed by Al Anderson (NRBQ band).</lex>
+    </entry>
+    <entry category="Artist" eid="Id91" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Al_Anderson_(NRBQ) | instrument | Guitar</otriple>
+        <otriple>Al_Anderson_(NRBQ) | genre | Rock_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Al_Anderson_(NRBQ band) | instrument | Guitar</mtriple>
+        <mtriple>Al_Anderson_(NRBQ band) | genre | Rock_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Al Anderson, a member of the band NRBQ, performs rock music and plays the guitar.</lex>
+      <lex comment="good" lid="Id2">Rock musician and guitarist Al Anderson is with the band NRBQ.</lex>
+      <lex comment="good" lid="Id3">Al Anderson is a guitarist for NRBQ, a band which performs rock music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id97" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alan_Frew | genre | Alternative_rock</otriple>
+        <otriple>Alternative_rock | musicSubgenre | Christian_alternative_rock</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Frew | genre | Alternative_rock</mtriple>
+        <mtriple>Alternative_rock | musicSubgenre | Christian_alternative_rock</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Frew's musical genre is Alternative rock, which has the sungenre, Christian alternative rock.</lex>
+      <lex comment="good" lid="Id2">Alan Frew plays Alternative rock and a sub genre of this music is Christian alternative rock.</lex>
+      <lex comment="good" lid="Id3">Alan Frew performs alternative rock music which has a subgenre known as Christian alternative rock.</lex>
+    </entry>
+    <entry category="Artist" eid="Id100" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alan_Frew | hometown | Canada</otriple>
+        <otriple>Alan_Frew | background | "solo_singer"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_Frew | hometown | Canada</otriple>
+        <otriple>Alan_Frew | background | "solo_singer"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Frew | origin | Canada</mtriple>
+        <mtriple>Alan_Frew | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Solo singer, Alan Frew, comes from Canada.</lex>
+      <lex comment="good" lid="Id2">Alan Frew's origins are from Canada and background is that of solo singer.</lex>
+      <lex comment="good" lid="Id3">Singer soloist Alan Frew is from Canada.</lex>
+    </entry>
+    <entry category="Artist" eid="Id101" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alan_Frew | hometown | Newmarket,_Ontario</otriple>
+        <otriple>Alan_Frew | origin | Canada</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alan_Frew | hometown | Canada</otriple>
+        <otriple>Alan_Frew | origin | Newmarket,_Ontario</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alan_Frew | origin | Canada</mtriple>
+        <mtriple>Alan_Frew | origin | Newmarket,_Ontario</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Newmarket Ontario, which is part of Canada, is where Alan Frew is originally from.</lex>
+      <lex comment="good" lid="Id2">Alan Frew comes from Newmarket, Ontario, in Canada.</lex>
+      <lex comment="good" lid="Id3">Alan Frew if from Newmarket, Ontario, Canada.</lex>
+    </entry>
+    <entry category="Artist" eid="Id104" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Jazz</otriple>
+        <otriple>Albennie_Jones | background | "solo_singer"@en</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Jazz</otriple>
+        <otriple>Albennie_Jones | background | "solo_singer"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albennie_Jones | genre | Jazz</mtriple>
+        <mtriple>Albennie_Jones | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albennie Jones, a jazz artist, is a solo singer.</lex>
+      <lex comment="good" lid="Id2">Albennie Jones, a jazz artist, has a background as a solo singer.</lex>
+      <lex comment="good" lid="Id3">Albennie Jones is a solo singer and performs jazz music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id107" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Rhythm_and_blues</otriple>
+        <otriple>Albennie_Jones | background | "solo_singer"</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Albennie_Jones | genre | Rhythm_and_blues</otriple>
+        <otriple>Albennie_Jones | background | "solo_singer"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albennie_Jones | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Albennie_Jones | background | "solo_singer"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Solo singer Albennie Jones plays rhythm and blues.</lex>
+      <lex comment="good" lid="Id2">Albennie Jonesis a solo singer who performs rhythm and blues.</lex>
+      <lex comment="good" lid="Id3">Albennie Jones is a solo singer in the rhythm and blues genre.</lex>
+    </entry>
+    <entry category="Artist" eid="Id112" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Aleksandra_Kovač | genre | Rhythm_and_blues</otriple>
+        <otriple>Aleksandra_Kovač | activeYearsStartYear | "1990"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aleksandra_Kovač | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Aleksandra_Kovač | activeYearsStartYear | 1990</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aleksandra Kovac became active in 1990 and uses the musical genre, rhythm and blues.</lex>
+      <lex comment="good" lid="Id2">Aleksandra Kovac, a rhythm and blues artist, started playing in 1990.</lex>
+      <lex comment="good" lid="Id3">Aleksandra Kovač began her musical career in 1990 and her genre is rhythm and blues.</lex>
+    </entry>
+    <entry category="Artist" eid="Id119" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alex_Day | genre | Synthpop</otriple>
+        <otriple>Synthpop | derivative | House_music</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alex_Day | genre | Synthpop</otriple>
+        <otriple>Synthpop | derivatives | House_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alex_Day | genre | Synthpop</mtriple>
+        <mtriple>Synthpop | derivative | House_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alex Day performs Synthpop music, a form of House music.</lex>
+      <lex comment="good" lid="Id2">The musical genre of Alex Day is Synthpop which is derived from house music.</lex>
+      <lex comment="good" lid="Id3">Alex Day performs Synthpop music which is a musical derivative of house music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id122" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alfred_Garth_Jones | birthPlace | England</otriple>
+        <otriple>Alfred_Garth_Jones | deathPlace | Sidcup</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Garth_Jones | birthPlace | England</mtriple>
+        <mtriple>Alfred_Garth_Jones | deathPlace | Sidcup</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">England born Alfred Garth Jones, died in Sidcup.</lex>
+      <lex comment="good" lid="Id2">Alfred Garth Jones was born in England and died in Sidcup.</lex>
+      <lex comment="good" lid="Id3">Born in England, Alfred Garth Jones died in Sidcup.</lex>
+    </entry>
+    <entry category="Artist" eid="Id126" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alfred_Garth_Jones | deathPlace | London</otriple>
+        <otriple>Alfred_Garth_Jones | birthPlace | England</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Garth_Jones | deathPlace | London</mtriple>
+        <mtriple>Alfred_Garth_Jones | birthPlace | England</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Garth Jones was born in England and died in London.</lex>
+    </entry>
+    <entry category="Artist" eid="Id130" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alfred_Garth_Jones | placeOfDeath | London</otriple>
+        <otriple>London | leaderTitle | European_Parliament</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Garth_Jones | deathPlace | London</otriple>
+        <otriple>London | leaderTitle | European_Parliament</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Garth_Jones | deathPlace | London</mtriple>
+        <mtriple>London | leaderTitle | European_Parliament</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Garth Jones died in London, where the leader is the European Parliament.</lex>
+      <lex comment="good" lid="Id2">Alfred Garth Jones died in London, a place led by the European Parliament.</lex>
+      <lex comment="good" lid="Id3">Alfred Garth Jones died in London, which is led by the European Parliament.</lex>
+    </entry>
+    <entry category="Artist" eid="Id136" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alfredo_Zitarrosa | recordLabel | RCA_Records</otriple>
+        <otriple>RCA_Records | distributingCompany | Sony_Music_Entertainment</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfredo_Zitarrosa | recordLabel | RCA_Records</mtriple>
+        <mtriple>RCA_Records | distributingCompany | Sony_Music_Entertainment</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfredo Zitarrosa has a recording label in RCA Records, in which Sony Music Entertainment is the distribution company.</lex>
+      <lex comment="good" lid="Id2">Alfredo Zitarrosa is signed to RCA Records whose distributor is Sony Music Entertainment.</lex>
+      <lex comment="good" lid="Id3">Alfredo Zitarrosa was signed to the RCA Records label, the distribution company of which, is Sony Music Entertainment.</lex>
+    </entry>
+    <entry category="Artist" eid="Id137" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | associatedBand | Flibbertigibbet</otriple>
+        <otriple>Alison_O'Donnell | associatedMusicalArtist | Mellow_Candle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | associatedBand/associatedMusicalArtist | Flibbertigibbet</mtriple>
+        <mtriple>Alison_O'Donnell | associatedBand/associatedMusicalArtist | Mellow_Candle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alison O'Donnell was a member of the Flibbertigibbet band and he is also an artist for the band Mellow Candle.</lex>
+      <lex comment="good" lid="Id2">Alison O'Donnell was a member of both the Flibbertigibbet band and the Mellow Candle band.</lex>
+    </entry>
+    <entry category="Artist" eid="Id142" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | associatedBand | Plastik_Mak</otriple>
+        <otriple>Alison_O'Donnell | associatedMusicalArtist | The_Owl_Service_(band)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | associatedBand/associatedMusicalArtist | Plastik_Mak</mtriple>
+        <mtriple>Alison_O'Donnell | associatedBand/associatedMusicalArtist | The_Owl_Service_(band)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Musician Alison O'Donnell is associated with The Owl Service and Plastik Mak.</lex>
+      <lex comment="good" lid="Id2">Alison O'Donnell is associated with Plastik Mak and The Owl Service.</lex>
+      <lex comment="good" lid="Id3">Alison O'Donnell is a musician associated with the Plastik Mak and The Owl Service.</lex>
+    </entry>
+    <entry category="Artist" eid="Id144" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | associatedBand | The_Owl_Service_(band)</otriple>
+        <otriple>Alison_O'Donnell | associatedMusicalArtist | United_Bible_Studies</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | associatedBand/associatedMusicalArtist | The_Owl_Service_(band)</mtriple>
+        <mtriple>Alison_O'Donnell | associatedBand/associatedMusicalArtist | United_Bible_Studies</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alison O'Donnell is a musician for the band United Bible Studies and is associated with the band The Owl Service.</lex>
+      <lex comment="good" lid="Id2">Alison O'Donnell is a musician for the band United Bible Studies and has collaborated with the band The Owl Service.</lex>
+      <lex comment="good" lid="Id3">Alison O'Donnell performed with United Bible Studies and is associated with The Owl Service.</lex>
+    </entry>
+    <entry category="Artist" eid="Id150" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | genre | Folk_rock</otriple>
+        <otriple>Alison_O'Donnell | recordLabel | Static_Caravan_Recordings</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | genre | Folk_rock</mtriple>
+        <mtriple>Alison_O'Donnell | recordLabel | Static_Caravan_Recordings</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alison O'Donnell, a folk rock genre artist, recorded on the record label, Static Caravan Recordings.</lex>
+      <lex comment="good" lid="Id2">Folk rock musician Alison O'Donnell is signed with Static Caravan Recordings.</lex>
+      <lex comment="good" lid="Id3">Alison O'Donnell performs folk rock music and is signed to Static Caravan Recordings.</lex>
+    </entry>
+    <entry category="Artist" eid="Id153" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | genre | Jazz</otriple>
+        <otriple>Alison_O'Donnell | recordLabel | Floating_World_Records</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | genre | Jazz</mtriple>
+        <mtriple>Alison_O'Donnell | recordLabel | Floating_World_Records</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alison O'Donnell is signed to the record label of Floating World Records and performs jazz music.</lex>
+      <lex comment="good" lid="Id2">Alison O'Donnell plays jazz music and is signed to the record label of Floating World Records.</lex>
+      <lex comment="good" lid="Id3">Jazz artist Alison O'Donnell performs under recording label Floating World Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id155" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | genre | Jazz</otriple>
+        <otriple>Alison_O'Donnell | recordLabel | Static_Caravan_Recordings</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | genre | Jazz</mtriple>
+        <mtriple>Alison_O'Donnell | recordLabel | Static_Caravan_Recordings</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alison O'Donnell performs jazz music under the record label, Static Caravan Recordings.</lex>
+      <lex comment="good" lid="Id2">Alison O'Donnell performs jazz music and recorded on the record label, Static Caravan Recordings.</lex>
+      <lex comment="good" lid="Id3">Alison O'Donnell is a jazz musician signed to Static Caravan Recordings.</lex>
+    </entry>
+    <entry category="Artist" eid="Id157" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alison_O'Donnell | genre | Jazz</otriple>
+        <otriple>Jazz | musicFusionGenre | Afrobeat</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alison_O'Donnell | genre | Jazz</mtriple>
+        <mtriple>Jazz | musicFusionGenre | Afrobeat</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The musical genre Afrobeat is a fusion genre and contains elements of other genres such as Jazz, the music that Alison O'Donnell plays.</lex>
+      <lex comment="good" lid="Id2">Alison O'Donnell performs jazz music and one type jazz fusion is Afrobeat.</lex>
+      <lex comment="good" lid="Id3">Afrobeat is a fusion genre of Jazz, the genre that Alison O'Donnell plays.</lex>
+    </entry>
+    <entry category="Artist" eid="Id163" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Allen_Forrest | genre | Hip_hop_music</otriple>
+        <otriple>Hip_hop_music | derivative | Drum_and_bass</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allen_Forrest | genre | Hip_hop_music</mtriple>
+        <mtriple>Hip_hop_music | derivative | Drum_and_bass</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allen Forrest's genre is Hip Hop music which is derived from drum and bass.</lex>
+      <lex comment="good" lid="Id2">Allen Forrest performs hip hop music which is where Drum and bass derives its sounds from.</lex>
+      <lex comment="good" lid="Id3">Allen Forrest performs Hip Hop music and drum and bass are a derivative of Hip hop music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id165" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Allen_Forrest | genre | Rhythm_and_blues</otriple>
+        <otriple>Allen_Forrest | activeYearsStartYear | "2005"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allen_Forrest | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Allen_Forrest | activeYearsStartYear | 2005</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allen Forrest performs rhythm and blues music and started his career in 2005.</lex>
+      <lex comment="good" lid="Id2">Allen Forrest plays Rhythm and Blues and began his career in 2005.</lex>
+      <lex comment="good" lid="Id3">Allen Forrest, an active musician since 2005, performs rhythm and blues music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id170" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alternative_rock | stylisticOrigin | Punk_rock</otriple>
+        <otriple>Andrew_White_(musician) | genre | Alternative_rock</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alternative_rock | stylisticOrigin | Punk_rock</mtriple>
+        <mtriple>Andrew_White_(musician) | genre | Alternative_rock</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The musician Andres White's genre is alternative rock which is a music style which has a punk rock origin.</lex>
+      <lex comment="good" lid="Id2">The musician Andrew White's genre is alternative rock which has its stylistic origins in Punk rock.</lex>
+    </entry>
+    <entry category="Artist" eid="Id171" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | associatedBand | Galactic</otriple>
+        <otriple>Anders_Osborne | associatedMusicalArtist | Billy_Iuso</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Anders_Osborne | associatedBand | Billy_Iuso</otriple>
+        <otriple>Anders_Osborne | associatedMusicalArtist | Galactic</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | associatedBand/associatedMusicalArtist | Billy_Iuso</mtriple>
+        <mtriple>Anders_Osborne | associatedBand/associatedMusicalArtist | Galactic</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anders Osborne is associated with both the band, Galactic and with the musical artist Billy Iuso.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne is associated with the musical artist Billy Iuso and the band, Galactic.</lex>
+      <lex comment="good" lid="Id3">Anders Osborne has worked with the band Galactic and is associated with the musical artist Billy Iuso.</lex>
+    </entry>
+    <entry category="Artist" eid="Id174" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | associatedBand | Galactic</otriple>
+        <otriple>Anders_Osborne | associatedMusicalArtist | Tab_Benoit</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | associatedBand/associatedMusicalArtist | Galactic</mtriple>
+        <mtriple>Anders_Osborne | associatedBand/associatedMusicalArtist | Tab_Benoit</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anders Osborne is associated with the band Galactic and has worked with Tab Benoit.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne is associated with the band Galactic and with Tab Benoit.</lex>
+    </entry>
+    <entry category="Artist" eid="Id178" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | genre | Blues</otriple>
+        <otriple>Anders_Osborne | recordLabel | Okeh_Records</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | genre | Blues</mtriple>
+        <mtriple>Anders_Osborne | recordLabel | Okeh_Records</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Blues artist Anders Osborne record label is Okeh Records.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne, a Blues artist, is signed to the record label Okeh Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id179" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | genre | Blues</otriple>
+        <otriple>Anders_Osborne | recordLabel | Rabadash_Records</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | genre | Blues</mtriple>
+        <mtriple>Anders_Osborne | recordLabel | Rabadash_Records</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anders Osborne's genre is Blues and he is signed to the Rabadash Records label.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne who is signed to the Rabadash Records label, performs Blues music.</lex>
+      <lex comment="good" lid="Id3">Anders Osborne is a blues artist who is signed to the record label Rabadash Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id183" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | recordLabel | Alligator_Records</otriple>
+        <otriple>Anders_Osborne | genre | Blues</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | recordLabel | Alligator_Records</mtriple>
+        <mtriple>Anders_Osborne | genre | Blues</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anders Osborne is a blues artist signed to Alligator Records.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne's genre is Blues and record label is Alligator Records.</lex>
+      <lex comment="good" lid="Id3">Anders Osborne's genre is Blues and is signed to the record label Alligator Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id188" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Anders_Osborne | recordLabel | Shanachie_Records</otriple>
+        <otriple>Anders_Osborne | genre | Rock_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Anders_Osborne | recordLabel | Shanachie_Records</mtriple>
+        <mtriple>Anders_Osborne | genre | Rock_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Anders Osborne plays rock and roll music for Shanachie Records.</lex>
+      <lex comment="good" lid="Id2">Anders Osborne is an exponent of Rock music and was signed to the Shanachie Records label.</lex>
+      <lex comment="good" lid="Id3">Anders Osborne’s musical genre is rock music and his record label is Shanachie Records.</lex>
+    </entry>
+    <entry category="Artist" eid="Id191" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andra_(singer) | genre | Rhythm_and_blues</otriple>
+        <otriple>Andra_(singer) | activeYearsStartYear | "2000"^^xsd:gYear</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andra_(singer) | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Andra_(singer) | activeYearsStartYear | 2000</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andra is a rhythm and blues singer who became active in the year 2000.</lex>
+      <lex comment="good" lid="Id2">Amdra is a rhythm and blues singer who began her career in 2000.</lex>
+      <lex comment="good" lid="Id3">Andra who sings Rhythm and blues, began her singing career in 2000.</lex>
+    </entry>
+    <entry category="Artist" eid="Id192" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andra_(singer) | genre | Rhythm_and_blues</otriple>
+        <otriple>Andra_(singer) | associatedBand | Puya_(singer)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andra_(singer) | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Andra_(singer) | associatedBand/associatedMusicalArtist | Puya_(singer)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andra performs rhythm and blues music and is a singer associated with the singer Puya.</lex>
+      <lex comment="good" lid="Id2">The rhythm and blues singer Andra has worked with fellow vocalist Puya.</lex>
+      <lex comment="good" lid="Id3">Andra is a rhythm and blues singer associated with Puya.</lex>
+    </entry>
+    <entry category="Artist" eid="Id194" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Andra_(singer) | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | derivatives | Disco</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andra_(singer) | genre | Rhythm_and_blues</otriple>
+        <otriple>Rhythm_and_blues | derivative | Disco</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andra_(singer) | genre | Rhythm_and_blues</mtriple>
+        <mtriple>Rhythm_and_blues | derivative | Disco</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andra performs rhythm and blues music, a derivative of which is disco.</lex>
+      <lex comment="good" lid="Id2">Rhythm and blues was the base of disco and the genre of singer Andra.</lex>
+      <lex comment="good" lid="Id3">Rhythm and blues is the genre of artist Andra and is also the origin of disco.</lex>
+    </entry>
+    <entry category="Artist" eid="Id198" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andrew_Rayel | associatedBand | Jonathan_Mendelsohn</otriple>
+        <otriple>Andrew_Rayel | associatedMusicalArtist | Armin_van_Buuren</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrew_Rayel | associatedBand/associatedMusicalArtist | Jonathan_Mendelsohn</mtriple>
+        <mtriple>Andrew_Rayel | associatedBand/associatedMusicalArtist | Armin_van_Buuren</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrew Rayel is associated with the musical artist Jonathan Mendelsohn and Armin van Buuren.</lex>
+      <lex comment="good" lid="Id2">Andrew Rayel has worked musically with Jonathan Mendelsohn and Armin van Buuren.</lex>
+      <lex comment="good" lid="Id3">Andrew Rayel is associated with the musical artists Jonathan Mendelsohn and Armin van Buuren.</lex>
+    </entry>
+    <entry category="Artist" eid="Id202" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andrew_Rayel | associatedMusicalArtist | Jwaydan_Moyine</otriple>
+        <otriple>Andrew_Rayel | associatedBand | Mark_Sixma</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_Rayel | associatedBand | Jwaydan_Moyine</otriple>
+        <otriple>Andrew_Rayel | associatedMusicalArtist | Mark_Sixma</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrew_Rayel | associatedBand/associatedMusicalArtist | Jwaydan_Moyine</mtriple>
+        <mtriple>Andrew_Rayel | associatedBand/associatedMusicalArtist | Mark_Sixma</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrew Rayel is associated with Jwaydan Moyine and Mark Sixma.</lex>
+      <lex comment="good" lid="Id2">Andrew Rayel, associated with the musician Jwaydan Moyine, has also worked with Mark Sixma.</lex>
+      <lex comment="good" lid="Id3">Andrew Rayel is associated with the musicians Jwaydan Moyine and Mark Sixma.</lex>
+    </entry>
+    <entry category="Artist" eid="Id205" shape="(X (X) (X))" shape_type="sibling" size="2">
+      <originaltripleset>
+        <otriple>Andrew_White_(musician) | associatedActs | Kaiser_Chiefs</otriple>
+        <otriple>Andrew_White_(musician) | associatedMusicalArtist | Marry_Banilow</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_White_(musician) | associatedMusicalArtist | Kaiser_Chiefs</otriple>
+        <otriple>Andrew_White_(musician) | associatedActs | Marry_Banilow</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_White_(musician) | associatedBand | Kaiser_Chiefs</otriple>
+        <otriple>Andrew_White_(musician) | associatedMusicalArtist | Marry_Banilow</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_White_(musician) | associatedActs | Kaiser_Chiefs</otriple>
+        <otriple>Andrew_White_(musician) | associatedBand | Marry_Banilow</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_White_(musician) | associatedBand | Kaiser_Chiefs</otriple>
+        <otriple>Andrew_White_(musician) | associatedActs | Marry_Banilow</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Andrew_White_(musician) | associatedBand | Marry_Banilow</otriple>
+        <otriple>Andrew_White_(musician) | associatedMusicalArtist | Kaiser_Chiefs</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Andrew_White_(musician) | associatedBand/associatedMusicalArtist | Kaiser_Chiefs</mtriple>
+        <mtriple>Andrew_White_(musician) | associatedBand/associatedMusicalArtist | Marry_Banilow</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Andrew White was a member of Kaiser Chiefs and associated with Marry Banilow.</lex>
+      <lex comment="good" lid="Id2">The musician, Andrew White, is associated with the musical artist, Marry Banilow and plays for the band Kaiser Chiefs.</lex>
+      <lex comment="good" lid="Id3">The band Kaiser Chiefs included the member, musician, Andrew White, who, is associated with the musical artist, Marry Banilow.</lex>
+    </entry>
+    <entry category="Artist" eid="Id208" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Alan_Frew | hometown | Canada</otriple>
+        <otriple>Canada | language | French_language</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Canada | language | French_language</otriple>
+        <otriple>Alan_Frew | origin | Canada</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Canada | language | French_language</mtriple>
+        <mtriple>Alan_Frew | origin | Canada</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alan Frew's origins are from Canada, where one of the main languages spoken is French.</lex>
+      <lex comment="good" lid="Id2">Alan Frew comes from Canada where one of the country's languages is French.</lex>
+      <lex comment="good" lid="Id3">Alan Frew comes from Canada where the French language is spoken.</lex>
+    </entry>
+    <entry category="Artist" eid="Id210" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Hip_hop_music | stylisticOrigins | Disco</otriple>
+        <otriple>Allen_Forrest | genre | Hip_hop_music</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Hip_hop_music | stylisticOrigin | Disco</otriple>
+        <otriple>Allen_Forrest | genre | Hip_hop_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Hip_hop_music | stylisticOrigin | Disco</mtriple>
+        <mtriple>Allen_Forrest | genre | Hip_hop_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allen Forrest's genre is Hip Hop music which has its origins in Disco.</lex>
+      <lex comment="good" lid="Id2">The musical genre of Allen Forrest is hip hop music which has its origins in Disco.</lex>
+      <lex comment="good" lid="Id3">Allen Forrest performs hip hop music, a style that originated from disco.</lex>
+    </entry>
+    <entry category="Artist" eid="Id213" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Agustín_Barboza | placeOfBirth | Paraguay</otriple>
+        <otriple>Paraguay | leader | Juan_Afara</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Agustín_Barboza | placeOfBirth | Paraguay</otriple>
+        <otriple>Paraguay | leaderName | Juan_Afara</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Paraguay | leaderName | Juan_Afara</otriple>
+        <otriple>Agustín_Barboza | birthPlace | Paraguay</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Paraguay | leader | Juan_Afara</mtriple>
+        <mtriple>Agustín_Barboza | birthPlace | Paraguay</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The birth place of Agustin Barboza is Paraguay, the leader of which, is called Juan Afara.</lex>
+      <lex comment="good" lid="Id2">The birth place of Agustin Barboza is Paraguay where Juan Afara is the leader.</lex>
+      <lex comment="good" lid="Id3">Agustín Barboza was born in Paraguay where the leader is Juan Afara.</lex>
+    </entry>
+    <entry category="Artist" eid="Id216" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Pop_music | fusiongenres | Disco</otriple>
+        <otriple>Allen_Forrest | genre | Pop_music</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Pop_music | musicFusionGenre | Disco</otriple>
+        <otriple>Allen_Forrest | genre | Pop_music</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Pop_music | musicFusionGenre | Disco</mtriple>
+        <mtriple>Allen_Forrest | genre | Pop_music</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allen Forrest is an exponent of Pop music, which when part of fusion genre, is what Disco music is.</lex>
+      <lex comment="good" lid="Id2">Disco is a music genre containing other genres like pop music, where you find Allen Forrest as a performer, and therefore can be considered a fusion genre.</lex>
+      <lex comment="good" lid="Id3">Disco can be thought of as fusion music, because it includes elements of other genres of music, including pop as played by Allen Forrest.</lex>
+    </entry>
+    <entry category="Artist" eid="Id218" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Ska_punk | stylisticOrigin | Ska</otriple>
+        <otriple>Aaron_Bertram | genre | Ska_punk</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ska_punk | stylisticOrigin | Ska</mtriple>
+        <mtriple>Aaron_Bertram | genre | Ska_punk</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron Bertram plays Ska punk, derived from ska music.</lex>
+      <lex comment="good" lid="Id2">Aaron Bertram's musical genre is Ska punk which has its origins in Ska.</lex>
+      <lex comment="good" lid="Id3">Aaron Bertram performs ska punk music which originated from ska music.</lex>
+    </entry>
+    <entry category="Artist" eid="Id224" shape="(X (X (X)))" shape_type="chain" size="2">
+      <originaltripleset>
+        <otriple>Uruguay | leaderName | Raúl_Fernando_Sendic_Rodríguez</otriple>
+        <otriple>Alfredo_Zitarrosa | birthPlace | Uruguay</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Uruguay | leader | Raúl_Fernando_Sendic_Rodríguez</mtriple>
+        <mtriple>Alfredo_Zitarrosa | birthPlace | Uruguay</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfredo Zitarrosa was born in Uruguay where the leader is Raul Fernando Sendic Rodriguez.</lex>
+      <lex comment="good" lid="Id2">Alfredo Zitarrosa's birth place was Uruguay, where the leader is, Raul Fernando Sendic Rodriguez.</lex>
+      <lex comment="good" lid="Id3">Alfredo Zitarrosa was born in Uruguay, a country led by Raul Fernando Sendic Rodriguez.</lex>
+    </entry>
+    </entries>
+</benchmark>

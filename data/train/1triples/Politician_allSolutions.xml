@@ -1,0 +1,966 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id3" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battle | Battle_of_Cold_Harbor</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Cold_Harbor</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Cold_Harbor</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S Daggett took part on the Battle of Cold Harbor.</lex>
+      <lex comment="good" lid="Id2">Aaron S. Daggett fought in the Battle of Cold Harbor.</lex>
+      <lex comment="good" lid="Id3">Aaron S. Daggett battled in the Battle of Cold Harbour.</lex>
+    </entry>
+    <entry category="Politician" eid="Id4" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Fredericksburg</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battle | Battle_of_Fredericksburg</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Fredericksburg</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S. Daggett fought in the Battle of Fredericksburg.</lex>
+      <lex comment="good" lid="Id2">Aaron S Daggett has fought in battles, the most notable being the Battle of Fredericksburg.</lex>
+    </entry>
+    <entry category="Politician" eid="Id5" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Garnett's_&amp;_Golding's_Farm</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battle | Battle_of_Garnett's_&amp;_Golding's_Farm</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Garnett's_&amp;_Golding's_Farm</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S. Daggett fought during the Battle of Garnett's &amp; Golding's Farm.</lex>
+    </entry>
+    <entry category="Politician" eid="Id6" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Gettysburg</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battle | Battle_of_Gettysburg</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Gettysburg</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S. Daggett fought in the Battle of Gettysburg.</lex>
+      <lex comment="good" lid="Id2">Aaron S Daggett fought at the Battle of Gettysburg.</lex>
+    </entry>
+    <entry category="Politician" eid="Id9" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_White_Oak_Swamp</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_White_Oak_Swamp</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Among the battles that Aaron S. Daggett fought in was the Battle of White Oak Swamp.</lex>
+      <lex comment="good" lid="Id2">Aaron S. Daggett fought in the Battle of White Oak Swamp.</lex>
+      <lex comment="good" lid="Id3">Aaron S. Daggett was present at the Battle of White Oak Swamp.</lex>
+    </entry>
+    <entry category="Politician" eid="Id13" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Aaron_S._Daggett | birthPlace | Maine</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Aaron_S._Daggett | birthPlace | Maine</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aaron S Daggett was born in Maine.</lex>
+      <lex comment="good" lid="Id2">Aaron S. Daggett was born in Maine.</lex>
+      <lex comment="good" lid="Id3">Maine is the birth place of Aaron S. Daggett.</lex>
+    </entry>
+    <entry category="Politician" eid="Id16" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink's Alma mater is Erasmus University Rotterdam.</lex>
+      <lex comment="good" lid="Id2">The alma mater of Ab Klink is Erasmus University in Rotterdam.</lex>
+      <lex comment="good" lid="Id3">Ab Klink attended Erasmus University Rotterdam.</lex>
+    </entry>
+    <entry category="Politician" eid="Id17" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | "Leiden University"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Leiden_University</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The alma mater of Ab Klink is Leiden University.</lex>
+      <lex comment="good" lid="Id2">Ab Klink's alma mater is Leiden University.</lex>
+      <lex comment="good" lid="Id3">Ab Klink's alma mater was Leiden University.</lex>
+    </entry>
+    <entry category="Politician" eid="Id22" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Ab_Klink | office | "Member of the House of Representatives"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | office | "Member of the House of Representatives"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink worked as a Member of the House of Representatives.</lex>
+    </entry>
+    <entry category="Politician" eid="Id28" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdul_Rahman_Ya'kub | deputy | Stephen_Yong_Kuet_Tze</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Rahman_Ya'kub | hasDeputy | Stephen_Yong_Kuet_Tze</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Stephen Yong Kuet Tze is the deputy of Abdul Rahman Ya'kub.</lex>
+      <lex comment="good" lid="Id2">Abdul Rahman Ya'kub's deputy is Stephen Yong Kuet Tze.</lex>
+      <lex comment="good" lid="Id3">Stephen Yong Kuet Tze is the deputy to Abdul Rahman Ya'kub.</lex>
+    </entry>
+    <entry category="Politician" eid="Id29" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | birthDate | "1936-05-21"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | birthDate | 1936-05-21</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud's date of birth is 1936-05-21.</lex>
+      <lex comment="good" lid="Id2">Abdul Taib Mahmud was born on 1936-05-21.</lex>
+    </entry>
+    <entry category="Politician" eid="Id33" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | party | Parti_Pesaka_Bumiputera_Bersatu</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud's party is the Parti Pesaka Bumiputera Bersatu.</lex>
+    </entry>
+    <entry category="Politician" eid="Id36" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | residence | "Demak Jaya, Jalan Bako, Kuching, Sarawak"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdul Taib Mahmud resides in Demak Jaya, Jalan Bako, Kuching, Sarawak.</lex>
+      <lex comment="good" lid="Id2">The residence of Abdul Taib Mahmud is Demak Jaya, Jalan Bako, Kuching, Sarawak.</lex>
+    </entry>
+    <entry category="Politician" eid="Id40" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | almaMater | "Technical Institute, Kaduna"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | almaMater | Technical_Institute,_Kaduna</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The Technical Institute, Kaduna is the alma mater of Abdulsalami Abubakar.</lex>
+      <lex comment="good" lid="Id2">Abdulsalami Abubakar's alma mater was the Technical Institute Kaduna.</lex>
+      <lex comment="good" lid="Id3">The alma mater of Abdulsalami Abubakar was the Technical Institute, Kaduna.</lex>
+    </entry>
+    <entry category="Politician" eid="Id44" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | office | "Chief of Defence Staff"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | office | Chief_of_the_Defence_Staff_(Nigeria)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdulsalami Abubakar worked as the Nigerian Chief of the Defence Staff.</lex>
+      <lex comment="good" lid="Id2">Abdulsalami Abubakar was the Chief of the Defence Staff in Nigeria.</lex>
+    </entry>
+    <entry category="Politician" eid="Id46" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | successor | Olusegun_Obasanjo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | successor | Olusegun_Obasanjo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Olusegun Obasanjo succeeded Abdulsalami Abubakar.</lex>
+      <lex comment="good" lid="Id2">Abdulsalami Abubakar's successor was Olusegun Obasanjo.</lex>
+    </entry>
+    <entry category="Politician" eid="Id47" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abel_Caballero | almaMater | University_of_Santiago_de_Compostela</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | almaMater | University_of_Santiago_de_Compostela</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Caballero's alma mater is the University of Santiago de Compostela.</lex>
+      <lex comment="good" lid="Id2">The alma mater for Abel Caballero is the University of Santiago de Compostela.</lex>
+    </entry>
+    <entry category="Politician" eid="Id49" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abel_Caballero | placeOfBirth | Ponteareas</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Abel_Caballero | birthPlace | Ponteareas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | birthPlace | Ponteareas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Caballero was born in Ponteareas.</lex>
+    </entry>
+    <entry category="Politician" eid="Id56" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abel_Caballero | office | Ministry_of_Public_Works_and_Transport_(Spain)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abel_Caballero | office | Ministry_of_Public_Works_and_Transport_(Spain)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abel Caballero worked at the Ministry of Public Works and Transport in Spain.</lex>
+      <lex comment="good" lid="Id2">Abel Caballero was employed at the Ministry of Public Works and Transport in Spain.</lex>
+    </entry>
+    <entry category="Politician" eid="Id61" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | office | "Member of theConnecticut Senatefrom the26th District"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | office | "Member of the Connecticut Senate from the 26th District"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abner W. Sibal worked as a member of the Connecticut Senate from the 26th District.</lex>
+      <lex comment="good" lid="Id2">Abner W. Sibal was a member of the Connecticut Senate from the 26th District.</lex>
+    </entry>
+    <entry category="Politician" eid="Id63" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abner_W._Sibal | region | Connecticut's_4th_congressional_district</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abner_W._Sibal | region | Connecticut's_4th_congressional_district</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abner W Sibal represented Connecticut's 4th Congressional District.</lex>
+    </entry>
+    <entry category="Politician" eid="Id68" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | birthPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | birthPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States is the birthplace of Abraham A. Ribicoff.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was born in the U.S.</lex>
+      <lex comment="good" lid="Id3">The birth place of Abraham A Ribicoff is the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id72" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | deathPlace | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | deathPlace | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff died in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id76" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | office | "Governor of Connecticut"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A Ribicoff worked as Governor of Connecticut.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff was the Governor of Connecticut.</lex>
+    </entry>
+    <entry category="Politician" eid="Id79" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | "Ruth Ribicoff"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff spouse is Ruth Ribicoff.</lex>
+      <lex comment="good" lid="Id2">Abraham A. Ribicoff is married to Ruth Ribicoff.</lex>
+    </entry>
+    <entry category="Politician" eid="Id82" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Holloway | activeYearsStartDate | "2005-05-05"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | activeYearsStartDate | 2005-05-05</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway began his career on 5th May 2005.</lex>
+    </entry>
+    <entry category="Politician" eid="Id84" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Holloway | battles | Gulf_War</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_Holloway | battle | Gulf_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | battle | Gulf_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway was involved in Gulf War battles.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway fought in the Gulf War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id88" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Holloway | nationality | United_Kingdom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | nationality | United_Kingdom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway is from the United Kingdom.</lex>
+      <lex comment="good" lid="Id2">Adam Holloway is a national of the United Kingdom.</lex>
+    </entry>
+    <entry category="Politician" eid="Id91" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Holloway | office | Member_of_parliament</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Holloway | office | Member_of_parliament</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Holloway worked as a Member of parliament.</lex>
+    </entry>
+    <entry category="Politician" eid="Id93" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Koc | award | Cross_of_Independence</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_Koc | awards | Cross_of_Independence</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | award | Cross_of_Independence</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Koc was awarded the Cross of Independence.</lex>
+      <lex comment="good" lid="Id2">Adam Koc has won the Cross of Independence award.</lex>
+    </entry>
+    <entry category="Politician" eid="Id97" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Koc | award | Virtuti_Militari</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_Koc | awards | Virtuti_Militari</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | award | Virtuti_Militari</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Koc was awarded the Virtuti Militari.</lex>
+      <lex comment="good" lid="Id2">Adam Koc has won the Virtuti Militari award.</lex>
+    </entry>
+    <entry category="Politician" eid="Id98" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Koc | battle | Polish–Soviet_War</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adam_Koc | battles | Polish–Soviet_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | battle | Polish–Soviet_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Koc was involved in battles in the Polish–Soviet War.</lex>
+      <lex comment="good" lid="Id2">Adam Koc fought in the Polish–Soviet War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id102" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adam_Koc | nationality | Poland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adam_Koc | nationality | Poland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adam Koc's nationality is Poland.</lex>
+      <lex comment="good" lid="Id2">Adam Koc is of Polish nationality.</lex>
+      <lex comment="good" lid="Id3">Adam Koc nationality is Polish.</lex>
+    </entry>
+    <entry category="Politician" eid="Id104" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adenan_Satem | governor | Abdul_Taib_Mahmud</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adenan_Satem | inOfficeWhileVicePresident | Abdul_Taib_Mahmud</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adenan Satem was in office during the time Abdul Taib Mahmud was Vice President.</lex>
+      <lex comment="good" lid="Id2">Adenan Satem was in office while Abdul Taib Mahmud was Vice President.</lex>
+      <lex comment="good" lid="Id3">Adenan Satem was in office at the same time as Abdul Taib Mahmud was President.</lex>
+    </entry>
+    <entry category="Politician" eid="Id107" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | placeOfBirth | Athens</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | birthPlace | Athens</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | birthPlace | Athens</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis was born in Athens.</lex>
+    </entry>
+    <entry category="Politician" eid="Id108" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | placeOfBirth | Greece</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | birthPlace | Greece</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | birthPlace | Greece</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis was born in Greece.</lex>
+    </entry>
+    <entry category="Politician" eid="Id111" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | office | "Spokesman ofPopular Orthodox Rally"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | office | "Spokesman of Popular Orthodox Rally"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis worked for the office of the Spokesman of Popular Orthodox Rally.</lex>
+      <lex comment="good" lid="Id2">Adonis Georgiadis held office as "Spokesman of Popular Orthodox Rally".</lex>
+      <lex comment="good" lid="Id3">Adonis Georgiadis worked as the Spokesman of Popular Orthodox Rally.</lex>
+    </entry>
+    <entry category="Politician" eid="Id116" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | party | New_Democracy_(Greece)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis was a member of the New Democracy party in Greece.</lex>
+      <lex comment="good" lid="Id2">Adonis Georgiadis is a member of the Greek New Democracy Party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id118" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Agnes_Kant | almaMater | "Radboud University Nijmegen"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | almaMater | Radboud_University_Nijmegen</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant's Alma mater is Radboud University Nijmegen.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant's alma mater is the Radboud University Nijmegen.</lex>
+    </entry>
+    <entry category="Politician" eid="Id120" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Agnes_Kant | country | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | country | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant's country is the Netherlands.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant is from the Netherlands.</lex>
+      <lex comment="good" lid="Id3">Agnes Kant resides in The Netherlands.</lex>
+    </entry>
+    <entry category="Politician" eid="Id126" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Agnes_Kant | residence | Doesburg</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Agnes_Kant | residence | Doesburg</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Agnes Kant was a resident of Doesburg.</lex>
+      <lex comment="good" lid="Id2">Agnes Kant resided in Doesburg.</lex>
+      <lex comment="good" lid="Id3">Agnes Kant lives in Doesburg.</lex>
+    </entry>
+    <entry category="Politician" eid="Id131" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Airey_Neave | award | Order_of_the_British_Empire</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | award | Order_of_the_British_Empire</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave was awarded the Order of the British Empire.</lex>
+    </entry>
+    <entry category="Politician" eid="Id134" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Airey_Neave | birthPlace | Knightsbridge</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | birthPlace | Knightsbridge</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave was born in Knightsbridge.</lex>
+      <lex comment="good" lid="Id2">Knightsbridge is the birthplace of Airey Neave.</lex>
+    </entry>
+    <entry category="Politician" eid="Id136" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Airey_Neave | unit | Royal_Artillery</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | unit | Royal_Artillery</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave's unit was the Royal Artillery.</lex>
+      <lex comment="good" lid="Id2">Airey Neave served in the Royal Artillery Unit.</lex>
+    </entry>
+    <entry category="Politician" eid="Id140" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albert_B._White | placeOfBirth | Cleveland</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Albert_B._White | birthPlace | Cleveland</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | birthPlace | Cleveland</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B. White was born in Cleveland.</lex>
+    </entry>
+    <entry category="Politician" eid="Id142" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albert_B._White | dateOfDeath | "1941-07-03"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | deathDate | 1941-07-03</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B. White's date of death was 1941-07-03.</lex>
+      <lex comment="good" lid="Id2">Albert B. White died on the 1941-07-03.</lex>
+      <lex comment="good" lid="Id3">Albert B White died on the 3rd July 1941.</lex>
+    </entry>
+    <entry category="Politician" eid="Id147" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albert_B._White | successor | William_M._O._Dawson</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_B._White | successor | William_M._O._Dawson</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert B White was succeeded by William M O Dawson.</lex>
+      <lex comment="good" lid="Id2">The successor to Albert B. White was William M.O. Dawson.</lex>
+      <lex comment="good" lid="Id3">Albert B. White's successor was William M. O. Dawson.</lex>
+    </entry>
+    <entry category="Politician" eid="Id151" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | birthPlace | New_York_City</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | birthPlace | New_York_City</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">New York City was the birthplace of Albert Jennings Fountain.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was born in New York City.</lex>
+    </entry>
+    <entry category="Politician" eid="Id154" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | dateOfDeath | "1896-02-01"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | deathDate | 1896-02-01</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain's date of death was 1896-02-01.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain died 1896-02-01.</lex>
+    </entry>
+    <entry category="Politician" eid="Id158" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Albert_Jennings_Fountain | governor | Edmund_J._Davis</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Albert_Jennings_Fountain | inOfficeWhileVicePresident | Edmund_J._Davis</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Albert Jennings Fountain was in office while Edmund J. Davis was Vice President.</lex>
+      <lex comment="good" lid="Id2">Albert Jennings Fountain was a politician while Vice President Edmund J. Davis was in office.</lex>
+      <lex comment="good" lid="Id3">Albert Jennings Fountain was in office whilst Edmund J. Davis was Vice President.</lex>
+    </entry>
+    <entry category="Politician" eid="Id164" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | deathPlace | Buenos_Aires</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | placeOfDeath | Buenos_Aires</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | deathPlace | Buenos_Aires</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire's place of death was Buenos Aires.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire died in Buenos Aires.</lex>
+    </entry>
+    <entry category="Politician" eid="Id167" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alberto_Teisaire | party | Justicialist_Party</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alberto_Teisaire | party | Justicialist_Party</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alberto Teisaire's party is Justicialist Party.</lex>
+      <lex comment="good" lid="Id2">Alberto Teisaire is a member of the Justicialist Party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id170" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | birthPlace | Austria</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfBirth | Austria</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | birthPlace | Austria</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was born in Austria.</lex>
+    </entry>
+    <entry category="Politician" eid="Id172" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | birthPlace | County_of_Tyrol</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | birthPlace | County_of_Tyrol</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was born in the County of Tyrol.</lex>
+      <lex comment="good" lid="Id2">The birth place of Alfons Gorbach is County of Tyrol.</lex>
+    </entry>
+    <entry category="Politician" eid="Id174" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | placeOfBirth | Tyrol_(state)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach's place of birth was the state, Tyrol.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach was born in the state of Tyrol.</lex>
+    </entry>
+    <entry category="Politician" eid="Id178" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | party | Austrian_People's_Party</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | party | Austrian_People's_Party</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfons Gorbach was a politician from the Austrian People's Party.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach is a member of the Austrian People's Party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id180" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | activeYearsStartDate | "1857-03-04"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | activeYearsStartDate | 1857-03-04</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales started his career on 1857-03-04.</lex>
+    </entry>
+    <entry category="Politician" eid="Id186" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | battles | Peninsula_Campaign</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | battle | Peninsula_Campaign</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | battle | Peninsula_Campaign</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred Moore Scales was active during the Peninsula Campaign.</lex>
+    </entry>
+    <entry category="Politician" eid="Id192" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_Moore_Scales | successor | Daniel_Gould_Fowle</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Daniel Gould Fowle suceeded Alfred Moore Scales.</lex>
+      <lex comment="good" lid="Id2">Daniel Gould Fowle is the successor to Alfred Moore Scales.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales was succeeded by Daniel Gould Fowle.</lex>
+    </entry>
+    <entry category="Politician" eid="Id196" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_N._Phillips | birthPlace | Connecticut</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_N._Phillips | birthPlace | Connecticut</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred N. Phillips was born in Connecticut.</lex>
+      <lex comment="good" lid="Id2">Connecticut was the birthplace of Alfred N Phillips.</lex>
+    </entry>
+    <entry category="Politician" eid="Id197" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alfred_N._Phillips | branch | United_States_Army</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfred_N._Phillips | militaryBranch | United_States_Army</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfred_N._Phillips | militaryBranch | United_States_Army</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alfred N. Phillips served in the United States, Army.</lex>
+      <lex comment="good" lid="Id2">Alfred N. Phillips was a member of the US Army.</lex>
+    </entry>
+    <entry category="Politician" eid="Id203" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Allan_Shivers | birthPlace | Lufkin,_Texas</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allan_Shivers | birthPlace | Lufkin,_Texas</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allan Shivers was born in Lufkin, Texas.</lex>
+      <lex comment="good" lid="Id2">The birth place of Allan Shivers is Lufkin, Texas.</lex>
+    </entry>
+    <entry category="Politician" eid="Id206" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Allan_Shivers | office | "Member of the Texas State Senate from District 4"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Allan_Shivers | office | "Member of the Texas State Senate from District 4 (Port Arthur)"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Allan Shivers worked as a member of the Texas State Senate from District 4 (Port Arthur).</lex>
+      <lex comment="good" lid="Id2">Allan Shivers was a member of the Texas State Senate District 4 for Port Arthur.</lex>
+    </entry>
+    <entry category="Politician" eid="Id210" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | birthDate | "1793-10-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | dateOfBirth | "1793-10-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | birthDate | 1793-10-23</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">1793-10-23 was Alvah Sabin's birthdate.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin was born on 23rd October 1793.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin was born October 23, 1793.</lex>
+    </entry>
+    <entry category="Politician" eid="Id213" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | office | "Secretary of State of Vermont"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin worked as the secretary of the State of Vermont.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin worked as the Secretary of State of Vermont.</lex>
+    </entry>
+    <entry category="Politician" eid="Id215" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | religion | Baptists</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | religion | Baptists</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin was a Baptist.</lex>
+    </entry>
+    <entry category="Politician" eid="Id221" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Antonis_Samaras | primeminister | Konstantinos_Mitsotakis</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Antonis_Samaras | primeMinister | Konstantinos_Mitsotakis</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Antonis_Samaras | inOfficeWhilePrimeMinister | Konstantinos_Mitsotakis</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Antonis Samaras was in office while Konstantinos Mitsotakis was Prime Minister.</lex>
+    </entry>
+    <entry category="Politician" eid="Id224" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Austria | leaderName | Doris_Bures</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Austria | leader | Doris_Bures</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Doris Bures is a leader in Austria.</lex>
+      <lex comment="good" lid="Id2">Doris Bures is a leader of Austria.</lex>
+      <lex comment="good" lid="Id3">The leader of Austria is Doris Bures.</lex>
+    </entry>
+    <entry category="Politician" eid="Id230" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Battle_of_Fredericksburg | commander | Robert_E._Lee</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Battle_of_Fredericksburg | commander | Robert_E._Lee</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The commander at the Battle of Fredericksburg was Robert E Lee.</lex>
+      <lex comment="good" lid="Id2">Robert E. Lee was a commander in the Battle of Fredericksburg.</lex>
+      <lex comment="good" lid="Id3">Robert E. Lee was a commander at the Battle of Fredericksburg.</lex>
+    </entry>
+    <entry category="Politician" eid="Id237" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Buenos_Aires | leaderName | Diego_Santilli</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Buenos_Aires | leader | Diego_Santilli</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of Buenos Aires is Diego Santilli.</lex>
+      <lex comment="good" lid="Id2">The leader in Buenos Aires is Diego Santilli.</lex>
+    </entry>
+    <entry category="Politician" eid="Id241" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Daniel_Gould_Fowle | almaMater | Princeton_University</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Daniel_Gould_Fowle | almaMater | Princeton_University</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Daniel Gould Fowle's Alma Mater is Princeton University.</lex>
+      <lex comment="good" lid="Id2">The alma mater of Daniel Gould Fowle is Princeton University.</lex>
+      <lex comment="good" lid="Id3">Daniel Gould Fowle attended Princeton University.</lex>
+    </entry>
+    <entry category="Politician" eid="Id245" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Grenadier_Guards | battle | Battle_of_Waterloo</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Grenadier_Guards | battles | Battle_of_Waterloo</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Grenadier_Guards | battle | Battle_of_Waterloo</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Grenadier Guards took part in the Battle of Waterloo.</lex>
+      <lex comment="good" lid="Id2">The Grenadier Guards fought in the Battle of Waterloo.</lex>
+    </entry>
+    <entry category="Politician" eid="Id249" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Juan_Carlos_I_of_Spain | birthPlace | Rome</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Juan_Carlos_I_of_Spain | birthPlace | Rome</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Rome is the Birthplace of Juan Carlos I of Spain.</lex>
+      <lex comment="good" lid="Id2">Rome was the birthplace of Juan Carlos I of Spain.</lex>
+      <lex comment="good" lid="Id3">Juan Carlos I of Spain was born in Rome.</lex>
+    </entry>
+    <entry category="Politician" eid="Id254" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Juan_Perón | spouse | Eva_Perón</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Juan_Perón | spouse | Eva_Perón</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Juan Perón was married to Eva Perón.</lex>
+      <lex comment="good" lid="Id2">Juan Peron was married to Eva Peron.</lex>
+      <lex comment="good" lid="Id3">Juan Peron's spouse is Eva Peron.</lex>
+    </entry>
+    <entry category="Politician" eid="Id256" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Mike_Akhigbe | militaryBranch | Nigerian_Navy</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Mike_Akhigbe | militaryBranch | Nigerian_Navy</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Mike Akhigbe was in the Nigerian Navy.</lex>
+      <lex comment="good" lid="Id2">Mike Akhigbe belonged to the Nigerian Navy branch of the Military.</lex>
+    </entry>
+    <entry category="Politician" eid="Id261" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>New_York | language | French_language</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>New_York | language | French_language</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">French is one of the languages spoken in New York.</lex>
+      <lex comment="good" lid="Id2">French is a language spoken in New York.</lex>
+    </entry>
+    <entry category="Politician" eid="Id263" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Nigerian_Air_Force | aircraftTrainer | Aermacchi_MB-339</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Nigerian_Air_Force | trainerAircraft | Aermacchi_MB-339</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Aermacchi MB-339 is a trainer Aircraft used by the Nigerian Air -Force.</lex>
+      <lex comment="good" lid="Id2">The trainer aircraft for the Nigerian Air Force is the Aermacchi MB-339.</lex>
+      <lex comment="good" lid="Id3">The Nigerian Air Force used the Aermacchi MB-339 as a trainer aircraft.</lex>
+    </entry>
+    <entry category="Politician" eid="Id266" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Parkersburg,_West_Virginia | country | United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Parkersburg,_West_Virginia | country | United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Parkersburg, West Virginia is in the country, the United States.</lex>
+      <lex comment="good" lid="Id2">Parkersburg, West Virginia is in the U.S.A.</lex>
+      <lex comment="good" lid="Id3">Parkersburg, West Virginia is in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id270" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Polish–Soviet_War | commander | Leon_Trotsky</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Polish–Soviet_War | commander | Leon_Trotsky</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Leon Trotsky was a commander in the Polish-Soviet war.</lex>
+      <lex comment="good" lid="Id2">Leon Trotsky was the commender in the Polish-Soviet War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id274" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Socialist_Party_(Netherlands) | colour | Red</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Socialist_Party_(Netherlands) | colour | Red</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Red is the colour of the Socialist Party (Netherlands).</lex>
+      <lex comment="good" lid="Id2">The Socialist Party of The Netherlands is associated with the colour red.</lex>
+    </entry>
+    <entry category="Politician" eid="Id278" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Spain | leaderName | Felipe_VI_of_Spain</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Spain | leader | Felipe_VI_of_Spain</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Spain | leader | Felipe_VI_of_Spain</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader in Spain is Felipe VI of Spain.</lex>
+      <lex comment="good" lid="Id2">The leader of Spain is Felipe VI of Spain.</lex>
+      <lex comment="good" lid="Id3">The leader of Spain is Felipe VI.</lex>
+    </entry>
+    <entry category="Politician" eid="Id282" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States | ethnicGroup | Native_Americans_in_the_United_States</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">In the United States one of the ethnic groups is the Native Americans.</lex>
+      <lex comment="good" lid="Id2">Native Americans are an ethnic group in the U.S.</lex>
+      <lex comment="good" lid="Id3">Native Americans are the ethnic group in the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id286" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States_Army | battle | Korean_War</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_States_Army | battles | Korean_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States_Army | battle | Korean_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States Army took part in battles in the Korean War.</lex>
+      <lex comment="good" lid="Id2">The United States Army fought in the Korean War.</lex>
+      <lex comment="good" lid="Id3">United States Army fought in the Korean War.</lex>
+    </entry>
+    <entry category="Politician" eid="Id287" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States_Army | battle | Operation_Enduring_Freedom</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States_Army | battle | Operation_Enduring_Freedom</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Operation Enduring Freedom is a battle of the United States Army.</lex>
+      <lex comment="good" lid="Id2">The United States Army was involved in Operation Enduring Freedom.</lex>
+      <lex comment="good" lid="Id3">The United States Army was involved in the Operation Enduring Freedom battle.</lex>
+    </entry>
+    <entry category="Politician" eid="Id288" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>United_States_Army | battles | Whiskey_Rebellion</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>United_States_Army | battle | Whiskey_Rebellion</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>United_States_Army | battle | Whiskey_Rebellion</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The United States Army took part in the battle called Whiskey Rebellion.</lex>
+      <lex comment="good" lid="Id2">Whiskey Rebellion was one battle fought in the US.</lex>
+      <lex comment="good" lid="Id3">The United States Army fought in the Whiskey Rebellion battle.</lex>
+    </entry>
+    <entry category="Politician" eid="Id291" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>Whig_Party_(United_States) | leader | Henry_Clay</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Whig_Party_(United_States) | leader | Henry_Clay</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The leader of the Whig Party in the U.S.A. is Henry Clay.</lex>
+      <lex comment="good" lid="Id2">Henry Clay was leader of the Whig Party of the United States.</lex>
+    </entry>
+    <entry category="Politician" eid="Id294" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>World_War_II | commander | Benito_Mussolini</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>World_War_II | commander | Benito_Mussolini</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Benito Mussolini was a commander in World War II.</lex>
+      <lex comment="good" lid="Id2">A commander in World War II was Benito Mussolini.</lex>
+    </entry>
+    <entry category="Politician" eid="Id298" shape="(X (X))" shape_type="NA" size="1">
+      <originaltripleset>
+        <otriple>World_War_II | place | East_African_Campaign_(World_War_II)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>World_War_II | place | East_African_Campaign_(World_War_II)</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">The East African Campaign was part of World War II.</lex>
+    </entry>
+    </entries>
+</benchmark>

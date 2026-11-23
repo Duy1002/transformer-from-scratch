@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<benchmark>
+  <entries>
+    <entry category="Politician" eid="Id2" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</otriple>
+        <otriple>Ab_Klink | party | Christian_Democratic_Appeal</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Ab_Klink | almaMater | Sociology</otriple>
+        <otriple>Ab_Klink | party | Christian_Democratic_Appeal</otriple>
+        <otriple>Ab_Klink | birthPlace | Netherlands</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Ab_Klink | almaMater | Erasmus_University_Rotterdam</mtriple>
+        <mtriple>Ab_Klink | party | Christian_Democratic_Appeal</mtriple>
+        <mtriple>Ab_Klink | birthPlace | Netherlands</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Ab Klink was born in the Netherlands, belongs to the Christian Democratic Appeal party and graduated from Erasmus University in Rotterdam.</lex>
+      <lex comment="good" lid="Id2">Born in the Netherlands, Ab Klink attended Erasmus University Rotterdam and belongs to the Christian Democratic Appeal party.</lex>
+    </entry>
+    <entry category="Politician" eid="Id4" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Abdul_Taib_Mahmud | residence | Sarawak</otriple>
+        <otriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</otriple>
+        <otriple>Abdul_Taib_Mahmud | party | "Barisan Ra'ayat Jati Sarawak"@en</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdul_Taib_Mahmud | residence | Sarawak</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | birthPlace | Miri,_Malaysia</mtriple>
+        <mtriple>Abdul_Taib_Mahmud | party | "Barisan Ra'ayat Jati Sarawak"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Born in Miri, Malaysia, and living in, Sarawak, Abdul Taib Mahmud, is a member of Barisan Ra'ayat Jati Sarawak party.</lex>
+      <lex comment="good" lid="Id2">Born in Miri, in Malaysia, Abdul Taib Mahmud, resides in Sarawak and is a member of the "Barisan Ra'ayat Jati Sarawak" party.</lex>
+      <lex comment="good" lid="Id3">Abdul Taib Mahmud, a member of the Barisan Ra'ayat Jati Sarawak party, was born in Miri, Malaysia and lives in Sarawak.</lex>
+    </entry>
+    <entry category="Politician" eid="Id7" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Abdulsalami_Abubakar | successor | Olusegun_Obasanjo</otriple>
+        <otriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Air_Force</otriple>
+        <otriple>Olusegun_Obasanjo | vicePresident | Atiku_Abubakar</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abdulsalami_Abubakar | successor | Olusegun_Obasanjo</mtriple>
+        <mtriple>Abdulsalami_Abubakar | militaryBranch | Nigerian_Air_Force</mtriple>
+        <mtriple>Olusegun_Obasanjo | inOfficeWhileVicePresident | Atiku_Abubakar</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abdulsalami Abubakar, who served in the Nigerian Air Force, was succeeded by Olusegun Obasanjo, who was in office at the same time that Atiku Abubakar was Vice President.</lex>
+      <lex comment="good" lid="Id2">Nigerian Air Force member Abdulsalami Abubakar was succeeded by Olusegun Obasanjo who was in office whilst Atiku Abubakar was Vice President.</lex>
+      <lex comment="good" lid="Id3">Abdulsalami Abubakar served in the Nigerian Air Force. Olusegun Obasanjo succeeded him. When Mr. Obasanjo was in office, Atiku Abubakar was Vice-President.</lex>
+    </entry>
+    <entry category="Politician" eid="Id11" shape="(X (X) (X (X)))" shape_type="mixed" size="3">
+      <originaltripleset>
+        <otriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</otriple>
+        <otriple>Casey_Ribicoff | birthPlace | Chicago</otriple>
+        <otriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Abraham_A._Ribicoff | spouse | Casey_Ribicoff</mtriple>
+        <mtriple>Casey_Ribicoff | birthPlace | Chicago</mtriple>
+        <mtriple>Abraham_A._Ribicoff | office | "United States Secretary of Health, Education, and Welfare"</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham A. Ribicoff once worked for the United States Secretary of Health, Education, and Welfare office and was married to Chicago-born Casey Ribicoff.</lex>
+      <lex comment="good" lid="Id2">Casey Ribicoff, wife of Abraham A. Ribcoff, was born in Chicago. Mr. Ribcoff worked as the United States Secretary of Health, Education, and Welfare office.</lex>
+      <lex comment="good" lid="Id3">Casey Ribicoff was born in Chicago and was married to Abraham A Ribicoff who once worked for the United States Secretary of Health, Education, and Welfare office.</lex>
+    </entry>
+    <entry category="Politician" eid="Id15" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | office | "Minister for Health"</otriple>
+        <otriple>Adonis_Georgiadis | birthPlace | Athens</otriple>
+        <otriple>Adonis_Georgiadis | placeOfBirth | Greece</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Adonis_Georgiadis | birthPlace | Greece</otriple>
+        <otriple>Adonis_Georgiadis | office | "Minister for Health"</otriple>
+        <otriple>Adonis_Georgiadis | placeOfBirth | Athens</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Adonis_Georgiadis | birthPlace | Greece</mtriple>
+        <mtriple>Adonis_Georgiadis | office | "Minister for Health"</mtriple>
+        <mtriple>Adonis_Georgiadis | birthPlace | Athens</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Adonis Georgiadis was born in Athens (Greece), and worked as Minister for Health.</lex>
+      <lex comment="good" lid="Id2">Adonis Georgiadis, born in Athens, Greece, worked as the Minister for Health.</lex>
+      <lex comment="good" lid="Id3">Adonis Georgiadis, born Athens (Greece), held office as the Minister for Health.</lex>
+    </entry>
+    <entry category="Politician" eid="Id19" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Airey_Neave | battles | Battle_of_France</otriple>
+        <otriple>Airey_Neave | activeYearsEndDate | "1979-03-30"^^xsd:date</otriple>
+        <otriple>Airey_Neave | award | Order_of_the_British_Empire</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Airey_Neave | battle | Battle_of_France</mtriple>
+        <mtriple>Airey_Neave | activeYearsEndDate | 1979-03-30</mtriple>
+        <mtriple>Airey_Neave | award | Order_of_the_British_Empire</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Airey Neave, who was involved in the Battle of France, was awarded the Order of the British Empire and ended his career on 30th March 1979.</lex>
+      <lex comment="good" lid="Id2">Airey Neave, who ended his career on 30 March 1979 participated in the Battle of France and was awarded the Order of the British Empire.</lex>
+      <lex comment="good" lid="Id3">Airey Neave OBE, fought in the Battle of France and ended his career on 30th March 1979.</lex>
+    </entry>
+    <entry category="Politician" eid="Id24" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Imst</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alfons_Gorbach | deathPlace | Graz</otriple>
+        <otriple>Alfons_Gorbach | birthPlace | Imst</otriple>
+        <otriple>Alfons_Gorbach | placeOfBirth | Tyrol_(state)</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alfons_Gorbach | deathPlace | Graz</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Tyrol_(state)</mtriple>
+        <mtriple>Alfons_Gorbach | birthPlace | Imst</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Imst, in the County of Tyrol, was the birthplace of Alfons Gorbach, who died in Graz.</lex>
+      <lex comment="good" lid="Id2">Alfons Gorbach was born in Imst, County of Tyrol and died in Graz.</lex>
+      <lex comment="good" lid="Id3">Alfons Gorbach was born in Imst in the state of Tyrol and he passed away in Graz.</lex>
+    </entry>
+    <entry category="Politician" eid="Id26" shape="(X (X) (X) (X))" shape_type="sibling" size="3">
+      <originaltripleset>
+        <otriple>Alvah_Sabin | office | "Secretary of State of Vermont"</otriple>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | birthDate | "1793-10-23"^^xsd:date</otriple>
+      </originaltripleset>
+      <originaltripleset>
+        <otriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</otriple>
+        <otriple>Alvah_Sabin | birthDate | "1793-10-23"^^xsd:date</otriple>
+        <otriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Alvah_Sabin | birthPlace | Georgia,_Vermont</mtriple>
+        <mtriple>Alvah_Sabin | birthDate | 1793-10-23</mtriple>
+        <mtriple>Alvah_Sabin | office | Secretary_of_State_of_Vermont</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Alvah Sabin, who was born on 23rd October 1793, in Georgia, Vermont, worked as the secretary of the State of Vermont.</lex>
+      <lex comment="good" lid="Id2">Alvah Sabin was born on 23 October 1793 in Georgia, Vermont and later worked as the Secretary of State of Vermont.</lex>
+      <lex comment="good" lid="Id3">Alvah Sabin, secretary of the State of Vermont, was born on October 23, 1793 in Georgia, Vermont.</lex>
+    </entry>
+    <entry category="Politician" eid="Id28" shape="(X (X (X (X))))" shape_type="chain" size="3">
+      <originaltripleset>
+        <otriple>American_Civil_War | commander | Abraham_Lincoln</otriple>
+        <otriple>Alfred_Moore_Scales | battles | Battle_of_Fredericksburg</otriple>
+        <otriple>Battle_of_Fredericksburg | isPartOfMilitaryConflict | American_Civil_War</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>American_Civil_War | commander | Abraham_Lincoln</mtriple>
+        <mtriple>Alfred_Moore_Scales | battle | Battle_of_Fredericksburg</mtriple>
+        <mtriple>Battle_of_Fredericksburg | isPartOfMilitaryConflict | American_Civil_War</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Abraham Lincoln was a commander in the American Civil War. Alfred Moore Scales fought in the Battle of Fredericksburg during the American Civil War.</lex>
+      <lex comment="good" lid="Id2">Alfred Moore Scales fought in battles such as the Battle of Fredericksburg, part of the American Civil War military conflict, during which Abraham Lincoln was a commander.</lex>
+      <lex comment="good" lid="Id3">Alfred Moore Scales fought in the Battle of Fredericksburg, part of the American Civil War in which Abraham Lincoln was a commander.</lex>
+    </entry>
+    <entry category="Politician" eid="Id31" shape="(X (X (X (X))))" shape_type="chain" size="3">
+      <originaltripleset>
+        <otriple>Battle_of_Cold_Harbor | isPartOfMilitaryConflict | American_Civil_War</otriple>
+        <otriple>Aaron_S._Daggett | battles | Battle_of_Cold_Harbor</otriple>
+        <otriple>American_Civil_War | commander | Robert_E._Lee</otriple>
+      </originaltripleset>
+      <modifiedtripleset>
+        <mtriple>Battle_of_Cold_Harbor | isPartOfMilitaryConflict | American_Civil_War</mtriple>
+        <mtriple>Aaron_S._Daggett | battle | Battle_of_Cold_Harbor</mtriple>
+        <mtriple>American_Civil_War | commander | Robert_E._Lee</mtriple>
+      </modifiedtripleset>
+      <lex comment="good" lid="Id1">Robert E Lee was a commander in the American Civil War when the Battle of Cold Harbor took place. Aaron S Daggett fought in this battle.</lex>
+      <lex comment="good" lid="Id2">Aaron S. Daggett battled in the Battle of Cold Harbour which took place during the American Civil War. Robert E. Lee was a commander in the American Civil War.</lex>
+      <lex comment="good" lid="Id3">Aaron S. Daggett fought in the American Civil War, Battle of Cold Harbour. Robert E Lee was a Civil War commander.</lex>
+    </entry>
+    </entries>
+</benchmark>
