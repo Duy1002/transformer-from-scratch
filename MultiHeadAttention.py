@@ -2,8 +2,6 @@ import torch
 import torch.nn as nn
 from Attention import attention
 
-H = 8
-
 class MultiHeadAttention(nn.Module):
     def __init__(self, dmodel: int, h: int, pdrop: float):
         super().__init__()
@@ -14,6 +12,7 @@ class MultiHeadAttention(nn.Module):
         self.wk = nn.Linear(dmodel, dmodel)
         self.wv = nn.Linear(dmodel, dmodel)
         self.wo = nn.Linear(dmodel, dmodel)
+
     def forward(self, q, k, v, mask=None):
         qproj = self.wq(q)
         kproj = self.wk(k)
@@ -26,7 +25,7 @@ class MultiHeadAttention(nn.Module):
         return (self.wo(ojoin), attention_weights)
 
 if __name__ == "__main__":
-    from Embedding import D_MODEL, P_DROP
+    from Constant import D_MODEL, H, P_DROP
     multiHeadAttention = MultiHeadAttention(D_MODEL, H, P_DROP)
     q = torch.randn(2, 10, 512)
     k = torch.randn(2, 10, 512)

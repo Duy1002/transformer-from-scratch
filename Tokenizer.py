@@ -3,9 +3,6 @@ from collections import Counter
 import pickle
 import os
 
-VOCAB_SIZE = 5000
-SAVE_PATH = "tokenizer"
-
 class Tokenizer:
     def __init__(self):
         self.PAD_TOKEN = "<pad>"
@@ -151,6 +148,7 @@ class Tokenizer:
         return len(self.vocab)
 
 if __name__ == "__main__":
+    from Constant import VOCAB_SIZE, SAVE_PATH 
     dataset = WebNLGDataset("data/train")
     tokenizer = Tokenizer()
     tokenizer.buildVocab(dataset, VOCAB_SIZE)

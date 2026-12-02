@@ -1,0 +1,9 @@
+VOCAB_SIZE = 5000
+SAVE_PATH = "tokenizer"
+D_MODEL = 512
+MAX_LEN = 5000
+P_DROP = 0.1
+H = 8
+DFF = 2048
+EPS = 1e-6
+N_LAYERS = 6

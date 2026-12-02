@@ -3,10 +3,6 @@ import torch
 import torch.nn as nn
 import math
 
-D_MODEL = 512
-MAX_LEN = 5000
-P_DROP = 0.1
-
 class PositionalEncoding(nn.Module):
     def __init__(self, dmodel: int, maxLen: int, pdrop: float):
         super().__init__()
@@ -34,8 +30,8 @@ class TransformerEmbedding(nn.Module):
         return self.posEncoding(self.embedding(x) * self.sqrtDmodel)
 
 if __name__ == "__main__":
+    from Constant import VOCAB_SIZE, SAVE_PATH, D_MODEL, MAX_LEN, P_DROP
     from WebNLGDataset import WebNLGDataset
-    from Tokenizer import VOCAB_SIZE, SAVE_PATH
     from CollateFn import CollateFn
     from torch.utils.data import DataLoader
     dataset = WebNLGDataset("data/train")

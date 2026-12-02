@@ -35,8 +35,8 @@ class CollateFn:
         return (encoderInputTensor, decoderInputTensor, decoderTargetTensor)
 
 if __name__ == "__main__":
+    from Constant import SAVE_PATH
     from WebNLGDataset import WebNLGDataset
-    from Tokenizer import SAVE_PATH
     from torch.utils.data import DataLoader
     dataset = WebNLGDataset("data/train")
     tokenizer = Tokenizer()
